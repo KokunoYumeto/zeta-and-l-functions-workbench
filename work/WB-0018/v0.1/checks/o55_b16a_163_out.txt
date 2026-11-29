@@ -1,0 +1,22 @@
+1. c4, c6 equal the run's: True True  Delta = {7: 6, 11: 6, 19: 6, 127: 6, 163: 3, -1: 1}  = -7^6 11^6 19^6 127^6 163^3: True
+2. F_1: Hessian syzygy with E's (c4, c6) holds exactly: True
+2. F_2: Hessian syzygy with E's (c4, c6) holds exactly: True
+2. F_3: Hessian syzygy with E's (c4, c6) holds exactly: True
+2. F_4: Hessian syzygy with E's (c4, c6) holds exactly: True
+3. F_1: Hensel-liftable residue point at every p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 127, 163]; missing: []
+3. F_2: Hensel-liftable residue point at every p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 127, 163]; missing: []
+3. F_3: Hensel-liftable residue point at every p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 127, 163]; missing: []
+3. F_4: Hensel-liftable residue point at every p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 127, 163]; missing: []
+4. (p, s) = (439, 10): octic(s) = 0 mod p, T on E: True, f_T(P) = 169, character exponent 1
+4. (p, s) = (439, 132): octic(s) = 0 mod p, T on E: True, f_T(P) = 76, character exponent 1
+4. (p, s) = (607, 26): octic(s) = 0 mod p, T on E: True, f_T(P) = 453, character exponent 2
+   the run's column: f_T(P) = 169, 76, 453 with vector (1, 1, 2)
+5. p = 5: #E(F_p) = 6, order of P mod p = 3
+5. p = 13: #E(F_p) = 14, order of P mod p = 7
+5. p = 17: #E(F_p) = 18, order of P mod p = 18
+5. p = 41: #E(F_p) = 41, order of P mod p = 41
+5. p = 59: #E(F_p) = 60, order of P mod p = 60
+   H(2P) = 4 hhat(P) = 17.32391397 (hhat(P) taken as given); run's bound 17.324
+   real roots: [-316365511.1111126, 158182755.55555612, 158182755.55555612]
+   roots (mpmath): ['-316365511.111', '(158182755.556 - 7.40925902784j)', '(158182755.556 + 7.40925902784j)']
+   e1 = -316365511.111112; min of the archimedean term over x = e1 + d (1760 points, d from 1e-3 to 1e16): 14.75658365 at d = 4.75e+8; run's bound 13/20

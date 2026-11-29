@@ -1,0 +1,161 @@
+my list of curves with root number +1 and L(E,1) = 0: 132
+the first computation's list: 132; same set of D: True
+  -705  reg   16.03861 (first   16.04284)  L''/2  23.08984 (first  23.08985)  quotient 1.00026  defect +7.8e-05  sat3,5,7 YYY
+  -706  reg   60.87034 (first   60.87297)  L''/2  43.79055 (first  43.79056)  quotient 1.00004  defect +6.1e-04  sat3,5,7 YYY
+  -710  reg   21.41638 (first   21.41713)  L''/2  30.77045 (first  30.77046)  quotient 1.00003  defect +2.6e-05  sat3,5,7 YYY
+  -713  reg   26.83037 (first   26.83221)  L''/2  19.25489 (first  19.25490)  quotient 1.00007  defect -2.7e-05  sat3,5,7 YYY
+   717  reg    8.95049 (first    8.95052)  L''/2  18.14140 (first  18.14140)  quotient 1.00000  defect +1.8e-06  sat3,5,7 YYY
+  -718  reg   20.83109 (first   20.83371)  L''/2  14.92425 (first  14.92426)  quotient 1.00013  defect +1.2e-04  sat3,5,7 YYY
+   721  reg   11.97750 (first   11.97766)  L''/2  24.24322 (first  24.24323)  quotient 1.00001  defect +3.0e-05  sat3,5,7 YYY
+  -731  reg   19.13022 (first   19.13108)  L''/2  27.28647 (first  27.28647)  quotient 1.00004  defect -2.6e-05  sat3,5,7 YYY
+  -734  reg   25.22686 (first   25.23466)  L''/2  17.97755 (first  17.97755)  quotient 1.00031  defect +8.1e-04  sat3,5,7 YYY
+   749  reg   19.80780 (first   19.80784)  L''/2  39.71173 (first  39.71174)  quotient 1.00000  defect +4.3e-06  sat3,5,7 YYY
+  -753  reg   35.51139 (first   35.51445)  L''/2  25.13990 (first  25.13990)  quotient 1.00009  defect +3.1e-04  sat3,5,7 YYY
+  -759  reg   11.65477 (first   11.65536)  L''/2  32.93687 (first  32.93688)  quotient 1.00005  defect -4.2e-06  sat3,5,7 YYY
+  -763  reg   11.64794 (first   11.64897)  L''/2  16.43779 (first  16.43780)  quotient 1.00009  defect -2.0e-05  sat3,5,7 YYY
+   769  reg   37.56577 (first   37.56628)  L''/2  37.41009 (first  37.41010)  quotient 1.00001  defect +7.9e-05  sat3,5,7 YYY
+  -770  reg    7.88804 (first    7.89015)  L''/2  22.21671 (first  22.21672)  quotient 1.00027  defect -3.9e-05  sat3,5,7 YYY
+   785  reg    9.26562 (first    9.26566)  L''/2  18.35951 (first  18.35952)  quotient 1.00000  defect +2.5e-06  sat3,5,7 YYY
+  -791  reg   21.56218 (first   21.56437)  L''/2  30.15642 (first  30.15643)  quotient 1.00010  defect +3.2e-04  sat3,5,7 YYY
+  -793  reg   32.77190 (first   32.77378)  L''/2  22.90157 (first  22.90158)  quotient 1.00006  defect -6.7e-05  sat3,5,7 YYY
+  -798  reg    9.60241 (first    9.60277)  L''/2  26.79864 (first  26.79865)  quotient 1.00004  defect +1.3e-04  sat3,5,7 YYY
+  -818  reg   31.13379 (first   31.13429)  L''/2  21.58776 (first  21.58777)  quotient 1.00002  defect -1.6e-05  sat3,5,7 YYY
+  -834  reg   20.62626 (first   20.62723)  L''/2  28.46666 (first  28.46667)  quotient 1.00005  defect +1.5e-05  sat3,5,7 YYY
+  -858  reg    9.15093 (first    9.15093)  L''/2  25.07901 (first  25.07902)  quotient 1.00000  defect -2.9e-07  sat3,5,7 YYY
+  -862  reg   84.73065 (first   84.73338)  L''/2  57.98756 (first  57.98757)  quotient 1.00003  defect +4.0e-04  sat3,5,7 YYY
+   865  reg   16.91860 (first   16.91867)  L''/2  32.72007 (first  32.72008)  quotient 1.00000  defect +4.4e-07  sat3,5,7 YYY
+  -866  reg   53.18313 (first   53.18392)  L''/2  36.35448 (first  36.35449)  quotient 1.00001  defect -1.8e-06  sat3,5,7 YYY
+  -870  reg   15.01850 (first   15.02204)  L''/2  41.02667 (first  41.02668)  quotient 1.00024  defect +3.5e-04  sat3,5,7 YYY
+  -878  reg   27.86265 (first   27.86266)  L''/2  18.98042 (first  18.98043)  quotient 1.00000  defect -1.9e-09  sat3,5,7 YYY
+   881  reg   11.69972 (first   11.69982)  L''/2  11.26178 (first  11.26179)  quotient 1.00001  defect +2.7e-05  sat3,5,7 YYY
+  -881  reg  115.05460 (first  115.05475)  L''/2  39.15504 (first  39.15505)  quotient 1.00000  defect -1.3e-05  sat3,5,7 YYY
+  -890  reg   32.55024 (first   32.55505)  L''/2  44.20364 (first  44.20365)  quotient 1.00015  defect +6.1e-04  sat3,5,7 YYY
+   897  reg    6.53899 (first    6.53906)  L''/2  25.06394 (first  25.06394)  quotient 1.00001  defect +2.7e-05  sat3,5,7 YYY
+  -898  reg   16.67143 (first   16.67153)  L''/2  11.29310 (first  11.29311)  quotient 1.00001  defect -7.5e-05  sat3,5,7 YYY
+  -903  reg    8.88621 (first    8.89001)  L''/2  24.05456 (first  24.05456)  quotient 1.00043  defect +3.0e-04  sat3,5,7 YYY
+  -905  reg   50.73556 (first   50.73789)  L''/2  34.30262 (first  34.30263)  quotient 1.00005  defect -6.0e-06  sat3,5,7 YYY
+  -910  reg   13.50514 (first   13.50694)  L''/2  36.47655 (first  36.47656)  quotient 1.00013  defect +3.0e-04  sat3,5,7 YYY
+  -913  reg   25.54599 (first   25.54604)  L''/2  17.23308 (first  17.23309)  quotient 1.00000  defect -6.5e-08  sat3,5,7 YYY
+  -914  reg   49.49639 (first   49.49890)  L''/2  33.38229 (first  33.38230)  quotient 1.00005  defect +3.4e-04  sat3,5,7 YYY
+   915  reg   14.86627 (first   14.86637)  L''/2  28.34990 (first  28.34992)  quotient 1.00001  defect +3.0e-05  sat3,5,7 YYY
+  -921  reg   47.98273 (first   47.98469)  L''/2  32.29943 (first  32.29944)  quotient 1.00004  defect +2.5e-04  sat3,5,7 YYY
+  -926  reg   52.51410 (first   52.51853)  L''/2  35.30343 (first  35.30344)  quotient 1.00008  defect +4.3e-04  sat3,5,7 YYY
+  -937  reg  123.48602 (first  123.48707)  L''/2  41.38221 (first  41.38222)  quotient 1.00001  defect -3.8e-05  sat3,5,7 YYY
+  -938  reg   14.09363 (first   14.09674)  L''/2  18.89101 (first  18.89102)  quotient 1.00022  defect +6.9e-04  sat3,5,7 YYY
+  -939  reg   18.05561 (first   18.05878)  L''/2  24.19408 (first  24.19409)  quotient 1.00018  defect +2.9e-04  sat3,5,7 YYY
+   955  reg   33.78228 (first   33.78259)  L''/2  31.86869 (first  31.86870)  quotient 1.00001  defect +5.0e-05  sat3,5,7 YYY
+  -955  reg   21.09417 (first   21.09423)  L''/2  28.14168 (first  28.14169)  quotient 1.00000  defect -2.2e-05  sat3,5,7 YYY
+   957  reg    6.05776 (first    6.05802)  L''/2  22.84731 (first  22.84732)  quotient 1.00004  defect +5.9e-05  sat3,5,7 YYY
+  -958  reg   34.25775 (first   34.25813)  L''/2  22.83386 (first  22.83387)  quotient 1.00001  defect -7.6e-06  sat3,5,7 YYY
+  -969  reg   16.76385 (first   16.76827)  L''/2  22.28919 (first  22.28920)  quotient 1.00026  defect +2.0e-05  sat3,5,7 YYY
+   977  reg   18.80962 (first   18.80978)  L''/2  17.64340 (first  17.64340)  quotient 1.00001  defect +4.3e-05  sat3,5,7 YYY
+  -978  reg   14.71799 (first   14.71797)  L''/2  19.51867 (first  19.51868)  quotient 1.00000  defect -1.1e-05  sat3,5,7 YYY
+   987  reg   12.27562 (first   12.27568)  L''/2  22.97038 (first  22.97039)  quotient 1.00000  defect +1.1e-06  sat3,5,7 YYY
+  -994  reg   21.83773 (first   21.84002)  L''/2  28.84652 (first  28.84653)  quotient 1.00010  defect +3.5e-04  sat3,5,7 YYY
+ -1001  reg   28.42686 (first   28.42704)  L''/2  37.48092 (first  37.48093)  quotient 1.00001  defect -3.2e-06  sat3,5,7 YYY
+ -1002  reg   46.67297 (first   46.67309)  L''/2  61.52289 (first  61.52291)  quotient 1.00000  defect -1.8e-06  sat3,5,7 YYY
+ -1003  reg   16.71960 (first   16.72224)  L''/2  22.03720 (first  22.03721)  quotient 1.00016  defect +1.0e-05  sat3,5,7 YYY
+  1005  reg    6.81868 (first    6.81901)  L''/2  25.40458 (first  25.40459)  quotient 1.00005  defect +1.3e-05  sat3,5,7 YYY
+  1011  reg   18.50385 (first   18.50401)  L''/2  17.20878 (first  17.20879)  quotient 1.00001  defect +2.3e-05  sat3,5,7 YYY
+ -1015  reg    8.40640 (first    8.40647)  L''/2  22.09094 (first  22.09095)  quotient 1.00001  defect -3.4e-05  sat3,5,7 YYY
+ -1022  reg   43.46046 (first   43.46042)  L''/2  57.00571 (first  57.00572)  quotient 1.00000  defect -2.3e-05  sat3,5,7 YYY
+  1027  reg   29.61515 (first   29.61524)  L''/2  27.43435 (first  27.43436)  quotient 1.00000  defect +1.6e-05  sat3,5,7 YYY
+ -1033  reg   84.08172 (first   84.08419)  L''/2  27.49896 (first  27.49897)  quotient 1.00003  defect +3.3e-04  sat3,5,7 YYY
+ -1041  reg   71.50361 (first   71.50732)  L''/2  46.68151 (first  46.68152)  quotient 1.00005  defect +2.2e-04  sat3,5,7 YYY
+ -1049  reg   38.90260 (first   38.90276)  L''/2  12.67399 (first  12.67400)  quotient 1.00000  defect +2.9e-05  sat3,5,7 YYY
+ -1054  reg   13.87514 (first   13.87623)  L''/2  18.06127 (first  18.06128)  quotient 1.00008  defect +1.4e-05  sat3,5,7 YYY
+  1057  reg    9.16850 (first    9.16855)  L''/2  16.86490 (first  16.86491)  quotient 1.00000  defect +1.2e-06  sat3,5,7 YYY
+  1067  reg   31.94637 (first   31.94657)  L''/2  29.31265 (first  29.31266)  quotient 1.00001  defect +2.3e-07  sat3,5,7 YYY
+ -1073  reg   23.11171 (first   23.11187)  L''/2  14.97415 (first  14.97416)  quotient 1.00001  defect -1.7e-06  sat3,5,7 YYY
+ -1074  reg   18.41181 (first   18.41406)  L''/2  23.85533 (first  23.85534)  quotient 1.00012  defect +2.4e-05  sat3,5,7 YYY
+  1085  reg    5.58263 (first    5.58273)  L''/2  20.40428 (first  20.40429)  quotient 1.00002  defect +1.7e-05  sat3,5,7 YYY
+  1105  reg    9.33811 (first    9.33818)  L''/2  33.97456 (first  33.97457)  quotient 1.00001  defect +1.4e-06  sat3,5,7 YYY
+ -1105  reg   24.34463 (first   24.34718)  L''/2  31.31808 (first  31.31809)  quotient 1.00010  defect +4.5e-04  sat3,5,7 YYY
+ -1106  reg   30.05803 (first   30.05824)  L''/2  38.65555 (first  38.65556)  quotient 1.00001  defect -1.0e-05  sat3,5,7 YYY
+ -1110  reg   16.93470 (first   16.93752)  L''/2  43.52475 (first  43.52476)  quotient 1.00017  defect +3.7e-04  sat3,5,7 YYY
+ -1113  reg   19.54408 (first   19.54564)  L''/2  25.09649 (first  25.09651)  quotient 1.00008  defect +8.2e-05  sat3,5,7 YYY
+  1131  reg   17.47609 (first   17.47619)  L''/2  31.60700 (first  31.60701)  quotient 1.00001  defect +2.2e-05  sat3,5,7 YYY
+ -1131  reg   16.95951 (first   16.95960)  L''/2  43.37776 (first  43.37777)  quotient 1.00000  defect -6.7e-07  sat3,5,7 YYY
+ -1137  reg  104.87620 (first  104.87600)  L''/2  66.97198 (first  66.97199)  quotient 1.00000  defect -8.7e-05  sat3,5,7 YYY
+ -1138  reg   38.04143 (first   38.04387)  L''/2  24.28879 (first  24.28882)  quotient 1.00006  defect +6.6e-04  sat3,5,7 YYY
+ -1145  reg   63.58875 (first   63.58862)  L''/2  40.53546 (first  40.53547)  quotient 1.00000  defect -4.9e-05  sat3,5,7 YYY
+ -1146  reg   48.14465 (first   48.14516)  L''/2  61.36822 (first  61.36824)  quotient 1.00001  defect -2.5e-07  sat3,5,7 YYY
+ -1153  reg   39.50999 (first   39.51039)  L''/2  12.57131 (first  12.57133)  quotient 1.00001  defect -1.5e-06  sat3,5,7 YYY
+ -1154  reg   52.18530 (first   52.18581)  L''/2  33.20152 (first  33.20154)  quotient 1.00001  defect -8.0e-06  sat3,5,7 YYY
+ -1158  reg   14.86433 (first   14.86694)  L''/2  18.90086 (first  18.90087)  quotient 1.00018  defect +1.7e-04  sat3,5,7 YYY
+ -1159  reg   17.56134 (first   17.56450)  L''/2  22.32554 (first  22.32555)  quotient 1.00018  defect +1.9e-04  sat3,5,7 YYY
+  1169  reg   19.02844 (first   19.02849)  L''/2  34.13129 (first  34.13130)  quotient 1.00000  defect +8.1e-10  sat3,5,7 YYY
+ -1178  reg    9.67818 (first    9.68176)  L''/2  12.25617 (first  12.25618)  quotient 1.00037  defect +8.6e-04  sat3,5,7 YYY
+  1185  reg    7.40964 (first    7.40977)  L''/2  26.49153 (first  26.49154)  quotient 1.00002  defect +3.5e-05  sat3,5,7 YYY
+ -1185  reg   35.89511 (first   35.89791)  L''/2  45.37604 (first  45.37606)  quotient 1.00008  defect -7.7e-06  sat3,5,7 YYY
+ -1186  reg   61.83526 (first   61.84074)  L''/2  39.07604 (first  39.07606)  quotient 1.00009  defect +8.5e-04  sat3,5,7 YYY
+ -1191  reg   36.38067 (first   36.38282)  L''/2  45.93096 (first  45.93097)  quotient 1.00006  defect +2.3e-04  sat3,5,7 YYY
+ -1193  reg   70.36532 (first   70.36909)  L''/2  22.19979 (first  22.19980)  quotient 1.00005  defect +3.0e-04  sat3,5,7 YYY
+  1195  reg   28.69267 (first   28.69287)  L''/2  25.59196 (first  25.59200)  quotient 1.00001  defect +5.4e-06  sat3,5,7 YYY
+ -1195  reg   23.44312 (first   23.44262)  L''/2  29.56999 (first  29.57000)  quotient 0.99998  defect -6.5e-05  sat3,5,7 YYY
+ -1198  reg   27.02907 (first   27.03137)  L''/2  17.03769 (first  17.03770)  quotient 1.00008  defect -1.3e-05  sat3,5,7 YYY
+  1201  reg   27.35299 (first   27.35333)  L''/2  24.36668 (first  24.36669)  quotient 1.00001  defect +5.1e-05  sat3,5,7 YYY
+ -1202  reg   82.84788 (first   82.84766)  L''/2  52.17485 (first  52.17487)  quotient 1.00000  defect -4.1e-05  sat3,5,7 YYY
+ -1209  reg   27.67868 (first   27.68162)  L''/2  34.81547 (first  34.81547)  quotient 1.00011  defect +3.9e-04  sat3,5,7 YYY
+  1217  reg   35.52758 (first   35.52768)  L''/2  31.54396 (first  31.54397)  quotient 1.00000  defect +6.4e-06  sat3,5,7 YYY
+  1227  reg   21.09526 (first   21.09530)  L''/2  18.69165 (first  18.69161)  quotient 1.00000  defect +9.8e-07  sat3,5,7 YYY
+ -1239  reg   12.75283 (first   12.75349)  L''/2  31.88440 (first  31.88441)  quotient 1.00005  defect -4.6e-06  sat3,5,7 YYY
+  1243  reg   70.66870 (first   70.66886)  L''/2  62.41402 (first  62.41407)  quotient 1.00000  defect +1.2e-05  sat3,5,7 YYY
+ -1243  reg   15.57502 (first   15.57603)  L''/2  19.45476 (first  19.45477)  quotient 1.00006  defect +6.6e-05  sat3,5,7 YYY
+  1245  reg   10.16561 (first   10.16565)  L''/2  35.89839 (first  35.89840)  quotient 1.00000  defect +5.5e-06  sat3,5,7 YYY
+ -1246  reg   21.61603 (first   21.61703)  L''/2  26.98381 (first  26.98384)  quotient 1.00004  defect +2.1e-04  sat3,5,7 YYY
+  1249  reg   48.13766 (first   48.13790)  L''/2  42.46378 (first  42.46379)  quotient 1.00000  defect +1.7e-05  sat3,5,7 YYY
+ -1249  reg   54.71218 (first   54.71390)  L''/2  17.06411 (first  17.06413)  quotient 1.00003  defect +3.8e-04  sat3,5,7 YYY
+ -1255  reg   18.94010 (first   18.93959)  L''/2  23.59917 (first  23.59918)  quotient 0.99997  defect -9.5e-05  sat3,5,7 YYY
+ -1265  reg   39.61758 (first   39.61890)  L''/2  49.26819 (first  49.26823)  quotient 1.00003  defect -5.6e-06  sat3,5,7 YYY
+ -1266  reg   46.15261 (first   46.15369)  L''/2  57.38326 (first  57.38326)  quotient 1.00002  defect -3.1e-06  sat3,5,7 YYY
+ -1273  reg   30.79206 (first   30.79861)  L''/2  19.11975 (first  19.11971)  quotient 1.00022  defect +7.4e-04  sat3,5,7 YYY
+ -1289  reg   80.12925 (first   80.13031)  L''/2  24.79467 (first  24.79481)  quotient 1.00001  defect -5.5e-05  sat3,5,7 YYY
+ -1290  reg   13.72951 (first   13.72979)  L''/2  33.98085 (first  33.98081)  quotient 1.00002  defect -1.4e-05  sat3,5,7 YYY
+  1293  reg   30.89379 (first   30.89397)  L''/2  54.03513 (first  54.03514)  quotient 1.00001  defect +8.1e-08  sat3,5,7 YYY
+ -1294  reg   36.13441 (first   36.13742)  L''/2  22.34240 (first  22.34245)  quotient 1.00008  defect +3.3e-04  sat3,5,7 YYY
+  1297  reg   12.74603 (first   12.74613)  L''/2  11.13820 (first  11.13821)  quotient 1.00001  defect +1.7e-05  sat3,5,7 YYY
+ -1298  reg   14.86997 (first   14.86972)  L''/2  18.37256 (first  18.37263)  quotient 0.99998  defect -3.2e-05  sat3,5,7 YYY
+  1299  reg   60.68617 (first   60.68634)  L''/2  53.01036 (first  53.01037)  quotient 1.00000  defect +2.2e-05  sat3,5,7 YYY
+ -1313  reg   40.12524 (first   40.12532)  L''/2  24.71770 (first  24.71779)  quotient 1.00000  defect -9.4e-06  sat3,5,7 YYY
+ -1329  reg   42.41428 (first   42.41827)  L''/2  26.05130 (first  26.05127)  quotient 1.00010  defect +7.3e-04  sat3,5,7 YYY
+ -1334  reg   16.30129 (first   16.30496)  L''/2  20.00863 (first  20.00866)  quotient 1.00022  defect -4.4e-05  sat3,5,7 YYY
+ -1339  reg   19.71684 (first   19.71695)  L''/2  24.17306 (first  24.17307)  quotient 1.00001  defect -9.3e-06  sat3,5,7 YYY
+  1345  reg   14.02965 (first   14.02970)  L''/2  24.29796 (first  24.29797)  quotient 1.00000  defect +1.9e-06  sat3,5,7 YYY
+ -1346  reg   44.83065 (first   44.83086)  L''/2  27.44554 (first  27.44562)  quotient 1.00000  defect -5.2e-06  sat3,5,7 YYY
+ -1353  reg   23.25981 (first   23.26432)  L''/2  28.44823 (first  28.44809)  quotient 1.00020  defect +2.3e-04  sat3,5,7 YYY
+  1355  reg   32.07795 (first   32.07827)  L''/2  27.72656 (first  27.72671)  quotient 1.00000  defect +4.3e-05  sat3,5,7 YYY
+ -1355  reg   19.32827 (first   19.32945)  L''/2  23.62771 (first  23.62772)  quotient 1.00006  defect -3.0e-05  sat3,5,7 YYY
+  1357  reg    9.89041 (first    9.89054)  L''/2  17.09137 (first  17.09138)  quotient 1.00001  defect +7.6e-07  sat3,5,7 YYY
+ -1358  reg   23.61744 (first   23.62132)  L''/2  28.85798 (first  28.85801)  quotient 1.00016  defect +3.3e-04  sat3,5,7 YYY
+ -1371  reg   48.32177 (first   48.32655)  L''/2  58.89976 (first  58.89977)  quotient 1.00010  defect +6.4e-04  sat3,5,7 YYY
+  1379  reg   59.25637 (first   59.25652)  L''/2  50.99359 (first  50.99379)  quotient 1.00000  defect +1.6e-05  sat3,5,7 YYY
+ -1385  reg   46.20124 (first   46.20979)  L''/2  28.08836 (first  28.08852)  quotient 1.00018  defect +8.2e-04  sat3,5,7 YYY
+ -1394  reg   18.93198 (first   18.93222)  L''/2  22.97854 (first  22.97857)  quotient 1.00001  defect -1.2e-05  sat3,5,7 YYY
+
+SUMMARY (132 curves, 7 doublings)
+points on the curve: all (exact).  prod c_p equal to the first computation's on 132 of 132
+heights: largest parallelogram defect 8.63e-04; largest change in the last doubling 8.83e-04
+regulator mine against the first computation's: largest relative difference 4.28e-04
+L''(E,1)/2 mine against the first computation's: largest relative difference 5.82e-06
+Omega mine against the first computation's: largest relative difference 2.22e-16
+quotient (L''/2) 4 / (Omega prod c Reg), all inputs mine: min 0.999972  median 1.000016  max 1.000428;  |q - 1| < 1e-3 on 132 of 132
+saturated at 3: 132 of 132
+saturated at 5: 132 of 132
+saturated at 7: 132 of 132
+tau mine against the first computation's (folded): largest difference 3.34e-04
+
+shapes against the invariant measure on the whole fundamental domain (3627733 samples kept):
+  within 0.05 of the hexagonal point  observed   0, expected  0.42   P(at least that many) = 1.000
+  within 0.10 of the hexagonal point  observed   4, expected  1.61   P(at least that many) = 0.080
+  within 0.20 of the hexagonal point  observed  13, expected  5.97   P(at least that many) = 0.008
+  within 0.30 of the hexagonal point  observed  28, expected 12.51   P(at least that many) = 0.000
+  within 0.05 of the square point i   observed   0, expected  0.47   P(at least that many) = 1.000
+  within 0.10 of the square point i   observed   0, expected  1.86   P(at least that many) = 1.000
+  within 0.20 of the square point i   observed  10, expected  7.12   P(at least that many) = 0.181
+  within 0.30 of the square point i   observed  26, expected 15.38   P(at least that many) = 0.008
+  Im tau quartiles observed [0.918, 1.115, 1.285, 1.522, 2.379]; invariant measure 25/50/75% = [1.273, 1.91, 3.821]
+  Im tau > 1.5: observed 35, expected 84.0
+  Im tau > 2.0: observed 6, expected 63.0
+  Im tau > 3.0: observed 0, expected 42.0
+exit 0

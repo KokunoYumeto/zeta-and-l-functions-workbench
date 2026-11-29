@@ -1,0 +1,2 @@
+split primes x D tested: 530 | weight 0 agrees: 530 | weight 1 agrees: 530
+inert primes x D tested: 571 | both coefficients 0: 571

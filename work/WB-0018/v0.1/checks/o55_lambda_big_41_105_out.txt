@@ -1,0 +1,131 @@
+quartic l= 41 D=  1640 N=10758400       w=1 r=2 Lr=21.544671 Sha=1.0000   0.8s
+cubic   l= 41 D=  1640 N=378225         w=-1 r=1 Lr=3.507382 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 42 D=  1722 N=189778176      w=-1 r=1 Lr=7.203412 Sha=1.0000 P=1G  0.5s
+cubic   l= 42 D=  1722 N=80062668       w=1 r=2 Lr=24.777212 Sha=1.0000   1.0s
+quartic l= 43 D=  1806 N=208744704      w=-1 r=1 Lr=7.156253 Sha=1.0000 P=1G  0.4s
+cubic   l= 43 D=  1806 N=88064172       w=-1 r=1 Lr=9.915379 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.5s
+quartic l= 44 D=  1892 N=14318656       w=1 r=2 Lr=11.403612 Sha=1.0000   0.7s
+cubic   l= 44 D=  1892 N=8054244        w=-1 r=3 Lr=40.217166 Sha=0.1111   0.7s
+quartic l= 45 D=  1980 N=871200         w=1 r=2 Lr=17.903970 Sha=1.0000   0.9s
+cubic   l= 45 D=  1980 N=2940300        w=1 r=2 Lr=19.822782 Sha=1.0000   0.5s
+quartic l= 46 D=  2070 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 46 D=  2070 N=12854700       w=1 r=2 Lr=19.928760 Sha=1.0000   0.7s
+quartic l= 47 D=  2162 N=299151616      w=-1 r=3 Lr=55.292592 Sha=1.0000   0.7s
+cubic   l= 47 D=  2162 N=42068196       w=1 r=2 Lr=19.401485 Sha=1.0000   0.7s
+quartic l= 48 D=  2256 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 48 D=  2256 N=2147148        w=1 r=2 Lr=16.950701 Sha=1.0000   0.5s
+quartic l= 49 D=  2352 N=28224          w=-1 r=1 Lr=3.448420 Sha=1.0000 P=1G  0.3s
+cubic   l= 49 D=  2352 N=47628          w=-1 r=1 Lr=6.257225 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.3s
+quartic l= 50 D=  2450 N=313600         w=1 r=2 Lr=13.831361 Sha=1.0000   0.5s
+cubic   l= 50 D=  2450 N=44100          w=-1 r=1 Lr=4.908101 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.3s
+quartic l= 51 D=  2550 N=16646400       w=-1 r=1 Lr=6.818246 Sha=1.0000 P=1G  0.3s
+cubic   l= 51 D=  2550 N=7022700        w=-1 r=1 Lr=9.227696 Sha=9.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 52 D=  2652 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 52 D=  2652 N=47473452       w=1 r=2 Lr=24.072448 Sha=1.0000   0.7s
+quartic l= 53 D=  2756 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 53 D=  2756 N=17089956       w=-1 r=1 Lr=4.805748 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 54 D=  2862 N=6471936        w=-1 r=1 Lr=3.353349 Sha=1.0000 P=1G  0.3s
+cubic   l= 54 D=  2862 N=101124         w=-1 r=1 Lr=6.003373 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.3s
+quartic l= 55 D=  2970 N=6969600        w=-1 r=1 Lr=6.671079 Sha=1.0000 P=1G  0.3s
+cubic   l= 55 D=  2970 N=108900         w=1 r=2 Lr=9.986551 Sha=1.0000   0.5s
+quartic l= 56 D=  3080 N=37945600       w=1 r=2 Lr=22.216716 Sha=1.0000   1.3s
+cubic   l= 56 D=  3080 N=1334025        w=-1 r=1 Lr=9.419462 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 57 D=  3192 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 57 D=  3192 N=4298427        w=1 r=2 Lr=16.340558 Sha=1.0000   0.5s
+quartic l= 58 D=  3306 N=699496704      w=-1 r=3 Lr=83.695143 Sha=1.0000   1.3s
+cubic   l= 58 D=  3306 N=295100172      w=1 r=2 Lr=19.770812 Sha=1.0000   1.9s
+quartic l= 59 D=  3422 N=749445376      w=-1 r=1 Lr=3.267844 Sha=1.0000 P=1G  0.9s
+cubic   l= 59 D=  3422 N=105390756      w=1 r=2 Lr=45.395484 Sha=None   1.3s
+quartic l= 60 D=  3540 N=50126400       w=-1 r=1 Lr=6.503488 Sha=1.0000 P=1G  0.4s
+cubic   l= 60 D=  3540 N=84588300       w=-1 r=1 Lr=8.604923 Sha=9.0000 P=1G Sha(Ybar)=1.0000 0.5s
+quartic l= 61 D=  3660 N=26791200       w=-1 r=1 Lr=12.943804 Sha=1.0000 P=1G  0.4s
+cubic   l= 61 D=  3660 N=90420300       w=1 r=2 Lr=23.202959 Sha=1.0000   1.1s
+quartic l= 62 D=  3782 N=915425536      w=-1 r=1 Lr=3.220455 Sha=1.0000 P=1G  0.7s
+cubic   l= 62 D=  3782 N=128731716      w=1 r=2 Lr=35.794593 Sha=1.0000   1.4s
+quartic l= 63 D=  3906 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 63 D=  3906 N=45770508       w=1 r=2 Lr=27.258392 Sha=1.0000   0.8s
+quartic l= 64 D=  4032 N=14112          w=1 r=2 Lr=5.532095 Sha=1.0000   0.5s
+cubic   l= 64 D=  4032 N=11907          w=-1 r=1 Lr=3.718399 Sha=1.0000 P=3G Sha(Ybar)=1.0000 0.3s
+quartic l= 65 D=  4160 N=270400         w=1 r=2 Lr=13.884000 Sha=1.0000   0.5s
+cubic   l= 65 D=  4160 N=38025          w=1 r=2 Lr=6.792857 Sha=1.0000   0.6s
+quartic l= 66 D=  4290 N=1177862400     w=-1 r=1 Lr=12.645004 Sha=1.0000 P=1G  0.7s
+cubic   l= 66 D=  4290 N=496910700      w=-1 r=3 Lr=108.027836 Sha=1.0000   0.8s
+quartic l= 67 D=  4422 N=1251461376     w=-1 r=3 Lr=81.550839 Sha=1.0000   1.4s
+cubic   l= 67 D=  4422 N=527960268      w=1 r=2 Lr=49.573878 Sha=1.0000   1.9s
+quartic l= 68 D=  4556 N=41514272       w=-1 r=3 Lr=53.095841 Sha=1.0000   0.6s
+cubic   l= 68 D=  4556 N=46703556       w=-1 r=1 Lr=4.377583 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 69 D=  4692 N=88059456       w=-1 r=1 Lr=6.239056 Sha=1.0000 P=1G  0.4s
+cubic   l= 69 D=  4692 N=148600332      w=-1 r=1 Lr=8.094686 Sha=9.0000 P=1G Sha(Ybar)=1.0000 0.5s
+quartic l= 70 D=  4830 N=1493049600     w=-1 r=3 Lr=159.690324 Sha=1.0000   2.0s
+cubic   l= 70 D=  4830 N=629880300      w=-1 r=3 Lr=110.824424 Sha=1.0000   1.0s
+quartic l= 71 D=  4970 N=1580857600     w=-1 r=1 Lr=6.185750 Sha=1.0000 P=1G  0.7s
+cubic   l= 71 D=  4970 N=222308100      w=1 r=2 Lr=38.420606 Sha=1.0000   1.3s
+quartic l= 72 D=  5112 N=11614464       w=-1 r=1 Lr=6.159753 Sha=1.0000 P=1G  0.3s
+cubic   l= 72 D=  5112 N=1224963        w=1 r=2 Lr=12.057514 Sha=1.0000   0.4s
+quartic l= 73 D=  5256 N=12278016       w=-1 r=3 Lr=43.278106 Sha=1.0000   0.5s
+cubic   l= 73 D=  5256 N=1294947        w=-1 r=3 Lr=25.250002 Sha=1.0000   0.7s
+quartic l= 74 D=  5402 N=1867622656     w=-1 r=1 Lr=12.218021 Sha=4.0000 P=1G  0.8s
+cubic   l= 74 D=  5402 N=262634436      w=1 r=2 Lr=24.892115 Sha=1.0000   1.3s
+quartic l= 75 D=  5550 N=78854400       w=-1 r=1 Lr=6.084241 Sha=1.0000 P=1G  0.4s
+cubic   l= 75 D=  5550 N=33266700       w=1 r=2 Lr=41.789094 Sha=1.0000   0.7s
+quartic l= 76 D=  5700 N=5198400        w=1 r=2 Lr=23.244151 Sha=1.0000   1.0s
+cubic   l= 76 D=  5700 N=8772300        w=1 r=2 Lr=17.241930 Sha=1.0000   0.6s
+quartic l= 77 D=  5852 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 77 D=  5852 N=77053284       w=-1 r=1 Lr=12.513189 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 78 D=  6006 N=2308610304     w=-1 r=3 Lr=97.100185 Sha=1.0000   1.9s
+cubic   l= 78 D=  6006 N=973944972      w=1 r=2 Lr=54.887873 Sha=1.0000   2.3s
+quartic l= 79 D=  6162 N=2430095616     w=-1 r=1 Lr=5.988923 Sha=1.0000 P=1G  0.8s
+cubic   l= 79 D=  6162 N=1025196588     w=-1 r=3 Lr=105.665543 Sha=1.0000   1.0s
+quartic l= 80 D=  6320 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 80 D=  6320 N=5616900        w=-1 r=1 Lr=8.217253 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 81 D=  6480 N=800            w=-1 r=1 Lr=2.228768 Sha=1.0000 P=2G  0.3s
+cubic   l= 81 D=  6480 N=24300          w=1 r=2 Lr=7.108007 Sha=1.0000   0.5s
+quartic l= 82 D=  6642 N=430336         w=-1 r=3 Lr=17.789135 Sha=1.0000   0.5s
+cubic   l= 82 D=  6642 N=1633932        w=1 r=2 Lr=21.282939 Sha=1.0000   0.4s
+quartic l= 83 D=  6806 N=2964584704     w=-1 r=1 Lr=11.798311 Sha=4.0000 P=1G  0.9s
+cubic   l= 83 D=  6806 N=416894724      w=1 r=2 Lr=11.713574 Sha=1.0000   1.6s
+quartic l= 84 D=  6972 N=97217568       w=-1 r=3 Lr=58.219760 Sha=1.0000   0.9s
+cubic   l= 84 D=  6972 N=328109292      w=1 r=2 Lr=24.045112 Sha=1.0000   1.4s
+quartic l= 85 D=  7140 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 85 D=  7140 N=344112300      w=-1 r=1 Lr=22.130119 Sha=9.0000 P=1G Sha(Ybar)=1.0000 0.5s
+quartic l= 86 D=  7310 N=3419910400     w=-1 r=1 Lr=5.835139 Sha=1.0000 P=1G  1.0s
+cubic   l= 86 D=  7310 N=480924900      w=1 r=2 Lr=32.995962 Sha=1.0000   1.7s
+quartic l= 87 D=  7482 N=3582740736     w=-1 r=3 Lr=112.007665 Sha=1.0000   1.4s
+cubic   l= 87 D=  7482 N=1511468748     w=1 r=2 Lr=52.207802 Sha=1.0000   2.7s
+quartic l= 88 D=  7656 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 88 D=  7656 N=24727923       w=1 r=2 Lr=18.290688 Sha=1.0000   0.6s
+quartic l= 89 D=  7832 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 89 D=  7832 N=8625969        w=-1 r=1 Lr=2.624860 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.3s
+quartic l= 90 D=  8010 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 90 D=  8010 N=192480300      w=1 r=2 Lr=21.653472 Sha=1.0000   1.2s
+quartic l= 91 D=  8190 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 91 D=  8190 N=201228300      w=-1 r=3 Lr=99.184152 Sha=0.1111   0.7s
+quartic l= 92 D=  8372 N=280361536      w=-1 r=1 Lr=5.714748 Sha=1.0000 P=1G  0.5s
+cubic   l= 92 D=  8372 N=157703364      w=-1 r=1 Lr=11.654649 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 93 D=  8556 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 93 D=  8556 N=494134668      w=1 r=2 Lr=42.764561 Sha=1.0000   1.7s
+quartic l= 94 D=  8742 N=4891044096     w=-1 r=1 Lr=5.676691 Sha=1.0000 P=1G  1.1s
+cubic   l= 94 D=  8742 N=2063409228     w=1 r=2 Lr=50.061770 Sha=1.0000   3.1s
+quartic l= 95 D=  8930 N=5103673600     w=-1 r=1 Lr=5.658025 Sha=1.0000 P=1G  1.1s
+cubic   l= 95 D=  8930 N=717704100      w=1 r=2 Lr=47.334945 Sha=1.0000   2.0s
+quartic l= 96 D=  9120 N=20793600       w=-1 r=1 Lr=11.279188 Sha=1.0000 P=1G  0.3s
+cubic   l= 96 D=  9120 N=8772300        w=1 r=2 Lr=23.262908 Sha=1.0000   0.5s
+quartic l= 97 D=  9312 N=21678336       w=-1 r=3 Lr=46.507823 Sha=1.0000   0.5s
+cubic   l= 97 D=  9312 N=9145548        w=-1 r=1 Lr=4.632380 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+quartic l= 98 D=  9506 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l= 98 D=  9506 N=16597476       w=1 r=2 Lr=33.809384 Sha=1.0000   0.5s
+quartic l= 99 D=  9702 N=13660416       w=-1 r=3 Lr=36.140654 Sha=1.0000   0.9s
+cubic   l= 99 D=  9702 N=5762988        w=-1 r=1 Lr=6.884213 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.3s
+quartic l=100 D=  9900 N=871200         w=-1 r=1 Lr=11.136225 Sha=1.0000 P=1G  0.3s
+cubic   l=100 D=  9900 N=2940300        w=1 r=2 Lr=15.213175 Sha=1.0000   0.5s
+quartic l=101 D= 10100 N=16321600       w=-1 r=1 Lr=5.550779 Sha=1.0000 P=1G  0.3s
+cubic   l=101 D= 10100 N=9180900        w=1 r=2 Lr=28.641070 Sha=1.0000   0.5s
+quartic l=102 D= 10302 N=6792397056     w=-1 r=1 Lr=5.533651 Sha=1.0000 P=1G  1.2s
+cubic   l=102 D= 10302 N=2865542508     w=-1 r=1 Lr=6.790942 Sha=9.0000 P=1G Sha(Ybar)=1.0000 0.9s
+quartic l=103 D= 10506 N=7064066304     w=-1 r=1 Lr=5.516725 Sha=1.0000 P=1G  1.2s
+cubic   l=103 D= 10506 N=2980152972     w=1 r=2 Lr=21.698981 Sha=1.0000   3.7s
+quartic l=104 D= 10712 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l=104 D= 10712 N=16136289       w=-1 r=3 Lr=41.802647 Sha=1.0000   0.6s
+quartic l=105 D= 10920 N=None           w=None r=None Lr=None Sha=None   TypeError("'NoneType' object is not subscriptable")s
+cubic   l=105 D= 10920 N=50307075       w=-1 r=1 Lr=13.402707 Sha=1.0000 P=1G Sha(Ybar)=1.0000 0.4s
+written o55_lambda_big_41_105.json

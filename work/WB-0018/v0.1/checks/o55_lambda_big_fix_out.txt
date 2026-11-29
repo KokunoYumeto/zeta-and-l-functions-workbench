@@ -1,0 +1,35 @@
+3-saturated cubic  44: Reg 46.926645 Sha 1.000000
+rerun quartic  46: r=2 Sha=1.0000000000000007
+rerun quartic  48: r=2 Sha=1.0000000000000007
+rerun quartic  52: r=2 Sha=1.0000000000000038
+rerun quartic  53: r=2 Sha=1.0000000000000004
+rerun quartic  57: r=2 Sha=1.0000000000000024
+wider search cubic  59: points 4 Sha 0.9999999999999999
+rerun quartic  63: r=2 Sha=1.0000000000000053
+rerun quartic  77: r=2 Sha=1.000000000000001
+rerun quartic  80: r=2 Sha=1.0000000000000013
+rerun quartic  85: r=2 Sha=1.0000000000000009
+rerun quartic  88: r=2 Sha=1.0000000000000004
+rerun quartic  89: r=2 Sha=1.0000000000000022
+rerun quartic  90: r=2 Sha=1.0000000000000007
+3-saturated cubic  91: Reg 41.913964 Sha 1.000000
+rerun quartic  91: r=2 Sha=1.0000000000000004
+rerun quartic  93: r=2 Sha=1.0000000000000022
+rerun quartic  98: r=2 Sha=1.0000000000000042
+rerun quartic 104: r=2 Sha=1.000000000000004
+rerun quartic 105: r=2 Sha=1.0000000000000002
+3-saturated cubic 112: Reg 54.076370 Sha 1.000000
+rerun quartic 116: r=2 Sha=1.0000000000000002
+rerun quartic 120: r=2 Sha=1.0000000000000016
+rerun quartic 122: r=2 Sha=1.0000000000000002
+wider search cubic 124: points 1 Sha None
+rerun quartic 126: r=2 Sha=1.0000000000000013
+rerun quartic 127: r=2 Sha=1.0000000000000009
+rerun quartic 128: r=2 Sha=1.0000000000000029
+rerun quartic 129: r=2 Sha=1.0000000000000038
+rerun quartic 136: r=2 Sha=1.000000000000002
+rerun quartic 141: r=2 Sha=1.000000000000002
+3-saturated cubic 144: Reg 46.770100 Sha 1.000000
+rerun quartic 144: r=2 Sha=1.0000000000000062
+rerun quartic 147: r=2 Sha=1.0000000000000007
+written o55_lambda_big_41_150_fixed.json

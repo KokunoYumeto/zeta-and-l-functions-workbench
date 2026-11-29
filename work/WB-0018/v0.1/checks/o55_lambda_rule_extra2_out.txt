@@ -1,0 +1,5 @@
+cubic l=12 D=  132 companion y^2 = x^3 + 4356: 21 candidates, 20 images; points 8 (divided by [1, 1, 1, 1, 2, 1, 2, 1]); Lr=12.099471264 Reg=34.871980833 Sha=1.000000
+cubic l=23 D=  506 companion y^2 = x^3 + 64009: 18 candidates, 17 images; points 6 (divided by [1, 1, 1, 1, 1, 2]); Lr=19.557592729 Reg=44.108384911 Sha=1.000000
+cubic l=31 D=  930 companion y^2 = x^3 + 216225: 18 candidates, 17 images; points 8 (divided by [1, 1, 1, 1, 2, 1, 1, 2]); Lr=26.436890707 Reg=48.689541496 Sha=1.000000
+cubic l=34 D= 1122 companion y^2 = x^3 + 314721: 50 candidates, 49 images; points 12 (divided by [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1]); Lr=49.197119633 Reg=289.371802872 Sha=1.000000
+written o55_lambda_rule_extra2.json

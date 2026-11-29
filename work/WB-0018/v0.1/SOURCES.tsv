@@ -1,0 +1,30 @@
+key	citation	address	used	how_read
+Al	L. Alpöge, announcement of the proof of the Riemann hypothesis and of the generalized Riemann hypothesis for Dirichlet L-functions, 20 November 2026	https://alpo.ge/remark.pdf	Remark 10.2 (3)	cited as a theorem; not opened for this note
+BS	B. J. Birch, N. M. Stephens, The parity of the rank of the Mordell-Weil group, Topology 5 (1966) 295-299	not opened	the root numbers of both families (recomputed here)	not opened
+BSD	B. J. Birch, H. P. F. Swinnerton-Dyer, Notes on elliptic curves II, J. reine angew. Math. 218 (1965) 79-108	from memory, not opened	context	from memory, not opened
+CL	M. Cvetič, L. Lin, The global gauge group structure of F-theory compactification with U(1)s	https://arxiv.org/abs/1706.08521	(3.14)-(3.15), for a reading only (Section 11)	abstract and the criterion read in the arXiv version
+Cn	K. Conrad, Partial Euler products on the critical line, Canad. J. Math. 57 (2005)	from memory, not opened	Remark 10.2 (2)	from memory, not opened
+Co	D. A. Cox, Primes of the form x^2 + ny^2, 2nd ed., Wiley 2013	print book (Wiley, 2013)	Section 4.B; Theorems 4.12, 4.21, 4.23	opened at these places
+CW	J. Coates, A. Wiles, On the conjecture of Birch and Swinnerton-Dyer, Invent. Math. 39 (1977)	from memory, not opened	L(E,1) = 0 in positive rank	from memory, not opened
+DD	T. Dokchitser, V. Dokchitser, On the Birch-Swinnerton-Dyer quotients modulo squares, Ann. of Math. 172 (2010)	from memory, not opened	context (parity)	from memory, not opened
+GH	GPT-6 Astra (OpenAI) in ChatGPT Pro mode, GHOSTS (bounded cycle complexity, CM transport and an exact Eisenstein Weil-class calculation), final version of 21 November 2026	https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/main/raw/research_returns/GHOSTS_final_20261121T0256Z_unzipped	its CM curve y^2 = x^3 + 1	read in the return
+Go	D. Goldfeld, Sur les produits partiels eulériens attachés aux courbes elliptiques, C. R. Acad. Sci. Paris 294 (1982)	from memory, not opened	Remark 10.2 (1)	from memory, not opened
+GZK	B. Gross, D. Zagier, Heegner points and derivatives of L-series, Invent. Math. 84 (1986); V. A. Kolyvagin, Izv. Akad. Nauk SSSR 52 (1988)	from memory, not opened	rank one from L'(1) != 0	from memory, not opened
+HLOP	Y.-H. He, K.-H. Lee, T. Oliver, A. Pozdnyakov, Murmurations of elliptic curves; N. Zubrilina, Murmurations	from memory, not opened	context	from memory, not opened
+IR	K. Ireland, M. Rosen, A classical introduction to modern number theory, 2nd ed., GTM 84, Springer 1990	from memory, not opened	ch. 18 (trace formulas; normalizations fixed by point counts)	from memory, not opened
+KL	V. A. Kolyvagin, D. Yu. Logachev, Algebra i Analiz 1 (1989); K. Kato, Astérisque 295 (2004)	from memory, not opened	finiteness from L(f,1) != 0	from memory, not opened
+MaMeSt	Yu. I. Manin (1972); L. Merel, Universal Fourier expansions of modular forms, LNM 1585 (1994); W. Stein, Modular forms, a computational approach, AMS 2007	from memory, not opened	modular symbols and Heilbronn matrices (Section 6)	from memory, not opened
+Og	A. Ogg, Automorphismes de courbes modulaires, Séminaire Delange-Pisot-Poitou 16 (1974/75)	from memory, not opened	Ogg's primes	from memory, not opened
+R	GPT-6 Astra (OpenAI) in ChatGPT Pro mode, two research runs on Selmer groups and the S6 family, in progress on 29 November 2026	unpublished return	the example (1,1) at exponent 3; the claim of Remark 12.2	checkpoints read
+Ro	D. E. Rohrlich, Variation of the root number in families of elliptic curves, Compositio Math. 87 (1993) 119-151	https://numdam.org/item/CM_1993__87_2_119_0	Proposition 2 (local root numbers)	statement read in the published version on Numdam
+S6	The S6 research notes	https://github.com/KokunoYumeto/s6-complex-structure-workbench	the S6 family	the family's definition read in the notes
+Se	E. S. Selmer, The Diophantine equation ax^3 + by^3 + cz^3 = 0, Acta Math. 85 (1951)	from memory, not opened	the Jacobian of a diagonal cubic	from memory, not opened
+SG	GPT-6 Astra (OpenAI) in ChatGPT Pro mode, Ordinary completed unit equations and the full pronilpotent section tower. SECTION_GHOSTS: proofs, corrections, and the remaining limit problem, final version of 18 November 2026	https://github.com/KokunoYumeto/grothendieck-longue-marche/tree/main/raw/pro_returns/SECTION_GHOSTS_final_20261118T1305Z	Conventions; results E.110 and E.111	read in the return
+Si	J. H. Silverman, The arithmetic of elliptic curves, 2nd ed., GTM 106, Springer 2009	print book (Springer, 2009)	VIII.9.3 (opened); X.6 and X.6.1 (from memory, not opened)	opened at VIII.9.3
+Si94	J. H. Silverman, Advanced topics in the arithmetic of elliptic curves, GTM 151, Springer 1994	from memory, not opened	IV.9 (Tate's algorithm)	from memory, not opened
+Si88	J. H. Silverman, Computing heights on elliptic curves, Math. Comp. 51 (1988)	from memory, not opened	the local height at an I_n fibre	from memory, not opened
+SS	M. Schütt, T. Shioda, Elliptic surfaces	https://arxiv.org/abs/0907.0298	Shioda-Tate, Mordell-Weil lattices	statements read in the arXiv version v3
+Ul	D. Ulmer, Elliptic curves over function fields	https://arxiv.org/abs/1101.1939	Lecture 1, Theorem 12.1	statement read in the arXiv version
+VA	A. Várilly-Alvarado, Density of rational points on isotrivial rational elliptic surfaces, Algebra Number Theory 5 (2011)	https://arxiv.org/abs/0911.3881	Lemma 4.7 (W_2, W_3) in the range v_2 <= 1; Section 4	statement read in the arXiv version
+VY	P. Voutier, M. Yabuta, Lang's conjecture and sharp height estimates for the elliptic curves y^2 = x^3 + ax, Int. J. Number Theory 9 (2013) 1141-1170	https://arxiv.org/abs/1104.4645	Theorem 1.2	statement read in the arXiv version v4
+We	H. Weber, Lehrbuch der Algebra III (1908); D. A. Cox, Primes of the form x^2 + ny^2, Section 12	from memory, not opened	j(d) a cube and (j(d) - 1728)d a square at class number one	from memory, not opened

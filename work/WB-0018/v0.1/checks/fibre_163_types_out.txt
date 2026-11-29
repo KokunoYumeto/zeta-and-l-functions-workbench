@@ -1,0 +1,15 @@
+c4 = 3603136918341428160  c6 = -6839449516646443449446551704
+Delta = -178176775722101598289264089526177286347 = - {7: 6, 11: 6, 19: 6, 127: 6, 163: 3}
+j = -262537412640768000  equals -640320^3: True
+j        = -( {2: 6, 3: 1, 5: 1, 23: 1, 29: 1} )^3
+j - 1728 = - {2: 6, 3: 6, 7: 2, 11: 2, 19: 2, 127: 2, 163: 1}
+  p =   7: v(c4), v(c6), v(Delta) = 2, 4, 6  type I0*  Tamagawa number 2   v_p(j - 1728) = 2  v_p(j) = 0
+  p =  11: v(c4), v(c6), v(Delta) = 2, 4, 6  type I0*  Tamagawa number 2   v_p(j - 1728) = 2  v_p(j) = 0
+  p =  19: v(c4), v(c6), v(Delta) = 2, 4, 6  type I0*  Tamagawa number 2   v_p(j - 1728) = 2  v_p(j) = 0
+  p = 127: v(c4), v(c6), v(Delta) = 2, 4, 6  type I0*  Tamagawa number 2   v_p(j - 1728) = 2  v_p(j) = 0
+  p = 163: v(c4), v(c6), v(Delta) = 1, 2, 3  type III  Tamagawa number 2   v_p(j - 1728) = 1  v_p(j) = 0
+  p =   5: v_p(j) = 3, v_p(Delta) = 0 (good reduction)
+  p =  23: v_p(j) = 3, v_p(Delta) = 0 (good reduction)
+  p =  29: v_p(j) = 3, v_p(Delta) = 0 (good reduction)
+exp(pi sqrt 163) = 262537412640768743.9999999999992500725972
+640320^3 + 744 - exp(pi sqrt 163) = 7.49927402802e-13    196884 exp(-pi sqrt 163) = 7.49927402802e-13

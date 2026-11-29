@@ -1,0 +1,9 @@
+fourth-power-free D, 0 < |D| <= 200; m <= 9; t <= 300
+  (a) holds: 29762 primes
+  (b) holds: 15911 primes
+  (c) holds: 14994 primes
+  (d) holds: 56150 primes
+  failures: []
+  residue cells (|D| mod 16, m mod 4, t mod 4) covered: (b) 32 of 32, (c) 32 of 32
+(e) w(E_D) = S(D) prod_{v_l(D) = 2} (-1/l), fourth-power-free |D| <= 60 with v2 <= 1: 90 hold, 0 fail
+class identity -W2(-D)(-2/|D|_odd) = S(D) for 0 < |D| <= 64, v2 <= 1: 96 hold, 0 fail

@@ -1,0 +1,2 @@
+S6 surface: sum over P^1(F_p) of a_t = -p at 43 of 43 primes 7 <= p < 200
+first rows (p, sum over F_p, a_infinity): [(7, -6, -1), (11, -10, -1), (13, -12, -1), (17, -16, -1), (19, -20, 1), (23, -24, 1), (29, -30, 1), (31, -30, -1)]

@@ -1,0 +1,10 @@
+self-test D = 1: |Sel phi| = 2, |Sel phi'| = 2, bound 0 (known rank 0)
+self-test D = -1: |Sel phi| = 1, |Sel phi'| = 4, bound 0 (known rank 0)
+self-test D = 2: |Sel phi| = 4, |Sel phi'| = 2, bound 1 (known rank 1)
+self-test D = 6: |Sel phi| = 4, |Sel phi'| = 2, bound 1 (known rank 1)
+self-test D = 12: |Sel phi| = 4, |Sel phi'| = 2, bound 1 (known rank 1)
+self-test D = 17: |Sel phi| = 4, |Sel phi'| = 4, bound 2 (known rank 2)
+self-test D = 870: |Sel phi| = 8, |Sel phi'| = 4, bound 3 (known rank 3)
+self-test D = 1122: |Sel phi| = 8, |Sel phi'| = 4, bound 3 (known rank 3)
+132 curves: 2-isogeny Selmer rank bound distribution: {2: 132}
+curves with bound > 2: []

@@ -1,0 +1,28 @@
+curves: 220  errors: [('quartic', 46, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 48, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 52, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 53, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 57, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 63, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 77, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 80, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 85, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 88, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 89, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 90, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 91, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 93, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 98, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 104, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 105, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 116, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 120, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 122, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 126, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 127, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 128, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 129, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 136, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 141, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 144, 'TypeError("\'NoneType\' object is not subscriptable")'), ('quartic', 147, 'TypeError("\'NoneType\' object is not subscriptable")')]
+ranks: {('cubic', '1'): 38, ('cubic', '2'): 58, ('cubic', '3'): 14, ('quartic', '1'): 46, ('quartic', '2'): 15, ('quartic', '3'): 21, ('quartic', 'None'): 28}
+rank 2/3 without a basis: [('cubic', 59, 3422, 2, 2), ('cubic', 124, 15252, 2, 1)]
+Sha_an != 1:
+  cubic   lambda= 44 D=  1892 =   lambda-1=43  N=8054244 w=-1 r=3 Sha=0.111111  P=NoneG sat=None  Sha(Ybar)=None
+  cubic   lambda= 51 D=  2550 =   lambda-1=50  N=7022700 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda= 60 D=  3540 =   lambda-1=59  N=84588300 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda= 69 D=  4692 =   lambda-1=68  N=148600332 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  quartic lambda= 74 D=  5402 =   lambda-1=73  N=1867622656 w=-1 r=1 Sha=4.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=None
+  quartic lambda= 83 D=  6806 =   lambda-1=82  N=2964584704 w=-1 r=1 Sha=4.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=None
+  cubic   lambda= 85 D=  7140 =   lambda-1=84  N=344112300 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda= 91 D=  8190 =   lambda-1=90  N=201228300 w=-1 r=3 Sha=0.111111  P=NoneG sat=None  Sha(Ybar)=None
+  cubic   lambda=102 D= 10302 =   lambda-1=101  N=2865542508 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda=106 D= 11130 =   lambda-1=105  N=3344676300 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda=108 D= 11556 =   lambda-1=107  N=1236492 w=-1 r=1 Sha=4.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=4.0000
+  cubic   lambda=112 D= 12432 =   lambda-1=111  N=65202732 w=-1 r=3 Sha=0.111111  P=NoneG sat=None  Sha(Ybar)=None
+  quartic lambda=113 D= 12656 =   lambda-1=112  N=40043584 w=-1 r=1 Sha=4.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=None
+  cubic   lambda=116 D= 13340 =   lambda-1=115  N=400400100 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda=132 D= 17292 =   lambda-1=131  N=2018339532 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  quartic lambda=137 D= 18632 =   lambda-1=136  N=1388605696 w=+1 r=2 Sha=4.000000  P=NoneG sat=None  Sha(Ybar)=None
+  quartic lambda=139 D= 19182 =   lambda-1=138  N=23548743936 w=-1 r=1 Sha=4.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=None
+  cubic   lambda=142 D= 20022 =   lambda-1=141  N=10823773068 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+  cubic   lambda=144 D= 20592 =   lambda-1=143  N=19876428 w=-1 r=3 Sha=0.111111  P=NoneG sat=None  Sha(Ybar)=None
+  cubic   lambda=150 D= 22350 =   lambda-1=149  N=539484300 w=-1 r=1 Sha=9.000000  P=1G sat=[5, 7, 11, 13, 17, 19, 23]  Sha(Ybar)=1.0000
+cubic companions Ybar with Sha_an != 1: [(108, 11556, 4.0)]
+cubic companions without a generator: []
+P = kG with k > 1: [('cubic', 64, 3), ('quartic', 81, 2)]
+rank 1 with sieve saturation incomplete (5..23): []

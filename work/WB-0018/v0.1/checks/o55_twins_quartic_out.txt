@@ -1,0 +1,71 @@
+quartic l=  2 D=     2 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  3 D=     6 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  4 D=    12 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  5 D=    20 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  6 D=    30 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  7 D=    42 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=  9 D=    72 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 11 D=   110 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 14 D=   182 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 15 D=   210 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 16 D=    15 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 20 D=   380 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 22 D=   462 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 23 D=   506 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 26 D=   650 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 27 D=   702 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 28 D=   756 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 31 D=   930 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 32 D=    62 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 33 D=    66 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 35 D=  1190 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 36 D=  1260 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 38 D=  1406 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 39 D=  1482 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 42 D=  1722 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 43 D=  1806 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 49 D=   147 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 51 D=  2550 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 54 D=  2862 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 55 D=  2970 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 59 D=  3422 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 60 D=  3540 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 61 D=  3660 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 62 D=  3782 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 66 D=  4290 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 69 D=  4692 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 71 D=  4970 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 72 D=  5112 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 74 D=  5402 |Sel phi|=8 |Sel phi'|=4 alpha=4 alpha'=2 Sha(E)[phi']=2 Sha(E')[phi]=2 Sha_an=4.0000 twinE=(74, 292) twinE'=(-74, 73)
+quartic l= 75 D=  5550 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 79 D=  6162 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 81 D=     5 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 83 D=  6806 |Sel phi|=8 |Sel phi'|=4 alpha=4 alpha'=2 Sha(E)[phi']=2 Sha(E')[phi]=2 Sha_an=4.0000 twinE=(166, 164) twinE'=(-166, 41)
+quartic l= 86 D=  7310 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 92 D=  8372 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 94 D=  8742 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 95 D=  8930 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l= 96 D=   570 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=100 D=  9900 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=101 D= 10100 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=102 D= 10302 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=103 D= 10506 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=107 D= 11342 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=109 D= 11772 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=110 D= 11990 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=111 D= 12210 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=113 D=   791 |Sel phi|=4 |Sel phi'|=8 alpha=4 alpha'=2 Sha(E)[phi']=4 Sha(E')[phi]=1 Sha_an=4.0000 twinE=(113, 28) twinE'=None
+quartic l=117 D= 13572 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=119 D= 14042 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=121 D= 14520 |Sel phi|=2 |Sel phi'|=4 alpha=2 alpha'=4 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=123 D= 15006 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=124 D= 15252 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=125 D= 15500 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=131 D= 17030 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=133 D= 17556 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=134 D= 17822 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=138 D= 18906 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=139 D= 19182 |Sel phi|=8 |Sel phi'|=4 alpha=4 alpha'=2 Sha(E)[phi']=2 Sha(E')[phi]=2 Sha_an=4.0000 twinE=(417, 184) twinE'=(-23, 834)
+quartic l=143 D= 20306 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+quartic l=150 D= 22350 |Sel phi|=4 |Sel phi'|=2 alpha=4 alpha'=2 Sha(E)[phi']=1 Sha(E')[phi]=1 Sha_an=1.0000 twinE=None twinE'=None
+written o55_twins.json

@@ -1,0 +1,4 @@
+132 curves: k_max^2 = 4 Reg/(3 m0^2): max 79.58 (D = -862); k_max distribution: {1: 2, 2: 24, 3: 38, 4: 33, 5: 14, 6: 13, 7: 4, 8: 4}
+curves needing saturation at a prime 11 <= l <= k_max: 0
+all of them saturated: True []
+m0 range: 1.1665 .. 1.6834

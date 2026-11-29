@@ -1,0 +1,21 @@
+CUBIC FAMILY
+  lambda  30  D    870  primes of 3D [2, 3, 5, 29]          Selmer classes  81 of  81 | twin (1, -5, 174): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda  51  D   2550  primes of 3D [2, 3, 5, 17]          Selmer classes  81 of  81 | twin (1, -17, 150): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda  60  D   3540  primes of 3D [2, 3, 5, 59]          Selmer classes  81 of  81 | twin (1, -5, 708): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda  69  D   4692  primes of 3D [2, 3, 17, 23]         Selmer classes  81 of  81 | twin (1, -23, 204): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda  85  D   7140  primes of 3D [2, 3, 5, 7, 17]       Selmer classes  81 of 243 | twin (17, -7, 60): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 102  D  10302  primes of 3D [2, 3, 17, 101]        Selmer classes  81 of  81 | twin (1, -17, 606): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 106  D  11130  primes of 3D [2, 3, 5, 7, 53]       Selmer classes  81 of 243 | twin (1, -7, 1590): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 116  D  13340  primes of 3D [2, 3, 5, 23, 29]      Selmer classes  81 of 243 | twin (1, -29, 460): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 132  D  17292  primes of 3D [2, 3, 11, 131]        Selmer classes  81 of  81 | twin (1, -11, 1572): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 142  D  20022  primes of 3D [2, 3, 47, 71]         Selmer classes  81 of  81 | twin (1, -71, 282): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+  lambda 150  D  22350  primes of 3D [2, 3, 5, 149]         Selmer classes  81 of  81 | twin (1, -5, 4470): product = D up to cubes True, soluble at every place True, class outside <lambda, lambda-1> True (subgroup of 9), point with |V|,|W| <= 400: None
+QUARTIC FAMILY
+  lambda  74  N^2 = 74 M^4 + 292 e^4: p-adic points (M, e) {2: (0, 1), 37: (0, 1), 73: (1, 0)}; real point True; rational point with M, e <= 400: None
+  lambda  74  N^2 = -74 M^4 + 73 e^4: p-adic points (M, e) {2: (0, 1), 37: (0, 1), 73: (1, 0)}; real point True; rational point with M, e <= 400: None
+  lambda  83  N^2 = 166 M^4 + 164 e^4: p-adic points (M, e) {2: (0, 1), 41: (1, 0), 83: (0, 1)}; real point True; rational point with M, e <= 400: None
+  lambda  83  N^2 = -166 M^4 + 41 e^4: p-adic points (M, e) {2: (0, 1), 41: (1, 0), 83: (0, 1)}; real point True; rational point with M, e <= 400: None
+  lambda 113  N^2 = 113 M^4 + 28 e^4: p-adic points (M, e) {2: (1, 0), 7: (1, 0), 113: (0, 1)}; real point True; rational point with M, e <= 400: None
+  lambda 139  N^2 = 417 M^4 + 184 e^4: p-adic points (M, e) {2: (1, 0), 3: (0, 1), 23: (1, 0), 139: (0, 1)}; real point True; rational point with M, e <= 400: None
+  lambda 139  N^2 = -23 M^4 + 834 e^4: p-adic points (M, e) {2: (1, 0), 3: (1, 0), 23: (0, 1), 139: (1, 0)}; real point True; rational point with M, e <= 400: None
+  lambda 137  N^2 = 137 M^4 + 544 e^4: p-adic points (M, e) {2: (1, 0), 17: (1, 0), 137: (0, 1)}; real point True; rational point with M, e <= 400: None

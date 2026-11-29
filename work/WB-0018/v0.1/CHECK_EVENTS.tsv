@@ -1,0 +1,30 @@
+tag	date	who	effort	type	outcome	record
+WB-0018.001	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	identity at 116,817 primes with no exception; root numbers of all 114 fourth-power-free |D| <= 60 certified by the functional-equation test	checks/o55_theorem1_check_out.txt
+WB-0018.001	2026-11-29	Claude Fable 5.2	max	targeted proof check	no error found	NOTE.md
+WB-0018.002	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	convention by 3,994 point counts; the identity at 8,546 of 8,546 primes; residue tables checked exhaustively	checks/o55_cubic_special_out.txt
+WB-0018.004	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	2-Selmer bound 2 on 132 of 132; index at most 8; saturation at 2, 3, 5, 7	checks/o55_b12_selmer_out.txt
+WB-0018.004	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	heights by exact duplication, L''/2 on the critical line, periods in closed form: quotients 0.99997 to 1.00043; saturation at 3, 5, 7 on 132 of 132	checks/rank2_check_mine_out.txt
+WB-0018.005	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	quotient 1.000 on 132 of 132	checks/o55_rank2_lattices_out.txt
+WB-0018.010	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	identities exact (sympy); point counts 121 of 121; traces of the isogenous curves 522 of 522	checks/o55_lambda_rule_2_40_out.txt
+WB-0018.010	2026-11-29	Claude Fable 5.2	max	targeted proof check	steps (i)-(iv) recomputed (genus counts, the 3-division polynomial, the quotient curve, the identity for j); no error found	NOTE.md
+WB-0018.011	2026-11-29	Claude Fable 5.2	max	targeted proof check	the torsion argument and both exceptional equations recomputed; no error found	NOTE.md
+WB-0018.012	2026-11-29	Claude Fable 5.2	max	targeted proof check	(a) and (b) recomputed, with the tangent line at lambda = 3; (c) not recomputed; no error found	NOTE.md
+WB-0018.013	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	local tables at 3 on the nine classes; Selmer orders at every member of rank one, lambda <= 150	checks/o55_twins_out.txt
+WB-0018.013	2026-11-29	Claude Fable 5.2	max	targeted proof check	(a), (b) and (d) recomputed from the valuation patterns; (c) by the separate computation of WB-0018.014; no error found	NOTE.md
+WB-0018.014	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	Selmer group of 81 classes and image of order 9 at every listed lambda	checks/o55_twins_out.txt
+WB-0018.014	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	lambda = 30 by separate local-solubility rules: 81 of 81 classes soluble, t = 3 outside the image; quotients 8.99995 for x^3 + y^3 = 870 and 0.99999 for y^2 = x^3 + 435^2; no point with |V|, |W| <= 2500 on the twin	checks/verify_lambda30_out.txt
+WB-0018.014	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	all eleven lambda by separate local-solubility rules: 81 Selmer classes, the twin soluble at every place, its class outside the image, no point with |V|, |W| <= 400	checks/verify_twins_41_150_out.txt
+WB-0018.015	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	Selmer orders and images; no points with M, e <= 1500 on the coverings	checks/o55_twins_extra_out.txt
+WB-0018.015	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	the eight quartic coverings: a point over R and over Q_p for every p dividing 2dc; no point with M, e <= 400	checks/verify_twins_41_150_out.txt
+WB-0018.016	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	298 curves: ranks, root numbers, L-values, regulators, analytic Sha	checks/o55_lambda_big_fix_out.txt
+WB-0018.020	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	Hecke span of the winding element equals g at the fifteen primes and g - g^+ at 37..97	checks/o55_ogg_winding_out.txt
+WB-0018.021	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	exact sympy identities	checks/o55_s6_family_check_out.txt
+WB-0018.022	2026-11-29	Claude Fable 5.2	max	targeted proof check	the identification with the covering C_t and the three cases recomputed; no error found	NOTE.md
+WB-0018.023	2026-11-29	Claude Opus 5.5	max	computation or formal certificate	S6 surface: the identity at 43 of 43 primes 7 <= p < 200 with the fibre at infinity	checks/o55_b16d_trace_out.txt
+WB-0018.023	2026-11-29	Claude Fable 5.2	max	targeted proof check	the proof read step by step; no error found	NOTE.md
+WB-0018.023	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	four surfaces and the surface with a point of order 6: the sum over t in F_p at 43 of 43 primes 7 <= p < 200 on each	checks/surface_trace_sums_out.txt
+WB-0018.024	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	cubic case by point counts: 530 of 530 pairs at split primes, 571 of 571 at inert primes	checks/weight0_weight1_same_character_out.txt
+WB-0018.025	2026-11-29	Claude Fable 5.2	max	targeted proof check	determinants, indices, primitive closures and the deleted nodes recomputed; no error found	NOTE.md
+WB-0018.026	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	types at p >= 5 for the eleven rational CM fibres	checks/cm_fibre_types_out.txt
+WB-0018.026	2026-11-29	Claude Fable 5.2	max	computation or formal certificate	fibre at -163: c4, c6, Delta, j = -640320^3, types I_0^* at 7, 11, 19, 127 and III at 163, Tamagawa numbers 2, 2, 2, 2, 2	checks/fibre_163_types_out.txt
+WB-0018.026	2026-11-29	Claude Fable 5.2	max	targeted proof check	the reduction of (v(c4), v(c6), v(Delta)) recomputed for every residue of v_p(t) mod 3 and v_p(t-1) mod 4; no error found	NOTE.md
