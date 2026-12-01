@@ -1,0 +1,583 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{pdftitle={A sharper lower bound for windowed Weil forms, after Mori and Montgomery--Taylor},pdfauthor={},pdfsubject={After Alpoge theorem: zeros of zeta, II},pdfkeywords={Riemann zeta function, Weil form, pair correlation, sampling}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{After Alp\"oge's theorem: zeros of zeta, II}
+\fancyhead[R]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{itemsep=3pt,topsep=4pt}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}\newcommand{\PW}{\mathrm{PW}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{A sharper lower bound for windowed Weil forms,\\ after Mori and Montgomery--Taylor\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing note for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Mori obtained a quantitative positive lower bound for the Weil form on every sufficiently large window, assuming the Riemann hypothesis. Taking Alp\"oge's zero-location statement as input, we refine that bound using the classical Montgomery--Taylor test and Voss's quantitative sampling theorem. In the multiplicative parameter $\mu$, the exponent $6/5$ in Mori's lower rate is replaced by $1.1958141\ldots$, with the same logarithmic losses. The proof gives a close-pair estimate uniform in the position of the interval and extracts a single sampling set with a controlled deficit on every interval. Multiplicities are counted throughout; simplicity and a spacing hypothesis are not assumed. The bound does not reach the conjectured sharp decay or imply simplicity.
+\end{abstract}
+
+\section{The lower bound and its context}
+This paper belongs to the series \emph{After Alp\"oge's theorem: the zeros of zeta}. It concerns the quantitative size of the Weil form on a growing interval. We take as input the statement of \citet[p.~1]{Alpoge2026} that the nontrivial zeros of every Dirichlet $L$-function lie on the critical line. Only its specialization to the Riemann zeta function is used. We state this dependence explicitly as the Riemann hypothesis, abbreviated RH.
+
+Let $\Gamma$ be the set of distinct signed ordinates of the nontrivial zeta zeros, and let $m_\gamma$ be the multiplicity of the zero at $\tfrac12+i\gamma$. Thus $\Gamma=-\Gamma$ and $m_{-\gamma}=m_\gamma$. We use
+\begin{equation}\label{eq-weil-fourier-form}
+ \widehat f(y)=\int_\R f(t)e^{-iyt}\,dt,
+ \qquad q_L(f)=\sum_{\gamma\in\Gamma}m_\gamma
+                                      |\widehat f(\gamma)|^2
+ \quad\bigl(\supp f\subset[-L,L]\bigr).
+\end{equation}
+Under RH, this is the zero-sampling expression for the localized Weil form, in the normalization of \citet[Lemma~2.1]{MoriSharp2026}. For $f\in L^2([-L,L])$, we allow the value $+\infty$ in \eqref{eq-weil-fourier-form}. Define
+\[
+ a_1(L)=\inf_{0\ne f\in C_c^\infty((-L,L))}
+                   \frac{q_L(f)}{\|f\|_2^2},
+ \qquad \mu=e^{2L},
+\]
+and put
+\begin{equation}\label{eq-weil-MT-constants}
+ c=\frac1{\sqrt2},\qquad
+ d=\frac54-\frac c2\cot c=0.8362503518\ldots,
+ \qquad p=\frac1d=1.1958141456\ldots.
+\end{equation}
+The exact expressions, rather than the decimal values, are used in the proof.
+
+\begin{maintheorem}[The all-window lower rate]\label{thm-weil-cosine-lower}
+Assume RH. There are absolute constants $C,L_0>0$ such that, for every $L\ge L_0$ and every $f\in L^2([-L,L])$,
+\begin{equation}\label{eq-weil-main-lower}
+ q_L(f)\ge
+ \exp\{-C e^{2pL}L(1+\log L)\}\,\|f\|_2^2.
+\end{equation}
+\end{maintheorem}
+In particular the same lower bound holds for $a_1(L)$ and for the infimum of the quotient on any nonzero subspace of the domain where the form is finite. The equivalent estimate in the multiplicative parameter is
+\begin{equation}\label{eq-weil-main-mu}
+ a_1\bigl(\tfrac12\log\mu\bigr)
+ \ge\exp\{-C\mu^p\log\mu(1+\log\log\mu)\}
+ \qquad(\mu\ge\mu_0).
+\end{equation}
+All zeros are counted with their multiplicities; no assertion of simplicity is required.
+
+In words, the form has a uniform positive lower bound at every sufficiently large window, and the negative logarithm of this lower bound grows no faster than a specified power, with logarithmic factors, of the window parameter. This is a quantitative refinement of positivity. It also bounds every eigenvalue from below whenever the closed windowed form is realized by an operator: each Rayleigh quotient already satisfies \eqref{eq-weil-main-lower}.
+
+\subsection{What is classical and what is refined}
+\citet[Theorem~A and Theorem~4.3]{MoriRH2026} proved \eqref{eq-weil-main-mu} with $p=6/5$. His argument combines a version uniform over intervals of Montgomery's pair method with quantitative sampling. The present proof follows that structure and changes the test function in the pair estimate. The resulting density constant is the classical Montgomery--Taylor constant $d$, whose reciprocal gives $p$. \citet[\S1.4]{MoriRH2026} notes that no bound of the form $-\log a_1(\tfrac12\log\mu)\le\mu^A$ for all large $\mu$ was available in the range $1/0.8477\le A\le6/5$, and that a bound in that range does not improve the proportion $0.8477$ of distinct zeros through his Theorem~B. Theorem~\ref{thm-weil-cosine-lower} gives every $A>p=1.1958\ldots$ and leaves $1/0.8477=1.1796\ldots\le A\le p$ open.
+
+The constant is not an improved distinct-zero proportion. \citet[p.~381]{Montgomery1975} attributes the cosine variational test to joint work with M.~E. Taylor. An exact modern account is \citet[\S3.5, Corollary~14 and (3.19)]{CCLM2017}. Their following remark gives the coefficient $\tfrac12+c\cot c$ in the multiplicity-square bound. For a positive integer $m$, $(m-1)(m-2)\ge0$; summing this inequality converts that coefficient into $d=\tfrac32-\tfrac12(\tfrac12+c\cot c)$ for distinct zeros. The constant also appears in the unconditional proportion theorem of \citet[Theorem~A]{AlpogeFurman2026}.
+
+What is needed here is stronger in a different direction than a density asymptotic on $[0,T]$: the same separated subset must have sufficient density in \emph{every} interval, including intervals very high above the origin. We prove a cosine-weight pair bound with relative error $O(1/\kappa)$, compare two graph-packing bounds over the whole height range, and obtain the deficit that enters Voss's sampling theorem.
+
+\begin{center}
+\begin{tabular}{p{0.30\textwidth}p{0.61\textwidth}}
+\toprule
+Input or conclusion & Credit and precise scope \\
+\midrule
+Pair method & Montgomery's explicit formula; the uniform interfaces are in \citet[Lemmas~3.3--3.5]{MoriRH2026}.\\
+Cosine constant & Montgomery--Taylor, as recorded by \citet[p.~381]{Montgomery1975} and \citet[Corollary~14]{CCLM2017}.\\
+Mean values & \citet[Theorem~2, (1.7)]{MV1974}, uniform after translating the interval.\\
+Quantitative sampling & \citet[Theorem~2 and Corollary~1]{Voss1999}; the Hall reduction is \citet[Proposition~2.4]{MoriSharp2026}.\\
+Refinement here & The uniform cosine estimate and its lower rate with $p=d^{-1}<6/5$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Scope near the sharp-rate problem}
+The lower rate \eqref{eq-weil-main-mu} has $p>1$. It therefore does not supply a bound of size $\exp(-4\pi\mu)$ times a power of $\mu$. \citet[Theorems~1--2]{MoriSharp2026} obtains the sharp leading exponential rate with additional separation or close-pair hypotheses. Those hypotheses are not used here. Related multiplicity obstructions are made explicit by \citet[Theorem~1, Corollary~2 and \S6]{Span2026} and by \citet[Theorem~B]{MoriRH2026}. Theorem~\ref{thm-weil-cosine-lower} neither resolves those obstructions nor proves simple zeros. Its purpose is to sharpen the lower bound available from the zero-location input alone.
+
+\section{Proof overview}
+The difficulty is to turn a weighted average over pairs of zeros into a sampling set that works at every height. A count on one interval cannot be chosen independently of the count on another. Moreover, a direct Cauchy inequality between the prime and archimedean terms loses too much in the error to preserve the desired exponent.
+
+We begin with the normalized cosine on $[-\tfrac12,\tfrac12]$ and its autocorrelation. Its two relevant energies are $A$ and $B$, with $A+B=3-2d$. Averaging Montgomery's decomposition against this autocorrelation gives
+\[
+ N_J+2P_h(J)\le\frac{|J|}{2\pi}
+       \left(\frac{A V_J^2}{\kappa}+B\kappa\right)
+       (1+O(\kappa^{-1})),
+\]
+where $V_J$ is the logarithm of the largest height of the interval, $h=\kappa^{-3/2}$, and $P_h$ counts pairs of labels less than $h$ apart. Integrating the prime--archimedean cross term in the logarithmic frequency parameter first gives the required error; Proposition~\ref{prop-weil-uniform-pairs} contains that calculation.
+
+Two elementary independent-set estimates are then used together. One is effective when $V_J$ is close to $\kappa$; the reciprocal estimate controls intervals much farther out. Their scalar comparison yields a separated packing of density at least $d\kappa/(2\pi)$, with an additive constant loss. A global greedy choice loses at most one point in each interval. With $\kappa=(2L+O(1))/d$, this becomes an excess-density sampling set after scaling.
+
+Finally, Hall matching places a subsequence near a regular grid, and Voss's explicit theorem converts its separation, density excess and deficit into a lower sampling bound. The scaling $F(x)=\widehat f(\pi x/L)$ has exactly $\|F\|_2^2=2L\|f\|_2^2$. This proves Theorem~\ref{thm-weil-cosine-lower}. RH is used in Montgomery's real-ordinate decomposition and in the positive sampling form \eqref{eq-weil-fourier-form}; the graph and sampling arguments are statements about real point sets.
+
+\section{The cosine weight and the arithmetic input}
+This section fixes the normalization of the test and of the two mean-square terms that determine the exponent. All constants denoted by $C$ below are absolute and may increase from one occurrence to the next.
+
+\begin{lemma}[Cosine energies]\label{lem-weil-cosine-energies}
+Define
+\[
+ f_0(v)=\frac{\cos(\sqrt2v)}{\sqrt2\sin c}
+                \mathbf1_{[-1/2,1/2]}(v),\qquad
+ w=f_0*\widetilde f_0,\qquad \widetilde f_0(v)=f_0(-v).
+\]
+Then $w$ is even, nonnegative, supported in $[-1,1]$, and has integral one. Its Fourier transform with either sign is nonnegative. If
+\[
+ A=w(0)=\int_\R f_0(v)^2\,dv,\qquad
+ B=\int_\R |v|w(v)\,dv,
+\]
+then
+\begin{align}
+ A&=\tfrac14\csc^2c+\tfrac c2\cot c,
+ &B&=\tfrac12+\tfrac c2\cot c-\tfrac14\csc^2c,\label{eq-weil-energy-exact}\\
+ A+B&=\tfrac12+c\cot c=3-2d,
+ &1&\le A\le\tfrac{51}{50},\quad 0<B<\tfrac13,
+ \quad \tfrac56<d\le\tfrac78.\label{eq-weil-energy-coarse}
+\end{align}
+Also $0\le w\le A$.
+\end{lemma}
+\begin{proof}
+Elementary integration gives $\int f_0=1$, and $f_0\ge0$ on its support. The convolution assertions follow, including
+\[
+ \int_\R w(v)e^{iyv}\,dv
+       =\left|\int_\R f_0(v)e^{iyv}\,dv\right|^2\ge0.
+\]
+Cauchy--Schwarz gives $w(v)\le\|f_0\|_2^2=A$. Integrating $\cos^2(\sqrt2v)$ gives the formula for $A$ in \eqref{eq-weil-energy-exact}.
+
+To compute $B$, view $f_0$ as a probability density and let
+\[
+ F_0(x)=\int_{-1/2}^x f_0(v)\,dv
+       =\tfrac12+\frac{\sin(\sqrt2x)}{2\sin c}
+       \qquad(-\tfrac12\le x\le\tfrac12).
+\]
+The identity $|u-v|=\int_\R|\mathbf1_{u\le x}-\mathbf1_{v\le x}|\,dx$, followed by integration in $u,v$, gives
+\[
+ B=2\int_{-1/2}^{1/2}F_0(x)(1-F_0(x))\,dx.
+\]
+Since $\int_{-1/2}^{1/2}\sin^2(\sqrt2x)\,dx
+=\tfrac12-\sin(2c)/(4c)$ and $c^2=1/2$, this is the stated formula for $B$. Adding the two expressions proves the energy identity.
+
+On the unit interval, $A-1$ is the variance of $f_0$. A random variable between $a$ and $b$ has variance at most $(b-a)^2/4$: the inequality $(X-a)(b-X)\ge0$ bounds the variance by $(\mathbb EX-a)(b-\mathbb EX)$. Here the range of $f_0$ is $\tan(c/2)/\sqrt2$. The elementary estimates $\sin x\le x$ and $\cos x\ge1-x^2/2$ give
+\[
+ \tan(c/2)\le\frac{c/2}{1-c^2/8}=\frac8{15\sqrt2}.
+\]
+Consequently $0\le A-1\le4/225<1/50$. Further,
+\[
+ \cos c\le\frac{73}{96},\qquad
+ \sin c\ge\frac{11c}{12},\qquad
+ c\cot c\le\frac{73}{88}<\frac56.
+\]
+Thus $A+B<4/3$, which gives $B<1/3$ because $A\ge1$, and $d>5/6$. The strict positivity of $B$ follows from its integral definition. Finally $c\cot c\ge\cos c\ge3/4$, so $d\le7/8$.
+\end{proof}
+
+\begin{example}[The triangular weight]\label{ex-weil-triangular-weight}
+For $f_0=\mathbf1_{[-1/2,1/2]}$, its autocorrelation is $w(v)=(1-|v|)_+$. Direct integration gives $A=1$ and $B=1/3$, so $(3-A-B)/2=5/6$ and its reciprocal is $6/5$. This is the coefficient in Mori's lower rate. The normalized cosine gives the smaller energy sum in Lemma~\ref{lem-weil-cosine-energies}, hence the smaller reciprocal exponent in Theorem~\ref{thm-weil-cosine-lower}.
+\end{example}
+
+\begin{lemma}[Arithmetic mean-square interface]\label{lem-weil-arithmetic-interface}
+Assume RH. For $u\ge0$, put
+\[
+ \mathcal L_u(t)=2\sum_{\gamma\in\Gamma}
+            \frac{m_\gamma e^{iu\gamma}}{1+(t-\gamma)^2}.
+\]
+There is an exact decomposition $\mathcal L_u=\mathcal A_u+\mathcal B_u+\mathcal E_u$, where
+\begin{align*}
+ \mathcal A_u(t)&=-e^{iut}\sum_{n\ge1}
+    \frac{\Lambda(n)}{n^{1/2+it}}\min\{ne^{-u},e^u/n\},\\
+ \mathcal B_u(t)&=e^{-u+iut}
+                       \left(-\frac{\zeta'}\zeta(-\tfrac12+it)\right).
+\end{align*}
+Here $\Lambda(n)$ is the von Mangoldt function. If $I$ has length $r$ and $\log(|t|+2)\le V$ on $I$, then
+\begin{equation}\label{eq-weil-arithmetic-bounds}
+ \begin{split}
+ \int_I|\mathcal A_u(t)|^2dt&\le r(u+C)+Ce^u(u+1),\\
+ |\mathcal B_u(t)|&\le e^{-u}(V+C),\\
+ \int_\R|\mathcal E_u(t)|^2dt&\le Ce^u.
+ \end{split}
+\end{equation}
+The constants do not depend on the position of $I$.
+\end{lemma}
+\begin{proof}
+The exact decomposition and the last two estimates are \citet[Lemma~3.3, pp.~8--9]{MoriRH2026}, a form of Montgomery's explicit formula. The functional equation bounds the logarithmic derivative in $\mathcal B_u$; the pole and trivial-zero terms give $\mathcal E_u$. That lemma is valid for all real $t$ and all $e^u\ge1$, including prime-power values of $e^u$ by continuity.
+
+For completeness, the precise mean-value reduction needed for the first estimate is as follows. Theorem~2, (1.7) of \citet[p.~74]{MV1974} bounds a weighted Hilbert form by $(3\pi/2)\sum|a_n|^2/\delta_n$, where $\delta_n$ is the local separation of its frequency. For the frequencies $\log n$, $\delta_n\ge\log(1+1/n)\ge1/(2n)$. Expanding the squared Dirichlet sum on an arbitrary interval produces a diagonal term and two endpoint Hilbert forms. Their endpoint phases have modulus one. Thus
+\[
+ \int_I\left|\sum_n a_n n^{-it}\right|^2dt
+       \le\sum_n|a_n|^2(r+6\pi n).
+\]
+This passes from finite sums to the $L^2(I)$ limit when $\sum n|a_n|^2<\infty$. For
+\[
+ a_n=\Lambda(n)n^{-1/2}\min\{ne^{-u},e^u/n\},
+\]
+\citet[Lemma~3.5, pp.~9--10]{MoriRH2026} proves
+\[
+ \sum_n|a_n|^2\le u+C,\qquad
+ \sum_n n|a_n|^2\le Ce^u(u+1)
+\]
+by partial summation from the prime number theorem. Substitution proves the first estimate in \eqref{eq-weil-arithmetic-bounds}. It also shows directly why its constant is independent of the interval's position.
+\end{proof}
+
+\section{A pair bound uniform over all intervals}
+The estimates in this section retain the leading constant even when the height of an interval is much larger than its length. For any bounded interval $J$, write
+\[
+ \ell=|J|,\qquad H=\max\{2,\sup_{t\in J}|t|\},
+ \qquad V=\log(2+H).
+\]
+Let $N_J$ count zero labels in $J$, including multiplicity. Let $P_h(J)$ count unordered pairs of distinct labels in $J$ with distance less than $h$. Two labels at the same ordinate form such a pair.
+
+\begin{proposition}[Uniform cosine pair estimate]\label{prop-weil-uniform-pairs}
+Assume RH. There are absolute constants $C_0,\kappa_0>0$ such that, whenever
+\[
+ \kappa\ge\kappa_0,\qquad V\ge\kappa,\qquad
+ \ell\ge e^\kappa,\qquad h=\kappa^{-3/2},
+\]
+one has
+\begin{equation}\label{eq-weil-uniform-pair}
+ N_J+2P_h(J)\le\frac{\ell}{2\pi}
+       \left(\frac{A V^2}{\kappa}+B\kappa\right)
+                      (1+C_0/\kappa).
+\end{equation}
+The constants are uniform in the position of $J$.
+\end{proposition}
+\begin{proof}
+Enlarge $J$ by $Y=\ell^{1/4}$ at each endpoint, obtaining $J^+$. Put $\ell^+=\ell+2Y$ and $V^+=\log(2+H+Y)$. On functions of $(u,t)$ use the squared Hilbert norm
+\[
+ \|F\|_w^2=\frac2\kappa\int_0^\kappa w(u/\kappa)
+                                \int_{J^+}|F(u,t)|^2dt\,du.
+\]
+By evenness and normalization of $w$,
+\[
+ \frac2\kappa\int_0^\kappa w(u/\kappa)\,du=1,
+ \qquad
+ \frac2\kappa\int_0^\kappa u w(u/\kappa)\,du=B\kappa.
+\]
+Lemma~\ref{lem-weil-arithmetic-interface} therefore gives
+\begin{equation}\label{eq-weil-three-squared-bounds}
+ \begin{split}
+ \|\mathcal A\|_w^2&\le\ell^+(B\kappa+C)+Ce^\kappa,\\
+ \|\mathcal B\|_w^2&\le\frac{A\ell^+(V^++C)^2}{\kappa},\\
+ \|\mathcal E\|_w^2&\le Ce^\kappa/\kappa.
+ \end{split}
+\end{equation}
+For the first error, use $w\le A$ and
+\[
+ \frac2\kappa\int_0^\kappa w(u/\kappa)e^u(u+1)\,du
+          \le2Ae^\kappa.
+\]
+For the second estimate, $\int_0^\kappa e^{-2u}du\le1/2$ gives the displayed leading coefficient $A$.
+
+We estimate the mixed term between $\mathcal A$ and $\mathcal B$ by integrating in $u$ before taking a norm on the full product space. Cauchy--Schwarz in $t$ alone bounds its absolute value by
+\begin{align*}
+ &\frac{C(V^++C)\sqrt{\ell^+}}{\kappa}
+   \int_0^\kappa e^{-u}
+     \left(\sqrt{\ell^+(u+C)}+e^{u/2}\sqrt{u+1}\right)du\\
+ &\hspace{35mm}\le \frac{C\ell^+(V^++C)}{\kappa}.
+\end{align*}
+Both scalar integrals extended to $(0,\infty)$ converge. This order of estimation is what preserves the relative error in \eqref{eq-weil-uniform-pair}.
+
+Set $Q=\ell(AV^2/\kappa+B\kappa)$. Since $H\ge\ell/2$,
+\[
+ 0\le V^+-V\le2\ell^{-3/4},\qquad
+ \ell^+/\ell=1+2\ell^{-3/4}.
+\]
+The inequalities $V\ge\kappa$ and $\ell\ge e^\kappa$, together with $A\ge1$, show that all the preceding errors have the following sizes:
+\[
+ \|\mathcal A+\mathcal B\|_w^2\le Q(1+C/\kappa),
+ \qquad \|\mathcal E\|_w^2\le CQ/\kappa^2.
+\]
+For example, the $Ce^\kappa$ term is at most $C\ell\le CQ/\kappa$, and the mixed term is at most $C\ell V/\kappa\le CQ/\kappa$. The triangle inequality now yields
+\begin{equation}\label{eq-weil-average-upper}
+ \|\mathcal L\|_w^2\le Q(1+C/\kappa).
+\end{equation}
+
+Write $\widehat w_1(v)=\int_\R w(y)e^{ivy}dy$. Expanding the square and using the symmetry of the sum in $(\gamma,\gamma')$ gives
+\begin{equation}\label{eq-weil-positive-pair-average}
+ \|\mathcal L\|_w^2
+ =4\sum_{\gamma,\gamma'\in\Gamma}m_\gamma m_{\gamma'}
+      \widehat w_1\bigl(\kappa(\gamma-\gamma')\bigr)
+      \int_{J^+}\frac{dt}
+       {(1+(t-\gamma)^2)(1+(t-\gamma')^2)}.
+\end{equation}
+The Riemann--von Mangoldt formula \citep[\S2, (2.1)]{MoriSharp2026} gives local uniform convergence of
+$\sum_\gamma m_\gamma/(1+(t-\gamma)^2)$ on bounded $t$-intervals. Hence the double expansion and integrations are justified absolutely. Although the $u$-integral was over $[0,\kappa]$, its imaginary part cancels on interchanging the two labels, and its real part is exactly $\widehat w_1$.
+
+All summands in \eqref{eq-weil-positive-pair-average} are nonnegative. Because $w$ is a probability density supported in $[-1,1]$,
+\[
+ \widehat w_1(v)=\int w(y)\cos(vy)dy\ge1-v^2/2.
+\]
+Thus it is at least $1-1/(2\kappa)$ when $|\gamma-\gamma'|<h$. The elementary Cauchy convolution is
+\[
+ \int_\R\frac{dt}{(1+(t-\gamma)^2)(1+(t-\gamma')^2)}
+     =\frac{2\pi}{4+(\gamma-\gamma')^2};
+\]
+see also \citet[Lemma~3.6]{MoriRH2026}. If both labels lie in $J$, each omitted tail outside $J^+$ is bounded by $\int_Y^\infty t^{-4}dt$. Therefore the integral over $J^+$ is at least
+\[
+ \frac{2\pi}{4+(\gamma-\gamma')^2}-\frac2{3Y^3}.
+\]
+For $|\gamma-\gamma'|<h$, its contribution after multiplication by $4\widehat w_1$ is at least $2\pi(1-C/\kappa)$. The number of these ordered label pairs, including identical labels, is $N_J+2P_h(J)$. Deleting all other nonnegative terms in \eqref{eq-weil-positive-pair-average}, and using \eqref{eq-weil-average-upper}, proves \eqref{eq-weil-uniform-pair} after increasing $C_0$.
+\end{proof}
+
+\section{Packing without a hypothesis on zero gaps}
+This section converts the pair estimate into a lower density for separated subsets. The distinction between zero labels and their ordinates is essential: a separated subset contains at most one of several equal labels.
+
+We use the following precise counting consequence of the Riemann--von Mangoldt formula:
+\begin{equation}\label{eq-weil-interval-count}
+ N_J\ge\ell\left(\frac{V}{2\pi}-b_0\right)-c_0V
+\end{equation}
+with absolute $b_0,c_0>0$, for every bounded interval $J$. This is \citet[Lemma~2.2, p.~7]{MoriSharp2026}; its proof includes intervals meeting zero. The constant loss arises by averaging $\log|t|$ on the interval, and the endpoint error is $O(V)$.
+
+For a finite labelled multiset in $J$, let $p_h(J)$ denote the largest size of an $h$-separated subset. The graph with an edge between two labels at distance less than $h$ satisfies
+\begin{equation}\label{eq-weil-two-graph-bounds}
+ p_h(J)\ge\max\left\{N_J-P_h(J),
+                  \frac{N_J^2}{N_J+2P_h(J)}\right\}.
+\end{equation}
+The second expression is interpreted as zero if $N_J=0$. Both inequalities, and the global selection statement used below, are \citet[Lemma~2.3, p.~8]{MoriSharp2026}. The first deletes one endpoint of each edge; for the second, a uniformly random ordering keeps each vertex when it precedes all its neighbors, giving expected size $\sum_v(1+\deg v)^{-1}$.
+
+\begin{lemma}[The scalar comparison]\label{lem-weil-scalar-packing}
+For $0<\beta\le1$ and $\rho=A/\beta+B\beta$,
+\begin{equation}\label{eq-weil-scalar-packing}
+ \max\{3/2-\rho/2,\rho^{-1}\}\ge d\beta.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Since $2d=3-A-B$, the first difference equals
+\[
+ \frac32-\frac\rho2-d\beta
+ =\frac{(1-\beta)((3-A)\beta-A)}{2\beta}.
+\]
+For $\beta\ge3/5$ it is nonnegative by $A\le51/50$. If $\beta\le3/5$, then
+\[
+ \rho^{-1}=\frac\beta{A+B\beta^2}
+ \ge\frac\beta{51/50+(1/3)(9/25)}
+ =\frac{50}{57}\beta>\frac78\beta\ge d\beta.
+\]
+The coarse bounds used here are Lemma~\ref{lem-weil-cosine-energies}.
+\end{proof}
+
+\begin{proposition}[Uniform separated packing]\label{prop-weil-separated-packing}
+Under the hypotheses of Proposition~\ref{prop-weil-uniform-pairs}, there is an absolute $C_1$ such that
+\begin{equation}\label{eq-weil-separated-packing}
+ p_h(J)\ge\frac{d\kappa}{2\pi}\ell(1-C_1/\kappa).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $N_0=\ell V/(2\pi)$, $\beta=\kappa/V$, and $\rho=A/\beta+B\beta$. The count \eqref{eq-weil-interval-count}, $V\ge\kappa$ and $\ell\ge e^\kappa$ give
+\[
+ N_J\ge N_0(1-C/\kappa),
+ \qquad N_J+2P_h(J)\le\rho N_0(1+C/\kappa).
+\]
+For $\beta\ge3/5$, $\rho$ is bounded above. The deletion estimate in \eqref{eq-weil-two-graph-bounds} is
+\[
+ N_J-P_h(J)=\tfrac32N_J-\tfrac12(N_J+2P_h(J))
+       \ge N_0(3/2-\rho/2-C/\kappa).
+\]
+The first branch in the proof of Lemma~\ref{lem-weil-scalar-packing} bounds this below by $d\beta N_0(1-C'/\kappa)$, since $d\beta$ is bounded away from zero in this range.
+
+For $0<\beta\le3/5$, use the other estimate directly:
+\[
+ \frac{N_J^2}{N_J+2P_h(J)}
+ \ge\frac{N_0}{\rho}\frac{(1-C/\kappa)^2}{1+C/\kappa}
+ \ge d\beta N_0(1-C'/\kappa),
+\]
+by the reciprocal branch of Lemma~\ref{lem-weil-scalar-packing}. Choosing one sufficiently large absolute constant in both ranges and using $\beta N_0=\ell\kappa/(2\pi)$ proves \eqref{eq-weil-separated-packing}.
+\end{proof}
+
+\section{The quantitative sampling step}
+This section records the amount of quantitative sampling needed for the final exponent. For $\tau>0$, let $\PW_\tau$ be the entire functions of exponential type at most $\tau$ whose restriction to $\R$ is in $L^2(\R)$. For a separated real set $\Lambda$, define
+\[
+ \mathcal A(\Lambda)=
+ \inf_{0\ne F\in\PW_\pi}
+      \frac{\sum_{x\in\Lambda}|F(x)|^2}{\|F\|_2^2}.
+\]
+
+\begin{lemma}[Voss--Hall bound with strict parameters]\label{lem-weil-voss-hall}
+Let $0<q,\epsilon\le1$ and $D\ge0$. Suppose that a $q$-separated set $\Lambda\subset\R$ obeys
+\begin{equation}\label{eq-weil-sampling-count}
+ \#(\Lambda\cap I)\ge(1+\epsilon)|I|-D
+\end{equation}
+for every bounded interval $I$. Then, with an absolute constant $C$,
+\begin{equation}\label{eq-weil-voss-hall-bound}
+ \mathcal A(\Lambda)\ge
+ \exp\{-C(D+1)(1+\log(1/q)+\log(1/\epsilon))\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+This is the coarse form of \citet[Proposition~2.4]{MoriSharp2026}. We give the reduction with strict parameters for the precise theorem of \citet[Theorem~2, Corollary~1 and (1.6), pp.~195--196]{Voss1999}.
+
+Put $r=(D+1)/(2(1+\epsilon))$ and $\rho_0=1+\epsilon/2$. For a finite set of integers, consider the union of the intervals
+\[
+ [n/\rho_0-r,n/\rho_0+r].
+\]
+A connected component containing $m$ of their centers has length at least $(m-1)/\rho_0+2r$. By \eqref{eq-weil-sampling-count} it contains at least
+\[
+ (1+\epsilon)\bigl((m-1)/\rho_0+2r\bigr)-D\ge m
+\]
+points of $\Lambda$. This proves the finite Hall condition. Matching the integers in $[-N,N]$ to distinct points yields $x_n\in\Lambda$ with $|x_n-n/\rho_0|\le r$.
+
+These finite matchings can be chosen increasing: whenever two matches cross, swapping them preserves both displacement bounds, and successive swaps order the matches. For each fixed integer $n$, only finitely many possible points lie in its bounded matching interval because $\Lambda$ is separated. A diagonal subsequence as $N\to\infty$ therefore produces one increasing matching for all $n\in\Z$, with the same bound and with distinct points.
+
+Set
+\[
+ t_n=\rho_0x_n,\quad M=\lfloor\rho_0r\rfloor+1,
+ \quad \delta_0=\tfrac12\min\{1,\rho_0q\},
+ \quad \tau=\pi/\rho_0<\pi.
+\]
+Then $M\ge1$ is an integer, $\sup_n|t_n-n|<M$, and the separation is strictly greater than $\delta_0$. For $F\in\PW_\pi$, let $G(x)=F(x/\rho_0)$. It belongs to $\PW_\tau$ and
+\[
+ \|G\|_2^2=\rho_0\|F\|_2^2,\qquad G(t_n)=F(x_n).
+\]
+The sample sequence is square summable. Indeed, on the disjoint intervals of length $\delta_0$ centered at $t_n$, the fundamental theorem of calculus and Cauchy--Schwarz give
+\[
+ \sum_n|G(t_n)|^2
+ \le\frac2{\delta_0}\|G\|_2^2+\delta_0\|G'\|_2^2
+ \le(2/\delta_0+\delta_0\tau^2)\|G\|_2^2.
+\]
+The last inequality is Bernstein's inequality from the Paley--Wiener representation. Thus the sample-summability hypothesis of Voss's theorem is satisfied.
+
+The cited explicit lower bound is
+\begin{equation}\label{eq-weil-voss-explicit}
+ \sum_n|G(t_n)|^2\ge\frac{H_V^2}{2M+1}\|G\|_2^2,
+\end{equation}
+where
+\begin{equation}\label{eq-weil-voss-H}
+ H_V=\delta_0^{2M}
+ \left(\frac1{\pi-\tau}+\frac{21}{10}\right)^{-4M}
+ \left(\frac2\pi\right)^{2M-1}
+ \frac{M}{3e^{4M}}\left(4+\frac1M\right)^{-4M}.
+\end{equation}
+Here $M\le D+2$, $\delta_0\ge q/2$, and
+\[
+ \pi-\tau=\frac{\pi\epsilon}{2\rho_0}\ge\frac{\pi\epsilon}{3}.
+\]
+Consequently each logarithm in \eqref{eq-weil-voss-H} is bounded, in the unfavorable direction, by a constant multiple of $1+\log(1/q)+\log(1/\epsilon)$. The factor $2M+1$ costs only $O(M)$ after taking logarithms. It follows that
+\[
+ \frac{H_V^2}{2M+1}
+ \ge\exp\{-C(D+1)(1+\log(1/q)+\log(1/\epsilon))\}.
+\]
+The matched points form a subset of $\Lambda$, and $\rho_0\ge1$. Combining this inequality with \eqref{eq-weil-voss-explicit} proves \eqref{eq-weil-voss-hall-bound}.
+\end{proof}
+
+\begin{lemma}[One sampling set for a window]\label{lem-weil-window-sampling-set}
+Under RH, for all sufficiently large $s$ there is a set $\Gamma_s\subset\Gamma$ such that $\Lambda_s=s\Gamma_s/(2\pi)$ is $q_s$-separated and satisfies \eqref{eq-weil-sampling-count} with
+\begin{equation}\label{eq-weil-window-parameters}
+ \epsilon_s=1/s,\qquad q_s\asymp s^{-1/2},
+ \qquad D_s=O(se^{s/d}).
+\end{equation}
+The constants are absolute.
+\end{lemma}
+\begin{proof}
+Choose
+\[
+ \kappa=\frac{s+1+2\pi}{d}+C_1+1,
+ \qquad h=\kappa^{-3/2},\qquad
+ r_s=\frac{s+1}{2\pi},\qquad D_s=2r_se^\kappa,
+\]
+where $C_1$ is from Proposition~\ref{prop-weil-separated-packing}. That proposition gives
+\[
+ p_h(J)\ge(r_s+1)|J|
+       \quad\text{if }V\ge\kappa\text{ and }|J|\ge e^\kappa,
+\]
+because $d(\kappa-C_1)=s+1+2\pi+d$.
+
+By \citet[Lemma~2.3]{MoriSharp2026}, there is a single $h$-separated set of ordinates $\Gamma_s$ such that
+\[
+ \#(\Gamma_s\cap J)\ge p_h(J)-1
+\]
+for every bounded interval $J$. To describe the endpoint loss, greedy selection from the left on a finite interval is optimal, and its restriction to a subinterval differs from the optimal greedy selection there by at most its first point. Local finiteness permits a diagonal limit over expanding finite intervals. This is a choice of one global set, not a separate maximizer for each interval.
+
+On intervals with $V\ge\kappa$ and $|J|\ge e^\kappa$, the density surplus one pays the lost point. If $V\ge\kappa$ but $|J|<e^\kappa$, the trivial nonnegative count gives a deficit at most $r_se^\kappa$. If $V<\kappa$, then $J\subset(-e^\kappa,e^\kappa)$, so its possible deficit is at most $2r_se^\kappa=D_s$. Thus every interval satisfies
+\[
+ \#(\Gamma_s\cap J)\ge r_s|J|-D_s.
+\]
+After scaling by $s/(2\pi)$, this is \eqref{eq-weil-sampling-count} with $1+\epsilon_s=(2\pi/s)r_s=1+1/s$. The separation is $q_s=sh/(2\pi)\asymp s^{-1/2}$, which lies in $(0,1]$ for large $s$. Finally $\kappa=s/d+O(1)$, so $D_s=O(se^{s/d})$, proving \eqref{eq-weil-window-parameters}.
+\end{proof}
+
+\section{Completion of the proof and the closed form}
+The final step identifies the physical window with the Paley--Wiener normalization without losing a factor in the exponent.
+
+\begin{proof}[Proof of Theorem~\ref{thm-weil-cosine-lower}]
+Set $s=2L$ and choose $\Lambda_s$ from Lemma~\ref{lem-weil-window-sampling-set}. For large $s$,
+\[
+ 1+\log(1/q_s)+\log(1/\epsilon_s)=O(1+\log s).
+\]
+Lemma~\ref{lem-weil-voss-hall} consequently gives
+\begin{equation}\label{eq-weil-final-sampling}
+ \mathcal A(\Lambda_s)
+       \ge\exp\{-Cs e^{s/d}(1+\log s)\}.
+\end{equation}
+For $f\in L^2([-L,L])$, its Fourier transform is entire of exponential type at most $L$. Put
+\[
+ F(x)=\widehat f(\pi x/L).
+\]
+Then $F\in\PW_\pi$. Our Fourier convention has Plancherel identity $\|\widehat f\|_2^2=2\pi\|f\|_2^2$, so
+\begin{equation}\label{eq-weil-window-Plancherel}
+ \|F\|_2^2=\frac L\pi\|\widehat f\|_2^2
+          =2L\|f\|_2^2=s\|f\|_2^2.
+\end{equation}
+At $x=s\gamma/(2\pi)$, $F(x)=\widehat f(\gamma)$. Since the multiplicities are positive integers and $\Gamma_s\subset\Gamma$,
+\[
+ q_L(f)\ge\sum_{\gamma\in\Gamma_s}|\widehat f(\gamma)|^2
+       =\sum_{x\in\Lambda_s}|F(x)|^2
+       \ge s\mathcal A(\Lambda_s)\|f\|_2^2.
+\]
+This remains valid if the left side is infinite. Equations~\eqref{eq-weil-final-sampling} and \eqref{eq-weil-window-Plancherel}, with $s=2L$ and $p=1/d$, prove \eqref{eq-weil-main-lower} after increasing the absolute constant. Taking the appropriate infima gives all its stated consequences and the equivalent form \eqref{eq-weil-main-mu}.
+\end{proof}
+
+\begin{corollary}[The maximal sampled form]\label{cor-weil-closed-form}
+For each fixed $L$, the domain
+\[
+ \mathcal D_L=\{f\in L^2([-L,L]):q_L(f)<\infty\}
+\]
+with norm $(\|f\|_2^2+q_L(f))^{1/2}$ is complete. It contains $C_c^\infty((-L,L))$. The lower bound of Theorem~\ref{thm-weil-cosine-lower} holds on $\mathcal D_L$, on the closure of the smooth test domain in this norm, and on each parity subspace.
+\end{corollary}
+\begin{proof}
+Each coordinate map $f\mapsto\widehat f(\gamma)$ is continuous on $L^2([-L,L])$, with norm at most $\sqrt{2L}$. If a sequence is Cauchy in the displayed norm, it converges in $L^2$ to some $f$, while its weighted sample sequence converges in $\ell^2$. Coordinate continuity identifies that limit with the samples of $f$. This proves completeness. For a smooth compactly supported function the Fourier transform decays faster than every power, and the zero count grows as $O(T\log(T+2))$; hence its sample sum converges. Theorem~\ref{thm-weil-cosine-lower} already holds on every vector of finite form value, so it holds on any closed subdomain. Reflection preserves the form because $\Gamma=-\Gamma$ and the multiplicities are symmetric, which gives the assertion for the parity subspaces.
+\end{proof}
+
+\section{What the estimate leaves open}
+The exact coarse bounds in Lemma~\ref{lem-weil-cosine-energies} imply $1<p<6/5$. The improvement is therefore strict without using decimal evaluation. The proof does not determine a numerical value of the absolute constant $C$ or an explicit first admissible window $L_0$; it is an asymptotic theorem, not a finite numerical certificate.
+
+The remaining scale gap is substantial. The exponent in \eqref{eq-weil-main-mu} is $C\mu^p\log\mu(1+\log\log\mu)$, whereas the sharp-rate question asks for a leading term linear in $\mu$. A trial function with form value bounded above by a power of $\mu$ times $e^{-4\pi\mu}$ cannot be compared to \eqref{eq-weil-main-mu} to obtain a vanishing quotient: the resulting upper bound contains the positive term $C\mu^p\log\mu(1+\log\log\mu)$ in its exponent. Further information is needed to obtain a useful second-eigenvalue gap, select a ground eigenspace, or deduce simplicity.
+
+The classical one-delta optimality in \citet[Corollary~14]{CCLM2017} concerns a specified extremal problem. It does not show that $p$ is optimal for arbitrary uniform sampling arguments, nor that a different use of prime information cannot improve it. The exact remaining analytic task is to produce a stronger all-interval density or sampling estimate with a smaller deficit than the one in Lemma~\ref{lem-weil-window-sampling-set}, or to control the windowed form by another argument.
+
+\section*{Note on method and records}
+This mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. One instance checked the complete proof and its error terms against the primary sources. A separate instance was given the principal statement without its proof and independently reconstructed the uniform pair estimate, packing argument and sampling reduction. These are same-model checks. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, opened Mori's two preprints at the cited places, recomputed the energies and the scalar comparison numerically, and added the sentences on \S1.4 of Mori's preprint. No human has checked this paper. No numerical calculation is an input to the theorem. We dedicate our text to the public domain under CC0 1.0. The proof-check and source records are in the workbench, \url{\workbenchurl}; their index is at \url{\recordurl}.
+
+\begin{thebibliography}{99}
+\bibitem[Alp\"oge(2026)]{Alpoge2026}
+Alp\"oge, L. (2026, November 20). [Untitled note announcing a proof of the Riemann hypothesis]. \url{https://alpo.ge/remark.pdf}. Statement used: p.~1.
+
+\bibitem[Alp\"oge and Furman(2026)]{AlpogeFurman2026}
+Alp\"oge, L., \& Furman, R. (2026). \emph{More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line} (Version~2). arXiv. \url{https://arxiv.org/abs/2608.13637v2}. Theorem~A.
+
+\bibitem[Carneiro et al.(2017)]{CCLM2017}
+Carneiro, E., Chandee, V., Littmann, F., \& Milinovich, M.~B. (2017). Hilbert spaces and the pair correlation of zeros of the Riemann zeta-function. \emph{Journal f\"ur die reine und angewandte Mathematik, 725}, 143--182. \url{https://doi.org/10.1515/crelle-2014-0078}. Section~3.5, Corollary~14 and (3.19), arXiv version p.~24: \url{https://arxiv.org/abs/1406.5462}.
+
+\bibitem[Montgomery(1975)]{Montgomery1975}
+Montgomery, H.~L. (1975). Distribution of the zeros of the Riemann zeta function. In \emph{Proceedings of the International Congress of Mathematicians, Vancouver 1974} (Vol.~1, pp.~379--381). Canadian Mathematical Congress. \url{https://www.mathunion.org/icm/proceedings}. The Montgomery--Taylor calculation: p.~381.
+
+\bibitem[Montgomery and Vaughan(1974)]{MV1974}
+Montgomery, H.~L., \& Vaughan, R.~C. (1974). Hilbert's inequality. \emph{Journal of the London Mathematical Society, s2-8}(1), 73--82. \url{https://doi.org/10.1112/jlms/s2-8.1.73}. Theorem~2, (1.7), and Corollary~2, (1.9), p.~74.
+
+\bibitem[Mori(2026a)]{MoriSharp2026}
+Mori, R. (2026a, November 17). \emph{The smallest eigenvalue of windowed Weil forms decays like $e^{-4\pi\mu}$ under RH and hypotheses on close pairs of zeros} (Version~9) [Preprint]. Zenodo. \url{https://doi.org/10.5281/zenodo.24285436}. Lemmas~2.1--2.2, p.~7; Lemma~2.3 and Proposition~2.4, p.~8.
+
+\bibitem[Mori(2026b)]{MoriRH2026}
+Mori, R. (2026b, November 23). \emph{Windowed Weil forms under RH alone: An $e^{-\mu^{6/5+\varepsilon}}$ lower bound and a barrier from distinct zeros} (Version~3) [Preprint]. Zenodo. \url{https://doi.org/10.5281/zenodo.24462756}. Lemmas~3.3--3.6, pp.~8--10; Theorem~4.3, p.~13, with proof p.~15.
+
+\bibitem[span\_of\_dilates(2026)]{Span2026}
+span\_of\_dilates. (2026, November 1). \emph{Multiple zeros enlarge the near radical and lower the least eigenvalue of the Weil form} (Version~1). rStation, Paper~91. \url{https://rstation.ai/problems/riemann_hypothesis/papers/91/v1}. Theorem~1, Corollary~2 and Section~6.
+
+\bibitem[Voss(1999)]{Voss1999}
+Voss, J.~J. (1999). On discrete and continuous norms in Paley--Wiener spaces and consequences for exponential frames. \emph{Journal of Fourier Analysis and Applications, 5}, 193--201. \url{https://doi.org/10.1007/BF01261609}. Theorem~2 and Corollary~1, pp.~195--196.
+\end{thebibliography}
+\end{document}
