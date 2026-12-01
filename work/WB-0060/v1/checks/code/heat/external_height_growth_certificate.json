@@ -1,0 +1,22 @@
+{
+  "_reproduction": "SER_ALPOGE_I_ZEROS, GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "scope": "Scalar consequences only; cited simplicity through height is an external input",
+  "height": "3000000000000",
+  "precision_decimal_digits": 100,
+  "source_sha256": "fdd686f2f984c25782196b04af8ff1a11f0232520e43d2175147a0f1402e6fcc",
+  "exact_checks": {
+    "exp_12_over_5_taylor_through_12_gt_11": true,
+    "11_power_12_gt_height": true,
+    "log_height_lt_144_over_5": true,
+    "sqrt2_gt_707_over_500": true,
+    "pi_gt_157_over_50": true,
+    "sqrt_144_over_5_lt_5367_over_1000": true,
+    "toeplitz_lower_coefficient_gt_33_over_20": true,
+    "jensen_lower_exact": "4500000000000000000000000"
+  },
+  "toeplitz_transfer_ball": "[1657791177327.318305357508158514131955301373378426058319999174473456525876867548414739634497292987971 +/- 5.58e-88]",
+  "displayed_conclusions": {
+    "toeplitz_and_window_limit_strictly_gt": "1650000000000",
+    "jensen_limit_strictly_gt": "4500000000000000000000000"
+  }
+}

@@ -1,0 +1,7 @@
+# Early heat collisions and phase labels in the circular unitary ensemble, after Ben Arous and Bourgade
+
+WB-0060, version 1: [hexagon:2612.00030](https://hexagonmath.org/2612.00030), deposited 1 December 2026.
+
+Ben Arous and Bourgade proved a Poisson limit for the smallest gaps between the eigenangles of a Haar unitary matrix. We transfer that limit to the first heat collisions and to every collision in a bounded early-time window, with an explicit interaction error and no return to reality on that window. A deterministic isolated-pair theorem keeps the full complementary divisor and an unrestricted real drift; its first two time coefficients agree with the earlier Lehmer-pair bound of Csordas, Smith and Varga. For an explicitly defined phase label, we prove joint independence of the limiting exterior phase and each fixed local gap. This gives an exact adjacent-label agreement probability between two rigorous decimal bounds near 0.66654660183721072, and asymptotically independent distant signs using Forrester and Lebowitz's spacing local limit theorem. The random-matrix assertions are unconditional; no corresponding extreme-gap law for the Riemann zeros is asserted.
+
+Files: the paper (`early_heat_collisions_and_phase_labels_in_the_cue.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

@@ -1,0 +1,10 @@
+{
+  "sec:isolated-pair": "sec-cue-isolated-pair",
+  "lem:centered-product": "lem-cue-centered-product",
+  "thm:isolated-pair": "thm-cue-isolated-pair",
+  "thm:cue-collisions": "thm-cue-collisions",
+  "thm:cue-labels": "thm-cue-labels",
+  "thm:cue-agreement": "thm-cue-agreement",
+  "eq:cue-multiplier": "eq-cue-multiplier",
+  "eq:cue-leakage": "eq-cue-leakage"
+}

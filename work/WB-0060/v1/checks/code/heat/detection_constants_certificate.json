@@ -1,0 +1,13 @@
+{
+  "_reproduction": "SER_ALPOGE_I_ZEROS, GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "arithmetic": "python-flint / Arb complex balls at 90 decimal digits",
+  "identity": "p0 = xi''(1/2)/(8 xi(1/2)) = sum_{x>0} m_x/x^2",
+  "p0_enclosure": "[0.00577624827885474269723345260758475350084544009935552253079562514019093698850154078496112 +/- 6.97e-90]",
+  "certified_0_lt_p0_lt_one_half": true,
+  "cone_constant": 16384,
+  "gaussian_first_parameter_bound": "2^-17",
+  "gaussian_second_parameter_bound": "2^-18",
+  "angle_bound": "alpha(a) <= 2^17 sqrt(a), 0<a<=2^-34",
+  "PF_interval": "-2^-36/(r+1)^2 <= t <= 0",
+  "least_order_lower_bound": "m*(-a) >= floor(2^-18/sqrt(a)), 0<a<=2^-38"
+}

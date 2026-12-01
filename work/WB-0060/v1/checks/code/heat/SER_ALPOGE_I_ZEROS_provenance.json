@@ -1,0 +1,23 @@
+[
+  {
+    "program": "check_detection_constants.py",
+    "source": "base/returns/ZETA_HEAT/workbench/drafts/finite_detection/check_detection_constants.py",
+    "source_sha256": "c8ba26f41b899de62ec44f02a9bba1ba2d8b71148697758f9dd52dae57828168",
+    "adapted_sha256": "4ac3da1beab1cbf8f193391c98abb7e0efa2082fdd1f51806f9caa1ba1c75fe8",
+    "changes": "New reproduction provenance; global height input points to this run\u2019s full arithmetic replay."
+  },
+  {
+    "program": "check_global_growth.py",
+    "source": "base/returns/ZETA_HEAT/workbench/drafts/finite_detection/check_global_growth.py",
+    "source_sha256": "f5f05a84340e71494d30ed287433ede7ecca7b3937cd75fe7d1b3242f2ea178f",
+    "adapted_sha256": "1f2d96d29ec00e29738c1742fa6737433fc0dc678593869e297cbf6ce64b3517",
+    "changes": "New reproduction provenance; global height input points to this run\u2019s full arithmetic replay."
+  },
+  {
+    "program": "check_external_height_growth.py",
+    "source": "base/returns/ZETA_HEAT/workbench/drafts/finite_detection/check_external_height_growth.py",
+    "source_sha256": "5457a4443b0562d4ba9161512490241d94c3faf12a7162bd281632307ce304cc",
+    "adapted_sha256": "fdd686f2f984c25782196b04af8ff1a11f0232520e43d2175147a0f1402e6fcc",
+    "changes": "New reproduction provenance; global height input points to this run\u2019s full arithmetic replay."
+  }
+]

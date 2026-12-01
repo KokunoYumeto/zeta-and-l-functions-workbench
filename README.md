@@ -14,6 +14,7 @@ hypothesis, its generalizations and zero-free regions give in arithmetic and in 
 | [WB-0016](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0016.md) | Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran | version 1, deposited as [hexagon:2611.01018](https://hexagonmath.org/2611.01018) | [`work/WB-0016/v1`](work/WB-0016/v1/README.md) |
 | [WB-0018](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0018.md) | Root numbers as signs of Frobenius traces, and Tate–Shafarevich groups, in the twist families of Birch–Swinnerton-Dyer and of Selmer | research note with proofs, version 0.1 of 29 November 2026; paper in preparation | [`work/WB-0018/v0.1`](work/WB-0018/v0.1/NOTE.md) |
 | [WB-0059](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0059.md) | [CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant](https://hexagonmath.org/2612.00029) | deposited, version 1 | [`work/WB-0059/v1`](work/WB-0059/v1/README.md) |
+| [WB-0060](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0060.md) | [Early heat collisions and phase labels in the circular unitary ensemble, after Ben Arous and Bourgade](https://hexagonmath.org/2612.00030) | deposited, version 1 | [`work/WB-0060/v1`](work/WB-0060/v1/README.md) |
 
 ## How this repository works
 
