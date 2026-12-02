@@ -1,0 +1,15 @@
+Lambda = 5 (L = 1.6094), delta = 0.30, window cos2, nu = 0.50: 41 constrained functions, dt = 0.0040; tail share below -L-T+0.5: max 8.0e-10; spline error 2.2e-12
+  eigenvalues of D: 1.152e-03 3.703e-04 1.036e-05 2.697e-06 7.179e-07 9.271e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 9.069e-07 1.371e-22 1.837e-36 8.080e-61
+  compression to the first 1: 7.0199209   (gram err 6.7e-16)
+  zeros: 14.1347251
+Lambda = 8 (L = 2.0794), delta = 0.30, window cos2, nu = 0.50: 107 constrained functions, dt = 0.0031; tail share below -L-T+0.5: max 8.2e-12; spline error 1.2e-11
+  eigenvalues of D: 4.106e-04 1.244e-04 3.997e-06 1.132e-06 6.794e-07 4.096e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 9.539e-07 1.442e-22 1.932e-36 8.498e-61
+  compression to the first 1: 7.0173043   (gram err 2.9e-15)
+  zeros: 14.1347251
+Lambda = 12 (L = 2.4849), delta = 0.30, window cos2, nu = 0.50: 243 constrained functions, dt = 0.0014; tail share below -L-T+0.5: max 4.1e-11; spline error 6.8e-11
+  eigenvalues of D: 1.905e-04 5.715e-05 1.939e-06 9.414e-07 3.916e-07 2.027e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 9.801e-07 1.481e-22 1.985e-36 8.732e-61
+  compression to the first 1: 7.0147618   (gram err 3.4e-15)
+  zeros: 14.1347251

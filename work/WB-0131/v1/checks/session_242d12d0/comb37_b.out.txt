@@ -1,0 +1,23 @@
+37a [1, -2, -3, 2, -2, 6, -1, 0, 6, 4, -5, -6, -2] 37b [1, 0, 1, -2, 0, 0, -1, 0, -2, 0, 3, -2, -4]
+check: xi_a, xi_b at 1/2+5i: (2.3418766925686896e-15+0.07355160289272264j) (-7.14710916331855-2.220446049250313e-15j)
+Lam 20 T* 20.66 zeros with positive ordinate 13 (main term 13.12), real zeros 1; first [(0.2914+5.0742j), (-0.334+7.2025j), (0.1809+7.8663j), (0.5514+9.8802j), (-1.0448+10.5033j), (0.5186+11.7809j)]
+   argument principle, 0.01 < Im < T*: 13.000
+   |beta - 1/2| from 0.0186 to 2.0828; right 5 left 9
+37a + 0.7 37b c 41.3 functions 13 (last eigenvalue 0.606) eig G 0.344..27.7 smallest defect density 0.7413
+    at 5.074: w 0.3 Def 0.5843 packet 0.5795 (+0.0048) | w 1.0 Def 1.2812 packet 1.2501 (+0.0311) | w 2.0 Def 2.3029 packet 2.2386 (+0.0643)
+    at 7.866: w 0.3 Def 0.6388 packet 0.6348 (+0.0040) | w 1.0 Def 1.7655 packet 1.7346 (+0.0309) | w 2.0 Def 3.3592 packet 3.2880 (+0.0712)
+    at 8.873: w 0.3 Def 0.4270 packet 0.4098 (+0.0172) | w 1.0 Def 1.8160 packet 1.7781 (+0.0379) | w 2.0 Def 3.5979 packet 3.5203 (+0.0777)
+    at 5.074 width 1: packet 1.2501, the same ordinates on the line 1.1491
+    at 7.866 width 1: packet 1.7346, the same ordinates on the line 1.7940
+    at 8.873 width 1: packet 1.7781, the same ordinates on the line 1.7490
+Lam 40 T* 41.32 zeros with positive ordinate 35 (main term 35.36), real zeros 1; first [(0.2914+5.0742j), (-0.334+7.2025j), (0.1809+7.8663j), (0.5514+9.8802j), (-1.0448+10.5033j), (0.5186+11.7809j)]
+   argument principle, 0.01 < Im < T*: 35.000
+   |beta - 1/2| from 0.0001 to 2.0828; right 9 left 27
+37a + 0.7 37b c 82.6 functions 26 (last eigenvalue 0.686) eig G 0.317..59.7 smallest defect density 0.7676
+    at 5.074: w 0.3 Def 0.6387 packet 0.6330 (+0.0056) | w 1.0 Def 1.2966 packet 1.2731 (+0.0235) | w 2.0 Def 2.3179 packet 2.2708 (+0.0470)
+    at 7.866: w 0.3 Def 0.7117 packet 0.7083 (+0.0034) | w 1.0 Def 1.7967 packet 1.7730 (+0.0237) | w 2.0 Def 3.3781 packet 3.3305 (+0.0476)
+    at 8.873: w 0.3 Def 0.3458 packet 0.3354 (+0.0104) | w 1.0 Def 1.8206 packet 1.7983 (+0.0223) | w 2.0 Def 3.5976 packet 3.5520 (+0.0456)
+    at 5.074 width 1: packet 1.2731, the same ordinates on the line 1.1420
+    at 7.866 width 1: packet 1.7730, the same ordinates on the line 1.9091
+    at 8.873 width 1: packet 1.7983, the same ordinates on the line 1.8060
+EXIT 0

@@ -1,0 +1,15 @@
+delta Lam 5 c 62.8 functions 15 (last eigenvalue 0.694) T* 31.4 zeros to T* 9 first [ 9.222 13.907 17.443 19.656] | eig G 0.658..3.05 | window density 2L 3.219, smallest defect density 0.0543 (22 s)
+    at 9.222: w 0.3 Def 0.3596 packet 0.3590 (+0.0006) | w 1.0 Def 0.7859 packet 0.7765 (+0.0094) | w 2.0 Def 1.0337 packet 1.0113 (+0.0224)   limit(w=2, zeros only) 1.0645
+    at 11.565: w 0.3 Def 0.0254 packet 0.0223 (+0.0031) | w 1.0 Def 0.3200 packet 0.3047 (+0.0153) | w 2.0 Def 1.0887 packet 1.0631 (+0.0256)   limit(w=2, zeros only) 1.0208
+    at 0.000: w 0.3 Def 0.0039 packet 0.0022 (+0.0017) | w 1.0 Def 0.0133 packet 0.0078 (+0.0055) | w 2.0 Def 0.0274 packet 0.0166 (+0.0108)   limit(w=2, zeros only) 0.0000
+delta Lam 8 c 100.5 functions 27 (last eigenvalue 0.617) T* 50.3 zeros to T* 20 first [ 9.222 13.907 17.443 19.656] | eig G 0.532..3.83 | window density 2L 4.159, smallest defect density 0.0413 (28 s)
+    at 9.222: w 0.3 Def 0.4451 packet 0.4446 (+0.0004) | w 1.0 Def 0.8373 packet 0.8321 (+0.0053) | w 2.0 Def 1.0395 packet 1.0271 (+0.0124)   limit(w=2, zeros only) 1.0645
+    at 11.565: w 0.3 Def 0.0407 packet 0.0385 (+0.0022) | w 1.0 Def 0.2638 packet 0.2567 (+0.0071) | w 2.0 Def 1.0631 packet 1.0504 (+0.0127)   limit(w=2, zeros only) 1.0208
+    at 17.443: w 0.3 Def 0.4474 packet 0.4467 (+0.0007) | w 1.0 Def 1.0116 packet 1.0049 (+0.0067) | w 2.0 Def 1.8024 packet 1.7893 (+0.0131)   limit(w=2, zeros only) 1.8024
+    at 0.000: w 0.3 Def 0.0033 packet 0.0021 (+0.0012) | w 1.0 Def 0.0116 packet 0.0080 (+0.0036) | w 2.0 Def 0.0239 packet 0.0168 (+0.0071)   limit(w=2, zeros only) 0.0000
+delta Lam 12 c 150.8 functions 43 (last eigenvalue 0.575) T* 75.4 zeros to T* 38 first [ 9.222 13.907 17.443 19.656] | eig G 0.374..4.76 | window density 2L 4.970, smallest defect density 0.0448 (35 s)
+    at 9.222: w 0.3 Def 0.5074 packet 0.5070 (+0.0004) | w 1.0 Def 0.8643 packet 0.8603 (+0.0040) | w 2.0 Def 1.0454 packet 1.0366 (+0.0087)   limit(w=2, zeros only) 1.0645
+    at 11.565: w 0.3 Def 0.0264 packet 0.0249 (+0.0016) | w 1.0 Def 0.2425 packet 0.2377 (+0.0047) | w 2.0 Def 1.0566 packet 1.0479 (+0.0086)   limit(w=2, zeros only) 1.0208
+    at 17.443: w 0.3 Def 0.5138 packet 0.5135 (+0.0003) | w 1.0 Def 1.0043 packet 1.0003 (+0.0040) | w 2.0 Def 1.7742 packet 1.7656 (+0.0085)   limit(w=2, zeros only) 1.8024
+    at 0.000: w 0.3 Def 0.0032 packet 0.0024 (+0.0008) | w 1.0 Def 0.0102 packet 0.0077 (+0.0025) | w 2.0 Def 0.0208 packet 0.0160 (+0.0048)   limit(w=2, zeros only) 0.0000
+    at 30.000: w 0.3 Def 0.1151 packet 0.1131 (+0.0020) | w 1.0 Def 1.0761 packet 1.0716 (+0.0046) | w 2.0 Def 2.4480 packet 2.4392 (+0.0089)   limit(w=2, zeros only) 2.4449

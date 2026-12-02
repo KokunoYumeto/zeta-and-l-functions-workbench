@@ -1,0 +1,44 @@
+eigen_window.py:92: RuntimeWarning: divide by zero encountered in divide
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+eigen_window.py:92: RuntimeWarning: invalid value encountered in multiply
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+Lambda = 5 (L = 1.6094), delta = 0.30, window bump, nu = 0.50: 41 constrained functions, dt = 0.0040; tail share below -L-T+0.5: max 8.0e-10; spline error 2.2e-12
+  eigenvalues of D: 4.261e-01 2.140e-02 2.473e-04 9.145e-05 5.280e-06 4.473e-07
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 4.000e-01 2.002e-02 2.348e-04 2.335e-08
+  compression to the first 1: 14.1340168   (gram err 2.2e-15)
+  compression to the first 2: 14.1329933 21.0439353   (gram err 2.7e-15)
+  compression to the first 3: 14.1302982 21.0175003 24.8378575   (gram err 1.8e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+eigen_window.py:92: RuntimeWarning: divide by zero encountered in divide
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+eigen_window.py:92: RuntimeWarning: invalid value encountered in multiply
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+Lambda = 8 (L = 2.0794), delta = 0.30, window bump, nu = 0.50: 107 constrained functions, dt = 0.0031; tail share below -L-T+0.5: max 8.2e-12; spline error 1.2e-11
+  eigenvalues of D: 4.416e-01 2.249e-02 2.591e-04 2.296e-05 1.033e-06 1.123e-07
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 4.207e-01 2.106e-02 2.470e-04 2.456e-08
+  compression to the first 1: 14.1348112   (gram err 2.2e-16)
+  compression to the first 2: 14.1342215 21.0308458   (gram err 2.3e-15)
+  compression to the first 3: 14.1341777 21.0249933 24.9862978   (gram err 5.6e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+eigen_window.py:92: RuntimeWarning: divide by zero encountered in divide
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+eigen_window.py:92: RuntimeWarning: invalid value encountered in multiply
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+Lambda = 12 (L = 2.4849), delta = 0.30, window bump, nu = 0.50: 243 constrained functions, dt = 0.0014; tail share below -L-T+0.5: max 4.1e-11; spline error 6.8e-11
+  eigenvalues of D: 4.499e-01 2.246e-02 2.631e-04 6.971e-06 2.767e-07 3.381e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 4.323e-01 2.164e-02 2.538e-04 2.524e-08
+  compression to the first 1: 14.1351714   (gram err 2.6e-15)
+  compression to the first 2: 14.1347220 21.0236075   (gram err 3.4e-15)
+  compression to the first 3: 14.1346662 21.0212715 25.0021932   (gram err 9.5e-14)
+  zeros: 14.1347251 21.0220396 25.0108576
+eigen_window.py:92: RuntimeWarning: divide by zero encountered in divide
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+eigen_window.py:92: RuntimeWarning: invalid value encountered in multiply
+  dwl = np.where(np.abs(x) < 1, wl * (-2 * x / q ** 2) / a_, 0.0)
+Lambda = 16 (L = 2.7726), delta = 0.30, window bump, nu = 0.50: 433 constrained functions, dt = 0.0008; tail share below -L-T+0.5: max 9.3e-11; spline error 1.9e-10
+  eigenvalues of D: 4.532e-01 2.285e-02 2.676e-04 3.194e-06 1.150e-07 2.634e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 4.385e-01 2.195e-02 2.574e-04 2.560e-08
+  compression to the first 1: 14.1347658   (gram err 5.3e-15)
+  compression to the first 2: 14.1346964 21.0227867   (gram err 4.6e-15)
+  compression to the first 3: 14.1346739 21.0227133 25.0049970   (gram err 1.0e-13)
+  zeros: 14.1347251 21.0220396 25.0108576

@@ -1,0 +1,9 @@
+Lam 3 2L 2.197 nodes 177 211 s 0.5: Delta+ 0.98956 | packet 0.99291 | limit 0.99424 | trace 0.04193 packet 0.02844 sum over zeros 0.02310
+Lam 3 2L 2.197 nodes 177 211 s 2.0: Delta+ 1.08666 | packet 1.05810 | limit 1.04720 | trace 0.04193 packet 0.02844 sum over zeros 0.02310
+Lam 3 2L 2.197 nodes 177 211 s 4.0: Delta+ 1.61392 | packet 1.38772 | limit 1.31595 | trace 0.04193 packet 0.02844 sum over zeros 0.02310
+Lam 5 2L 3.219 nodes 687 527 s 0.5: Delta+ 0.99059 | packet 0.99212 | limit 0.99424 | trace 0.03781 packet 0.03161 sum over zeros 0.02310
+Lam 5 2L 3.219 nodes 687 527 s 2.0: Delta+ 1.07812 | packet 1.06494 | limit 1.04720 | trace 0.03781 packet 0.03161 sum over zeros 0.02310
+Lam 5 2L 3.219 nodes 687 527 s 4.0: Delta+ 1.55290 | packet 1.44615 | limit 1.31595 | trace 0.03781 packet 0.03161 sum over zeros 0.02310
+Lam 7 2L 3.892 nodes 1591 1046 s 0.5: Delta+ 0.99104 | packet 0.99193 | limit 0.99424 | trace 0.03600 packet 0.03239 sum over zeros 0.02310
+Lam 7 2L 3.892 nodes 1591 1046 s 2.0: Delta+ 1.07430 | packet 1.06661 | limit 1.04720 | trace 0.03600 packet 0.03239 sum over zeros 0.02310
+Lam 7 2L 3.892 nodes 1591 1046 s 4.0: Delta+ 1.52295 | packet 1.46057 | limit 1.31595 | trace 0.03600 packet 0.03239 sum over zeros 0.02310

@@ -1,0 +1,35 @@
+Lambda = 3 (L = 1.0986), delta = 0.30, window cos2, nu = 0.50: 14 constrained functions, dt = 0.0040; tail share below -L-T+0.5: max 2.1e-06; spline error 4.6e-13
+  eigenvalues of D: 2.939e-01 1.505e-02 1.814e-04 7.242e-05 1.146e-05 6.617e-07
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 2.726e-01 1.364e-02 1.600e-04 1.591e-08
+  compression to the first 1: 14.1319066   (gram err 6.7e-16)
+  compression to the first 2: 14.0180201 21.2502832   (gram err 5.6e-16)
+  compression to the first 3: 13.2841085 16.7867618 21.6337097   (gram err 6.0e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+Lambda = 5 (L = 1.6094), delta = 0.30, window cos2, nu = 0.50: 41 constrained functions, dt = 0.0040; tail share below -L-T+0.5: max 8.0e-10; spline error 2.2e-12
+  eigenvalues of D: 3.257e-01 1.635e-02 1.733e-04 3.463e-05 2.332e-06 2.643e-07
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 3.051e-01 1.527e-02 1.791e-04 1.781e-08
+  compression to the first 1: 14.1390087   (gram err 2.0e-15)
+  compression to the first 2: 14.1347902 21.0394060   (gram err 6.4e-15)
+  compression to the first 3: 14.1343698 20.9194496 25.0186429   (gram err 2.6e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+Lambda = 8 (L = 2.0794), delta = 0.30, window cos2, nu = 0.50: 107 constrained functions, dt = 0.0031; tail share below -L-T+0.5: max 8.2e-12; spline error 1.2e-11
+  eigenvalues of D: 3.370e-01 1.708e-02 1.976e-04 1.142e-05 7.033e-07 9.276e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 3.209e-01 1.606e-02 1.884e-04 1.873e-08
+  compression to the first 1: 14.1364383   (gram err 4.4e-16)
+  compression to the first 2: 14.1347110 21.0199045   (gram err 5.5e-15)
+  compression to the first 3: 14.1347063 21.0150283 25.0033402   (gram err 3.6e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+Lambda = 12 (L = 2.4849), delta = 0.30, window cos2, nu = 0.50: 243 constrained functions, dt = 0.0014; tail share below -L-T+0.5: max 4.1e-11; spline error 6.8e-11
+  eigenvalues of D: 3.432e-01 1.713e-02 2.011e-04 4.964e-06 3.037e-07 4.062e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 3.297e-01 1.650e-02 1.936e-04 1.925e-08
+  compression to the first 1: 14.1354566   (gram err 6.7e-16)
+  compression to the first 2: 14.1347391 21.0226924   (gram err 7.5e-15)
+  compression to the first 3: 14.1347245 21.0224970 25.0058289   (gram err 2.7e-13)
+  zeros: 14.1347251 21.0220396 25.0108576
+Lambda = 16 (L = 2.7726), delta = 0.30, window cos2, nu = 0.50: 433 constrained functions, dt = 0.0008; tail share below -L-T+0.5: max 9.3e-11; spline error 1.9e-10
+  eigenvalues of D: 3.457e-01 1.743e-02 2.041e-04 3.038e-06 1.825e-07 2.548e-08
+  predicted phi(gamma)^2 (1/2L) int w_L^2: 3.344e-01 1.674e-02 1.963e-04 1.952e-08
+  compression to the first 1: 14.1348929   (gram err 1.4e-15)
+  compression to the first 2: 14.1347285 21.0226094   (gram err 4.2e-15)
+  compression to the first 3: 14.1347193 21.0223442 25.0075421   (gram err 1.0e-13)
+  zeros: 14.1347251 21.0220396 25.0108576

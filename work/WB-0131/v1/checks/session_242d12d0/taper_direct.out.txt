@@ -1,0 +1,73 @@
+case d2mixed [(-3, 0.35), (5, -0.6)] d 2 N 15 nu 0.5 | kernel to z = 103.8 (7 s), modulus on the last 8 units 0.0046 to 0.7979
+   coefficients to 2288 | zeros 98 first [-6.048  7.248  7.69  -8.39  -9.231 10.431] (20 s)
+d2mixed Lam 8 L 2.079 c 26.0 delta 0.196 functions 8 of 8.3 | left of -L 6.5e-03
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.3: eigenvalues of D 2.4e-01 6.8e-03 4.5e-04 1.2e-05 4.5e-07 1.1e-08 2.7e-10 5.8e-12
+      M 1: -6.07367 | zeros -6.04845 | differences -2.5e-02
+      M 2: -7.17328 -5.09862 | zeros -8.38974 -6.04845 | differences +1.2e+00 +9.5e-01
+      M 3: -7.99343 -6.11791 -4.24061 | zeros -9.23144 -8.38974 -6.04845 | differences +1.2e+00 +2.3e+00 +1.8e+00
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.6: eigenvalues of D 2.0e-01 4.0e-03 1.9e-04 3.5e-06 9.1e-08 1.6e-09 2.6e-11 4.0e-13
+      M 1: -6.07467 | zeros -6.04845 | differences -2.6e-02
+      M 2: -7.37159 -4.90734 | zeros -8.38974 -6.04845 | differences +1.0e+00 +1.1e+00
+      M 3: -8.36649 -6.11999 -3.87219 | zeros -9.23144 -8.38974 -6.04845 | differences +8.6e-01 +2.3e+00 +2.2e+00
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.3: eigenvalues of D 3.6e-01 1.7e-02 2.0e-03 2.3e-04 1.6e-05 1.2e-06 9.4e-08 4.4e-09
+      M 1: -6.19442 | zeros -6.04845 | differences -1.5e-01
+      M 2: -7.78444 -5.51901 | zeros -8.38974 -6.04845 | differences +6.1e-01 +5.3e-01
+      M 3: -8.44384 -6.56715 -4.63728 | zeros -9.23144 -8.38974 -6.04845 | differences +7.9e-01 +1.8e+00 +1.4e+00
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.6: eigenvalues of D 3.0e-01 1.1e-02 8.1e-04 7.2e-05 3.6e-06 1.8e-07 1.1e-08 3.4e-10
+      M 1: -6.20572 | zeros -6.04845 | differences -1.6e-01
+      M 2: -8.00839 -5.36826 | zeros -8.38974 -6.04845 | differences +3.8e-01 +6.8e-01
+      M 3: -8.84933 -6.60260 -4.31254 | zeros -9.23144 -8.38974 -6.04845 | differences +3.8e-01 +1.8e+00 +1.7e+00
+d2mixed Lam 16 L 2.773 c 51.9 delta 0.139 functions 16 of 16.5 | left of -L 2.0e-03
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.3: eigenvalues of D 2.9e-01 5.3e-03 9.8e-04 1.9e-05 3.9e-06 1.4e-07 7.8e-09 3.8e-10
+      M 1: -6.04896 | zeros -6.04845 | differences -5.1e-04
+      M 2: -6.78488 -5.26536 | zeros -8.38974 -6.04845 | differences +1.6e+00 +7.8e-01
+      M 3: -7.32274 -6.06529 -4.80767 | zeros -9.23144 -8.38974 -6.04845 | differences +1.9e+00 +2.3e+00 +1.2e+00
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.6: eigenvalues of D 2.6e-01 3.5e-03 5.3e-04 8.1e-06 1.3e-06 3.9e-08 1.6e-09 6.2e-11
+      M 1: -6.04897 | zeros -6.04845 | differences -5.1e-04
+      M 2: -6.87705 -5.16752 | zeros -8.38974 -6.04845 | differences +1.5e+00 +8.8e-01
+      M 3: -7.51064 -6.06834 -4.62489 | zeros -9.23144 -8.38974 -6.04845 | differences +1.7e+00 +2.3e+00 +1.4e+00
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.3: eigenvalues of D 3.5e-01 8.1e-03 1.1e-03 5.4e-04 4.6e-05 4.3e-06 8.8e-07 2.5e-08
+      M 1: -6.05806 | zeros -6.04845 | differences -9.6e-03
+      M 2: -8.26523 -6.02676 | zeros -8.38974 -6.04845 | differences +1.2e-01 +2.2e-02
+      M 3: -8.36932 -6.84061 -5.43649 | zeros -9.23144 -8.38974 -6.04845 | differences +8.6e-01 +1.5e+00 +6.1e-01
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.6: eigenvalues of D 3.1e-01 6.1e-03 4.7e-04 2.2e-04 1.9e-05 1.0e-06 1.8e-07 3.6e-09
+      M 1: -6.06262 | zeros -6.04845 | differences -1.4e-02
+      M 2: -8.39883 -5.98782 | zeros -8.38974 -6.04845 | differences -9.1e-03 +6.1e-02
+      M 3: -8.60667 -6.92459 -5.32377 | zeros -9.23144 -8.38974 -6.04845 | differences +6.2e-01 +1.5e+00 +7.2e-01
+d2mixed Lam 32 L 3.466 c 103.8 delta 0.098 functions 32 of 33.0 | left of -L 2.7e-04
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.3: eigenvalues of D 3.3e-01 3.1e-03 1.3e-03 2.4e-05 5.5e-06 4.6e-07 5.7e-08 5.4e-09
+      M 1: -6.05220 | zeros -6.04845 | differences -3.8e-03
+      M 2: -6.69946 -5.50776 | zeros -8.38974 -6.04845 | differences +1.7e+00 +5.4e-01
+      M 3: -6.95232 -6.07333 -5.17713 | zeros -9.23144 -8.38974 -6.04845 | differences +2.3e+00 +2.3e+00 +8.7e-01
+    phi centred at -6.048, sigma 0.67, window cos^2 on |t| < L - 0.6: eigenvalues of D 3.0e-01 2.1e-03 7.5e-04 1.2e-05 2.4e-06 2.4e-07 1.6e-08 1.3e-09
+      M 1: -6.05221 | zeros -6.04845 | differences -3.8e-03
+      M 2: -6.75950 -5.45325 | zeros -8.38974 -6.04845 | differences +1.6e+00 +6.0e-01
+      M 3: -7.05998 -6.07017 -5.06741 | zeros -9.23144 -8.38974 -6.04845 | differences +2.2e+00 +2.3e+00 +9.8e-01
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.3: eigenvalues of D 3.6e-01 6.7e-03 4.4e-04 3.0e-04 7.8e-05 3.8e-06 1.5e-06 3.4e-08
+      M 1: -6.04865 | zeros -6.04845 | differences -2.0e-04
+      M 2: -8.41811 -6.04864 | zeros -8.38974 -6.04845 | differences -2.8e-02 -1.9e-04
+      M 3: -8.43414 -6.65232 -5.72668 | zeros -9.23144 -8.38974 -6.04845 | differences +8.0e-01 +1.7e+00 +3.2e-01
+    phi centred at -6.048, sigma 1.17, window cos^2 on |t| < L - 0.6: eigenvalues of D 3.2e-01 5.9e-03 1.8e-04 1.1e-04 5.4e-05 1.0e-06 3.6e-07 6.7e-09
+      M 1: -6.04583 | zeros -6.04845 | differences +2.6e-03
+      M 2: -8.44029 -6.04290 | zeros -8.38974 -6.04845 | differences -5.1e-02 +5.6e-03
+      M 3: -8.44744 -6.73804 -5.71354 | zeros -9.23144 -8.38974 -6.04845 | differences +7.8e-01 +1.7e+00 +3.3e-01
+case d4pole [(1, 0.0), (5, 0.7), (-3, -0.4), (-4, 1.1)] d 4 N 60 nu 0.5 | kernel to z = 90.3 (16 s), modulus on the last 8 units 0.0016 to 0.7977
+   coefficients to 22265 | zeros 60 first [ 4.921  5.948 -7.121 -7.348 -7.64   8.44 ] (25 s)
+   two constraints imposed (singular values 1.007 0.993)
+d4pole Lam 100 L 4.605 c 90.3 delta 0.105 functions 26 of 28.7 | left of -L 3.4e-04
+    phi centred at 4.921, sigma 0.29, window cos^2 on |t| < L - 0.3: eigenvalues of D 2.5e-01 5.7e-03 5.6e-04 1.2e-05 7.4e-07 1.8e-08 5.4e-10 1.4e-11
+      M 1: 4.92267 | zeros 4.92095 | differences +1.7e-03
+      M 2: 4.50011 5.36135 | zeros 4.92095 5.94845 | differences -4.2e-01 -5.9e-01
+      M 3: 4.17106 4.93701 5.70154 | zeros 4.92095 5.94845 8.43974 | differences -7.5e-01 -1.0e+00 -2.7e+00
+    phi centred at 4.921, sigma 0.29, window cos^2 on |t| < L - 0.6: eigenvalues of D 2.3e-01 4.7e-03 4.0e-04 7.4e-06 4.0e-07 8.5e-09 2.2e-10 4.8e-12
+      M 1: 4.92274 | zeros 4.92095 | differences +1.8e-03
+      M 2: 4.47102 5.39140 | zeros 4.92095 5.94845 | differences -4.5e-01 -5.6e-01
+      M 3: 4.11452 4.93745 5.75910 | zeros 4.92095 5.94845 8.43974 | differences -8.1e-01 -1.0e+00 -2.7e+00
+    phi centred at 4.921, sigma 0.51, window cos^2 on |t| < L - 0.3: eigenvalues of D 3.5e-01 1.1e-02 2.2e-03 3.3e-04 9.9e-06 1.6e-06 4.1e-08 6.0e-09
+      M 1: 4.94917 | zeros 4.92095 | differences +2.8e-02
+      M 2: 4.77164 5.77659 | zeros 4.92095 5.94845 | differences -1.5e-01 -1.7e-01
+      M 3: 4.31930 5.13084 5.91974 | zeros 4.92095 5.94845 8.43974 | differences -6.0e-01 -8.2e-01 -2.5e+00
+    phi centred at 4.921, sigma 0.51, window cos^2 on |t| < L - 0.6: eigenvalues of D 3.3e-01 9.2e-03 1.5e-03 2.1e-04 5.3e-06 7.9e-07 1.7e-08 2.2e-09
+      M 1: 4.95138 | zeros 4.92095 | differences +3.0e-02
+      M 2: 4.75235 5.81516 | zeros 4.92095 5.94845 | differences -1.7e-01 -1.3e-01
+      M 3: 4.26595 5.13315 5.98234 | zeros 4.92095 5.94845 8.43974 | differences -6.6e-01 -8.2e-01 -2.5e+00

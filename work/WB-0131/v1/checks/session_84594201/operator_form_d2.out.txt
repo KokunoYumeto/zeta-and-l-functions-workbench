@@ -1,0 +1,29 @@
+case d2mixed [(-3, 0.35), (5, -0.6)] d 2 N 15 nu 0.5 | kernel to z = 103.8 (6 s), modulus on the last 8 units 0.0046 to 0.7979
+   coefficients to 2288 | zeros 98 first [-6.048  7.248  7.69  -8.39  -9.231 10.431] (14 s)
+d2mixed Lam 16 c 51.9 delta 0.139 functions 16 of 16.5 (largest eigenvalue - 1: 1e-09, last 0.748) | leak/weight kappa 0: 0.36, 2: 0.78, 4: 1.70 | T* 26.0 zeros inside 28 | dimension count 44 against 45.8 | mass left of -L: 2.0e-03 | 2L 5.545 smallest defect density 0.2192 (1 s)
+    eigenvalues, centre -6.048 width 1.5: D [9.140e-01 3.513e-01 1.589e-01 6.490e-02 3.160e-02 3.900e-03 2.000e-03
+ 3.000e-04] | packet [9.115e-01 3.371e-01 1.422e-01 3.030e-02 1.910e-02 2.100e-03 9.000e-04
+ 1.000e-04] | g(gamma) [1.     0.2958 0.1052 0.0019 0.0011 0.     0.     0.    ] | trace norm of the difference 0.0839 of 1.4434
+    eigenvalues, centre 0.000 width 4.0: D [0.3842 0.284  0.2106 0.1423 0.1242 0.0889 0.0597 0.0327] | packet [0.3372 0.2411 0.1831 0.1294 0.0856 0.0532 0.049  0.0296] | g(gamma) [0.3188 0.1936 0.1576 0.1108 0.0697 0.0334 0.0244 0.0177] | trace norm of the difference 0.2423 of 1.1083
+    at -6.048: w 0.3 Def 0.5693 packet 0.5628 (+0.0066) dual 0.1391 | w 1.0 Def 1.1114 packet 1.0564 (+0.0550) dual 0.8369 | w 2.0 Def 1.9963 packet 1.8848 (+0.1116) dual 1.6754
+    at +7.248: w 0.3 Def 0.6472 packet 0.6445 (+0.0027) dual 0.1297 | w 1.0 Def 1.5733 packet 1.5275 (+0.0458) dual 1.2232 | w 2.0 Def 2.4387 packet 2.3297 (+0.1090) dual 2.5020
+    at +7.690: w 0.3 Def 0.6475 packet 0.6455 (+0.0020) dual 0.3212 | w 1.0 Def 1.6164 packet 1.5736 (+0.0427) dual 1.3600 | w 2.0 Def 2.6298 packet 2.5229 (+0.1069) dual 2.7002
+    at -8.390: w 0.3 Def 0.6296 packet 0.6263 (+0.0033) dual 0.4154 | w 1.0 Def 1.6843 packet 1.6413 (+0.0431) dual 1.4353 | w 2.0 Def 3.0745 packet 2.9636 (+0.1108) dual 2.7676
+d2mixed Lam 24 c 77.9 delta 0.113 functions 24 of 24.8 (largest eigenvalue - 1: 1e-09, last 0.787) | leak/weight kappa 0: 0.29, 2: 0.59, 4: 1.23 | T* 38.9 zeros inside 54 | dimension count 78 against 78.8 | mass left of -L: 6.6e-04 | 2L 6.356 smallest defect density 0.1906 (1 s)
+    eigenvalues, centre -6.048 width 1.5: D [9.299e-01 3.452e-01 1.602e-01 6.560e-02 2.710e-02 3.700e-03 1.400e-03
+ 2.000e-04] | packet [9.275e-01 3.352e-01 1.484e-01 4.230e-02 1.320e-02 2.100e-03 1.100e-03
+ 1.000e-04] | g(gamma) [1.     0.2958 0.1052 0.0019 0.0011 0.     0.     0.    ] | trace norm of the difference 0.0633 of 1.4701
+    eigenvalues, centre 0.000 width 4.0: D [0.3521 0.2603 0.2086 0.1417 0.1132 0.087  0.0574 0.0346] | packet [0.3337 0.2263 0.1811 0.1301 0.0856 0.0613 0.0465 0.0275] | g(gamma) [0.3188 0.1936 0.1576 0.1108 0.0697 0.0334 0.0244 0.0177] | trace norm of the difference 0.1791 of 1.0923
+    at -6.048: w 0.3 Def 0.6181 packet 0.6110 (+0.0071) dual 0.1004 | w 1.0 Def 1.1173 packet 1.0753 (+0.0419) dual 0.8195 | w 2.0 Def 1.9988 packet 1.9153 (+0.0835) dual 1.6939
+    at +7.248: w 0.3 Def 0.7270 packet 0.7241 (+0.0029) dual 0.1165 | w 1.0 Def 1.6341 packet 1.5970 (+0.0371) dual 1.2672 | w 2.0 Def 2.4706 packet 2.3856 (+0.0850) dual 2.5435
+    at +7.690: w 0.3 Def 0.7300 packet 0.7272 (+0.0028) dual 0.3063 | w 1.0 Def 1.6886 packet 1.6517 (+0.0368) dual 1.4209 | w 2.0 Def 2.6735 packet 2.5892 (+0.0843) dual 2.7381
+    at -8.390: w 0.3 Def 0.7019 packet 0.6979 (+0.0040) dual 0.4005 | w 1.0 Def 1.7464 packet 1.7126 (+0.0338) dual 1.4851 | w 2.0 Def 3.0673 packet 2.9871 (+0.0802) dual 2.8429
+d2mixed Lam 32 c 103.8 delta 0.098 functions 32 of 33.0 (largest eigenvalue - 1: 1e-09, last 0.826) | leak/weight kappa 0: 0.22, 2: 0.44, 4: 0.89 | T* 51.9 zeros inside 81 | dimension count 113 against 114.5 | mass left of -L: 2.7e-04 | 2L 6.931 smallest defect density 0.1791 (2 s)
+    eigenvalues, centre -6.048 width 1.5: D [9.330e-01 3.261e-01 1.459e-01 6.670e-02 3.050e-02 3.800e-03 1.400e-03
+ 2.000e-04] | packet [9.309e-01 3.198e-01 1.378e-01 3.700e-02 2.040e-02 2.400e-03 1.100e-03
+ 1.000e-04] | g(gamma) [1.     0.2958 0.1052 0.0019 0.0011 0.     0.     0.    ] | trace norm of the difference 0.0580 of 1.4496
+    eigenvalues, centre 0.000 width 4.0: D [0.3449 0.2562 0.1896 0.1515 0.1079 0.0824 0.0585 0.0336] | packet [0.3308 0.2288 0.1725 0.1277 0.0885 0.0682 0.0422 0.0276] | g(gamma) [0.3188 0.1936 0.1576 0.1108 0.0697 0.0334 0.0244 0.0177] | trace norm of the difference 0.1508 of 1.0863
+    at -6.048: w 0.3 Def 0.6419 packet 0.6344 (+0.0075) dual 0.0921 | w 1.0 Def 1.0991 packet 1.0602 (+0.0389) dual 0.8236 | w 2.0 Def 1.9765 packet 1.9012 (+0.0753) dual 1.7055
+    at +7.248: w 0.3 Def 0.7806 packet 0.7780 (+0.0026) dual 0.0987 | w 1.0 Def 1.6671 packet 1.6337 (+0.0333) dual 1.2324 | w 2.0 Def 2.4765 packet 2.3992 (+0.0773) dual 2.5439
+    at +7.690: w 0.3 Def 0.7826 packet 0.7788 (+0.0038) dual 0.2558 | w 1.0 Def 1.7169 packet 1.6799 (+0.0370) dual 1.4017 | w 2.0 Def 2.6797 packet 2.6010 (+0.0788) dual 2.7482
+    at -8.390: w 0.3 Def 0.7374 packet 0.7325 (+0.0049) dual 0.3595 | w 1.0 Def 1.7695 packet 1.7378 (+0.0317) dual 1.4773 | w 2.0 Def 3.0840 packet 3.0147 (+0.0693) dual 2.8500

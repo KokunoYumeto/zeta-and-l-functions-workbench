@@ -1,0 +1,35 @@
+form q23 | alpha 2 level 23 | a(1..13) [ 1.    +0.j  1.562 +0.j -1.931 +0.j  1.4398+0.j  0.    +0.j -3.0162+0.j
+  0.    +0.j  0.687 +0.j  2.7288+0.j  0.    +0.j  0.    +0.j -2.7803+0.j
+ -0.1657+0.j] | multiplicativity error 8.0e-15, a(p)^2 - a(p^2): [ 1.+0.j  1.-0.j -1.+0.j -1.+0.j -1.+0.j  1.-0.j  0.-0.j  1.-0.j  1.-0.j
+ -1.+0.j  1.+0.j]
+q23 Lam 38 c 99.6 functions 31 (last eigenvalue 0.622) T* 49.8 zeros +: 42, -: 42, root number (1+0j) | count minus the gamma factor's -0.30, -0.30 | not real part 2e-13 | first + [ 4.46   5.675  6.81  10.357] first - [ 4.46   5.675  6.81  10.357] | eig G 0.114..59.9 | grid points with cut sums 0 | 2L 7.275, smallest defect density 0.1403 (109 s)
+    at +4.460: w 0.3 Def 0.6672 packet 0.6648 (+0.0024) dual's zeros 0.6648 | w 1.0 Def 1.4961 packet 1.4816 (+0.0144) dual's zeros 1.4816 | w 2.0 Def 2.3521 packet 2.3232 (+0.0289) dual's zeros 2.3232
+    at -4.460: w 0.3 Def 0.6672 packet 0.6648 (+0.0024) dual's zeros 0.6648 | w 1.0 Def 1.4961 packet 1.4816 (+0.0144) dual's zeros 1.4816 | w 2.0 Def 2.3521 packet 2.3232 (+0.0289) dual's zeros 2.3232
+    at +5.067: w 0.3 Def 0.5190 packet 0.5121 (+0.0070) dual's zeros 0.5121 | w 1.0 Def 1.8118 packet 1.7966 (+0.0153) dual's zeros 1.7966 | w 2.0 Def 2.6182 packet 2.5893 (+0.0289) dual's zeros 2.5893
+    at +6.810: w 0.3 Def 0.6826 packet 0.6802 (+0.0024) dual's zeros 0.6802 | w 1.0 Def 1.5638 packet 1.5499 (+0.0139) dual's zeros 1.5499 | w 2.0 Def 2.6707 packet 2.6421 (+0.0287) dual's zeros 2.6421
+    at -6.810: w 0.3 Def 0.6826 packet 0.6802 (+0.0024) dual's zeros 0.6802 | w 1.0 Def 1.5638 packet 1.5499 (+0.0139) dual's zeros 1.5499 | w 2.0 Def 2.6707 packet 2.6421 (+0.0287) dual's zeros 2.6421
+    at +0.000: w 0.3 Def 0.0174 packet 0.0129 (+0.0044) dual's zeros 0.0129 | w 1.0 Def 0.0616 packet 0.0473 (+0.0143) dual's zeros 0.0473 | w 2.0 Def 0.3473 packet 0.3188 (+0.0285) dual's zeros 0.3188
+q23 Lam 45 c 117.9 functions 37 (last eigenvalue 0.523) T* 59.0 zeros +: 53, -: 53, root number (1+0j) | count minus the gamma factor's -0.17, -0.17 | not real part 1e-11 | first + [ 4.46   5.675  6.81  10.357] first - [ 4.46   5.675  6.81  10.357] | eig G 0.105..62.5 | grid points with cut sums 0 | 2L 7.613, smallest defect density 0.1371 (155 s)
+    at +4.460: w 0.3 Def 0.6817 packet 0.6797 (+0.0020) dual's zeros 0.6797 | w 1.0 Def 1.4951 packet 1.4843 (+0.0108) dual's zeros 1.4843 | w 2.0 Def 2.3499 packet 2.3276 (+0.0224) dual's zeros 2.3276
+    at -4.460: w 0.3 Def 0.6817 packet 0.6797 (+0.0020) dual's zeros 0.6797 | w 1.0 Def 1.4951 packet 1.4843 (+0.0108) dual's zeros 1.4843 | w 2.0 Def 2.3499 packet 2.3276 (+0.0224) dual's zeros 2.3276
+    at +5.067: w 0.3 Def 0.5002 packet 0.4964 (+0.0038) dual's zeros 0.4964 | w 1.0 Def 1.8079 packet 1.7971 (+0.0108) dual's zeros 1.7971 | w 2.0 Def 2.6162 packet 2.5939 (+0.0223) dual's zeros 2.5939
+    at +6.810: w 0.3 Def 0.6963 packet 0.6940 (+0.0023) dual's zeros 0.6940 | w 1.0 Def 1.5658 packet 1.5547 (+0.0111) dual's zeros 1.5547 | w 2.0 Def 2.6700 packet 2.6478 (+0.0222) dual's zeros 2.6478
+    at -6.810: w 0.3 Def 0.6963 packet 0.6940 (+0.0023) dual's zeros 0.6940 | w 1.0 Def 1.5658 packet 1.5547 (+0.0111) dual's zeros 1.5547 | w 2.0 Def 2.6700 packet 2.6478 (+0.0222) dual's zeros 2.6478
+    at +0.000: w 0.3 Def 0.0170 packet 0.0135 (+0.0034) dual's zeros 0.0135 | w 1.0 Def 0.0604 packet 0.0488 (+0.0116) dual's zeros 0.0488 | w 2.0 Def 0.3450 packet 0.3218 (+0.0233) dual's zeros 0.3218
+q23 Lam 60 c 157.2 functions 49 (last eigenvalue 0.786) T* 78.6 zeros +: 78, -: 78, root number (1+0j) | count minus the gamma factor's 0.08, 0.08 | not real part 1e-08 | first + [ 4.46   5.675  6.81  10.357] first - [ 4.46   5.675  6.81  10.357] | eig G 0.0962..66.9 | grid points with cut sums 0 | 2L 8.189, smallest defect density 0.1321 (325 s)
+    at +4.460: w 0.3 Def 0.7042 packet 0.7019 (+0.0023) dual's zeros 0.7019 | w 1.0 Def 1.4969 packet 1.4859 (+0.0110) dual's zeros 1.4859 | w 2.0 Def 2.3474 packet 2.3256 (+0.0218) dual's zeros 2.3256
+    at -4.460: w 0.3 Def 0.7042 packet 0.7019 (+0.0023) dual's zeros 0.7019 | w 1.0 Def 1.4969 packet 1.4859 (+0.0110) dual's zeros 1.4859 | w 2.0 Def 2.3474 packet 2.3256 (+0.0218) dual's zeros 2.3256
+    at +5.067: w 0.3 Def 0.4784 packet 0.4725 (+0.0059) dual's zeros 0.4725 | w 1.0 Def 1.8074 packet 1.7960 (+0.0114) dual's zeros 1.7960 | w 2.0 Def 2.6139 packet 2.5918 (+0.0221) dual's zeros 2.5918
+    at +6.810: w 0.3 Def 0.7149 packet 0.7122 (+0.0027) dual's zeros 0.7122 | w 1.0 Def 1.5653 packet 1.5540 (+0.0112) dual's zeros 1.5540 | w 2.0 Def 2.6673 packet 2.6442 (+0.0231) dual's zeros 2.6442
+    at -6.810: w 0.3 Def 0.7149 packet 0.7122 (+0.0027) dual's zeros 0.7122 | w 1.0 Def 1.5653 packet 1.5540 (+0.0112) dual's zeros 1.5540 | w 2.0 Def 2.6673 packet 2.6442 (+0.0231) dual's zeros 2.6442
+    at +0.000: w 0.3 Def 0.0162 packet 0.0131 (+0.0031) dual's zeros 0.0131 | w 1.0 Def 0.0573 packet 0.0467 (+0.0106) dual's zeros 0.0467 | w 2.0 Def 0.3384 packet 0.3173 (+0.0211) dual's zeros 0.3173
+form e23 | alpha 0 level 23 | a(1..13) [ 1.+0.j -1.+0.j -1.+0.j  0.+0.j  0.+0.j  1.+0.j  0.+0.j  1.+0.j  0.+0.j
+  0.+0.j  0.+0.j  0.+0.j -1.+0.j] | multiplicativity error 0.0e+00, a(p)^2 - a(p^2): [ 1.-0.j  1.-0.j -1.+0.j -1.+0.j -1.+0.j  1.-0.j  0.+0.j  1.-0.j  1.-0.j
+ -1.+0.j  1.-0.j]
+e23 Lam 45 c 117.9 functions 38 (last eigenvalue 0.519) T* 59.0 zeros +: 53, -: 53, root number (1+0j) | count minus the gamma factor's 0.33, 0.33 | not real part 9e-12 | first + [ 5.116  7.159  8.881 10.282] first - [ 5.116  7.159  8.881 10.282] | eig G 0.0415..9.9 | grid points with cut sums 0 | 2L 7.613, smallest defect density 0.0962 (171 s)
+    at +5.116: w 0.3 Def 0.6646 packet 0.6632 (+0.0013) dual's zeros 0.6632 | w 1.0 Def 1.0956 packet 1.0878 (+0.0079) dual's zeros 1.0878 | w 2.0 Def 1.8371 packet 1.8213 (+0.0157) dual's zeros 1.8213
+    at -5.116: w 0.3 Def 0.6646 packet 0.6632 (+0.0013) dual's zeros 0.6632 | w 1.0 Def 1.0956 packet 1.0878 (+0.0079) dual's zeros 1.0878 | w 2.0 Def 1.8371 packet 1.8213 (+0.0157) dual's zeros 1.8213
+    at +6.137: w 0.3 Def 0.1131 packet 0.1100 (+0.0031) dual's zeros 0.1100 | w 1.0 Def 1.2272 packet 1.2183 (+0.0089) dual's zeros 1.2183 | w 2.0 Def 2.3107 packet 2.2948 (+0.0158) dual's zeros 2.2948
+    at +8.881: w 0.3 Def 0.6869 packet 0.6856 (+0.0013) dual's zeros 0.6856 | w 1.0 Def 1.6286 packet 1.6220 (+0.0066) dual's zeros 1.6220 | w 2.0 Def 3.2206 packet 3.2059 (+0.0147) dual's zeros 3.2059
+    at -8.881: w 0.3 Def 0.6869 packet 0.6856 (+0.0013) dual's zeros 0.6856 | w 1.0 Def 1.6286 packet 1.6220 (+0.0066) dual's zeros 1.6220 | w 2.0 Def 3.2206 packet 3.2059 (+0.0147) dual's zeros 3.2059
+    at +0.000: w 0.3 Def 0.0124 packet 0.0101 (+0.0024) dual's zeros 0.0101 | w 1.0 Def 0.0428 packet 0.0352 (+0.0076) dual's zeros 0.0352 | w 2.0 Def 0.1778 packet 0.1626 (+0.0152) dual's zeros 0.1626

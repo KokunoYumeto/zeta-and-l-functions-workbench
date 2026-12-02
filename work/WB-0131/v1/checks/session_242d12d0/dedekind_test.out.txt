@@ -1,0 +1,15 @@
+Q(i) Lam 8 T* 25.1 zeros 20 c 50.3 functions 14 (last eigenvalue 0.799) eig G 0.377..5.97 smallest defect density 0.1222
+    at 0.000: w 0.3 Def 0.0162 packet 0.0086 (+0.0076) | w 1.0 Def 0.0518 packet 0.0301 (+0.0217) | w 2.0 Def 0.1082 packet 0.0701 (+0.0381)
+    at 6.021: w 0.3 Def 0.4462 packet 0.4447 (+0.0015) | w 1.0 Def 0.8618 packet 0.8416 (+0.0202) | w 2.0 Def 1.1448 packet 1.0978 (+0.0470)
+    at 8.130: w 0.3 Def 0.0465 packet 0.0405 (+0.0060) | w 1.0 Def 0.3963 packet 0.3669 (+0.0293) | w 2.0 Def 1.3048 packet 1.2534 (+0.0514)
+    at 14.135: w 0.3 Def 0.4829 packet 0.4807 (+0.0022) | w 1.0 Def 1.4481 packet 1.4240 (+0.0241) | w 2.0 Def 2.6096 packet 2.5538 (+0.0558)
+Q(i) Lam 14 T* 44.0 zeros 48 c 88.0 functions 26 (last eigenvalue 0.782) eig G 0.359..9.51 smallest defect density 0.1025
+    at 0.000: w 0.3 Def 0.0124 packet 0.0079 (+0.0045) | w 1.0 Def 0.0413 packet 0.0280 (+0.0133) | w 2.0 Def 0.0879 packet 0.0650 (+0.0230)
+    at 6.021: w 0.3 Def 0.5312 packet 0.5299 (+0.0013) | w 1.0 Def 0.8928 packet 0.8800 (+0.0128) | w 2.0 Def 1.1340 packet 1.1059 (+0.0281)
+    at 8.130: w 0.3 Def 0.0385 packet 0.0331 (+0.0054) | w 1.0 Def 0.3480 packet 0.3319 (+0.0161) | w 2.0 Def 1.2830 packet 1.2528 (+0.0302)
+    at 14.135: w 0.3 Def 0.5770 packet 0.5759 (+0.0011) | w 1.0 Def 1.5119 packet 1.5018 (+0.0101) | w 2.0 Def 2.6368 packet 2.6120 (+0.0248)
+Q(i) Lam 20 T* 62.8 zeros 82 c 125.7 functions 38 (last eigenvalue 0.772) eig G 0.331..14 smallest defect density 0.0673
+    at 0.000: w 0.3 Def 0.0120 packet 0.0087 (+0.0033) | w 1.0 Def 0.0375 packet 0.0274 (+0.0101) | w 2.0 Def 0.0803 packet 0.0628 (+0.0175)
+    at 6.021: w 0.3 Def 0.5788 packet 0.5773 (+0.0015) | w 1.0 Def 0.9081 packet 0.8987 (+0.0094) | w 2.0 Def 1.1338 packet 1.1140 (+0.0198)
+    at 8.130: w 0.3 Def 0.0287 packet 0.0257 (+0.0030) | w 1.0 Def 0.3335 packet 0.3238 (+0.0098) | w 2.0 Def 1.2676 packet 1.2487 (+0.0190)
+    at 14.135: w 0.3 Def 0.6304 packet 0.6285 (+0.0019) | w 1.0 Def 1.5710 packet 1.5619 (+0.0091) | w 2.0 Def 2.6694 packet 2.6510 (+0.0184)

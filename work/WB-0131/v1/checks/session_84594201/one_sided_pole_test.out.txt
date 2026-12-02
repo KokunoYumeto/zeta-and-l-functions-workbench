@@ -1,0 +1,18 @@
+Lam=4 selected 7, lowest eigenvalue 0.614, nodes 4429; zeta zeros 2, zeros on Re s = 0: 10
+  I psi = 0 alone   w=0.3  Def 0.0417 | packet without s=0: 0.0350, with: 0.2848 | limit without: 0.0258, with: 0.4091 | mass below -L 1.5e-02
+  I psi = 0 alone   w=0.6  Def 0.0781 | packet without s=0: 0.0670, with: 0.5148 | limit without: 0.0536, with: 0.6263 | mass below -L 1.5e-02
+  I psi = 0 alone   w=1.2  Def 0.1820 | packet without s=0: 0.1620, with: 0.8310 | limit without: 0.1389, with: 0.8773 | mass below -L 1.5e-02
+  both constraints  w=0.3  Def 0.2859 | packet without s=0: 0.0350, with: 0.2848 | limit without: 0.0258, with: 0.4091 | mass below -L 1.6e-02
+  both constraints  w=0.6  Def 0.5187 | packet without s=0: 0.0670, with: 0.5148 | limit without: 0.0536, with: 0.6263 | mass below -L 1.6e-02
+  both constraints  w=1.2  Def 0.8474 | packet without s=0: 0.1620, with: 0.8310 | limit without: 0.1389, with: 0.8773 | mass below -L 1.6e-02
+Lam=6 selected 15, lowest eigenvalue 0.602, nodes 10007; zeta zeros 16, zeros on Re s = 0: 22
+  I psi = 0 alone   w=0.3  Def 0.0284 | packet without s=0: 0.0259, with: 0.3355 | limit without: 0.0258, with: 0.4091 | mass below -L 4.9e-03
+  I psi = 0 alone   w=0.6  Def 0.0629 | packet without s=0: 0.0579, with: 0.5798 | limit without: 0.0536, with: 0.6263 | mass below -L 4.9e-03
+  I psi = 0 alone   w=1.2  Def 0.1623 | packet without s=0: 0.1521, with: 0.8691 | limit without: 0.1389, with: 0.8773 | mass below -L 4.9e-03
+  both constraints  w=0.3  Def 0.3371 | packet without s=0: 0.0259, with: 0.3355 | limit without: 0.0258, with: 0.4091 | mass below -L 5.0e-03
+  both constraints  w=0.6  Def 0.5841 | packet without s=0: 0.0579, with: 0.5798 | limit without: 0.0536, with: 0.6263 | mass below -L 5.0e-03
+  both constraints  w=1.2  Def 0.8788 | packet without s=0: 0.1521, with: 0.8691 | limit without: 0.1389, with: 0.8773 | mass below -L 5.0e-03
+
+real	5m39.648s
+user	0m0.016s
+sys	0m0.030s

@@ -1,0 +1,70 @@
+Tue Dec  1 16:02:50 UTC 2026
+case d2pole [(1, 0.0), (5, 0.7)] d 2 N 5 | kernel to z = 168.6 (19 s), modulus on the last 8 units: 0.0051 to 0.7979 (2 cos: up to 0.7979)
+   coefficients to 10974 | zeros 146 first [  5.948  -7.348   9.131 -10.531  11.259 -12.659] (33 s)
+   constraints, singular values [1.014 0.972]
+d2pole Lam 10 c 56.2 functions 16 of 17.9 (largest eigenvalue - 1: 8e-11, last 0.923) | leak/weight kappa 2: 0.18, 4: 0.40 | T* 28.1 zeros inside 25 | dimension count 41 against 41.2 | mass of the theta images left of -L: 3.0e-03 | eig G 0.0619..4.61 | cut sums 0 | 2L 4.605 smallest defect density 0.0937 (1 s)
+    at +5.948: w 0.3 Def 0.4858 packet 0.4829 (+0.0028) dual's zeros 0.0308 | w 1.0 Def 0.9097 packet 0.8876 (+0.0221) dual's zeros 0.4155 | w 2.0 Def 1.3547 packet 1.3073 (+0.0474) dual's zeros 0.8819
+    at -7.348: w 0.3 Def 0.4848 packet 0.4829 (+0.0019) dual's zeros 0.0503 | w 1.0 Def 0.9086 packet 0.8878 (+0.0208) dual's zeros 0.6876 | w 2.0 Def 1.3592 packet 1.3124 (+0.0468) dual's zeros 1.6029
+    at -0.700: w 0.3 Def 0.0152 packet 0.0066 (+0.0085) dual's zeros 0.0072 | w 1.0 Def 0.0490 packet 0.0251 (+0.0238) dual's zeros 0.0272 | w 2.0 Def 0.1153 packet 0.0670 (+0.0483) dual's zeros 0.0967
+    at +9.131: w 0.3 Def 0.4844 packet 0.4827 (+0.0017) dual's zeros 0.0585 | w 1.0 Def 1.0568 packet 1.0321 (+0.0247) dual's zeros 0.6967 | w 2.0 Def 1.9329 packet 1.8820 (+0.0509) dual's zeros 1.7109
+    at +0.000: w 0.3 Def 0.0138 packet 0.0081 (+0.0057) dual's zeros 0.0081 | w 1.0 Def 0.0495 packet 0.0256 (+0.0239) dual's zeros 0.0256 | w 2.0 Def 0.1222 packet 0.0737 (+0.0485) dual's zeros 0.0737
+   constraints, singular values [1.007 0.989]
+d2pole Lam 20 c 112.4 functions 34 of 35.8 (largest eigenvalue - 1: 4e-10, last 0.876) | leak/weight kappa 2: 0.28, 4: 0.58 | T* 56.2 zeros inside 72 | dimension count 106 against 107.2 | mass of the theta images left of -L: 1.7e-03 | eig G 0.0546..6.94 | cut sums 0 | 2L 5.991 smallest defect density 0.0794 (3 s)
+    at +5.948: w 0.3 Def 0.5813 packet 0.5799 (+0.0014) dual's zeros 0.0318 | w 1.0 Def 0.9303 packet 0.9194 (+0.0109) dual's zeros 0.4145 | w 2.0 Def 1.3397 packet 1.3167 (+0.0230) dual's zeros 0.8886
+    at -7.348: w 0.3 Def 0.5815 packet 0.5794 (+0.0020) dual's zeros 0.0496 | w 1.0 Def 0.9310 packet 0.9198 (+0.0112) dual's zeros 0.6581 | w 2.0 Def 1.3450 packet 1.3219 (+0.0232) dual's zeros 1.6129
+    at -0.700: w 0.3 Def 0.0111 packet 0.0077 (+0.0033) dual's zeros 0.0076 | w 1.0 Def 0.0377 packet 0.0260 (+0.0118) dual's zeros 0.0276 | w 2.0 Def 0.0904 packet 0.0668 (+0.0236) dual's zeros 0.0953
+    at +9.131: w 0.3 Def 0.5896 packet 0.5883 (+0.0013) dual's zeros 0.0507 | w 1.0 Def 1.0774 packet 1.0670 (+0.0104) dual's zeros 0.6663 | w 2.0 Def 1.9254 packet 1.9035 (+0.0219) dual's zeros 1.7239
+    at +0.000: w 0.3 Def 0.0113 packet 0.0078 (+0.0034) dual's zeros 0.0078 | w 1.0 Def 0.0381 packet 0.0263 (+0.0118) dual's zeros 0.0263 | w 2.0 Def 0.0968 packet 0.0731 (+0.0237) dual's zeros 0.0731
+   constraints, singular values [1.004 0.993]
+d2pole Lam 30 c 168.6 functions 52 of 53.7 (largest eigenvalue - 1: 6e-10, last 0.829) | leak/weight kappa 2: 0.39, 4: 0.78 | T* 84.3 zeros inside 130 | dimension count 182 against 182.5 | mass of the theta images left of -L: 1.3e-03 | eig G 0.0519..9.06 | cut sums 0 | 2L 6.802 smallest defect density 0.0673 (8 s)
+    at +5.948: w 0.3 Def 0.6229 packet 0.6218 (+0.0011) dual's zeros 0.0312 | w 1.0 Def 0.9354 packet 0.9288 (+0.0066) dual's zeros 0.4127 | w 2.0 Def 1.3286 packet 1.3148 (+0.0138) dual's zeros 0.8903
+    at -7.348: w 0.3 Def 0.6234 packet 0.6221 (+0.0012) dual's zeros 0.0433 | w 1.0 Def 0.9390 packet 0.9322 (+0.0068) dual's zeros 0.6462 | w 2.0 Def 1.3413 packet 1.3271 (+0.0141) dual's zeros 1.6107
+    at -0.700: w 0.3 Def 0.0092 packet 0.0071 (+0.0021) dual's zeros 0.0078 | w 1.0 Def 0.0318 packet 0.0248 (+0.0070) dual's zeros 0.0260 | w 2.0 Def 0.0776 packet 0.0636 (+0.0141) dual's zeros 0.0911
+    at +9.131: w 0.3 Def 0.6278 packet 0.6264 (+0.0014) dual's zeros 0.0458 | w 1.0 Def 1.0793 packet 1.0721 (+0.0072) dual's zeros 0.6592 | w 2.0 Def 1.9219 packet 1.9076 (+0.0143) dual's zeros 1.7319
+    at +0.000: w 0.3 Def 0.0094 packet 0.0074 (+0.0021) dual's zeros 0.0074 | w 1.0 Def 0.0320 packet 0.0250 (+0.0070) dual's zeros 0.0250 | w 2.0 Def 0.0837 packet 0.0695 (+0.0141) dual's zeros 0.0695
+case d2pole [(1, 0.0), (5, 0.7)] d 2 N 5 | kernel to z = 112.4 (7 s), modulus on the last 8 units: 0.0024 to 0.7979 (2 cos: up to 0.7979)
+   coefficients to 4882 | zeros 86 first [  5.948  -7.348   9.131 -10.531  11.259 -12.659] (14 s)
+d2pole Lam 20 c 112.4 functions 36 of 35.8 (largest eigenvalue - 1: 4e-10, last 0.876) | leak/weight kappa 2: 0.28, 4: 0.58 | T* 56.2 zeros inside 72 | dimension count 108 against 107.2 | mass of the theta images left of -L: 8.6e-01 | eig G 0.0422..1.39e+03 | cut sums 0 | 2L 5.991 smallest defect density 0.0766 (3 s)
+    at +5.948: w 0.3 Def 0.5766 packet 0.5799 (-0.0032) dual's zeros 0.0318 | w 1.0 Def 0.9223 packet 0.9194 (+0.0029) dual's zeros 0.4145 | w 2.0 Def 1.3289 packet 1.3167 (+0.0122) dual's zeros 0.8886
+    at -7.348: w 0.3 Def 0.5784 packet 0.5794 (-0.0011) dual's zeros 0.0496 | w 1.0 Def 0.9254 packet 0.9198 (+0.0055) dual's zeros 0.6581 | w 2.0 Def 1.3370 packet 1.3219 (+0.0151) dual's zeros 1.6129
+    at -0.700: w 0.3 Def 0.0107 packet 0.0077 (+0.0029) dual's zeros 0.0076 | w 1.0 Def 0.0363 packet 0.0260 (+0.0104) dual's zeros 0.0276 | w 2.0 Def 0.0874 packet 0.0668 (+0.0206) dual's zeros 0.0953
+    at +9.131: w 0.3 Def 0.5877 packet 0.5883 (-0.0006) dual's zeros 0.0507 | w 1.0 Def 1.0737 packet 1.0670 (+0.0067) dual's zeros 0.6663 | w 2.0 Def 1.9181 packet 1.9035 (+0.0146) dual's zeros 1.7239
+    at +0.000: w 0.3 Def 0.0109 packet 0.0078 (+0.0030) dual's zeros 0.0078 | w 1.0 Def 0.0367 packet 0.0263 (+0.0104) dual's zeros 0.0263 | w 2.0 Def 0.0937 packet 0.0731 (+0.0205) dual's zeros 0.0731
+case d2poleodd [(1, 0.0), (-3, 0.5)] d 2 N 3 | kernel to z = 145.1 (10 s), modulus on the last 8 units: 0.0064 to 0.7979 (2 cos: up to 0.7979)
+   coefficients to 4882 | zeros 108 first [  7.54   -8.54   10.749 -11.749 -14.135  14.135] (17 s)
+   constraints, singular values [1.011 0.984]
+d2poleodd Lam 10 c 72.6 functions 21 of 23.1 (largest eigenvalue - 1: 1e-09, last 0.827) | leak/weight kappa 2: 0.42, 4: 0.86 | T* 36.3 zeros inside 32 | dimension count 53 against 53.2 | mass of the theta images left of -L: 5.1e-03 | eig G 0.152..6.12 | cut sums 0 | 2L 4.605 smallest defect density 0.0797 (1 s)
+    at +7.540: w 0.3 Def 0.4827 packet 0.4814 (+0.0013) dual's zeros 0.1107 | w 1.0 Def 0.8945 packet 0.8806 (+0.0139) dual's zeros 0.5899 | w 2.0 Def 1.2987 packet 1.2678 (+0.0309) dual's zeros 1.0057
+    at -8.540: w 0.3 Def 0.4837 packet 0.4818 (+0.0019) dual's zeros 0.1300 | w 1.0 Def 0.8989 packet 0.8845 (+0.0144) dual's zeros 0.7285 | w 2.0 Def 1.3220 packet 1.2915 (+0.0305) dual's zeros 1.4437
+    at -0.500: w 0.3 Def 0.0105 packet 0.0063 (+0.0042) dual's zeros 0.0062 | w 1.0 Def 0.0360 packet 0.0215 (+0.0145) dual's zeros 0.0221 | w 2.0 Def 0.0766 packet 0.0475 (+0.0291) dual's zeros 0.0508
+    at +10.749: w 0.3 Def 0.4858 packet 0.4832 (+0.0026) dual's zeros 0.1434 | w 1.0 Def 0.9434 packet 0.9247 (+0.0187) dual's zeros 0.7588 | w 2.0 Def 1.6814 packet 1.6430 (+0.0384) dual's zeros 1.6919
+    at +0.000: w 0.3 Def 0.0106 packet 0.0065 (+0.0041) dual's zeros 0.0065 | w 1.0 Def 0.0362 packet 0.0217 (+0.0145) dual's zeros 0.0217 | w 2.0 Def 0.0774 packet 0.0483 (+0.0290) dual's zeros 0.0483
+   constraints, singular values [1.008 0.989]
+d2poleodd Lam 20 c 145.1 functions 44 of 46.2 (largest eigenvalue - 1: 1e-09, last 0.841) | leak/weight kappa 2: 0.36, 4: 0.72 | T* 72.6 zeros inside 95 | dimension count 139 against 138.4 | mass of the theta images left of -L: 1.5e-03 | eig G 0.143..12.2 | cut sums 0 | 2L 5.991 smallest defect density 0.0597 (4 s)
+    at +7.540: w 0.3 Def 0.5800 packet 0.5786 (+0.0014) dual's zeros 0.0727 | w 1.0 Def 0.9220 packet 0.9140 (+0.0080) dual's zeros 0.6001 | w 2.0 Def 1.2920 packet 1.2754 (+0.0165) dual's zeros 1.0116
+    at -8.540: w 0.3 Def 0.5802 packet 0.5788 (+0.0014) dual's zeros 0.0795 | w 1.0 Def 0.9249 packet 0.9167 (+0.0083) dual's zeros 0.7207 | w 2.0 Def 1.3165 packet 1.2993 (+0.0171) dual's zeros 1.4466
+    at -0.500: w 0.3 Def 0.0093 packet 0.0066 (+0.0027) dual's zeros 0.0067 | w 1.0 Def 0.0300 packet 0.0215 (+0.0085) dual's zeros 0.0218 | w 2.0 Def 0.0636 packet 0.0466 (+0.0171) dual's zeros 0.0491
+    at +10.749: w 0.3 Def 0.5835 packet 0.5820 (+0.0015) dual's zeros 0.0823 | w 1.0 Def 0.9519 packet 0.9437 (+0.0082) dual's zeros 0.7415 | w 2.0 Def 1.6458 packet 1.6289 (+0.0169) dual's zeros 1.7091
+    at +0.000: w 0.3 Def 0.0086 packet 0.0061 (+0.0024) dual's zeros 0.0061 | w 1.0 Def 0.0301 packet 0.0216 (+0.0085) dual's zeros 0.0216 | w 2.0 Def 0.0642 packet 0.0471 (+0.0171) dual's zeros 0.0471
+case d3pole [(1, 0.0), (-3, 0.4), (5, -0.8)] d 3 N 15 | kernel to z = 103.7 (10 s), modulus on the last 8 units: 0.0023 to 0.7978 (2 cos: up to 0.7979)
+   coefficients to 30466 | zeros 72 first [-5.848  7.448  7.64  -8.44  -9.031 10.631] (17 s)
+   constraints, singular values [1.001 0.99 ]
+d3pole Lam 15 c 46.5 functions 13 of 14.8 (largest eigenvalue - 1: 3e-09, last 0.818) | leak/weight kappa 2: 0.47, 4: 0.98 | T* 15.5 zeros inside 14 | dimension count 27 against 26.7 | mass of the theta images left of -L: 8.5e-03 | eig G 0.0254..9.64 | cut sums 0 | 2L 5.416 smallest defect density 0.1601 (1 s)
+    at -5.848: w 0.3 Def 0.5594 packet 0.5513 (+0.0082) dual's zeros 0.0745 | w 1.0 Def 1.0722 packet 1.0195 (+0.0527) dual's zeros 0.6429 | w 2.0 Def 1.8867 packet 1.7761 (+0.1106) dual's zeros 1.4691
+    at +0.800: w 0.3 Def 0.0241 packet 0.0108 (+0.0133) dual's zeros 0.0112 | w 1.0 Def 0.0802 packet 0.0373 (+0.0429) dual's zeros 0.0372 | w 2.0 Def 0.1912 packet 0.1039 (+0.0873) dual's zeros 0.1323
+    at +0.000: w 0.3 Def 0.0224 packet 0.0094 (+0.0130) dual's zeros 0.0094 | w 1.0 Def 0.0794 packet 0.0360 (+0.0434) dual's zeros 0.0360 | w 2.0 Def 0.1922 packet 0.1036 (+0.0886) dual's zeros 0.1036
+   constraints, singular values [1.01  0.992]
+d3pole Lam 30 c 73.8 functions 22 of 23.5 (largest eigenvalue - 1: 3e-09, last 0.646) | leak/weight kappa 2: 1.07, 4: 2.19 | T* 24.6 zeros inside 31 | dimension count 53 against 53.3 | mass of the theta images left of -L: 8.2e-03 | eig G 0.0226..20.9 | cut sums 0 | 2L 6.802 smallest defect density 0.1600 (5 s)
+    at -5.848: w 0.3 Def 0.6331 packet 0.6281 (+0.0050) dual's zeros 0.0696 | w 1.0 Def 1.0607 packet 1.0302 (+0.0305) dual's zeros 0.6231 | w 2.0 Def 1.8650 packet 1.8046 (+0.0604) dual's zeros 1.5156
+    at +7.448: w 0.3 Def 0.7808 packet 0.7795 (+0.0012) dual's zeros 0.1472 | w 1.0 Def 1.6642 packet 1.6353 (+0.0289) dual's zeros 1.2359 | w 2.0 Def 2.4990 packet 2.4313 (+0.0677) dual's zeros 2.5959
+    at +0.800: w 0.3 Def 0.0203 packet 0.0119 (+0.0084) dual's zeros 0.0117 | w 1.0 Def 0.0693 packet 0.0410 (+0.0283) dual's zeros 0.0413 | w 2.0 Def 0.1649 packet 0.1081 (+0.0568) dual's zeros 0.1385
+    at +7.640: w 0.3 Def 0.7821 packet 0.7800 (+0.0021) dual's zeros 0.2415 | w 1.0 Def 1.6872 packet 1.6558 (+0.0314) dual's zeros 1.3253 | w 2.0 Def 2.5876 packet 2.5186 (+0.0690) dual's zeros 2.6800
+    at +0.000: w 0.3 Def 0.0201 packet 0.0115 (+0.0086) dual's zeros 0.0115 | w 1.0 Def 0.0684 packet 0.0401 (+0.0283) dual's zeros 0.0401 | w 2.0 Def 0.1661 packet 0.1094 (+0.0567) dual's zeros 0.1094
+   constraints, singular values [0.999 0.993]
+d3pole Lam 50 c 103.7 functions 31 of 33.0 (largest eigenvalue - 1: 3e-09, last 0.875) | leak/weight kappa 2: 0.29, 4: 0.58 | T* 34.6 zeros inside 55 | dimension count 86 against 86.1 | mass of the theta images left of -L: 1.7e-03 | eig G 0.0213..31.1 | cut sums 0 | 2L 7.824 smallest defect density 0.1317 (14 s)
+    at -5.848: w 0.3 Def 0.6834 packet 0.6790 (+0.0044) dual's zeros 0.0633 | w 1.0 Def 1.0542 packet 1.0314 (+0.0227) dual's zeros 0.6091 | w 2.0 Def 1.8545 packet 1.8082 (+0.0463) dual's zeros 1.5257
+    at +7.448: w 0.3 Def 0.8803 packet 0.8783 (+0.0020) dual's zeros 0.1139 | w 1.0 Def 1.7167 packet 1.6930 (+0.0237) dual's zeros 1.2367 | w 2.0 Def 2.5148 packet 2.4628 (+0.0520) dual's zeros 2.6384
+    at +0.800: w 0.3 Def 0.0190 packet 0.0114 (+0.0076) dual's zeros 0.0113 | w 1.0 Def 0.0641 packet 0.0393 (+0.0248) dual's zeros 0.0388 | w 2.0 Def 0.1521 packet 0.1020 (+0.0500) dual's zeros 0.1304
+    at +7.640: w 0.3 Def 0.8810 packet 0.8796 (+0.0014) dual's zeros 0.1884 | w 1.0 Def 1.7345 packet 1.7115 (+0.0230) dual's zeros 1.3365 | w 2.0 Def 2.6033 packet 2.5517 (+0.0516) dual's zeros 2.7278
+    at +0.000: w 0.3 Def 0.0186 packet 0.0111 (+0.0075) dual's zeros 0.0111 | w 1.0 Def 0.0627 packet 0.0382 (+0.0246) dual's zeros 0.0382 | w 2.0 Def 0.1523 packet 0.1029 (+0.0494) dual's zeros 0.1029
+Tue Dec  1 16:04:59 UTC 2026

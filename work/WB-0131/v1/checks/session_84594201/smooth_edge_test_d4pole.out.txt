@@ -1,0 +1,24 @@
+case d4pole [(1, 0.0), (5, 0.7), (-3, -0.4), (-4, 1.1)] d 4 N 60 nu 0.5 | kernel to z = 114.2 (9 s), modulus on the last 8 units 0.0009 to 0.7978
+   coefficients to 56983 | zeros 80 first [ 4.921  5.948 -7.121 -7.348 -7.64   8.44 ] (14 s)
+   two constraints imposed (singular values 1.008 0.992)
+d4pole Lam 50 c 63.9 delta 0.125 functions 18 of 20.3 (largest eigenvalue - 1: 8e-10, last 0.777) | leak/weight kappa 0: 0.30, 2: 0.62, 4: 1.31 | T* 16.0 zeros inside 21 | dimension count 39 against 39.8 | mass left of -L: 1.8e-03 | 2L 7.824 smallest defect density 0.2841 (2 s)
+    at +4.921: w 0.3 Def 0.7487 packet 0.7291 (+0.0196) dual 0.0589 | w 1.0 Def 1.6711 packet 1.5868 (+0.0843) dual 0.4319 | w 2.0 Def 2.6118 packet 2.4400 (+0.1719) dual 1.5396
+    at +5.948: w 0.3 Def 0.7520 packet 0.7318 (+0.0202) dual 0.2056 | w 1.0 Def 1.8114 packet 1.7234 (+0.0880) dual 1.2142 | w 2.0 Def 3.2153 packet 3.0325 (+0.1828) dual 2.3657
+    at -7.121: w 0.3 Def 0.9184 packet 0.9160 (+0.0024) dual 0.1449 | w 1.0 Def 2.2495 packet 2.1832 (+0.0663) dual 1.5132 | w 2.0 Def 3.3710 packet 3.1965 (+0.1745) dual 3.5733
+    at -7.348: w 0.3 Def 0.9307 packet 0.9297 (+0.0010) dual 0.1870 | w 1.0 Def 2.3127 packet 2.2422 (+0.0705) dual 1.5796 | w 2.0 Def 3.4957 packet 3.3184 (+0.1773) dual 3.6656
+   two constraints imposed (singular values 1.007 0.993)
+d4pole Lam 100 c 90.3 delta 0.105 functions 26 of 28.7 (largest eigenvalue - 1: 1e-09, last 0.892) | leak/weight kappa 0: 0.12, 2: 0.25, 4: 0.53 | T* 22.6 zeros inside 40 | dimension count 66 against 66.2 | mass left of -L: 3.4e-04 | 2L 9.210 smallest defect density 0.2882 (5 s)
+    at +4.921: w 0.3 Def 0.7742 packet 0.7588 (+0.0154) dual 0.0522 | w 1.0 Def 1.6438 packet 1.5734 (+0.0704) dual 0.3929 | w 2.0 Def 2.5762 packet 2.4361 (+0.1401) dual 1.5492
+    at +5.948: w 0.3 Def 0.7872 packet 0.7684 (+0.0188) dual 0.1607 | w 1.0 Def 1.7774 packet 1.7032 (+0.0742) dual 1.2079 | w 2.0 Def 3.1994 packet 3.0600 (+0.1394) dual 2.4209
+    at -7.121: w 0.3 Def 1.0603 packet 1.0557 (+0.0046) dual 0.1312 | w 1.0 Def 2.3753 packet 2.3145 (+0.0608) dual 1.5066 | w 2.0 Def 3.4715 packet 3.3273 (+0.1442) dual 3.6905
+    at -7.348: w 0.3 Def 1.0880 packet 1.0860 (+0.0019) dual 0.1534 | w 1.0 Def 2.4429 packet 2.3817 (+0.0612) dual 1.5895 | w 2.0 Def 3.6143 packet 3.4690 (+0.1453) dual 3.8097
+   two constraints imposed (singular values 1.004 0.996)
+d4pole Lam 160 c 114.2 delta 0.094 functions 34 of 36.4 (largest eigenvalue - 1: 1e-09, last 0.726) | leak/weight kappa 0: 0.40, 2: 0.77, 4: 1.57 | T* 28.6 zeros inside 57 | dimension count 91 against 92.3 | mass left of -L: 7.7e-04 | 2L 10.150 smallest defect density 0.2384 (18 s)
+    at +4.921: w 0.3 Def 0.7953 packet 0.7817 (+0.0135) dual 0.0483 | w 1.0 Def 1.6242 packet 1.5693 (+0.0549) dual 0.3781 | w 2.0 Def 2.5251 packet 2.4115 (+0.1136) dual 1.5538
+    at +5.948: w 0.3 Def 0.8020 packet 0.7889 (+0.0131) dual 0.1461 | w 1.0 Def 1.7372 packet 1.6791 (+0.0582) dual 1.2146 | w 2.0 Def 3.1469 packet 3.0325 (+0.1144) dual 2.4364
+    at -7.121: w 0.3 Def 1.1487 packet 1.1442 (+0.0046) dual 0.1074 | w 1.0 Def 2.4276 packet 2.3779 (+0.0496) dual 1.4620 | w 2.0 Def 3.4570 packet 3.3435 (+0.1135) dual 3.6730
+    at -7.348: w 0.3 Def 1.1897 packet 1.1879 (+0.0018) dual 0.1259 | w 1.0 Def 2.4906 packet 2.4419 (+0.0487) dual 1.5514 | w 2.0 Def 3.5964 packet 3.4832 (+0.1132) dual 3.7960
+
+real	0m40.465s
+user	0m0.030s
+sys	0m0.015s

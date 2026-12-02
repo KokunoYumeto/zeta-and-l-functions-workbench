@@ -1,0 +1,148 @@
+Lam 3 L 1.0986 nodes 1142 theta images 17 lowest eigenvalue 0.338
+  tau0 14.10 sigma 4.0 rho 0.20 window cos^2 | eigenvalues of D: 3.1e-01 1.7e-02 1.1e-04 6.1e-05 4.4e-05 3.6e-07 1.8e-07 1.2e-08 1.7e-09
+    M 1: 14.11703 | minus the nearest zeros -1.8e-02
+    M 2: 14.08616 21.18068 | minus the nearest zeros -4.9e-02 +1.6e-01
+    M 3: 14.04813 20.74058 25.66177 | minus the nearest zeros -8.7e-02 -2.8e-01 +6.5e-01
+    M 4: 12.56632 15.48032 20.94555 25.74445 | minus the nearest zeros -1.6e+00 -5.5e+00 -4.1e+00 -4.7e+00
+    M 5: 11.68008 14.03271 15.71253 21.06867 25.81622 | minus the nearest zeros -2.5e+00 -7.0e+00 -9.3e+00 -9.4e+00 -7.1e+00
+  tau0 14.10 sigma 4.0 rho 0.20 window cos^4 | eigenvalues of D: 2.3e-01 1.1e-02 4.8e-05 3.7e-06 2.5e-06 1.9e-08 9.3e-09 2.3e-09 6.1e-11
+    M 1: 14.12644 | minus the nearest zeros -8.3e-03
+    M 2: 13.81604 21.47712 | minus the nearest zeros -3.2e-01 +4.6e-01
+    M 3: 13.53631 20.37734 26.11412 | minus the nearest zeros -6.0e-01 -6.4e-01 +1.1e+00
+    M 4: 11.45500 15.42618 20.94272 26.52811 | minus the nearest zeros -2.7e+00 -5.6e+00 -4.1e+00 -3.9e+00
+    M 5: 10.69507 13.54015 15.96761 21.24534 26.70371 | minus the nearest zeros -3.4e+00 -7.5e+00 -9.0e+00 -9.2e+00 -6.2e+00
+  tau0 7.00 sigma 2.0 rho 0.20 window cos^2 | eigenvalues of D: 2.8e-03 2.0e-03 2.2e-05 8.7e-06 3.0e-07 5.9e-08 8.7e-09 1.1e-10 1.0e-11
+    M 1: 6.87241 | minus the nearest zeros -7.3e+00
+    M 2: 6.33149 7.70147 | minus the nearest zeros -7.8e+00 -1.3e+01
+    M 3: 3.47601 7.02873 10.56281 | minus the nearest zeros -1.1e+01 -1.4e+01 -1.4e+01
+    M 4: 2.39978 4.84650 9.05785 11.51144 | minus the nearest zeros -1.2e+01 -1.6e+01 -1.6e+01 -1.9e+01
+    M 5: 1.64104 4.32525 8.23408 11.30464 15.11206 | minus the nearest zeros -1.2e+01 -1.7e+01 -1.7e+01 -1.9e+01 -1.8e+01
+  tau0 7.00 sigma 2.0 rho 0.20 window cos^4 | eigenvalues of D: 1.3e-03 7.0e-04 5.6e-06 1.4e-06 8.2e-08 5.6e-09 6.2e-10 6.3e-12 4.9e-13
+    M 1: 6.84444 | minus the nearest zeros -7.3e+00
+    M 2: 5.61341 8.40236 | minus the nearest zeros -8.5e+00 -1.3e+01
+    M 3: 2.54583 7.01331 11.47234 | minus the nearest zeros -1.2e+01 -1.4e+01 -1.4e+01
+    M 4: 1.02761 4.70068 9.21963 12.87006 | minus the nearest zeros -1.3e+01 -1.6e+01 -1.6e+01 -1.8e+01
+    M 5: 0.09986 3.84933 8.16829 12.15541 16.78689 | minus the nearest zeros -1.4e+01 -1.7e+01 -1.7e+01 -1.8e+01 -1.6e+01
+Lam 5 L 1.6094 nodes 3369 theta images 49 lowest eigenvalue 0.357
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^2 | eigenvalues of D: 3.1e-01 1.5e-02 1.7e-04 2.5e-06 2.2e-06 1.9e-08 1.1e-08 9.5e-09 6.5e-11
+    M 1: 14.13916 | minus the nearest zeros +4.4e-03
+    M 2: 14.13469 21.02878 | minus the nearest zeros -3.1e-05 +6.7e-03
+    M 3: 14.13465 20.92023 25.08221 | minus the nearest zeros -8.0e-05 -1.0e-01 +7.1e-02
+    M 4: 13.56093 14.68353 20.94239 25.09610 | minus the nearest zeros -5.7e-01 -6.3e+00 -4.1e+00 -5.3e+00
+    M 5: 13.45199 14.12048 14.77399 20.95630 25.12092 | minus the nearest zeros -6.8e-01 -6.9e+00 -1.0e+01 -9.5e+00 -7.8e+00
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^4 | eigenvalues of D: 2.3e-01 1.1e-02 9.4e-05 3.4e-08 3.0e-08 1.2e-08 1.3e-10 1.1e-10 1.7e-11
+    M 1: 14.16818 | minus the nearest zeros +3.3e-02
+    M 2: 14.10012 21.06789 | minus the nearest zeros -3.5e-02 +4.6e-02
+    M 3: 14.08698 20.69331 25.38381 | minus the nearest zeros -4.8e-02 -3.3e-01 +3.7e-01
+    M 4: 13.83829 14.73841 20.71521 25.40125 | minus the nearest zeros -3.0e-01 -6.3e+00 -4.3e+00 -5.0e+00
+    M 5: 13.81585 14.09473 14.94270 20.73103 25.40833 | minus the nearest zeros -3.2e-01 -6.9e+00 -1.0e+01 -9.7e+00 -7.5e+00
+  tau0 7.00 sigma 2.0 rho 0.30 window cos^2 | eigenvalues of D: 3.8e-04 3.6e-04 2.9e-06 2.5e-06 6.6e-07 2.3e-08 1.4e-08 1.9e-10 6.4e-11
+    M 1: 7.02374 | minus the nearest zeros -7.1e+00
+    M 2: 6.99179 7.05174 | minus the nearest zeros -7.1e+00 -1.4e+01
+    M 3: 4.67516 6.99551 9.84299 | minus the nearest zeros -9.5e+00 -1.4e+01 -1.5e+01
+    M 4: 4.38020 4.69368 9.67101 9.95304 | minus the nearest zeros -9.8e+00 -1.6e+01 -1.5e+01 -2.0e+01
+    M 5: 4.12861 4.39013 9.54782 9.67158 14.09724 | minus the nearest zeros -1.0e+01 -1.7e+01 -1.5e+01 -2.1e+01 -1.9e+01
+  tau0 7.00 sigma 2.0 rho 0.30 window cos^4 | eigenvalues of D: 7.1e-05 6.4e-05 8.5e-07 3.5e-07 1.8e-07 2.4e-09 9.3e-10 1.2e-11 3.0e-12
+    M 1: 7.03523 | minus the nearest zeros -7.1e+00
+    M 2: 6.94821 7.14954 | minus the nearest zeros -7.2e+00 -1.4e+01
+    M 3: 6.44459 6.99383 12.69298 | minus the nearest zeros -7.7e+00 -1.4e+01 -1.2e+01
+    M 4: 4.17845 6.46315 9.89790 12.77750 | minus the nearest zeros -1.0e+01 -1.5e+01 -1.5e+01 -1.8e+01
+    M 5: 3.55632 4.54122 9.08311 10.12037 14.49143 | minus the nearest zeros -1.1e+01 -1.6e+01 -1.6e+01 -2.0e+01 -1.8e+01
+  tau0 17.60 sigma 1.0 rho 0.30 window cos^2 | eigenvalues of D: 1.2e-02 3.5e-03 4.4e-05 7.4e-06 2.8e-07 3.7e-08 1.2e-09 3.0e-11 4.1e-13
+    M 1: 17.61220 | minus the nearest zeros -3.4e+00
+    M 2: 16.57752 18.62759 | minus the nearest zeros +2.4e+00 -2.4e+00
+    M 3: 15.10264 17.61190 20.12406 | minus the nearest zeros +9.7e-01 -3.4e+00 -4.9e+00
+    M 4: 14.23774 16.38442 18.88413 21.02049 | minus the nearest zeros +1.0e-01 -4.6e+00 -6.1e+00 -9.4e+00
+    M 5: 12.97265 15.21831 17.65299 20.07951 22.35516 | minus the nearest zeros -1.2e+00 -5.8e+00 -7.4e+00 -1.0e+01 -1.1e+01
+  tau0 17.60 sigma 1.0 rho 0.30 window cos^4 | eigenvalues of D: 7.9e-03 1.4e-03 1.1e-05 1.4e-06 4.7e-08 3.8e-09 8.7e-11 1.8e-12 1.9e-14
+    M 1: 17.61166 | minus the nearest zeros -3.4e+00
+    M 2: 16.07550 19.13022 | minus the nearest zeros +1.9e+00 -1.9e+00
+    M 3: 14.39996 17.61912 20.84301 | minus the nearest zeros +2.7e-01 -3.4e+00 -4.2e+00
+    M 4: 13.27502 16.14718 19.12933 21.99572 | minus the nearest zeros -8.6e-01 -4.9e+00 -5.9e+00 -8.4e+00
+    M 5: 11.86187 14.74584 17.64009 20.53364 23.43548 | minus the nearest zeros -2.3e+00 -6.3e+00 -7.4e+00 -9.9e+00 -9.5e+00
+Lam 8 L 2.0794 nodes 9056 theta images 127 lowest eigenvalue 0.371
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^2 | eigenvalues of D: 3.2e-01 1.6e-02 1.9e-04 7.2e-07 6.7e-07 1.9e-08 3.2e-09 3.0e-09 5.9e-11
+    M 1: 14.13679 | minus the nearest zeros +2.1e-03
+    M 2: 14.13473 21.01918 | minus the nearest zeros +1.2e-06 -2.9e-03
+    M 3: 14.13472 21.01469 25.01457 | minus the nearest zeros -7.3e-06 -7.4e-03 +3.7e-03
+    M 4: 14.06974 14.22470 21.01721 25.01485 | minus the nearest zeros -6.5e-02 -6.8e+00 -4.0e+00 -5.4e+00
+    M 5: 13.79525 14.16126 14.44662 21.02043 25.01974 | minus the nearest zeros -3.4e-01 -6.9e+00 -1.1e+01 -9.4e+00 -7.9e+00
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^4 | eigenvalues of D: 2.4e-01 1.2e-02 1.3e-04 1.4e-08 3.0e-09 2.9e-09 3.2e-11 1.2e-11 1.1e-11
+    M 1: 14.13439 | minus the nearest zeros -3.3e-04
+    M 2: 14.13411 21.01203 | minus the nearest zeros -6.2e-04 -1.0e-02
+    M 3: 14.13407 20.92167 25.11255 | minus the nearest zeros -6.6e-04 -1.0e-01 +1.0e-01
+    M 4: 14.13407 20.92008 25.09795 30.26366 | minus the nearest zeros -6.6e-04 -1.0e-01 +8.7e-02 -1.6e-01
+    M 5: 14.03853 14.21907 20.92059 25.09796 30.39921 | minus the nearest zeros -9.6e-02 -6.8e+00 -4.1e+00 -5.3e+00 -2.5e+00
+  tau0 7.00 sigma 2.0 rho 0.30 window cos^2 | eigenvalues of D: 1.3e-04 1.2e-04 1.3e-06 8.6e-07 6.1e-07 7.7e-09 7.1e-09 7.0e-11 6.5e-11
+    M 1: 7.03368 | minus the nearest zeros -7.1e+00
+    M 2: 6.99966 7.04085 | minus the nearest zeros -7.1e+00 -1.4e+01
+    M 3: 6.11307 7.00659 11.23932 | minus the nearest zeros -8.0e+00 -1.4e+01 -1.4e+01
+    M 4: 4.41464 6.12327 9.55071 11.29877 | minus the nearest zeros -9.7e+00 -1.5e+01 -1.5e+01 -1.9e+01
+    M 5: 4.39586 4.42803 9.53431 9.58441 14.12141 | minus the nearest zeros -9.7e+00 -1.7e+01 -1.5e+01 -2.1e+01 -1.9e+01
+  tau0 7.00 sigma 2.0 rho 0.30 window cos^4 | eigenvalues of D: 1.0e-05 9.5e-06 6.7e-07 5.2e-08 5.0e-08 3.9e-10 3.8e-10 3.5e-12 3.0e-12
+    M 1: 7.11554 | minus the nearest zeros -7.0e+00
+    M 2: 7.00178 7.12058 | minus the nearest zeros -7.1e+00 -1.4e+01
+    M 3: 6.96264 7.00180 14.08954 | minus the nearest zeros -7.2e+00 -1.4e+01 -1.1e+01
+    M 4: 4.45363 6.96458 9.53109 14.10986 | minus the nearest zeros -9.7e+00 -1.4e+01 -1.5e+01 -1.6e+01
+    M 5: 4.42707 4.46305 9.48142 9.55046 14.18607 | minus the nearest zeros -9.7e+00 -1.7e+01 -1.6e+01 -2.1e+01 -1.9e+01
+  tau0 17.60 sigma 1.0 rho 0.30 window cos^2 | eigenvalues of D: 3.8e-03 3.2e-03 3.3e-05 1.1e-05 8.9e-07 3.5e-07 2.9e-08 1.7e-09 2.1e-11
+    M 1: 17.65571 | minus the nearest zeros -3.4e+00
+    M 2: 17.21941 17.99084 | minus the nearest zeros +3.1e+00 -3.0e+00
+    M 3: 15.78868 17.59990 19.42022 | minus the nearest zeros +1.7e+00 -3.4e+00 -5.6e+00
+    M 4: 15.30901 16.56680 18.65735 19.91541 | minus the nearest zeros +1.2e+00 -4.5e+00 -6.4e+00 -1.1e+01
+    M 5: 14.72589 16.05790 17.86992 19.52829 20.90134 | minus the nearest zeros +5.9e-01 -5.0e+00 -7.1e+00 -1.1e+01 -1.2e+01
+  tau0 17.60 sigma 1.0 rho 0.30 window cos^4 | eigenvalues of D: 1.8e-03 1.1e-03 8.4e-06 2.0e-06 2.6e-07 5.8e-08 1.8e-09 8.9e-11 9.6e-13
+    M 1: 17.64607 | minus the nearest zeros -3.4e+00
+    M 2: 16.84432 18.36402 | minus the nearest zeros +2.7e+00 -2.7e+00
+    M 3: 15.32182 17.60107 19.88301 | minus the nearest zeros +1.2e+00 -3.4e+00 -5.1e+00
+    M 4: 14.65243 16.51418 18.77503 20.61969 | minus the nearest zeros +5.2e-01 -4.5e+00 -6.2e+00 -9.8e+00
+    M 5: 13.71061 15.63186 17.72800 19.79647 21.77401 | minus the nearest zeros -4.2e-01 -5.4e+00 -7.3e+00 -1.1e+01 -1.1e+01
+Lam 12 L 2.4849 nodes 21222 theta images 287 lowest eigenvalue 0.381
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^2 | eigenvalues of D: 3.3e-01 1.7e-02 2.0e-04 3.1e-07 2.9e-07 1.9e-08 1.4e-09 1.4e-09 7.0e-11
+    M 1: 14.13593 | minus the nearest zeros +1.2e-03
+    M 2: 14.13473 21.02261 | minus the nearest zeros +6.3e-06 +5.7e-04
+    M 3: 14.13472 21.02217 25.00948 | minus the nearest zeros -3.7e-06 +1.3e-04 -1.4e-03
+    M 4: 14.00081 14.28323 21.02273 25.00995 | minus the nearest zeros -1.3e-01 -6.7e+00 -4.0e+00 -5.4e+00
+    M 5: 13.93484 14.14031 14.33502 21.02436 25.01134 | minus the nearest zeros -2.0e-01 -6.9e+00 -1.1e+01 -9.4e+00 -7.9e+00
+  tau0 14.10 sigma 4.0 rho 0.30 window cos^4 | eigenvalues of D: 2.4e-01 1.2e-02 1.4e-04 1.4e-08 6.0e-10 5.7e-10 4.2e-11 2.4e-12 2.3e-12
+    M 1: 14.13592 | minus the nearest zeros +1.2e-03
+    M 2: 14.13473 21.02629 | minus the nearest zeros +8.2e-06 +4.3e-03
+    M 3: 14.13472 20.99579 25.03703 | minus the nearest zeros -6.7e-07 -2.6e-02 +2.6e-02
+    M 4: 14.13472 20.99577 25.03618 30.41100 | minus the nearest zeros -7.1e-07 -2.6e-02 +2.5e-02 -1.4e-02
+    M 5: 14.08052 14.19343 20.99598 25.03621 30.42407 | minus the nearest zeros -5.4e-02 -6.8e+00 -4.0e+00 -5.4e+00 -2.5e+00
+  tau0 14.10 sigma 3.0 rho 0.30 window cos^2 | eigenvalues of D: 3.3e-01 1.6e-03 3.6e-06 3.5e-06 5.8e-07 2.1e-08 2.0e-08 1.6e-10 1.5e-10
+    M 1: 14.13484 | minus the nearest zeros +1.2e-04
+    M 2: 14.13470 21.02333 | minus the nearest zeros -2.2e-05 +1.3e-03
+    M 3: 14.01704 14.27939 21.02563 | minus the nearest zeros -1.2e-01 -6.7e+00 -4.0e+00
+    M 4: 13.80634 14.20920 14.46143 21.02571 | minus the nearest zeros -3.3e-01 -6.8e+00 -1.1e+01 -9.4e+00
+    M 5: 13.80435 14.09151 14.45089 21.02538 24.99139 | minus the nearest zeros -3.3e-01 -6.9e+00 -1.1e+01 -9.4e+00 -7.9e+00
+  tau0 14.10 sigma 3.0 rho 0.30 window cos^4 | eigenvalues of D: 2.4e-01 1.2e-03 4.3e-07 2.8e-08 2.6e-08 1.3e-10 1.3e-10 9.4e-13 9.1e-13
+    M 1: 14.13484 | minus the nearest zeros +1.2e-04
+    M 2: 14.13472 21.02241 | minus the nearest zeros -1.9e-06 +3.7e-04
+    M 3: 14.13472 20.99473 25.01334 | minus the nearest zeros -5.0e-06 -2.7e-02 +2.5e-03
+    M 4: 13.97570 14.26891 20.99476 25.01547 | minus the nearest zeros -1.6e-01 -6.8e+00 -4.0e+00 -5.4e+00
+    M 5: 13.93331 14.10594 14.31996 20.99660 25.03745 | minus the nearest zeros -2.0e-01 -6.9e+00 -1.1e+01 -9.4e+00 -7.9e+00
+  tau0 25.00 sigma 3.0 rho 0.30 window cos^2 | eigenvalues of D: 3.3e-01 5.7e-02 1.3e-02 2.8e-04 3.7e-06 3.5e-06 6.4e-07 2.2e-08 2.0e-08
+    M 1: 25.00866 | minus the nearest zeros -2.2e-03
+    M 2: 21.02792 25.01193 | minus the nearest zeros +5.9e-03 +1.1e-03
+    M 3: 21.02169 25.01102 30.43316 | minus the nearest zeros -3.5e-04 +1.7e-04 +8.3e-03
+    M 4: 21.02166 25.01099 30.37765 32.97468 | minus the nearest zeros -3.8e-04 +1.4e-04 -4.7e-02 +4.0e-02
+    M 5: 21.01353 24.85231 25.03695 30.37788 32.97563 | minus the nearest zeros +6.9e+00 +3.8e+00 +2.6e-02 -4.7e-02 +4.1e-02
+  tau0 25.00 sigma 3.0 rho 0.30 window cos^4 | eigenvalues of D: 2.5e-01 4.0e-02 9.3e-03 1.7e-04 4.9e-07 2.8e-08 2.7e-08 5.3e-09 1.4e-10
+    M 1: 24.96629 | minus the nearest zeros -4.5e-02
+    M 2: 21.00194 25.03632 | minus the nearest zeros -2.0e-02 +2.5e-02
+    M 3: 20.99578 25.03632 30.44489 | minus the nearest zeros -2.6e-02 +2.5e-02 +2.0e-02
+    M 4: 20.99570 25.03587 30.23127 33.12944 | minus the nearest zeros -2.6e-02 +2.5e-02 -1.9e-01 +1.9e-01
+    M 5: 14.15621 20.99570 25.03587 30.23127 33.12946 | minus the nearest zeros +2.1e-02 -2.6e-02 +2.5e-02 -1.9e-01 +1.9e-01
+  tau0 25.00 sigma 3.0 rho 0.15 window cos^2 | eigenvalues of D: 3.6e-01 6.1e-02 1.4e-02 3.1e-04 1.7e-05 1.7e-05 7.0e-07 1.5e-07 1.4e-07
+    M 1: 25.00988 | minus the nearest zeros -9.7e-04
+    M 2: 21.02863 25.01168 | minus the nearest zeros +6.6e-03 +8.2e-04
+    M 3: 21.02255 25.01090 30.43207 | minus the nearest zeros +5.1e-04 +3.8e-05 +7.2e-03
+    M 4: 21.02252 25.01082 30.39503 32.94898 | minus the nearest zeros +4.8e-04 -3.9e-05 -3.0e-02 +1.4e-02
+    M 5: 21.01021 24.94308 25.05041 30.39651 32.95004 | minus the nearest zeros +6.9e+00 +3.9e+00 +4.0e-02 -2.8e-02 +1.5e-02
+  tau0 25.00 sigma 3.0 rho 0.15 window cos^4 | eigenvalues of D: 2.6e-01 4.4e-02 9.9e-03 1.9e-04 5.3e-07 1.6e-07 1.5e-07 5.8e-09 1.0e-09
+    M 1: 24.98180 | minus the nearest zeros -2.9e-02
+    M 2: 21.01390 25.02563 | minus the nearest zeros -8.1e-03 +1.5e-02
+    M 3: 21.00726 25.02541 30.44121 | minus the nearest zeros -1.5e-02 +1.5e-02 +1.6e-02
+    M 4: 21.00720 25.02528 30.27295 33.08572 | minus the nearest zeros -1.5e-02 +1.4e-02 -1.5e-01 +1.5e-01
+    M 5: 14.35287 21.00721 25.02529 30.27297 33.08574 | minus the nearest zeros +2.2e-01 -1.5e-02 +1.4e-02 -1.5e-01 +1.5e-01

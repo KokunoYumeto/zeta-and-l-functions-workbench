@@ -1,0 +1,12 @@
+case d5 [(-3, 0.5), (-4, 0.3), (5, -0.8), (-3, -1.3), (5, 0.2)] d 5 N 900 nu 0.5 | kernel to z = 73.4 (12 s), modulus on the last 8 units 0.0011 to 0.7974
+   coefficients to 139106 | zeros 56 first [ 5.721 -5.848 -6.321  6.448 -6.74  -6.848] (16 s)
+d5 Lam 100 c 50.9 delta 0.140 functions 16 of 16.2 (largest eigenvalue - 1: 7e-10, last 0.603) | leak/weight kappa 0: 0.69, 2: 1.42, 4: 2.98 | T* 10.2 zeros inside 15 | dimension count 31 against 29.8 | mass left of -L: 5.5e-03 | 2L 9.210 smallest defect density 0.4898 (5 s)
+d5 Lam 250 c 73.4 delta 0.117 functions 23 of 23.4 (largest eigenvalue - 1: 1e-09, last 0.676) | leak/weight kappa 0: 0.50, 2: 1.00, 4: 2.06 | T* 14.7 zeros inside 27 | dimension count 50 against 51.6 | mass left of -L: 1.4e-03 | 2L 11.043 smallest defect density 0.4463 (37 s)
+    at +5.721: w 0.3 Def 0.9717 packet 0.9314 (+0.0403) dual 1.0716 | w 1.0 Def 2.4563 packet 2.2604 (+0.1959) dual 2.6668 | w 2.0 Def 4.3054 packet 3.9360 (+0.3694) dual 4.4285
+    at -5.848: w 0.3 Def 1.2134 packet 1.1813 (+0.0321) dual 0.9895 | w 1.0 Def 2.9706 packet 2.8242 (+0.1464) dual 2.4105 | w 2.0 Def 4.8839 packet 4.5913 (+0.2926) dual 4.0914
+    at -6.321: w 0.3 Def 1.3162 packet 1.3136 (+0.0026) dual 1.0356 | w 1.0 Def 3.3646 packet 3.2442 (+0.1204) dual 2.8650 | w 2.0 Def 5.4261 packet 5.1508 (+0.2754) dual 4.6320
+    at +6.448: w 0.3 Def 1.1173 packet 1.0295 (+0.0878) dual 1.3162 | w 1.0 Def 3.1835 packet 2.9543 (+0.2293) dual 3.3078 | w 2.0 Def 5.1433 packet 4.7650 (+0.3783) dual 5.2868
+
+real	0m58.677s
+user	0m0.015s
+sys	0m0.000s
