@@ -1,0 +1,19 @@
+zeros of L(s, chi_-3): 79 up to 150.716 main term 78.59 ; first [ 8.0397 11.2492 15.7046]
+Lam=6 rank=12 lowest eigenvalue 0.670 nodes 9969; zeros on the line 24, on Re s = 0: 8
+  tau0=4.5324 w=0.4  Def 0.4231  packet 0.4205  on the line 0.5006  none 0.0117  limit 0.4679
+  tau0=4.5324 w=0.8  Def 0.6664  packet 0.6610  on the line 0.7567  none 0.0328  limit 0.6597
+  tau0=4.5324 w=1.6  Def 0.9775  packet 0.9672  on the line 1.0330  none 0.1633  limit 0.9104
+  tau0=13.5971 w=0.4  Def 0.4491  packet 0.4460  on the line 0.5179  none 0.0477  limit 0.4679
+  tau0=13.5971 w=0.8  Def 0.8462  packet 0.8388  on the line 0.9301  none 0.2005  limit 0.7042
+  tau0=13.5971 w=1.6  Def 1.7018  packet 1.6889  on the line 1.7709  none 0.8706  limit 1.5972
+Lam=9 rank=27 lowest eigenvalue 0.654 nodes 22512; zeros on the line 74, on Re s = 0: 18
+  tau0=4.5324 w=0.4  Def 0.4427  packet 0.4416  on the line 0.5700  none 0.0135  limit 0.4679
+  tau0=4.5324 w=0.8  Def 0.6721  packet 0.6698  on the line 0.8010  none 0.0273  limit 0.6597
+  tau0=4.5324 w=1.6  Def 0.9687  packet 0.9641  on the line 1.0496  none 0.1492  limit 0.9104
+  tau0=13.5971 w=0.4  Def 0.4613  packet 0.4607  on the line 0.5820  none 0.0513  limit 0.4679
+  tau0=13.5971 w=0.8  Def 0.8155  packet 0.8131  on the line 0.9355  none 0.1718  limit 0.7042
+  tau0=13.5971 w=1.6  Def 1.6787  packet 1.6736  on the line 1.7534  none 0.8577  limit 1.5972
+
+real	9m26.657s
+user	0m0.046s
+sys	0m0.046s

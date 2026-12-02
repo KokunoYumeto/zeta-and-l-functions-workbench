@@ -1,0 +1,16 @@
+  par 0 c 8   extremal (kappa 3.8): leak 118.8  in-mass 1.832e+05  weight 18.5  ratio 6.422 | ||P(1-chi)w|| 15.15 ||r|| 15.14 | step 1: 0.072 <= 1 | identity of step 2: 2.9e-18 | ||chi B y_out||/||y_out|| 0.111 <= 0.381
+     largest left/right of step 1 over the tests: 0.443
+  par 0 c 16  extremal (kappa 3.8): leak 87.95  in-mass 9.78e+05  weight 15.45  ratio 5.692 | ||P(1-chi)w|| 13.72 ||r|| 13.55 | step 1: 0.070 <= 1 | identity of step 2: 7.1e-19 | ||chi B y_out||/||y_out|| 0.109 <= 0.381
+     largest left/right of step 1 over the tests: 0.440
+  par 0 c 32  extremal (kappa 3.8): leak 67.87  in-mass 5.523e+06  weight 13.28  ratio 5.110 | ||P(1-chi)w|| 12.52 ||r|| 12.28 | step 1: 0.067 <= 1 | identity of step 2: 3.8e-19 | ||chi B y_out||/||y_out|| 0.107 <= 0.381
+     largest left/right of step 1 over the tests: 0.438
+  par 0 c 48  extremal (kappa 3.8): leak 59.33  in-mass 1.549e+07  weight 12.29  ratio 4.826 | ||P(1-chi)w|| 11.95 ||r|| 11.67 | step 1: 0.066 <= 1 | identity of step 2: 2.6e-19 | ||chi B y_out||/||y_out|| 0.106 <= 0.381
+     largest left/right of step 1 over the tests: 0.437
+  par 1 c 8   extremal (kappa 3.8): leak 6.646  in-mass 6223  weight 4.186  ratio 1.588 | ||P(1-chi)w|| 7.411 ||r|| 6.469 | step 1: 0.039 <= 1 | identity of step 2: 4.2e-18 | ||chi B y_out||/||y_out|| 0.094 <= 0.381
+     largest left/right of step 1 over the tests: 0.223
+  par 1 c 16  extremal (kappa 3.8): leak 6.608  in-mass 3.932e+04  weight 4.091  ratio 1.615 | ||P(1-chi)w|| 7.106 ||r|| 6.376 | step 1: 0.040 <= 1 | identity of step 2: 2.5e-18 | ||chi B y_out||/||y_out|| 0.092 <= 0.381
+     largest left/right of step 1 over the tests: 0.236
+  par 1 c 32  extremal (kappa 3.8): leak 6.439  in-mass 2.527e+05  weight 3.979  ratio 1.618 | ||P(1-chi)w|| 6.898 ||r|| 6.226 | step 1: 0.040 <= 1 | identity of step 2: 1.1e-18 | ||chi B y_out||/||y_out|| 0.090 <= 0.381
+     largest left/right of step 1 over the tests: 0.248
+  par 1 c 48  extremal (kappa 3.8): leak 6.319  in-mass 7.545e+05  weight 3.914  ratio 1.614 | ||P(1-chi)w|| 6.783 ||r|| 6.13 | step 1: 0.041 <= 1 | identity of step 2: 5.2e-19 | ||chi B y_out||/||y_out|| 0.090 <= 0.381
+     largest left/right of step 1 over the tests: 0.254

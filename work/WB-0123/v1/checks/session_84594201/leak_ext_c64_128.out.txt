@@ -1,0 +1,4 @@
+parity 0 c=402.124 dim 129 last selected 0.3707 first omitted 0.0599 : kappa=2 2.9973  kappa=6 11.7418  [26s]
+parity 0 c=804.248 dim 257 last selected 0.3793 first omitted 0.0728 : kappa=2 2.7905  kappa=6 10.4036  [188s]
+parity 1 c=402.124 dim 128 last selected 0.6292 first omitted 0.1663 : kappa=2 1.0349  kappa=6 3.9414  [26s]
+parity 1 c=804.248 dim 256 last selected 0.6207 first omitted 0.1831 : kappa=2 1.0386  kappa=6 3.7974  [167s]

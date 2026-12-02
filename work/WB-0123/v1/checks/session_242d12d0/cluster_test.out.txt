@@ -1,0 +1,17 @@
+  pair 0 +- i eps, eps = 0.3         L 10   |A| 0.2985   K 3.094   KW 0.2750   KW' 3.093
+  pair 0 +- i eps, eps = 0.1         L 10   |A| 0.3149   K 25.56   KW 0.3036   KW' 21.33
+  pair 0 +- i eps, eps = 0.03        L 10   |A| 0.3169   K 223.7   KW 0.3076   KW' 74.81
+  pair 0 +- i eps, eps = 0.01        L 10   |A| 0.3171   K 1071   KW 0.3080   KW' 123.2
+  pair 0 +- i eps, eps = 0.003       L 10   |A| 0.3171   K 4332   KW 0.3080   KW' 150
+  two pairs (0, .05) +- i eps, 0.3   L 10   |A| 0.2140   K 34.01   KW 0.1849   KW' 33.02
+  two pairs (0, .05) +- i eps, 0.1   L 10   |A| 0.2442   K 2341   KW 0.2198   KW' 751
+  two pairs (0, .05) +- i eps, 0.03  L 10   |A| 0.2480   K 1.03e+05   KW 0.2243   KW' 4205
+  hexagon of radius eps at .1, 0.3   L 10   |A| 0.3009   K 488.1   KW 0.2271   KW' 450
+  hexagon of radius eps at .1, 0.1   L 10   |A| 0.3012   K 3.331e+05   KW 0.2277   KW' 1.95e+04
+  hexagon of radius eps at .1, 0.03  L 10   |A| 0.3012   K 3.163e+08   KW 0.2277   KW' 1.806e+05
+  pair, eps = .03                    L 3    |A| 0.3038   K 147.1   KW 0.2587   KW' 15.26
+  pair, eps = .03                    L 10   |A| 0.3169   K 223.7   KW 0.3076   KW' 74.81
+  pair, eps = .03                    L 30   |A| 0.3170   K 263.9   KW 0.3134   KW' 208.7
+  double real zero                   L 10   |A| 0.3171   K    -      KW 0.3080   KW' 0.3171
+  triple real zero                   L 10   |A| 0.2735   K    -      KW 0.2548   KW' 0.2735
+done

@@ -16,6 +16,7 @@ hypothesis, its generalizations and zero-free regions give in arithmetic and in 
 | [WB-0059](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0059.md) | [CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant](https://hexagonmath.org/2612.00029) | deposited, version 1 | [`work/WB-0059/v1`](work/WB-0059/v1/README.md) |
 | [WB-0060](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0060.md) | [Early heat collisions and phase labels in the circular unitary ensemble, after Ben Arous and Bourgade](https://hexagonmath.org/2612.00030) | deposited, version 1 | [`work/WB-0060/v1`](work/WB-0060/v1/README.md) |
 | [WB-0058](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0058.md) | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](https://hexagonmath.org/2612.00031) | deposited, version 2 | [`work/WB-0058/v2`](work/WB-0058/v2/README.md) |
+| [WB-0123](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0123.md) | [Connes's cutoff trace formula over the rationals](https://hexagonmath.org/2612.00153) | deposited, version 1 | [`work/WB-0123/v1`](work/WB-0123/v1/README.md) |
 
 ## How this repository works
 

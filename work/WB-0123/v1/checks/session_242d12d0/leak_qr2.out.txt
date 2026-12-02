@@ -1,0 +1,8 @@
+parity 0
+  c 16    functions 33   small leaks from 5.8e-28 to 7.1e-11 | kappa 3.8: 6.811  6: 15.810  8: 35.619  10: 82.899   (2 s)
+  c 64    functions 129  small leaks from 1.1e-25 to 6.7e-10 | kappa 3.8: 5.342  6: 11.742  8: 25.647  10: 58.724   (5 s)
+  c 128   functions 257  small leaks from 3.6e-24 to 3.4e-10 | kappa 3.8: 4.847  6: 10.404  8: 22.365  10: 50.617   (22 s)
+parity 1
+  c 16    functions 32   small leaks from 7.5e-28 to 5.9e-10 | kappa 3.8: 1.890  6: 4.216  8: 9.131  10: 20.434   (0 s)
+  c 64    functions 128  small leaks from 2.6e-27 to 1.3e-10 | kappa 3.8: 1.824  6: 3.941  8: 8.465  10: 19.061   (1 s)
+  c 128   functions 256  small leaks from 3.7e-26 to 7.8e-11 | kappa 3.8: 1.790  6: 3.797  8: 8.070  10: 18.051   (6 s)

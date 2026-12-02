@@ -1,0 +1,7 @@
+# Complete parent check of the second rational independent attempt
+
+Date:2026-11-25. Reviewer:GPT-6 Astra Pro, /root; inherited effort, numeric setting not exposed.
+
+The complete764-line report rational_statement_reproof_second.md, SHA256 5e4a4c93d2f28c6f99bd8852f4f3b41192c5db206411dc121cfcb52b8e08b733, was read. The fixed spectral gaps imply the Bernstein raw mass and derivative bounds. The finite inversion plus high-frequency Mellin remainder gives the asserted arbitrary logarithmic Gram gain. The singular Mellin kernel is only used in its valid fixed-band functional domain near zero, with the principal evaluation term canceled by the value constraint; its exterior tail is square integrable. Its normalized functional norm gives the trace comparison without summing a scalar bound independently over the dimension. The finite half-line rational bases, critical polynomial packets, and two-step Gram orthogonalization give the stated zero lower bound. The compact/Fourier-compact polar seeds and fixed-profile prolate approximation give the principal graph convergence. No error was found in these components.
+
+The report explicitly leaves the upper/no-extra-defect estimate and uniform finite-defect mass unproved. This check does not upgrade the full independent attempt. The quantitative principal rate is retained in that independent report and is available for a subsequent manuscript refinement.

@@ -1,0 +1,36 @@
+== zeta zeros [14.1347 21.022  25.0108] other points [ 5.     17.5784]
+  Lam 3    ||Q v||^2 at the zeros: 1.40e-03 1.45e-03 1.57e-03 | at the other points: 0.9795 0.9318
+  Lam 4    ||Q v||^2 at the zeros: 4.21e-04 4.26e-04 4.55e-04 | at the other points: 0.9886 0.8909
+  Lam 6    ||Q v||^2 at the zeros: 1.04e-04 1.05e-04 1.00e-04 | at the other points: 0.9924 0.9888
+  Lam 8    ||Q v||^2 at the zeros: 4.00e-05 4.27e-05 3.95e-05 | at the other points: 0.9939 0.9733
+== chi5c zeros [ 6.1836  8.4572 12.675 ] other points [ 7.3204 10.5661]
+  Lam 6    ||Q v||^2 at the zeros: 3.48e-05 3.47e-05 3.47e-05 | at the other points: 0.4525 0.9216
+  Lam 10   ||Q v||^2 at the zeros: 4.11e-05 3.66e-05 3.81e-05 | at the other points: 0.8763 0.8940
+  Lam 14   ||Q v||^2 at the zeros: 4.12e-06 4.05e-06 4.96e-06 | at the other points: 0.9744 0.9322
+  Lam 18   ||Q v||^2 at the zeros: 2.13e-05 2.08e-05 2.14e-05 | at the other points: 0.9896 0.9884
+== chi-4 zeros [ 6.0209 10.2438 12.9881] other points [ 8.1324 11.6159]
+  Lam 4    ||Q v||^2 at the zeros: 6.17e-04 7.03e-04 7.88e-04 | at the other points: 0.9477 0.3276
+  Lam 8    ||Q v||^2 at the zeros: 7.18e-05 7.65e-05 8.22e-05 | at the other points: 0.8990 0.9435
+  Lam 14   ||Q v||^2 at the zeros: 1.55e-05 1.74e-05 1.56e-05 | at the other points: 0.9571 0.9620
+== threshold moved (Def for sigma = 0.15 against the paper's threshold)
+  chi-4  Lam 10  shift -6 functions 47  Def 0.9771
+  chi-4  Lam 10  shift -4 functions 48  Def 0.9625
+  chi-4  Lam 10  shift -2 functions 49  Def 0.9531
+  chi-4  Lam 10  shift +0 functions 50  Def 0.9454
+  chi-4  Lam 10  shift +2 functions 51  Def 0.9398
+  chi-4  Lam 10  shift +4 functions 52  Def 0.9342
+  chi-4  Lam 10  shift +6 functions 53  Def 0.9280
+  chi5c  Lam 14  shift -6 functions 75  Def 1.1871
+  chi5c  Lam 14  shift -4 functions 76  Def 1.1801
+  chi5c  Lam 14  shift -2 functions 77  Def 1.1730
+  chi5c  Lam 14  shift +0 functions 78  Def 1.1676
+  chi5c  Lam 14  shift +2 functions 79  Def 1.1641
+  chi5c  Lam 14  shift +4 functions 80  Def 1.1607
+  chi5c  Lam 14  shift +6 functions 81  Def 1.1571
+  zeta   Lam 5   shift -6 functions 46  Def 0.1443
+  zeta   Lam 5   shift -4 functions 47  Def 0.1345
+  zeta   Lam 5   shift -2 functions 48  Def 0.1243
+  zeta   Lam 5   shift +0 functions 49  Def 0.1186
+  zeta   Lam 5   shift +2 functions 50  Def 0.1132
+  zeta   Lam 5   shift +4 functions 51  Def 0.1072
+  zeta   Lam 5   shift +6 functions 52  Def 0.1009

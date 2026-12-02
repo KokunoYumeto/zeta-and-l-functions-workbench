@@ -1,0 +1,8 @@
+parity 0 c=25.1327 dim 9 last selected 0.3193 first omitted 0.0153 : kappa=2 4.6355  kappa=6 22.7175  [2s]
+parity 0 c=50.2655 dim 17 last selected 0.3356 first omitted 0.0246 : kappa=2 4.0330  kappa=6 18.8575  [3s]
+parity 0 c=100.531 dim 33 last selected 0.3492 first omitted 0.0354 : kappa=2 3.5912  kappa=6 15.8101  [10s]
+parity 0 c=201.062 dim 65 last selected 0.3608 first omitted 0.0474 : kappa=2 3.2570  kappa=6 13.4934  [40s]
+parity 1 c=25.1327 dim 8 last selected 0.6799 first omitted 0.0863 : kappa=2 0.9843  kappa=6 4.0961  [2s]
+parity 1 c=50.2655 dim 16 last selected 0.6640 first omitted 0.1081 : kappa=2 1.0082  kappa=6 4.2563  [4s]
+parity 1 c=100.531 dim 32 last selected 0.6506 first omitted 0.1288 : kappa=2 1.0216  kappa=6 4.2158  [10s]
+parity 1 c=201.062 dim 64 last selected 0.6391 first omitted 0.1483 : kappa=2 1.0296  kappa=6 4.0900  [41s]

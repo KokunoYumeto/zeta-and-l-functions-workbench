@@ -1,0 +1,86 @@
+Lambda 4, L = 1.3863
+  zero 14.1347
+     x = -0.000: 1-||Qe||^2 = 0.99957   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.92482   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.93013
+     x = +0.500: 1-||Qe||^2 = 0.92505   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92993
+     x = -1.000: 1-||Qe||^2 = 0.72635   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.74383
+     x = +1.000: 1-||Qe||^2 = 0.72794   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.74240
+     x = -1.571: 1-||Qe||^2 = 0.43490   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.46584
+     x = +1.571: 1-||Qe||^2 = 0.43827   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.46141
+     x = -2.000: 1-||Qe||^2 = 0.23706   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.27155
+     x = +2.000: 1-||Qe||^2 = 0.24021   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.26483
+     x = -2.500: 1-||Qe||^2 = 0.08078   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.11052
+     x = +2.500: 1-||Qe||^2 = 0.08206   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.10394
+     x = -3.142: 1-||Qe||^2 = 0.01237   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.02966
+     x = +3.142: 1-||Qe||^2 = 0.01507   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.03274
+  zero 21.0220
+     x = -0.000: 1-||Qe||^2 = 0.99956   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.93040   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.93504
+     x = +0.500: 1-||Qe||^2 = 0.92906   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.93380
+     x = -1.000: 1-||Qe||^2 = 0.74634   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.76105
+     x = +1.000: 1-||Qe||^2 = 0.73770   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.75264
+     x = -1.571: 1-||Qe||^2 = 0.46992   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.49538
+     x = +1.571: 1-||Qe||^2 = 0.44665   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.47329
+     x = -2.000: 1-||Qe||^2 = 0.27365   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.30215
+     x = +2.000: 1-||Qe||^2 = 0.24469   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.27628
+     x = -2.500: 1-||Qe||^2 = 0.10695   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.13285
+     x = +2.500: 1-||Qe||^2 = 0.09691   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.12925
+     x = -3.142: 1-||Qe||^2 = 0.02063   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.03943
+     x = +3.142: 1-||Qe||^2 = 0.11163   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.13995
+  zero 30.4249
+     x = -0.000: 1-||Qe||^2 = 0.99954   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.93820   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.94645
+     x = +0.500: 1-||Qe||^2 = 0.94928   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.95667
+     x = -1.000: 1-||Qe||^2 = 0.76524   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.79106
+     x = +1.000: 1-||Qe||^2 = 0.84361   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.86675
+     x = -1.571: 1-||Qe||^2 = 0.49996   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.54236
+     x = +1.571: 1-||Qe||^2 = 0.75783   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.79418
+     x = -2.000: 1-||Qe||^2 = 0.31430   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.35822
+     x = +2.000: 1-||Qe||^2 = 0.76511   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.80025
+     x = -2.500: 1-||Qe||^2 = 0.15973   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.19313
+     x = +2.500: 1-||Qe||^2 = 0.84776   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.87021
+     x = -3.142: 1-||Qe||^2 = 0.06963   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.08463
+     x = +3.142: 1-||Qe||^2 = 0.97491   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.97884
+Lambda 8, L = 2.0794
+  zero 14.1347
+     x = -0.000: 1-||Qe||^2 = 0.99996   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.92078   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92054
+     x = +0.500: 1-||Qe||^2 = 0.92070   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92050
+     x = -1.000: 1-||Qe||^2 = 0.71320   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.71234
+     x = +1.000: 1-||Qe||^2 = 0.71300   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.71217
+     x = -1.571: 1-||Qe||^2 = 0.41548   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.41393
+     x = +1.571: 1-||Qe||^2 = 0.41569   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.41410
+     x = -2.000: 1-||Qe||^2 = 0.21946   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.21766
+     x = +2.000: 1-||Qe||^2 = 0.22088   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.21902
+     x = -2.500: 1-||Qe||^2 = 0.07030   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.06860
+     x = +2.500: 1-||Qe||^2 = 0.07401   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.07223
+     x = -3.142: 1-||Qe||^2 = 0.00948   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.00823
+     x = +3.142: 1-||Qe||^2 = 0.01533   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.01408
+  zero 21.0220
+     x = -0.000: 1-||Qe||^2 = 0.99996   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.92242   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92227
+     x = +0.500: 1-||Qe||^2 = 0.92207   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92180
+     x = -1.000: 1-||Qe||^2 = 0.71947   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.71874
+     x = +1.000: 1-||Qe||^2 = 0.71668   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.71579
+     x = -1.571: 1-||Qe||^2 = 0.42769   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.42622
+     x = +1.571: 1-||Qe||^2 = 0.42120   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.41963
+     x = -2.000: 1-||Qe||^2 = 0.23423   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.23246
+     x = +2.000: 1-||Qe||^2 = 0.22837   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.22655
+     x = -2.500: 1-||Qe||^2 = 0.08488   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.08316
+     x = +2.500: 1-||Qe||^2 = 0.08747   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.08570
+     x = -3.142: 1-||Qe||^2 = 0.02003   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.01877
+     x = +3.142: 1-||Qe||^2 = 0.04283   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.04149
+  zero 30.4249
+     x = -0.000: 1-||Qe||^2 = 0.99996   (sin x/x)^2 = 1.00000   all zeros at finite L: 1.00000
+     x = -0.500: 1-||Qe||^2 = 0.92643   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92627
+     x = +0.500: 1-||Qe||^2 = 0.92414   (sin x/x)^2 = 0.91940   all zeros at finite L: 0.92398
+     x = -1.000: 1-||Qe||^2 = 0.73512   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.73440
+     x = +1.000: 1-||Qe||^2 = 0.71977   (sin x/x)^2 = 0.70807   all zeros at finite L: 0.71912
+     x = -1.571: 1-||Qe||^2 = 0.45845   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.45693
+     x = +1.571: 1-||Qe||^2 = 0.41970   (sin x/x)^2 = 0.40528   all zeros at finite L: 0.41838
+     x = -2.000: 1-||Qe||^2 = 0.27072   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.26878
+     x = +2.000: 1-||Qe||^2 = 0.22800   (sin x/x)^2 = 0.20671   all zeros at finite L: 0.22623
+     x = -2.500: 1-||Qe||^2 = 0.11830   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.11631
+     x = +2.500: 1-||Qe||^2 = 0.11782   (sin x/x)^2 = 0.05731   all zeros at finite L: 0.11572
+     x = -3.142: 1-||Qe||^2 = 0.03904   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.03757
+     x = +3.142: 1-||Qe||^2 = 0.20737   (sin x/x)^2 = 0.00000   all zeros at finite L: 0.20533
