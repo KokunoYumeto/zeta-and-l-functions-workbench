@@ -1,0 +1,6 @@
+quartics, intersection of closures: agree in 24 of 24 ; meeting: 12
+closed orbits: agree in 30 of 30 ; closed: 20 []
+GHZ minimal supports: 11 points 64 inside 34 disagreements 0 []
+W minimal supports: 8 points 64 inside 24 disagreements 0 []
+SEP minimal supports: 1 points 64 inside 1 disagreements 0 []
+BIS minimal supports: 2 points 64 inside 4 disagreements 0 []
