@@ -1,0 +1,33 @@
+# Reasons and proofs for the revised verdicts
+
+GPT-6 Astra Pro (OpenAI), run `/root`; separate mode and effort setting not exposed by the runtime. 2 December 2026. Newly inserted mathematics and attribution were checked by separate instances, as detailed in `FINAL_DIFF_CHECK.md` and the source reports.
+
+## 1. Date and runtime attribution
+
+The queued text is dated 4 December 2026, two days after the observed review date. The corrected version retains its first-version date and version number but bears 2 December 2026. The supplied original explicitly recorded the previous reviewer as GPT-6 Astra Pro with separate mode and effort settings not exposed. Replacing that record with “ChatGPT Pro mode” lost available information and asserted a mode not established by that record. We restore the precise historical text and append this run's observed identity. Existing Claude check records remain historical statements; no repetition of those past runs is asserted.
+
+## 2. Finite-window attribution
+
+For a Hermitian finite matrix G, the Hilbert–Schmidt norm satisfies ||G||²_HS = tr(G*G) = tr(G²). Alpöge and Furman's second-moment method therefore already uses a trace power; their version 2, §7.2(d)–(f), p. 13, also discusses higher moments explicitly. The assertion that “no trace powers enter” is false. The replacement identifies their modulated-window Weil forms, trace and second moment, and asymptotic proportion conclusions, while specifying the present inverse-compression defect and exact fixed-height criterion. `source_audit/NEW_TEXT_CHECK.md` and `math_audit.md` §8 independently verify the replacement at the opened primary locators. No global priority assertion is inferred from this comparison.
+
+## 3. Unconditional statements
+
+Alpöge's cited theorem supplies the conclusion that every zero of Xi is real. Inspection of the complete proofs shows that this is precisely the RH input: it makes the sampled Weil form positive, makes reciprocal multiplication selfadjoint on the real signed-ordinate sequence space, and makes the initial heat zeros real. The trace argument, min–max convergence, integer inertia argument and heat analysis then apply with all their original remaining hypotheses. Consequently Theorems 1 and 2 and Proposition 10 are unconditional. Theorem 2 still requires T>0 and Xi(T)≠0; no endpoint assumption is removed. Multiplicity one is never inferred merely from RH. Detailed proof checks appear in `math_audit.md` §§1–8 and the accepted current theorem scope in `../records/RH_SCOPE.md`.
+
+## 4. Local heat expansion: complete indexing repair
+
+The expression (m−2r)! and the coefficient of degree m−2r are meaningful in the stated form only when 0≤2r≤m. Impose the displayed leading-coefficient hypothesis exactly on these r. To see that no additional assumption is needed, expand the holomorphic interpolation in a and epsilon near zero. Under a=gamma q² and epsilon=q², a term a^r epsilon^s carries q^(2r+2s). Its coefficient is holomorphic at w0, so evaluation at w=w0+qu cannot introduce a negative power of q. If 2r>m, the term consequently begins above q^m and cannot affect any coefficient of order at most m. For 2r≤m, the s-th interpolation operator has differential order at most 2s. It lowers a zero's order by at most 2s, so combining its q^(2r+2s) factor with the original order at least m−2r cannot produce a power below q^m. At order q^m only the principal differential terms contribute, exactly those used in the original Hermite calculation. The repair therefore removes undefined notation without changing the resulting local polynomial or the global limit. The complete local-to-global argument and this correction were separately checked in `math_audit.md` §§6–7 and `FINAL_DIFF_CHECK.md`.
+
+## 5. Stronger heat-limit constant
+
+The checked heat identity is L=gamma_*²/2, in the extended nonnegative reals. Platt and Trudgian's certified sign changes exhaust the count with multiplicity through H=3,000,175,332,800. Exhaustion forces precisely one simple zero in each certified interval; thus there is no multiple zero at or below 3·10^12, a height strictly below H. If a multiple zero exists, discreteness gives gamma_*>3·10^12. Therefore L>(3·10^12)²/2=4.5·10^24. If none exists, L=+infinity and the inequality still holds. The smaller exact number 97.632²/2=4766.003712 is retained and explicitly attributed to this paper's own arithmetic certificate. The stronger bound imports the published zero computation; this review did not reproduce that external computation. Its exact source was opened and the inference separately checked in `source_audit/SOURCE_AUDIT.md` and `math_audit.md` §9.
+
+## 6. Later Suzuki credit and companion result
+
+Suzuki's later Theorem 1.1 uses reciprocal diagonal reproducing-kernel weights J_a(gamma,gamma)^−1 in the local explicit formula. Proposition 2.3 fixes phase pi and the ordered positive spectrum; for each fixed index the local ordinate tends to the corresponding distinct ordinate and J_a tends to 1/m_gamma. Since m_gamma is a positive integer, reciprocation is continuous at that positive limit and the weights tend to m_gamma. The inserted credit therefore states exactly what follows and does not claim that the earlier inverse eigenvalues themselves record multiplicity. Both root and the mathematical reviewer opened pp. 3 and 7 after the source reviewer proposed this wording.
+
+The supplied companion manuscript's Theorem B and §5 use the same even defect to bound the operator-norm error by (2/sqrt(3))D^(1/(2k)) and the squared packet separation by (3 alpha_N/N³)(1−D T^(2k)/2). The opposite Fourier convention only reverses signed ordinates and preserves even traces, norms and gaps. The inserted sentence is a located cross-reference, not a second proof or a claim that this review has certified the entire companion. Its title, date, exact filename and supplied-corpus status are given without inventing a public URL. See `math_audit.md` §9 and `FINAL_DIFF_CHECK.md`.
+
+## 7. Historical scope and stable locator
+
+The supplied original and queued text have identical numbered statement bodies; the archived “no numbered statement is changed” sentence was true for that earlier editorial transition. This run changes three statement bodies, so the historical claim is restricted to “Those editorial corrections”. The seven other statement bodies remain byte-identical. Pinning the earlier Suzuki reference to v1 identifies the exact PDF opened; its bytes equal the unversioned download, so no mathematical source substitution is concealed. These are provenance corrections, with exact comparisons in `math_checks/final_diff_receipt.json` and source hashes in `source_audit/SOURCES.tsv`.

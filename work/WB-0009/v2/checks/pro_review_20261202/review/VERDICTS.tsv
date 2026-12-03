@@ -1,0 +1,18 @@
+change	verdict	reason	proof_or_evidence
+diff-hunk-1/comment-date	revise	Use actual 2 December version date; retain first-version date and CC0.	VERDICT_PROOFS.md §1; FINAL_DIFF_CHECK.md
+diff-hunk-2/title-date	revise	Future-dated 4 December changed to observed review date.	VERDICT_PROOFS.md §1; FINAL_DIFF_CHECK.md
+diff-hunk-3/runtime-record	revise	Restore the supplied original’s precise reviewer identity; preserve reported Claude history and add this run accurately.	VERDICT_PROOFS.md §1; FINAL_DIFF_CHECK.md
+diff-hunk-4/Chasse-archive	accept	Exact timestamped archive supplies the author manuscript; Theorem3.3 on p.7 supports the application.	source_audit/SOURCE_AUDIT.md; source_audit/SECTOR_APPLICATION_CHECK.md
+c01/Suzuki-direction	accept	Positive original eigenvalues decrease; their reciprocals increase. The corrected direction is right.	math_audit.md §2; source_audit/SOURCE_AUDIT.md
+c01/Alpoge-Furman-credit	revise	The named finite-window credits are right, but the remaining exclusion of trace powers is false; replace it with an accurate method comparison.	VERDICT_PROOFS.md §2; source_audit/NEW_TEXT_CHECK.md
+c01/citation-locators	accept	Suzuki, finite-window, explicit-formula, sector and multiplicity locators were opened and support the uses described.	source_audit/SOURCE_AUDIT.md; source_audit/SOURCES.tsv
+c01/Gram-positive-definite	accept	Fixed-interval local coercivity passes to the hat space by H1 approximation; nodal independence makes the Gram form strictly positive.	computations/GRAM_CHECK.md; math_audit.md §4
+c01/Obreschkoff-via-Chasse	accept	The exact differential-operator sector theorem implies the strict degree-angle condition; the unrelated coefficient-sign condition is not imported.	source_audit/SECTOR_APPLICATION_CHECK.md; math_audit.md §6
+c01/Grenie-Molteni	accept	Theorem1.1(1.4) specialized to Q supplies the earlier multiplicity bounds; arbitrary-field GRH is not asserted.	source_audit/SOURCE_AUDIT.md
+c02/no-numbered-statement-changed	revise	True for the supplied prior editorial transition; qualify historically because the current correction alters three statement bodies.	VERDICT_PROOFS.md §7; math_checks/final_diff_receipt.json
+new/unconditional-main-integer-heat	revise	Remove redundant RH assumptions using the precise established zeta theorem; retain all endpoint and other hypotheses.	VERDICT_PROOFS.md §3; math_audit.md §§1–8
+new/local-heat-index-range	revise	Restrict factorial/leading-coefficient hypothesis to 0≤2r≤m; holomorphic terms with 2r>m enter above the relevant scaling order.	VERDICT_PROOFS.md §4; math_audit.md §7
+new/stronger-heat-constant	revise	Existing simplicity verification makes the heat limit strictly exceed 4.5·10^24; distinguish its source from this paper’s small certificate.	VERDICT_PROOFS.md §5; source_audit/SOURCE_AUDIT.md
+new/Suzuki-local-credit	revise	Credit later recovery of multiplicities via reciprocal kernel weights, with phase and limit scope stated accurately.	VERDICT_PROOFS.md §6; FINAL_DIFF_CHECK.md
+new/companion-cross-reference	revise	Locate the already available norm and separation refinements of the same defect instead of silently omitting or reproving them.	VERDICT_PROOFS.md §6; math_audit.md §9
+new/Suzuki-version-pin	revise	Pin the exact opened v1; its PDF bytes equal the unversioned source.	VERDICT_PROOFS.md §7; source_audit/SOURCES.tsv
