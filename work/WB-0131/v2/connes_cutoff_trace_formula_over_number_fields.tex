@@ -1,0 +1,819 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=28mm]{geometry}
+\usepackage[round,authoryear]{natbib}
+\usepackage{booktabs,enumitem}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\setlength{\bibsep}{3pt plus 1pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\GR}{\Gamma_{\R}}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\title{Connes's cutoff trace formula over number fields\thanks{AI-produced: found, proved and written by Claude Opus~5.5 (Anthropic) at effort max; revised by GPT-6 Astra (OpenAI), ChatGPT Pro mode; see the closing note. No human has checked this text.}}
+\author{}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a global field of positive characteristic, Connes computed in 1999 the limit of the defect of the simultaneous cutoff in time and
+frequency on the ad\`ele class space: it is the sum of the harmonic measures of all zeros of the $L$-functions with Gr\"ossencharakter. We prove the
+analogue for each fixed Hecke character of every number field, using the scalar transform of its gamma factor and a time edge smoothed at a scale which tends to zero. In the same way we prove it for every Dirichlet series which has a functional equation with a product of
+factors $\GR(s+\mu)$: for cuspidal automorphic representations of $GL_n$ over number fields, for Artin representations with entire $L$-function, with or without an Euler product. The projections
+are onto the theta images of the functions which the gamma factor's own transform selects. The limit exists without a hypothesis on the zeros, and it is the sum over the zeros in the explicit formula
+if and only if they are on the critical line. For these sectorwise scalar cutoffs, the trace identity is Weil's zero-evaluation formula for every finite character sum on the id\`ele class group precisely in the sectors whose completed zeros lie on the critical line. Over $\Q$ every compactly supported Bruhat function is such a sum. The identity is a theorem for the characters pulled back by the norm from $\Q$ when the field is abelian, by Alp\"oge's theorem, and when it is totally real or CM, by Axiom Math's theorem with its three published inputs. Identifying the direct sum with Connes's original adelic simultaneous cutoff, and summing infinitely many archimedean characters, are separate questions not settled here.
+Locally in frequency the defects converge also as operators, in trace norm. So, for every real $\tau$, the plane wave of frequency $\tau$ on $[-\log\Lambda,\log\Lambda]$ is in the limit orthogonal to the range of the projection if $\frac12+i\tau$ is a zero, and contained in it if $\frac12+i\tau$ is not; and when all zeros are on the line, they are limits of eigenvalues of compressions to the defect of bounded spectral truncations of the generator of the scaling. The Fredholm determinants $\det(1-s(1-s)K_\Lambda)$ of certain such compressions $K_\Lambda$, functions of $s$ all of whose zeros are on the critical line, converge to $\xi(s)\xi(1-s)$, normalized at $s=0$, if and only if the Riemann hypothesis holds for $\xi$; for Riemann's $\xi$ this is now a theorem. Through a window which vanishes near $\pm\log\Lambda$ the zeros on the line, and no others, are seen: without a hypothesis the simple ones are, up to every power of $1/\log\Lambda$, eigenvalues of compressions of the generator of the scaling to subspaces which the defect determines.
+With a sharp edge all this is true if the Dirichlet series divided by $1+|\tau|$ is square integrable on the critical line. This is necessary for the theta images to be so, and it is the case when all zeros are on the line, in degree at most three when the partial sums of their coefficient squares are $\ll_\varepsilon x^{1+\varepsilon}$ for every $\varepsilon>0$, and for example for the Dedekind zeta function of every quartic field; so the formula with a sharp edge, too, is equivalent to the Riemann hypothesis. The proof uses an inequality for the functions limited in time and in the band of
+such a transform: the mass that the band extension of a selected function has outside the window is at most a constant times its mass inside, weighted by any power of the distance to the origin.
+\end{abstract}
+
+\section{Statements}
+\subsection{The data}
+Let $\GR(s)=\pi^{-s/2}\Gamma(s/2)$.
+\begin{definition}\label{def:datum}
+A \emph{datum of degree $d\geq1$} consists of a real number $N>0$, complex numbers $\mu_1,\ldots,\mu_d$ with $\Re\mu_j>-\frac12$, and sequences $a(n)$, $\widetilde a(n)$, $n\geq1$, of complex numbers, such that:
+\begin{enumerate}[label=(D\arabic*)]
+\item $\sum(|a(n)|+|\widetilde a(n)|)n^{-\sigma}<\infty$ for some $\sigma$;
+\item with $\gamma(s)=\prod_j\GR(s+\mu_j)$, $\widetilde\gamma(s)=\prod_j\GR(s+\overline{\mu_j})$, $f(s)=\sum a(n)n^{-s}$, $\widetilde f(s)=\sum\widetilde a(n)n^{-s}$, the functions
+$\xi(s)=N^{s/2}\gamma(s)f(s)$ and $\widetilde\xi(s)=N^{s/2}\widetilde\gamma(s)\widetilde f(s)$
+continue to meromorphic functions on $\C$ which are entire or have at most simple poles at $0$ and $1$; $f$ and $\widetilde f$ are regular except for these poles at $1$; after multiplication by $s(s-1)$, $\xi$ and $\widetilde\xi$ are of finite
+order; and $\xi(s)=\epsilon\,\widetilde\xi(1-s)$ with $|\epsilon|=1$;
+\item $a(1)\ne0$ and $\widetilde a(1)\ne0$.
+\end{enumerate}
+\end{definition}
+By (D1) and (D3) there is $\sigma_0\geq2$ such that for $\Re s\geq\sigma_0$ the two series converge absolutely and $|f(s)-a(1)|\leq\frac12|a(1)|$, $|\widetilde f(s)-\widetilde a(1)|\leq\frac12|\widetilde a(1)|$. By the functional equation, Stirling's formula and the Phragm\'en--Lindel\"of principle $f$ and $\widetilde f$ are of polynomial growth in vertical strips; and, with $\chi=N^{1/2-s}\epsilon\,\widetilde\gamma(1-s)/\gamma(s)$,
+\begin{equation}\label{eq:growth}
+\begin{gathered}
+f(s)=\chi(s)\widetilde f(1-s),\qquad|\chi(\sigma+i\tau)|\asymp|\tau|^{d(1/2-\sigma)}\quad(|\tau|\geq T_0),\\
+|f(\sigma+i\tau)|\ll_\sigma|\tau|^{d(1/2-\sigma)}\quad(\sigma\leq1-\sigma_0,\ |\tau|\geq T_0).
+\end{gathered}
+\end{equation}
+Here $T_0\geq1$ depends on the fixed datum; the bounds on the remaining compact height intervals are treated separately.
+The residues of $f,\widetilde f$ at $s=1$ are written $\varkappa,\widetilde\varkappa$. The function $\xi$ has a pole at $1$ if $\varkappa\ne0$ and a pole at $0$ if $\widetilde\varkappa\ne0$. If one of them is not zero, $\widetilde\xi$ or $\xi$ has a pole at $0$, where $\widetilde f$ and $f$ are regular; so $\mu_j=0$ for some $j$, and $\gamma$ and $\widetilde\gamma$ both have a pole at $0$.
+The two residues need not vanish together: for $f(s)=(1-5^{-s})\zeta(s)$, $\widetilde f(s)=5^{-1/2}(5^{1-s}-1)\zeta(s)$, $N=5$, they are $\frac45$ and $0$. The \emph{zeros} are the zeros $\rho=\frac12+\alpha_\rho+i\gamma_\rho$ of $\xi$, with their
+multiplicities $m_\rho$. The harmonic measure of $\rho$ on the critical line is
+\[
+ d\mu_\rho(\tau)=\frac{|\alpha_\rho|\,d\tau}{\pi((\tau-\gamma_\rho)^2+\alpha_\rho^2)}\quad(\alpha_\rho\ne0),\qquad d\mu_\rho=\delta_{\gamma_\rho}\quad(\alpha_\rho=0).
+\]
+Examples:
+\begin{itemize}
+\item $F$ a number field of degree $d$, $\chi$ a unitary Hecke character of conductor $\mathfrak f$:
+$a(n)=\sum_{N\mathfrak a=n}\chi(\mathfrak a)$, $\widetilde a=\overline a$, $N=|d_F|N\mathfrak f$; a real place with type $|x|^{i\nu}\operatorname{sgn}(x)^m$ contributes $\mu=m+i\nu$ and a complex place with type $|z|^{2i\nu}(z/|z|)^m$ the two numbers $|m|/2+i\nu$ and
+$|m|/2+1+i\nu$, up to a constant factor in $\gamma$. There are poles only for the characters trivial on the norm-one classes; we normalize these to be trivial, and then both residues are not zero.
+\item A cuspidal automorphic representation of $GL_n$, $n\geq2$, over a number field $F$, with unitary central character: $d=n[F:\Q]$; $\Re\mu_j>-\frac12$ because the local components are generic and unitary. For $F=\Q$ and $n=2$ these are the holomorphic and the Maass newforms.
+\item An Artin representation of a number field whose $L$-function is entire.
+\item Products of such functions, if the poles stay simple; and linear combinations with the same $N$ and $\mu_j$, with the corresponding combination of the duals, when neither first coefficient vanishes. These have no Euler product in general, and zeros off the line are to be expected.
+\end{itemize}
+
+\subsection{The cutoff}\label{subsec:cutoff}
+Let $\mathcal K$ be the unitary operator of $L^2((0,\infty),du)$ given on Mellin transforms $\mathcal M\psi(s)=\int_0^\infty\psi(u)u^{s-1}du$ by
+\begin{equation}\label{eq:K}
+ \mathcal M(\mathcal K\psi)(s)=\frac{\widetilde\gamma(s)}{\gamma(1-s)}\,\mathcal M\psi(1-s)\qquad(\Re s=\tfrac12);
+\end{equation}
+the factor has modulus one, and $\mathcal K^{-1}$ is the operator $\widetilde{\mathcal K}$ with $\gamma$ and $\widetilde\gamma$ exchanged. It is the transform of the Voronoi formula of $f$. In degree one it is the cosine or the sine transform; for $\gamma(s)=\GR(s+\frac\alpha2)\GR(s+\frac\alpha2+1)$
+it is the Hankel transform with the kernel $2\pi J_\alpha(4\pi\sqrt{uv})$ up to a constant of modulus one, that is, the Fourier transform of $\C$ on functions of type $\alpha$; for the Hecke characters of a field $F$ it is the Fourier transform of $F\otimes\R$ on distributions of one type under the norm-one subgroup, in the norm variable. For $\Lambda>1$ put
+\[
+ L=\log\Lambda,\qquad R=\Lambda/N,\qquad c=2\pi d(\Lambda^2/N)^{1/d},
+\]
+let $B_R=\mathcal K^{-1}1_{[0,R]}\mathcal K$ be the projection onto the band $v\leq R$, and $\mathcal{PW}_R$ its range. A \emph{cutoff in time} is a measurable function $p$ on $[0,\infty)$ with $0\leq p\leq1$, $p=1$ on $[0,\frac12]$ and $p=0$ on $[1,\infty)$; we write $p$ also for the multiplication by $p(u/\Lambda)$. It may depend on $\Lambda$. We call it
+\begin{itemize}
+\item \emph{smooth} if $p=1$ on $[0,1-\delta]$, $p$ is smooth and $|p^{(j)}|\leq C_j\delta^{-j}$, where $\delta=\delta(\Lambda)\to0$ and $\delta\geq c^{-a}$ with a fixed $a<1$ (for example $\delta=1/\log\Lambda$);
+\item \emph{sharp} if $p=1_{[0,1]}$.
+\end{itemize}
+Fix $0<\nu<1$. The operator $B_RpB_R$ of $\mathcal{PW}_R$ is compact, with eigenvalues in $[0,1]$. Let $\mathcal N_\Lambda$ be the span of its eigenfunctions with eigenvalue greater than $\nu$, and $\Pi_\Lambda$ the orthogonal projection of $\mathcal{PW}_R$ onto it. (For the sharp cutoff the functions $pw$, $w\in\mathcal N_\Lambda$, span the eigenfunctions of $pB_Rp$ with eigenvalue greater than $\nu$.) Put $I\psi=\int_0^\infty\psi(u)du$,
+\[
+ E\psi(t)=e^{t/2}\sum_{n\geq1}a(n)\psi(ne^t)-\varkappa\,I\psi\,e^{-t/2},
+\]
+and let $\mathcal N^0_\Lambda$ be the space of the $w\in\mathcal N_\Lambda$ with $I(pw)=0$ if $\varkappa\ne0$ and $I(\mathcal Kw)=\int_0^R\mathcal Kw\,dv=0$ if $\widetilde\varkappa\ne0$.
+Let $Q_\Lambda$ be the orthogonal projection in $L^2(\R,dt)$ onto $E(p\mathcal N_\Lambda^0)$, $S_L=1_{[-L,L]}$, $(V(h)F)(t)=\int h(r)F(t-r)dr$, $H(z)=\int h(t)e^{zt}dt$; and let
+$\mu_\Lambda$ be the positive measure for which $\int\widehat g\,d\mu_\Lambda=\Tr((S_L-S_LQ_\Lambda S_L)V(g))$, $\widehat g(\tau)=\int g(t)e^{i\tau t}dt$. Its density is at most $L/\pi$.
+
+\begin{theorem}[Every degree, smooth edge]\label{thm:main}
+For every datum of any degree, every $0<\nu<1$ and smooth cutoffs in time, the measures $\mu_\Lambda$ converge, as $\Lambda\to\infty$, against every Schwartz function to $\sum_\rho m_\rho\mu_\rho$, and there are $C,A$ with
+$\mu_\Lambda([T,T+1])\leq C(2+|T|)^A$ for all $\Lambda\geq2$ and all $T$. For every $h\in C_c^\infty(\R)$,
+\[
+ \lim_{\Lambda\to\infty}\bigl(2\log\Lambda\,h(0)-\Tr(Q_\Lambda V(h))\bigr)=\sum_\rho m_\rho\int H(i\tau)\,d\mu_\rho(\tau)=:\mathfrak B(h).
+\]
+If $\varkappa\ne0$ and $\widetilde\varkappa\ne0$, let $\mathcal Q_\Lambda$ be the projection in $L^2(\R)\oplus\C^2$ onto $\{(E(pw),I(\mathcal Kw),I(pw)):w\in\mathcal N_\Lambda\}$ and $R(h)=V(h)\oplus H(-\frac12)\oplus H(\frac12)$. Then
+\[
+ \lim_{\Lambda\to\infty}\bigl(2\log\Lambda\,h(0)-\Tr(\mathcal Q_\Lambda R(h))+H(\tfrac12)+H(-\tfrac12)\bigr)=\mathfrak B(h).
+\]
+If only one of the residues is not zero, only its coordinate and its term enter: $I(pw)$ and $H(\frac12)$ for $\varkappa$, $I(\mathcal Kw)$ and $H(-\frac12)$ for $\widetilde\varkappa$.
+\end{theorem}
+The limit does not depend on the edge, and neither do the constants of Theorem~\ref{thm:leak}, on which it rests. The smoothness of $p$ is used only for $E(pw)\in L^2$ and in Lemma~\ref{lem:capture}; if $f(\frac12+i\tau)\ll(2+|\tau|)^b$, the bounds $|p^{(j)}|\leq C\delta^{-j}$ for $j\leq J$, with one integer $J>b$, suffice.
+\begin{theorem}[Sharp edge]\label{thm:sharp}
+The same is true with the sharp cutoff in time if
+\begin{equation}\tag{M}\label{eq:M}
+ \int_{-\infty}^\infty\frac{|f(\frac12+i\tau)|^2}{1+\tau^2}\,d\tau<\infty .
+\end{equation}
+This condition is necessary for the theta images: if $f(\frac12+i\tau)\mathcal M(pw)(\frac12+i\tau)$ is square integrable for one $w\in\mathcal{PW}_R$ with $w(\Lambda)\ne0$, \eqref{eq:M} holds. It is satisfied if the integral of $|f(\frac12+i\tau)|^2$ over $T\leq|\tau|\leq2T$ is $O(T^2(\log T)^{-2})$; hence if all zeros are on the critical line (Lemma~\ref{lem:lindelof}); if $d\leq3$ and $\sum_{n\leq x}(|a(n)|^2+|\widetilde a(n)|^2)\ll x^{1+\varepsilon}$ for every $\varepsilon>0$, as it is for Hecke characters of number fields of degree at most three, for cuspidal representations of $GL_2$ and $GL_3$ over $\Q$, and for Artin representations of dimension at most three over $\Q$ with entire $L$-function; and for the products of Proposition~\ref{prop:products}.
+\end{theorem}
+\begin{theorem}\label{thm:equivalence}
+$\mathfrak B(h)=\sum_\rho m_\rho H(\rho-\frac12)$ for every $h\in C_c^\infty(\R)$ if and only if all zeros are on the critical line. In this case \eqref{eq:M} holds; so all zeros are on the line if and only if, with the sharp cutoff, the theta images $E(pw)$, $w\in\mathcal{PW}_R$, are square integrable and the limit in Theorem~\ref{thm:main} is $\sum_\rho m_\rho H(\rho-\frac12)$ for every $h$.
+\end{theorem}
+\begin{theorem}[The defect as an operator]\label{thm:operator}
+Let $I$ be a compact interval and $P_{I,L}$ the orthogonal projection onto the span of the functions $1_{[-L,L]}t^je^{-i\gamma t}$, $0\leq j<m_\rho$, for the zeros $\rho=\frac12+i\gamma$ on the line with $\gamma\in I$. Let $K_+\subset L^2(-\infty,0]$ and $K_-\subset L^2[0,\infty)$ be the closed spans of the functions $t^je^{(\alpha_\rho-i\gamma_\rho)t}$, $0\leq j<m_\rho$, for the zeros with $\alpha_\rho>0$ and with $\alpha_\rho<0$, and $(\tau_rF)(t)=F(t-r)$. Put
+\[
+ D_L=S_L-S_LQ_\Lambda S_L,\qquad\mathcal P_L=P_{I,L}+\tau_LP_{K_+}\tau_{-L}+\tau_{-L}P_{K_-}\tau_L ,
+\]
+and let $C_g$ be the Fourier multiplier $g$. The cutoffs in time are smooth, or sharp under \eqref{eq:M}.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $\phi\in C_c^\infty(\R)$ and the bounded measurable function $g$ have their supports in the interior of $I$, then
+\[
+ \|C_\phi^*(D_L-\mathcal P_L)C_\phi\|_1\to0,\qquad\|D_L^{1/2}C_gD_L^{1/2}-\mathcal P_LC_g\mathcal P_L\|_1\to0 .
+\]
+\item For $\tau\in\R$ put $e_{\tau,L}=(2L)^{-1/2}1_{[-L,L]}e^{-i\tau t}$. Then $\|Q_\Lambda e_{\tau,L}\|^2\to0$ if $\frac12+i\tau$ is a zero, and $\|Q_\Lambda e_{\tau,L}\|^2\to1$ if it is not, locally uniformly on the open set of these $\tau$. If $\frac12+i\gamma$ is a zero of multiplicity $m$, then $\|Q_\Lambda e_{\gamma+x/L,L}\|^2\to1-\sum_{k<m}(2k+1)\mathsf j_k(x)^2$ locally uniformly in $x\in\R$, where $\mathsf j_k$ are the spherical Bessel functions; for a simple zero this is $1-(\sin x/x)^2$.
+\item All zeros are on the line if and only if $\|C_\phi^*(D_L-P_{I,L})C_\phi\|_1\to0$ for one $\phi\ne0$ as in \textup{(i)}; then it tends to zero for all of them. In this case let $g$ be a real measurable function, continuous at the ordinates of the zeros, for which $(1+|\tau|)^{1+\kappa}g(\tau)$ is bounded for some $\kappa>0$. The eigenvalues of the trace class operator $D_L^{1/2}C_gD_L^{1/2}$, the positive ones in decreasing and the negative ones in increasing order, converge in $\ell^1$ to the numbers $g(\gamma_\rho)$, each taken $m_\rho$ times, in the same order; and $\det(1-zD_L^{1/2}C_gD_L^{1/2})\to\prod_\rho(1-zg(\gamma_\rho))^{m_\rho}$, locally uniformly in $z\in\C$.
+\end{enumerate}
+\end{theorem}
+Nothing is assumed about the zeros in (i) and (ii). If $g(\tau)=\tau$ on $[a,b]$ and $g=0$ elsewhere, where $0<a<b$ are not ordinates of zeros, then the eigenvalues in (iii) which do not tend to zero tend to the ordinates in $[a,b]$ themselves: the zeros are limits of eigenvalues of compressions to the defect of a bounded spectral truncation of the generator of the scaling. This is a statement about these bounded operators, not about compressions of the unbounded generator to the range of the defect; Theorem~\ref{thm:eigenvalues} is a sharper form of it, in which the generator itself is compressed to a space of smooth functions. Connes describes the zeros on the line as an absorption spectrum, as missing spectral lines \citep[Introduction]{connes1999}, and the same is said in \citet[pp.~353--356]{connesmarcolli2008}, where the lines have a natural width, due to the cutoffs among other things; (ii) is a statement of this kind for each frequency, and the width is of the order of $1/\log\Lambda$. For the $L$-functions of $H^m$ of varieties over number fields \citet[Remark~2.63, p.~433]{connesmarcolli2008} expect that the zeros appear as an absorption spectrum, and say that this remains conjectural; in the sense of (ii) it is true for every such $L$-function, in the normalization with the centre $\frac12$, which has the expected continuation and functional equation with at most simple poles, since its gamma factor is a product of functions $\GR(s+\mu)$, $\mu\geq0$ (for example for elliptic curves over $\Q$, by modularity). Their Conjecture~2.61 is about another space, with one copy for every Hodge component. In degree one, with sharp cutoffs, the first part of (i), (ii) and a form of (iii) are also in \citet{cutoffQ}.
+\begin{theorem}[The completed function as a limit of determinants]\label{thm:determinant}
+Let the cutoffs be as in Theorem~\ref{thm:operator}, $g_0(\tau)=(\tau^2+\frac14)^{-1}$, and let $\xi^\circ$ be $\xi$ without its poles (multiplied by $s$ or $s-1$ where there is one); suppose that $\xi^\circ(0)\xi^\circ(1)\ne0$. For every $\Lambda$
+\[
+ \Delta_\Lambda(s)=\det\bigl(1-s(1-s)D_L^{1/2}C_{g_0}D_L^{1/2}\bigr)
+\]
+is an entire function all of whose zeros are on the critical line. All zeros of $\xi$ are on the critical line if and only if, locally uniformly in $s$,
+\[
+ \lim_{\Lambda\to\infty}\Delta_\Lambda(s)=\frac{\xi^\circ(s)\,\xi^\circ(1-s)}{\xi^\circ(0)\,\xi^\circ(1)} .
+\]
+If this is so, $\widetilde\xi=\xi$ and $\xi(\frac12)\ne0$, the determinants which are formed with $g_01_{(0,\infty)}$ in the place of $g_0$ converge to $\xi^\circ(s)/\xi^\circ(0)$; for the zeta function, to $s(s-1)\pi^{-s/2}\Gamma(\frac s2)\zeta(s)$.
+\end{theorem}
+\begin{corollary}[Number fields]\label{cor:fields}
+Let $F$ be a number field, $C_F=\mathbb A_F^\times/F^\times$ its id\`ele class group and $C_F^1$ the compact subgroup of norm one, with a splitting $C_F=C_F^1\times\R_+^\times$. For a Bruhat function on $C_F$ which involves finitely many characters of $C_F^1$,
+$h(u,e^t)=\sum_{\chi\in X}h_\chi(t)\overline{\chi(u)}$ with $X$ a finite set of characters of $C_F^1$ and $h_\chi\in C_c^\infty(\R)$ (for $F=\Q$, where $C_\Q^1=\widehat\Z^\times$, every Bruhat function of compact support is of this form), put
+\[
+ T_\Lambda(h)=2\log\Lambda\,h(1,1)-\sum_{\chi\in X}\Tr(\mathcal Q_{\chi,\Lambda}R(h_\chi))+H_1(\tfrac12)+H_1(-\tfrac12),
+\]
+where $\mathcal Q_{\chi,\Lambda}=Q_{\chi,\Lambda}$ and $R=V$ for $\chi\ne1$, with smooth cutoffs in time. Here $h_1=H_1=0$ if the principal character does not belong to $X$. Then $\lim T_\Lambda(h)=\sum_{\chi\in X}\mathfrak B_\chi(h_\chi)$, without a hypothesis on the zeros. It is Weil's distribution
+$\sum_\chi\sum_{\rho}m_\rho H_\chi(\rho-\frac12)$ for every such function if and only if the Riemann hypothesis holds for every Hecke $L$-function of $F$. If $F$ is abelian over $\Q$, or totally real, or CM, it is Weil's distribution for all $h$ with sectors $\chi=\chi_0\circ N_{F/\Q}$, $\chi_0$ a Dirichlet character, the
+principal one among them, by Alp\"oge's theorem in the first case and by \citet[Theorems 1.1 and 1.4]{axiom2026} in the others; and if $F$ is totally real also for the sectors of finite order which have the same sign at all real places \citep[Theorem 1.3]{axiom2026}. In these sectors the second part of Theorem~\ref{thm:operator}\textup{(iii)} and the limit in Theorem~\ref{thm:determinant} are theorems.
+With sharp cutoffs the limit is the same for all sectors if $[F:\Q]\leq3$, for the sectors $\chi_0\circ N_{F/\Q}$ if $[F:\Q]=4$, and for all sectors whose $L$-function has its zeros on the line, so for those just named; and the Riemann hypothesis holds for every Hecke $L$-function of $F$ if and only if, with sharp cutoffs, the theta images are square integrable in every sector and $\lim T_\Lambda(h)$ is Weil's distribution for every such function.
+\end{corollary}
+\begin{proof}
+A character of $C_F^1$ is a unitary Hecke character trivial on $\R_+^\times$, so Theorem~\ref{thm:main} applies to each. Haar orthogonality on $C_F^1$ and $h(1,1)=\sum_\chi h_\chi(0)$ give the first assertion, Theorem~\ref{thm:equivalence} the
+second. For $\chi=\chi_0\circ N_{F/\Q}$, $L(s,\chi)$ is the Artin $L$-function of $\chi_0\otimes\operatorname{Ind}_F^{\Q}1$. If $F$ is abelian, it is the product of the $L$-functions of the primitive characters that induce $\chi_0\psi$, $\psi$ running over the characters of $\operatorname{Gal}(F/\Q)$, at most one of which is $\zeta$; their zeros are on the line
+\citep{alpoge2026,mitverification,grhlean}. The theorems of \citet{axiom2026} are for the $L$-functions without the Euler factors at the primes which divide the modulus; these factors have no zeros in $\Re s>0$. They are deduced there, and the deduction is formalized in Lean, from three theorems of the literature, the averaged Colmez formula and the Brumer--Stark theorems away from $2$ and over $\Z$. The statements on sharp cutoffs follow from Theorems~\ref{thm:sharp} and~\ref{thm:equivalence}. Let $F$ be a quartic field which is not abelian. Then $\operatorname{Ind}_F^{\Q}1$ is the sum of $1$, a quadratic character and an irreducible representation of dimension two, when the Galois group of the closure is dihedral, and the sum of $1$ and an irreducible representation of dimension three, when it is $A_4$ or $S_4$. These representations of dimension two and three are induced from a character of a subgroup of index two or three (for $S_4$ from a quadratic character of a dihedral subgroup), so that their $L$-functions and those of their products with $\chi_0$ are Hecke $L$-functions of quadratic or cubic fields,
+which are entire; Proposition~\ref{prop:products}(b) gives (M).
+\end{proof}
+\begin{corollary}[Automorphic $L$-functions]\label{cor:forms}
+For the $L$-function of a cuspidal automorphic representation of $GL_n$, $n\geq2$, over a number field, and of an Artin representation with entire $L$-function, and smooth cutoffs in time,
+$2\log\Lambda\,h(0)-\Tr(Q_\Lambda V(h))$ converges to the sum of the harmonic measures of all zeros, without a hypothesis on them; the limit is the sum over the zeros in the explicit formula for every $h$ if and only if the Riemann hypothesis holds
+for this $L$-function, and this is also equivalent to the formula with sharp cutoffs in the sense of Theorem~\ref{thm:equivalence}.
+\end{corollary}
+\emph{What is not proved here.} The cutoffs of Section~\ref{subsec:cutoff} are defined in each sector, by the transform of its gamma factor. That their direct sum over the characters of $C_F^1$ is a simultaneous cutoff in time and frequency on the ad\`ele class space of $F$ in the sense of \citet{connes1999}, the units of $F$ included, is not proved here. Nor is Corollary~\ref{cor:fields} for Bruhat functions which involve infinitely many characters of $C_F^1$, as they do when $F$ has a complex place or more than one archimedean place: this needs bounds which are uniform in the archimedean parameters of the characters, and the constants in Theorems~\ref{thm:tight} and~\ref{thm:epsilon} are for a fixed datum.
+
+\subsection{The zeros on the line as eigenvalues}
+In Theorem~\ref{thm:operator}(iii) nothing is said about the rate, and because of the edges of the window it cannot be expected to be better than $1/\log\Lambda$. Through a window which vanishes near its ends the ordinates are approached faster than every power of $1/\log\Lambda$; and then only the zeros on the line are seen, so that nothing has to be assumed about the others.
+\begin{theorem}\label{thm:eigenvalues}
+Let the cutoffs be as in Theorem~\ref{thm:operator}. Let $w\in C_c^\infty((-1,1))$ be real, $w\ne0$, and $w_L(t)=w(t/L)$; let $\phi\in C_c^\infty(\R)$ be real with $\phi=1$ in a neighbourhood of the interval $[a,b]$, such that no zero on the line has its ordinate in the support of $\phi$ and outside of $(a,b)$; and let $M$ be the number of the zeros on the line with ordinates in $(a,b)$, with their multiplicities. The operators
+\[
+ \mathcal D_\Lambda=w_L\,C_\phi(1-Q_\Lambda)C_\phi\,w_L
+\]
+of $L^2(\R)$ are positive and of trace class. There is $c_0>0$ such that for large $\Lambda$ exactly $M$ of their eigenvalues are greater than $c_0$, and the sum of the others is $O(L^{-N})$ for every $N$. Let $\mathcal R_\Lambda$ be the span of the eigenfunctions of these $M$ eigenvalues. It consists of smooth functions, and the eigenvalues of the compression of $i\,d/dt$ to $\mathcal R_\Lambda$ are, in increasing order, the ordinates in $(a,b)$ of the zeros on the line, each taken $m_\rho$ times, up to $O(L^{-1})$; at a simple zero the difference is $O(L^{-N})$ for every $N$. More precisely, at a zero $\frac12+i\gamma$ of multiplicity $m$ the $m$ eigenvalues near $\gamma$ are $\gamma+\mu_k/L+O(L^{-N})$, where the real numbers $\mu_1,\ldots,\mu_m$ depend only on $w$ and $m$ (they are given in the proof); for $m=2$ they are $\pm\frac{M_0}{2}(M_0M_2-M_1^2)^{-1/2}$, $M_k=\int w(x)^2x^kdx$, so that the rate $1/L$ is attained. If $w$ and $\phi$ are in the Gevrey class of order $s>1$, then $O(L^{-N})$ may be replaced by $O(e^{-\kappa L^{1/s}})$, with some $\kappa>0$.
+\end{theorem}
+Here $C_\phi=V(h)$ with $\widehat h=\phi$. The theorem holds for every datum, whatever its zeros are: those off the line, which contribute their harmonic measures to the trace of $C_\phi^*D_LC_\phi$, live at the two ends of the window, where $w_L$ vanishes. \citet[Sections 3 to 5]{connesconsani2023} compress the generator, on a circle of length $2\log\lambda$, to the orthogonal complement of the theta images of prolate functions, and find that the low eigenvalues, which vary with $\lambda$, resemble the zeros of zeta and agree with them at special lengths. Here the ends are not joined but removed, the subspace has the dimension of the number of the zeros, and for every large $\Lambda$ the eigenvalues agree with the zeros up to the error in the theorem.
+
+\subsection{Earlier work and what is new}
+Connes's lemma is \citet[Section VIII, Lemma~3]{connes1999}; he specifies the cutoff over $\Q$ by prolate functions after his equation (33). The case of $\Q$, all Dirichlet characters, with sharp cutoffs, is \citet{cutoffQ}, which we use: its endpoint
+criterion (Theorem 7.1), its lemma on critical window packets (7.2), its finite-packet formula (2.2), and its moving-window estimate (9.1, 9.2), whose proofs do not depend on the degree. \citet[Theorem 3.2]{burnol2001} identifies the one-sided closures for
+every number field and every Gr\"ossencharakter. Meyer's realization \citep{meyer2005} is for every global field and gives ordinary evaluation at the zeros. The first part of Connes's paper, the spectral realization of the critical zeros for every global field \citep[see also][Theorem~2.47, p.~408]{connesmarcolli2008}, has been extended to automorphic $L$-functions by \citet[Theorem~2]{soule2001}, \citet{deitmar2001} and \citet{jiangluo2023}; for a cuspidal representation of $GL_n$ over $\Q$ our transform $\mathcal K$ is the archimedean Fourier operator on $GL_1$ of the last two authors, and their Poisson summation formula is the Voronoi formula \eqref{eq:voronoi}. The cutoff is not treated there. For the circular prolate functions, which are selected when $\gamma$ is one complex factor, see \citet{slepian1964}. For the zeta function \citet{ccm2025} construct self-adjoint operators, rank-one perturbations of the scaling operator on an interval $[\lambda^{-1},\lambda]$ which depend on the primes up to $\lambda^2$, whose spectra agree numerically with the lowest zeros to a great accuracy; they propose to prove that the regularized determinants converge to Riemann's $\Xi$, which would give the Riemann hypothesis by Hurwitz's theorem. Theorem~\ref{thm:determinant} has this form, with the Riemann hypothesis as an assumption for the convergence, but its operators are others: they are compressions to the defect, and they approach the zeros slowly, since a window of length $2\log\Lambda$ resolves frequencies up to $1/\log\Lambda$. In Theorem~\ref{thm:eigenvalues} the approach is faster than every power of $1/\log\Lambda$, for compressions of the generator to subspaces which the defect determines. For the operators of \citet{ccm2025} the convergence stays open.
+
+Three things are different from degree one. The raw transform is not a Fourier transform on the line; the truncated sums $\sum_{n\leq x}a(n)$ are not bounded; and $f$ is not bounded on the line by a power smaller than $\frac12$, so that the theta map is not defined in $L^2$ on a function with a jump. The first is met by Theorem~\ref{thm:leak}, the second by windows with a smooth lower end, for which the truncated sums are smaller than every power (Lemma~\ref{lem:kernel}), together with the observation that on a short strip below $-L$ only the orthonormality of the theta columns is needed (Lemma~\ref{lem:tail}), and the third by smoothing the edge in time. The constants in Theorem~\ref{thm:leak} do not depend on the shape of the edge.
+Nothing is assumed about the size of the coefficients beyond absolute convergence somewhere, or about an Euler product. The condition \eqref{eq:M} belongs to the sharp cutoff: it says that the theta image of a function with a jump is square integrable. Earlier forms of such results for special functions of degree two and three used lower bounds for Gram matrices.
+For a gamma factor $\Gamma(s+\alpha/2)$ with real $\alpha\geq0$,
+with any imaginary norm twist removed, write $H_c$ for the Hankel transform with kernel
+$cJ_\alpha(2c\sqrt{uv})$. The sharp scalar concentration operator here is
+\[
+ P_\Lambda H_{2\pi}P_{\Lambda/N}H_{2\pi}P_\Lambda
+ =P_\Lambda H_{2\pi/\sqrt N}P_\Lambda
+                    H_{2\pi/\sqrt N}P_\Lambda .
+\]
+Thus it agrees, after normalization, with the symmetric Hankel cutoff in
+those earlier papers: $\alpha=0$ for the finite-order Eisenstein-field
+sectors and $\alpha=k-1$ for holomorphic forms of weight $k$. Selecting eigenvalues at least $\nu$, instead of
+strictly greater than $\nu$, is also permitted by the spectral bounds
+in the present proof. The earlier threshold $1-\Lambda^{-56}$ is a
+different family; its quantitative Gram, leakage and polar-graph
+estimates remain separate results. For the cuspidal representations of $GL_n$ over $\Q$ and all $n\geq2$ there is another cutoff, on one type of spherical harmonics of the matrix space $M_n(\R)$, with the limits in the matrix norm and in the band of its Fourier transform; a run of ours (see the note on method) has the same limit for it.
+
+\section{The transform of a gamma factor}
+\subsection{The kernel}
+For functions on $(0,\infty)$ use the variables $u=\Lambda x^d$ and $v=\Lambda^{-1}(y/2\pi d)^d$, with $w(x)=(d\Lambda x^{d-1})^{1/2}\psi(\Lambda x^d)$; $v\leq R$ is $y\leq c$. Then $\mathcal K$ becomes
+\[
+ Tw(y)=\int_0^\infty k(xy)w(x)dx,\qquad k(z)=d(2\pi d)^{-d/2}z^{(d-1)/2}k_d\bigl((z/2\pi d)^d\bigr),
+\]
+where $k_d$ has the Mellin transform $\widetilde\gamma(s)/\gamma(1-s)$; $B_R$ becomes $B=T^*1_{(0,c)}T$, with range $\mathcal{PW}$, and we write $p$ also for the function $p(x^d)$ of $x$, which is $1$ on $[0,\frac12]$ and $0$ on $[1,\infty)$. Write $\theta=z\,d/dz$ and $\omega(z)=\min(1,z)^{\eta_0-1/2}$, where $0<\eta_0\leq\frac12$ is fixed and small.
+\begin{lemma}\label{lem:kernel0}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $|\theta^ik(z)|\leq C_i(1+z)^i\omega(z)$ for $z>0$, if $\eta_0$ is small enough. There are $b_\pm$ with $|\theta^ib_\pm(z)|\leq C_i$ and $b_\pm(z)=\beta_\pm z^{i\kappa_0}+O(1/z)$, $\beta_\pm\ne0$, $\kappa_0\in\R$, such that $k(z)=e^{iz}b_+(z)+e^{-iz}b_-(z)+r(z)$ for $z\geq1$ and $\theta^ir(z)=O(z^{-A})$ for all $i,A$.
+\item $z^{2d}k=(-1)^dP(\theta)k$ with $P(\theta)=\prod_j\bigl(\theta-\frac{d-1}2-d\overline{\mu_j}\bigr)\bigl(\theta-\frac{d-1}2-d+d\mu_j\bigr)$, and $P(2d-1-\overline\theta)=\overline{P(\theta)}$.
+\item There are constants $p_{ij}$, $i+j\leq2d-1$, such that for $x\ne x'$
+\[
+ B(x,x')=\int_0^c\overline{k(xy)}k(x'y)dy=\frac{c^{1-2d}}{x'^{2d}-x^{2d}}\sum_{i+j\leq2d-1}p_{ij}\,(\theta^ik)(cx')\,\overline{(\theta^jk)(cx)} .
+\]
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Write $\kappa(s)=\widetilde\gamma(s)/\gamma(1-s)$; on $\Re s=\sigma$ its modulus is $\asymp|s|^{d(\sigma-1/2)}$ away from the poles, which are at $-\overline{\mu_j}-2m$, $m\geq0$. Moving the line of the inverse Mellin transform far to the left one finds $k_d(X)=O(X^{\min\Re\mu_j}(1+|\log X|)^d)$ for $X\to0$, with all $\theta$-derivatives; as $\Re\mu_j>-\frac12$, this is the bound for $z\leq1$. For $X\to\infty$ let $A\geq1$. By Stirling's formula, on the line $\Re s=\frac12+\frac Ad$ and for every $l_0$
+\[
+ \kappa(s)=\sum_\pm\sum_{l<l_0}C_{\pm,l}(2\pi d)^{-ds}\,\Gamma\bigl(ds-\tfrac{d-1}2+i\kappa_0-l\bigr)e^{\mp i\pi ds/2}+O(|s|^{A-l_0})
+\]
+as $|\Im s|\to\infty$, with $C_{\pm,0}\ne0$: each of the two exponentials accounts for one end of the line and is exponentially small at the other. Now $\frac1{2\pi i}\int\Gamma(ds+b)e^{\mp i\pi ds/2}(2\pi d)^{-ds}X^{-s}ds=\frac1d(\pm i z)^be^{\mp iz}$ for $z=2\pi dX^{1/d}$, on a line to the right of the poles; on the line $\Re s=\frac12+\frac Ad$ the two sides differ by finitely many powers $X^{-s'}$ with $\Re s'>\frac12+\frac Ad$. The remainder contributes $O(X^{-1/2-A/d})$, with any number of $\theta$-derivatives if $l_0$ is large. As $z^{(d-1)/2}X^{-1/2-A/d}=O(z^{-1/2-A})$ and $A$ is arbitrary, $k$ has the asymptotic series $\sum_\pm e^{\pm iz}\sum_lc_{\pm,l}z^{i\kappa_0-l}$, with its derivatives; $b_\pm$ are symbols with these series.
+(ii) From $\GR(s+2)=\frac s{2\pi}\GR(s)$ we get $\kappa(s+2)=(2\pi)^{-2d}\prod_j(s+\overline{\mu_j})(\mu_j-1-s)\,\kappa(s)$, so $(2\pi)^{2d}X^2k_d=\prod_j(-\theta_X+\overline{\mu_j})(\theta_X+\mu_j-1)k_d$; insert $\theta_X=\theta_z/d$, and shift $\theta_z$ by $\frac{d-1}2$. The symmetry is read off from the factors.
+(iii) By (ii) $\mathcal L=(-1)^dy^{-2d}P(y\partial_y)$ satisfies $\mathcal L_yk(x'y)=x'^{2d}k(x'y)$; its formal adjoint in $L^2(dy)$ is $(-1)^d\overline P(-y\partial_y-1)y^{-2d}=(-1)^dy^{-2d}\overline P(2d-1-y\partial_y)=\mathcal L$. So $(x'^{2d}-x^{2d})k(x'y)\overline{k(xy)}$ is the derivative of a bilinear concomitant
+$\Phi(y)=y^{1-2d}\sum p_{ij}(\theta^ik)(x'y)\overline{(\theta^jk)(xy)}$. It is integrable at $0$ by (i), so $\Phi$ has a limit $\Phi_0(x,x')$ there, and $\Phi_0$ vanishes: the kernel of $B$ is $(\Phi(c)-\Phi_0)/(x'^{2d}-x^{2d})$; for $c\to\infty$, $B\to1$ strongly, so it tends to zero against $\varphi\otimes\varphi'$ with $\varphi,\varphi'\in C_c^\infty(0,\infty)$ of disjoint supports; the part with $\Phi(c)$ does so by (i) and the Riemann--Lebesgue lemma; so $\Phi_0(x,x')=0$ for $x\ne x'$.
+\end{proof}
+
+\subsection{The leakage inequality}
+\begin{theorem}[Leakage is controlled by weighted mass]\label{thm:leak}
+Let $k$ be as above, $0<\nu\leq\frac12$ and $\kappa\geq0$. There are $C$ and $c_0$ such that for
+$c\geq c_0$, every measurable $p$ on $[0,\infty)$ with $0\leq p\leq1$, $p=1$ on $[0,\frac12]$, $p=0$ on $[1,\infty)$, and every subspace $\mathcal N\subset\mathcal{PW}$ spanned by eigenfunctions of $BpB$, with eigenvalues at least $\nu$ on $\mathcal N$ and
+at most $1-\nu$ on its orthogonal complement in $\mathcal{PW}$,
+\[
+ \int_0^\infty(1-p)|w|^2dx\leq C\int_0^1p^2|w|^2x^\kappa dx\qquad(w\in\mathcal N).
+\]
+\end{theorem}
+\begin{proof}
+Fix an integer $K$ with $4dK>\kappa$. Let $w\in\mathcal N$, $\lambda^2=\int(1-p)|w|^2$, $m^2=\int p^2|w|^2x^\kappa$, and let $\Pi$ be the orthogonal
+projection of $\mathcal{PW}$ onto $\mathcal N$. Since the eigenfunctions are orthogonal for the forms $\int p|w|^2$ and $\int(1-p)|w|^2$,
+\begin{equation}\label{eq:facts}
+ \int(1-p)|n|^2\leq(\nu^{-1}-1)\int p|n|^2\ (n\in\mathcal N),\qquad\|g-\Pi g\|^2\leq\nu^{-1}\int(1-p)|g|^2\ (g\in\mathcal{PW}).
+\end{equation}
+Let $0<\rho\leq\frac1{16}$ and $c\geq1/\rho$. Choose smooth functions $\eta,\eta_a$ on $[0,\infty)$ with values in $[0,1]$, $\eta=1$ on $[0,\rho]$, $\eta=0$ on
+$[2\rho,\infty)$, $\eta_a=1$ on $[0,\rho/4]$, $\eta_a=0$ on $[\rho/2,\infty)$. On their supports $p=1$.
+
+\emph{Step 1.} Put $r=(1-B)(\eta w)$, $w_1=B(\eta w)$, $w_2=w-w_1=(1-\eta)w+r$. Where $p<1$ we have $\eta w=0$ and $w_1=-r$, so
+$\int(1-p)|w_1|^2\leq\|r\|^2$ and $\|w_1-\Pi w_1\|\leq\nu^{-1/2}\|r\|$ by \eqref{eq:facts}; since $w\in\mathcal N$, also $\|w_2-\Pi w_2\|\leq\nu^{-1/2}\|r\|$. Put $n=\Pi w_2$, $A_1=(\nu^{-1}-1)^{1/2}$ and $A_2=(A_1+1)(1+\nu^{-1/2})$. Then
+\[
+ \lambda\leq\|r\|+A_1\|p^{1/2}n\|+\nu^{-1/2}\|r\|\leq A_1\|p^{1/2}(1-\eta)w\|+A_2\|r\| .
+\]
+For $0<\varepsilon<\frac12$ we have $p\leq\varepsilon^{-1}p^2$ where $p\geq\varepsilon$, and $p\leq2\varepsilon(1-p)$ where $p<\varepsilon$; so $\|p^{1/2}(1-\eta)w\|^2\leq\varepsilon^{-1}\rho^{-\kappa}m^2+2\varepsilon\lambda^2$. With $A_1^2\cdot2\varepsilon\leq\frac1{16}$,
+\begin{equation}\label{eq:step1}
+ \lambda\leq\tfrac14\lambda+C_\rho m+A_2\|r\| .
+\end{equation}
+
+\emph{Step 2.} As $Bw=w$, $r=[\eta,B]w$. Write $w=\eta_aw+y_0+y_1$ with $y_0=1_{p\geq1/2}(1-\eta_a)w$, $y_1=1_{p<1/2}w$; $\|y_0\|\leq2(\rho/4)^{-\kappa/2}m$,
+$\|y_1\|\leq\sqrt2\lambda$, and $y_1$ lives on $x\geq\frac12$. We have $[\eta,B]y_1=\eta By_1$. For $x\leq2\rho$, $x'\geq\frac12$, Lemma~\ref{lem:kernel0} gives $|B(x,x')|\leq C\omega(cx)/x'$, so the Hilbert--Schmidt norm of $\eta B1_{x'\geq1/2}$ is at most $C\rho^{1/2}$. Next,
+$[\eta,B]\eta_aw=-(1-\eta)B\eta_aw$. For $x\geq\rho$, $x'\leq\rho/2$ expand $(x^{2d}-x'^{2d})^{-1}=\sum_{l<K}x'^{2dl}x^{-2d(l+1)}+x'^{2dK}x^{-2dK}(x^{2d}-x'^{2d})^{-1}$. With
+\[
+ f_j(x)=c^{-j}(\theta^jk)(cx),\quad g_j(x')=c^{j+1-2d}\sum_{i\leq2d-1-j}p_{ij}(\theta^ik)(cx'),\quad M_{jl}=\int x'^{2dl}g_j\,\eta_aw\,dx',
+\]
+$|f_j(x)|\leq C_\rho x^j$ for $x\geq\rho$ and $|g_j(x')|\leq C\omega(cx')(1+x')^{2d-1-j}$, this gives for $x\geq\rho$
+\begin{equation}\label{eq:far}
+ B\eta_aw(x)=-\sum_{j<2d}\overline{f_j(x)}\sum_{l<K}M_{jl}x^{-2d(l+1)}+O_\rho(m\,x^{-2dK-1}),
+\end{equation}
+because $\int_0^1x'^{2dK}\omega(cx')|\eta_aw|dx'\leq m(\int_0^1x'^{4dK-\kappa}\omega(cx')^2dx')^{1/2}$. Hence
+\begin{equation}\label{eq:step2}
+ \|r\|\leq C\rho^{1/2}\lambda+C_\rho m+C_\rho\sum_{j,l}|M_{jl}|.
+\end{equation}
+
+\emph{Step 3.} On $\rho\leq x\leq2\rho$ we have $w=Bw=B\eta_aw+By_0+By_1$, where $w$ and $By_0$ have norm at most $C_\rho m$ and
+$By_1(x)=\sum_j\overline{f_j(x)}\,\beta_j(x^{2d})$, $\beta_j(\zeta)=\int_{1/2}^\infty g_j(x')y_1(x')(x'^{2d}-\zeta)^{-1}dx'$.
+The functions $\beta_j$ are analytic in $|\zeta|<4^{-d}$ with Taylor coefficients at most $C4^{dl}\lambda$. Keep $J\geq1$ of them and put
+\[
+ \Phi_j(x)=-\sum_{l<K}M_{jl}x^{-2d(l+1)}+\sum_{l<J}\beta_{j,l}x^{2dl}.
+\]
+By \eqref{eq:far}, $\|\sum_j\overline{f_j}\Phi_j\|_{L^2(\rho,2\rho)}\leq C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. By Lemma~\ref{lem:kernel0}(i), on $[\rho,2\rho]$,
+\[
+ f_j(x)=x^j\bigl(i^jb_+(cx)e^{icx}+(-i)^jb_-(cx)e^{-icx}\bigr)+O_\rho(c^{-1}).
+\]
+So with
+\[
+ \Psi_\pm(x)=\sum_j(\mp i)^jx^j\Phi_j(x)
+\]
+one integration by parts gives $\|\sum_j\overline{f_j}\Phi_j\|^2=|\beta_+|^2\|\Psi_+\|^2+|\beta_-|^2\|\Psi_-\|^2+O_{\rho,J}(c^{-1})(\|\Psi_+\|^2+\|\Psi_-\|^2)$ in $L^2(\rho,2\rho)$: the exponents $j-2d(l+1)$ and $j+2dl$ with $0\leq j<2d$ are distinct integers, so the coefficients of $\Psi_\pm$ are, up to powers of $i$, the $M_{jl}$ and $\beta_{j,l}$, in a space of dimension depending on $J$ only.
+Hence for $c\geq c_0(\rho,J)$ both $\Psi_\pm$ are bounded by $C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. The coefficient bound used here admits an explicit proof. If $P$ has
+ degree at most $D$, expand it in the orthonormal shifted Legendre basis
+$q_j(t)=\sqrt{2j+1}\,P_j(2t-3)$ of $L^2([1,2])$.
+All roots of $q_j$ lie in $(1,2)$, so its coefficients alternate in sign
+and their absolute sum is $|q_j(-1)|=\sqrt{2j+1}\,P_j(5)$.
+The integral representation of the Legendre polynomial gives
+$P_j(5)\leq(5+\sqrt{24})^j<10^j$. Thus Cauchy--Schwarz gives
+\[
+ \sum_k|[t^k]P(t)|
+ \leq\|P\|_{L^2(1,2)}
+       \Bigl(\sum_{j=0}^D(2j+1)100^j\Bigr)^{1/2}
+ \leq(D+1)10^D\|P\|_{L^2(1,2)}
+ \leq20^D\|P\|_{L^2(1,2)}
+\]
+for $D\geq1$; the constant case is immediate. In particular the
+$25^D$ bound used below is valid.
+With $x=\rho t$, applied to $t^{2dK}\Psi_\pm(\rho t)$,
+\[
+ |M_{jl}|\leq C_{\rho,J}m+C\rho\,(100\rho)^{2dJ}\lambda ,
+\]
+where $C$ depends on $K$ and $d$ only. Choose $\rho$ so small that $A_2C\rho^{1/2}\leq\frac14$ and $100\rho\leq\frac12$, then $J$ so large that the total contribution of the terms $C\rho(100\rho)^{2dJ}\lambda$ to $A_2\|r\|$ in \eqref{eq:step2} is at most $\lambda/4$, then $c_0$. Then \eqref{eq:step1} reads $\lambda\leq Cm+\frac34\lambda$.
+\end{proof}
+We apply this to $\mathcal N_\Lambda$, with $\min(\nu,1-\nu)$ for $\nu$. For $\kappa=0$ it gives $\|w\|^2\leq C\|pw\|^2$ on $\mathcal N_\Lambda$, as $|w|^2\leq4p^2|w|^2$ where $p\geq\frac12$ and $|w|^2\leq2(1-p)|w|^2$ elsewhere.
+
+\begin{lemma}\label{lem:raw}
+Write $U\psi(t)=e^{t/2}\psi(e^t)$. For $w\in\mathcal{PW}_R$, large $\Lambda$ and $j\geq0$, $\|1_{t<L}\partial_t^jUw\|\leq C_jc^j\|w\|$; and $\|\partial_t^jU(pw)\|\leq C_jc^j\|w\|$ for a smooth cutoff $p$.
+\end{lemma}
+\begin{proof}
+Let $w=T^*g_0$, $g_0\in L^2(0,c)$. Then $(x\partial_x)^jw(x)=\int_0^c\overline{(\theta^jk)(xy)}g_0(y)dy$. With a smooth function $\chi$, $\chi=0$ on $(0,\frac12)$, $\chi=1$ on $(1,\infty)$, write $\theta^jk=(1-\chi)\theta^jk+z^jh_j$. The operators with the kernels $((1-\chi)\theta^jk)(xy)$ and $h_j(xy)$ are bounded on $L^2(0,\infty)$: the first because $\int_0^1\omega(z)z^{-1/2}dz<\infty$, the second because by Lemma~\ref{lem:kernel0}(i) it is, up to the factors $x^{i\kappa_0}y^{i\kappa_0}$,
+a combination of the kernels $e^{\pm ixy}$ and of one which is $O(\min(1,(xy)^{-1}))$. On $x\leq1$, $y\leq c$ the factor $z=xy$ is at most $c$. So $\|(x\partial_x)^jw\|_{L^2(0,1)}\leq C_j(1+c)^j\|w\|$, and $u\partial_u=\frac1dx\partial_x$. For the second statement, the derivatives $(u\partial_u)^j$ of $p(u/\Lambda)$ are $O(\delta^{-j})=O(c^{aj})$.
+\end{proof}
+
+\section{The theta map}\label{sec:theta}
+With $U\psi(t)=e^{t/2}\psi(e^t)$ we have $\mathcal M\psi(\frac12+i\tau)=\widehat{U\psi}(\tau)$; write $C_m$ for the Fourier multiplier $m$ on $L^2(\R,dt)$. When a positive argument
+$x$ is used, $E\psi(x)$ is $E\psi(\log x)$. For $\psi\in C_c^\infty(0,\infty)$ the Mellin inversion formula and the functional equation give two identities. First, $\widehat{E\psi}(\tau)=f(\frac12+i\tau)\widehat{U\psi}(\tau)$: shift the contour
+from $\Re s=\sigma_0$ to $\Re s=\frac12$; the residue at the pole is the polar term. So $E=C_fU$ with $C_f$ the multiplier $f(\frac12+i\tau)$, and in this form $E$ is defined on all $\psi$ with $f(\frac12+i\tau)\widehat{U\psi}\in L^2$. Second,
+\begin{equation}\label{eq:voronoi}
+ E\psi(x)=\epsilon\,\widetilde E(\mathcal K\psi)\bigl((Nx)^{-1}\bigr),\qquad E=\epsilon J\widetilde E\mathcal K,\quad (Jg)(t)=g(-t-\log N),
+\end{equation}
+since by the functional equation $f(s)\mathcal M\psi(s)=\epsilon N^{1/2-s}\widetilde f(1-s)\,\widetilde\gamma(1-s)\gamma(s)^{-1}\mathcal M\psi(s)=\epsilon N^{1/2-s}\widetilde f(1-s)\mathcal M(\mathcal K\psi)(1-s)$ on $\Re s=\frac12$. Consequently, as $\log(NR)=L$,
+\begin{equation}\label{eq:supports}
+\begin{aligned}
+ &\psi\in C_c^\infty((0,\Lambda))&&\Longrightarrow&&E\psi(t)=-\varkappa\,I\psi\,e^{-t/2}\text{ for }t>L,\\
+ &\mathcal Kw\in C_c^\infty((0,R))&&\Longrightarrow&&Ew(t)=-\epsilon\widetilde\varkappa\sqrt N\,I(\mathcal Kw)\,e^{t/2}\text{ for }t<-L .
+\end{aligned}
+\end{equation}
+If one of the residues is not zero, $\gamma$ and $\widetilde\gamma$ have poles at $0$; so $I(\mathcal K\psi)=\widetilde\gamma(1)\gamma(0)^{-1}\mathcal M\psi(0)=0$ for $\psi\in C_c^\infty(0,\infty)$, and $I(\mathcal K^{-1}\psi)=0$.
+
+Let $b$ be such that $f(\frac12+i\tau)\ll(2+|\tau|)^b$. Then $C_f$ is bounded from the Sobolev space $H^s$, $s\geq b$, to $L^2$. If $p$ is a smooth cutoff and $w\in\mathcal{PW}_R$, $U(pw)$ is in every $H^s$ by Lemma~\ref{lem:raw}, so that $E(pw)\in L^2$ with $\|E(pw)\|\leq c^C\|w\|$; it is a limit in $H^s$ of functions $U\psi$, $\psi\in C_c^\infty((0,\Lambda))$, and $I$ is continuous on $L^2(0,\Lambda)$, so the first line of \eqref{eq:supports} holds for $\psi=pw$. In this and the next four sections $p$ is either a smooth cutoff, or the sharp one under the assumption, which will be verified in Section~\ref{sec:sharp} under \eqref{eq:M}, that
+\begin{equation}\tag{S}\label{eq:S}
+E(pw)\in L^2\text{ for }w\in\mathcal{PW}_R,\text{ as the limit of }E\psi_n\text{ with }\psi_n\in C_c^\infty((0,\Lambda)),\ \psi_n\to pw\text{ in }L^2 .
+\end{equation}
+
+\begin{proposition}[Theta control]\label{prop:control}
+There is a constant $C$ such that for large $\Lambda$ and every $w\in\mathcal N^0_\Lambda$
+\[
+ \int(1-p)|w|^2du\leq C\|E(pw)\|^2 .
+\]
+\end{proposition}
+\begin{proof}
+Let $\psi=pw$. Since $E\psi$ vanishes for $t>L$, $F(s)=\int E\psi(t)e^{(s-1/2)t}dt$ is analytic in $\Re s>\frac12$ and
+$\int|F(\sigma_0+i\tau)|^2\frac{d\tau}{2\pi}=\int|E\psi|^2e^{(2\sigma_0-1)t}dt\leq\Lambda^{2\sigma_0-1}\|E\psi\|^2$. There $F=f\cdot\mathcal M\psi$, and
+$\int|\mathcal M\psi(\sigma_0+i\tau)|^2\frac{d\tau}{2\pi}=\int|\psi|^2u^{2\sigma_0-1}du$. So $\int_0^\Lambda|\psi|^2(u/\Lambda)^{2\sigma_0-1}du\leq4|a(1)|^{-2}\|E\psi\|^2$. With $u=\Lambda x^d$ the left side is $\int p^2|w|^2x^\kappa dx$ with $\kappa=d(2\sigma_0-1)$, in the variable $x$, and Theorem~\ref{thm:leak} gives the assertion.
+\end{proof}
+
+\section{The lower bound from the zero jets}\label{sec:lower}
+Let $\rho=\beta+i\gamma$ be a zero of multiplicity $m$, $\alpha_\rho=\beta-\frac12$, and $0\leq j<m$. Let $0<\delta'\leq1$ and let $\upsilon$ be a smooth function on $\R$, $\upsilon=1$ on $[0,\infty)$, $\upsilon=0$ on $(-\infty,-\delta']$, $|\upsilon^{(i)}|\leq C_i\delta'^{-i}$. Put $\Psi(r)=r^j\upsilon(r)$. Its Laplace transform $\widehat\Psi(z)=\int\Psi(r)e^{-zr}dr$, $\Re z>0$, continues to $\C$ with a single pole, at $0$, of order $j+1$, and integration by parts gives for $|z|\geq1$, in every vertical strip and for every $B$,
+\begin{equation}\label{eq:psi}
+ |\widehat\Psi(z)|\ll|z|^{-j-1}(1+\delta'|z|)^{-B}.
+\end{equation}
+Put
+\[
+ H(u)=u^{\rho-1}\sum_{n\geq1}a(n)n^{-\rho}\,\Psi\bigl(\log(\Lambda u/n)\bigr)-\varkappa\Lambda^{1-\rho}\widehat\Psi(1-\rho)
+\]
+(a finite sum for each $u$; $\rho\ne1$ if $\varkappa\ne0$), so that for $\psi\in C_c^\infty((0,\Lambda))$, with $I\psi=0$ if $\varkappa\ne0$,
+\begin{equation}\label{eq:window}
+ \int E\psi(t)\,e^{(\rho-1/2)t}\,\Psi(t+L)\,dt=\int_0^\Lambda\psi\,H\,du
+\end{equation}
+(substitute $u=ne^t$).
+
+\begin{lemma}\label{lem:kernel}
+Let $\delta'=\Lambda^{-a'}$ with $0<a'<2/d$. Then $\int_{\Lambda/2}^\infty|H|^2du=O(\Lambda^{-A})$ for every $A$. The function $H$ is in $L^2(0,\infty)$, and $\int_0^\infty wH\,du=0$ for every $w\in\mathcal{PW}_R$, with $I(\mathcal Kw)=0$ if $\widetilde\varkappa\ne0$.
+\end{lemma}
+\begin{proof}
+For $\kappa$ large, $G(x)=\sum a(n)n^{-\rho}\Psi(\log(x/n))=\frac1{2\pi i}\int_{(\kappa)}f(\rho+z)x^z\widehat\Psi(z)dz$. Since $f$ vanishes at $\rho$ to order greater than $j$ (the gamma factor has no zeros), the integrand is regular at $z=0$; its only
+possible pole, at $z=1-\rho$, produces the polar term in $H$. Shift the line to $\Re z=-A$, where $A\geq\beta-1+\sigma_0$; by \eqref{eq:growth} and \eqref{eq:psi}
+\[
+ |G(x)-(\text{polar term})|\ll x^{-A}\int(2+|y|)^{d(A+1/2-\beta)}(1+|y|)^{-1}(1+\delta'|y|)^{-B}dy\ll x^{-A}\delta'^{-dA-C}.
+\]
+For $u\geq\Lambda/2$, $H(u)=u^{\rho-1}\cdot O((\Lambda u)^{-A}\Lambda^{a'(dA+C)})$, and $\int_{\Lambda/2}^\infty|H|^2du\ll\Lambda^{C'-A(4-2a'd)}$, where $A$ is arbitrary. For $u<e^{-1}\Lambda^{-1}$ the function is a constant (zero if $\varkappa=0$). So $H\in L^2$. Let $w=\mathcal K^{-1}g$ with $g\in C_c^\infty((0,R))$, and $\mathcal Mg(1)=I(g)=0$ if $\widetilde\varkappa\ne0$. Then $\mathcal Mw(s)=\gamma(s)\widetilde\gamma(1-s)^{-1}\mathcal Mg(1-s)$, which decreases rapidly on vertical lines and has no poles in $\Re s\geq\frac12$; so $w(u)=O(u^{-A})$ at infinity for every $A$. By \eqref{eq:supports} $Ew$ vanishes for $t<-L$, and $\Psi(t+L)=(t+L)^j$ for $t\geq-L$; so $\int wH$ is
+$\int Ew(t)e^{(\rho-1/2)t}(t+L)^jdt=(\partial_s+L)^j[f(s)\mathcal Mw(s)]_{s=\rho}$. Here $f\mathcal Mw=N^{-s/2}\xi(s)\cdot\mathcal Mg(1-s)/\widetilde\gamma(1-s)$, where the last factor is entire, vanishes at $0$ if $\widetilde\varkappa\ne0$, and at $1$ if one of the residues is not zero, as $\widetilde\gamma$ has a pole at $0$ then; so the product is entire and vanishes at $\rho$ to order greater than $j$. (There is no polar term in $Ew$ at $+\infty$: $\varkappa=0$, or $Iw=\gamma(1)\widetilde\gamma(0)^{-1}\mathcal Mg(0)=0$.) These $w$ are dense in $\mathcal{PW}_R$, or in its subspace $I(\mathcal Kw)=0$.
+\end{proof}
+
+\begin{theorem}\label{thm:lower}
+Let $v_{\rho,j,L}$ be the window vectors $1_{[-L,L]}e^{(\alpha_\rho-i\gamma)(t+L)}(t+L)^j$ for $\alpha_\rho<0$, $1_{[-L,L]}e^{(\alpha_\rho-i\gamma)(t-L)}(t-L)^j$ for $\alpha_\rho>0$, and
+$(2L)^{-1/2}1_{[-L,L]}e^{-i\gamma t}((t+L)/2L)^j$ for $\alpha_\rho=0$, $0\leq j<m_\rho$. Then $\|Q_\Lambda v_{\rho,j,L}\|^2\ll\Lambda^{-2/d+\varepsilon}$ for every $\varepsilon>0$. For every Schwartz function $\phi$ and $D_L=S_L-S_LQ_\Lambda S_L$,
+\[
+ \liminf_{\Lambda\to\infty}\Tr(D_LC_\phi C_\phi^*)\geq\int|\phi|^2d\mathfrak b,\qquad\mathfrak b=\sum_\rho m_\rho\mu_\rho .
+\]
+\end{theorem}
+\begin{proof}
+Let $w\in\mathcal N_\Lambda^0$ and $\psi=pw$. By \eqref{eq:S} (or its form for smooth cutoffs) \eqref{eq:window} holds for $\psi$, and $\int\psi H=\int pwH=-\int(1-p)wH$ by Lemma~\ref{lem:kernel}. As $p=1$ for $u\leq\Lambda/2$, Proposition~\ref{prop:control} gives
+\[
+ \Bigl|\int E\psi\,e^{(\rho-1/2)t}\,\Psi(t+L)\,dt\Bigr|\leq\Bigl(\int(1-p)|w|^2\Bigr)^{1/2}\Bigl(\int_{\Lambda/2}^\infty|H|^2\Bigr)^{1/2}=O(\Lambda^{-A})\|E\psi\| .
+\]
+As $E\psi$ runs over the range of $Q_\Lambda$ and vanishes for $t>L$, this is a bound for the norm of $Q_\Lambda$ on the vector $1_{t\leq L}$ times the conjugate of $e^{(\rho-1/2)t}\Psi(t+L)$. For $\alpha_\rho>0$ expand $(t-L)^j$ in powers of $t+L$. With the normalizations of the $v_{\rho,j,L}$ these vectors differ from $v_{\rho,j,L}$ on $(-L-\delta',-L)$ only, by a vector of norm $O(\delta'^{1/2})$. So $\|Q_\Lambda v_{\rho,j,L}\|\ll\delta'^{1/2}+O(\Lambda^{-A})$, for every $a'<2/d$.
+The second assertion follows as in \citet[Theorem~6.1]{cutoffQ}: for a finite packet of these vectors, with projection $P_X$, $\|(D_L^{1/2}-1)P_X\|\to0$, so $\liminf\Tr(D_LC_\phi C_\phi^*)\geq\lim\Tr(P_XC_\phi C_\phi^*)=\int|\phi|^2\sum_{\rho\in X}m_\rho d\mu_\rho$ by \citet[Theorem~2.2]{cutoffQ}; then monotone
+convergence. The sum $\mathfrak b$ is locally finite and integrates Schwartz functions, since the zeros lie in $1-\sigma_0<\Re s<\sigma_0$ and $O(\log(2+|T|))$ of them have $|\gamma-T|\leq1$, by Jensen's formula on discs about $\sigma_0+iT$.
+\end{proof}
+
+\section{The local limit}\label{sec:local}
+Let $p_1\in C_c^\infty((-1,1))$ be even, $0\leq p_1\leq1$, $p_1=1$ near $0$, $A=p_1(u/\Lambda)$ and $B=\mathcal K^{-1}p_1(v/R)\mathcal K$. For large $\Lambda$, $p=1$ on the support of $p_1$.
+\begin{lemma}[Capture]\label{lem:capture}
+For every $N$ there is $C_N$ such that for all $\psi_0\in L^2$, with $\phi=ABA\psi_0$,
+\[
+ \|\phi-B_R\phi\|+\|\phi-\Pi_\Lambda B_R\phi\|\leq C_Nc^{-N}\|\psi_0\|,\qquad\|C_fU(\phi-p\,\Pi_\Lambda B_R\phi)\|\leq C_Nc^{-N}\|\psi_0\| .
+\]
+The same holds with $\phi=D_\Lambda\beta$ and $\phi=\mathcal K^{-1}D_R\beta$, where $\beta\in C_c^\infty((0,1))$, $(D_r\beta)(u)=r^{-1/2}\beta(u/r)$, and $\|\beta\|$ in place of $\|\psi_0\|$, with constants which depend on $\beta$.
+\end{lemma}
+\begin{proof}
+First, $\|(1-B_R)AB\|=O(c^{-N})$. In the variables $x,y$ this is a bound for the operator with the kernel $\int k(xy)\overline{k(xy')}p_1(x^d)dx$ on $y>c$, $y'<(1-\varepsilon)c$, for some $\varepsilon>0$. As $TT^*=1$ it equals $-\int k(xy)\overline{k(xy')}(1-p_1(x^d))dx$ there, where $x\geq x_0>0$. Insert $k(xy)=e^{ixy}b_+(xy)+e^{-ixy}b_-(xy)+r(xy)$ and, where $xy'\geq1$, the same for $k(xy')$,
+with a smooth partition. All factors other than the exponentials lose a factor $x^{-1}$ under $\partial_x$, and the phase has a derivative of absolute value at least $y-y'\geq\varepsilon y$; so $N$ integrations by parts give $O_N(y^{-N}(1+\omega(x_0y')))$, and the Hilbert--Schmidt norm is $O(c^{-N})$. So $\|\phi-B_R\phi\|=O(c^{-N})\|\psi_0\|$. Let $w=B_R\phi$. As $(1-p)\phi=0$,
+$\int(1-p)|w|^2=\int(1-p)|w-\phi|^2\leq\|w-\phi\|^2$, and the second part of \eqref{eq:facts} gives $\|w-\Pi_\Lambda w\|=O(c^{-N})\|\psi_0\|$. This is the first assertion; and $p\Pi_\Lambda w-\phi=p(\Pi_\Lambda w-w)+p(w-\phi)$ is $O(c^{-N})\|\psi_0\|$ in $L^2$. For a smooth cutoff, the derivatives of order $j$ of $U(p\Pi_\Lambda w)$ are $O(c^j)\|\psi_0\|$ in $L^2$ by Lemma~\ref{lem:raw}, and those of $U\phi$ too, as $BA\psi_0\in\mathcal{PW}_R$. By interpolation $U(\phi-p\Pi_\Lambda w)$ is $O(c^{-N})\|\psi_0\|$ in $H^s$ for every $s$, and $C_f$ is bounded from $H^s$ for some $s$. For the sharp cutoff see Section~\ref{sec:sharp}.
+For $D_\Lambda\beta$ the same integrations by parts show that it is in the band up to $O(c^{-N})$. The function $w=\mathcal K^{-1}D_R\beta$ is in $\mathcal{PW}_R$, and on $x\geq\frac12$ it is $O((cx)^{-N})$ with all derivatives, by integrations by parts in $y$; so $\int(1-p)|w|^2=O(c^{-N})$, and $(1-p)w$ is $O(c^{-N})$ in $H^s$ for a smooth cutoff.
+\end{proof}
+
+\begin{lemma}[Closure]\label{lem:closure}
+The closure in $L^2(-\infty,0]$ of the theta images of the functions in $C_c^\infty((0,1))$, with $I\psi=0$ if $\varkappa\ne0$, is $M_+=\mathcal F^{-1}(B_fH^2)$, where $H^2$ is the Hardy space of $\Re s>\frac12$ and $B_f$ the Blaschke product of the zeros
+with $\Re\rho>\frac12$. The images of the dual family, with $Ig=0$ if $\widetilde\varkappa\ne0$, give the reflected space $M_-$ at the other endpoint, and its orthogonal complement belongs to the zeros with $\Re\rho<\frac12$.
+\end{lemma}
+\begin{proof}
+The closure is invariant under translations to the left, so it is an inner multiple of $H^2$. The transforms are $f(s)\mathcal M\phi(s)$, or $(1-s)f(s)\mathcal M\phi(s)$ for $\psi=(u\partial_u+1)\phi$ if $\varkappa\ne0$; their common zeros in $\Re s>\frac12$ are the zeros of $\xi$ there; they continue
+analytically across the line, so there is no singular factor; and since $a(1)\ne0$ and profiles may be supported near $u=1$, there is no common delay. For the dual family use \eqref{eq:voronoi}, $\widetilde a(1)\ne0$ and $NR=\Lambda$; $\widetilde\xi$ vanishes at $1-\rho$ when $\xi$ vanishes at $\rho$.
+\end{proof}
+
+\paragraph{The endpoint criterion being used.}
+We recall the precise statement of \citet[Theorem~7.1]{cutoffQ}.
+Put $\mathcal H_-=L^2(-\infty,0]$, $\mathcal H_+=L^2[0,\infty)$,
+$\mathsf A_L=S_LC_\phi$, and $(\tau_rg)(t)=g(t-r)$.
+Let $M_+\subset\mathcal H_-$ and $M_-\subset\mathcal H_+$ be closed,
+and let $K_\pm$ be their orthogonal complements in the indicated
+half-lines. For orthogonal projections $Q_L$, suppose:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item Finite-rank orthogonal input projections $P_L$ satisfy
+$\tau_{-L}P_L\tau_L\to0$ and $\tau_LP_L\tau_{-L}\to0$ strongly, and
+$\|(1-Q_L)\mathsf A_LP_L\|_2^2\to\sigma_\phi$.
+\item Fixed Hilbert--Schmidt operators $B_+,B_-$ have ranges in
+$\mathcal H_-,\mathcal H_+$, respectively, and
+\[
+\mathsf A_L(1-P_L)=F_L+\tau_LB_+\tau_{-L}
+                    +\tau_{-L}B_-\tau_L+o_{\mathcal S_2}(1),
+\]
+where $\|(1-Q_L)F_L\|_2\to0$ and
+$\|F_L\|_2\leq C(1+L)^D$ for one fixed $D$.
+\item For each fixed $v\in M_+$ and $v\in M_-$, respectively,
+$\|(1-Q_L)\tau_Lv\|\to0$ and
+$\|(1-Q_L)\tau_{-L}v\|\to0$.
+There are increasing finite-dimensional subspaces $K_{\pm,n}$ with
+dense union in $K_\pm$ such that, for each fixed $n$ and every $A>0$,
+\[
+\|Q_L\tau_LP_{K_{+,n}}\|+
+\|Q_L\tau_{-L}P_{K_{-,n}}\|=O_{n,A}(L^{-A}).
+\]
+\item $P_{K_+}C_\phi$ and $P_{K_-}C_\phi$ are Hilbert--Schmidt.
+\end{enumerate}
+Then
+\[
+\lim_{L\to\infty}\|(1-Q_L)\mathsf A_L\|_2^2
+=\sigma_\phi+\|P_{K_+}C_\phi\|_2^2+\|P_{K_-}C_\phi\|_2^2.
+\]
+We use that theorem, including its identification of the projected
+boundary operators; a bound for boundary norms alone would not
+identify the limit. No uniformity in an increasing zero packet is
+required: $L$ tends to infinity for each fixed packet first.
+
+\begin{theorem}\label{thm:local}
+For every $\phi\in C_c^\infty(\R)$, $\lim_{\Lambda\to\infty}\Tr(D_LC_\phi C_\phi^*)=\int|\phi|^2d\mathfrak b$.
+\end{theorem}
+\begin{proof}
+We verify the hypotheses of the endpoint criterion \citep[Theorem~7.1]{cutoffQ}, with the projection $P_{0,L}$ onto the window jets of the zeros on the line in an interval containing the support of $\phi$. Conditions 1 and 4 are \citet[Lemma~7.2]{cutoffQ} with Theorem~\ref{thm:lower}, and the
+finiteness of the Poisson sums. Condition 3 is Lemma~\ref{lem:closure} with the second part of Lemma~\ref{lem:capture} (the constraints being restored as below), and Theorem~\ref{thm:lower}, whose rate is a power of $\Lambda=e^L$. There remains the decomposition of $S_LC_\phi(1-P_{0,L})$.
+
+Let $b=\phi/f(\frac12+i\,\cdot)$, with $(\tau-\gamma-i0)^{-j}$ at the real poles, $\mathsf k=\mathcal F^{-1}b$, $W_L=S_L-P_{0,L}$ and $\mathsf T=U^{-1}C_bW_L$. The function $\mathsf k$ is smooth, decreases at $+\infty$ with its derivatives faster than every power, and is at $-\infty$ an exponential polynomial up to a Schwartz function. The zero jets cancel the exponential
+polynomial, so $\|U\mathsf T\|_{\mathcal S_2(L^2,H^j)}\leq C_j(1+L)^{d_j}$ for every $j$, and $C_fU\mathsf T=C_\phi W_L$. By \eqref{eq:voronoi}, $U\mathcal K\mathsf T=\overline\epsilon\,C_{1/\widetilde f}JC_\phi W_L$, which is of the same kind: $\mathcal K$ exchanges the prescriptions $-i0$ and $+i0$ at the real poles, which makes no difference on inputs orthogonal to the jets.
+
+\emph{Boundaries.} After translation of the endpoint $L$ to $0$, $(1-A)\mathsf T$ has the kernel $(1-p_1(e^t))\mathsf k(t-s)1_{[-2L,0]}(s)$, up to a correction from the jets which tends to zero; as $t$ is bounded below and $s\leq0$, it converges, with any number of derivatives, in Hilbert--Schmidt norm. The same holds for $(1-B)\mathsf T$ after $\mathcal K$, at the dual endpoint.
+As functions of $x$ the columns of $(1-A)\mathsf T$ live on $x\geq x_0$ and have all derivatives $(x\partial_x)^j$ bounded in Hilbert--Schmidt norm; integration by parts against $k(xy)$, as in Lemma~\ref{lem:capture}, shows that their transforms are $O(y^{-N})$ in this norm for $y\geq\varepsilon c$; so $\|(1-B)(1-A)\mathsf T\|$, and in the same way $\|(1-A)(1-B)\mathsf T\|$, are $O(c^{-N})$ in $\mathcal S_2(L^2,H^j)$ after $U$. On all these columns, which are smooth, $C_f$ is bounded from $H^s$.
+
+\emph{Decomposition.} Let first $\varkappa=\widetilde\varkappa=0$. By \eqref{eq:supports}, $S_LEBA\mathsf T=1_{t\leq L}EBA\mathsf T$ and $EABA\mathsf T=1_{t\leq L}EABA\mathsf T$, so
+\[
+ S_LE\mathsf T-EABA\mathsf T=S_LE(1-A)\mathsf T+S_LE(1-B)A\mathsf T+1_{t\leq L}E(1-A)BA\mathsf T .
+\]
+The cross estimates allow $A\mathsf T$ to be replaced by $\mathsf T$ in the second term and $BA\mathsf T$ by $A\mathsf T$ in the third. So the right side is, up to $o(1)$ in Hilbert--Schmidt norm, the sum of a fixed operator at the upper endpoint and one at the lower endpoint, as the criterion requires; the input term $S_LC_\phi(1-S_L)$ has a Schwartz
+kernel and contributes to both. The bulk $F_L=EABA\mathsf T$ has polynomial Hilbert--Schmidt norm, and $(1-Q_\Lambda)F_L=(1-Q_\Lambda)C_fU(1-p\,\Pi_\Lambda B_R)ABA\mathsf T$ tends to zero by Lemma~\ref{lem:capture}.
+
+\emph{Poles.} Let one of the residues be different from zero. Put $w'=BA\mathsf T$, $g=Aw'$. By \eqref{eq:supports} the displayed right side is then $S_LE\mathsf T-Eg-\varkappa\,Ig\,e^{-t/2}1_{t>L}-\epsilon\widetilde\varkappa\sqrt N\,I(\mathcal Kw')e^{t/2}1_{t<-L}$. With $\beta_0\in C_c^\infty((\frac14,\frac12))$, $I\beta_0=1$, the functions
+$b_+=D_\Lambda\beta_0$ and $b_-=\mathcal K^{-1}D_R\beta_0$ have $(I/\sqrt\Lambda,I\mathcal K/\sqrt R)=(1,0)$ and $(0,1)$. Subtract $b_+r_+$ from $g$ if $\varkappa\ne0$, and $b_-r_-$ if $\widetilde\varkappa\ne0$, with $r_+=Ig/\sqrt\Lambda$, $r_-=I(\mathcal Kw')/\sqrt R$. The upper tail of $Eb_+$ and the lower tail of $Eb_-$
+cancel the polar terms exactly, and what remains, when both are there, is $1_{t\leq L}Eb_+r_++1_{t\geq-L}Eb_-r_-$, whose output profiles are fixed after translation and whose rows converge in $L^2$, by the quadrant argument, exactly as in \citet[proof of Theorem~8.3]{cutoffQ}. Let $g$ now be the corrected bulk and $w=\Pi_\Lambda B_Rg$. Then $pw$ and $w$ satisfy
+the constraints up to $O(c^{-N})$: $|I(pw)-I(g)|\leq\sqrt\Lambda\,\|pw-g\|$; and $|I(\mathcal Kw)-I(\mathcal KB_Rg)|\leq\sqrt R\,\|w-B_Rg\|$, where $I(\mathcal KB_RAw')-I(\mathcal Kw')=-\int_0^R\mathcal K(1-A)w'dv=\int_R^\infty\mathcal K(1-A)w'dv$, because $(1-A)w'$ vanishes near $0$, which is $O(c^{-N})$ by the integrations by parts in Lemma~\ref{lem:capture}. The constraints are restored by the functions $\Pi_\Lambda B_Rb_\pm$, at a cost that tends to zero.
+
+The criterion gives $\lim\|(1-Q_\Lambda)S_LC_\phi\|_2^2=\sum_{\alpha_\rho=0}m_\rho|\phi(\gamma_\rho)|^2+\|P_{K_+}C_\phi\|_2^2+\|P_{K_-}C_\phi\|_2^2$, where $K_\pm$ are the orthogonal complements of $M_\pm$, and the traces of the model spaces are the sums of their Poisson kernels.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:operator}]
+(i) Let $X$ consist of the zeros on the line with ordinate in $I$ and of finitely many zeros off the line, and let $P_X$ be the projection onto the span of their window vectors $v_{\rho,j,L}$. The Gram matrix of these vectors has a positive definite limit, in which the vectors with $\alpha_\rho<0$, $\alpha_\rho=0$ and $\alpha_\rho>0$ are orthogonal to each other: the first and the last live at the two endpoints, and the others are $O(L^{-1/2})$ pointwise. So $\|Q_\Lambda P_X\|\to0$ by Theorem~\ref{thm:lower}, hence $\|D_LP_X-P_X\|\to0$ and $\|D_L^{1/2}P_X-P_X\|\to0$, as $1-D_L^{1/2}\leq1-D_L$. Put $R_L=(1-P_X)D_L(1-P_X)\geq0$. Then $D_L=P_X+R_L+o(1)$ in trace norm, because the error has bounded rank; and by Theorem~\ref{thm:local} and \citet[Theorem~2.2]{cutoffQ}
+\[
+ \|D_L^{1/2}(1-P_X)C_\phi\|_2^2=\|C_\phi^*R_LC_\phi\|_1=\Tr(C_\phi^*R_LC_\phi)\longrightarrow\varepsilon(X):=\sum_{\rho\notin X,\ \alpha_\rho\ne0}m_\rho\int|\phi|^2d\mu_\rho ,
+\]
+since a zero on the line with ordinate outside $I$ does not contribute to $\int|\phi|^2d\mathfrak b$. On the other side $P_X$ differs by an operator of bounded rank and of norm $o(1)$ from $P_{I,L}+\tau_LP_{K_{+,X}}\tau_{-L}+\tau_{-L}P_{K_{-,X}}\tau_L$, where $K_{\pm,X}\subset K_\pm$ are the spans which belong to the zeros in $X$. The space $K_\pm$ is the orthogonal complement of $M_\pm$, and the trace of a model space is the sum of its Poisson kernels; so $\|(P_{K_\pm}-P_{K_{\pm,X}})C_\phi\|_2^2=\|C_\phi^*(P_{K_\pm}-P_{K_{\pm,X}})C_\phi\|_1$ is the part of $\varepsilon(X)$ which belongs to the zeros on that side. Therefore
+\[
+ \limsup_{\Lambda\to\infty}\|C_\phi^*(D_L-\mathcal P_L)C_\phi\|_1\leq2\varepsilon(X),\qquad\limsup_{\Lambda\to\infty}\|(D_L^{1/2}-\mathcal P_L)C_\phi\|_2\leq3\varepsilon(X)^{1/2},
+\]
+and $\varepsilon(X)\to0$ as $X$ grows. Now let $\phi$ be real with $\phi=1$ on the support of $g$. Then $D_L^{1/2}C_gD_L^{1/2}=(D_L^{1/2}C_\phi)C_g(D_L^{1/2}C_\phi)^*$ and $\mathcal P_LC_g\mathcal P_L=(\mathcal P_LC_\phi)C_g(\mathcal P_LC_\phi)^*$, with factors which are bounded and close to each other in Hilbert--Schmidt norm.
+
+(ii) If $\frac12+i\tau$ is a zero, $e_{\tau,L}$ is one of the vectors $v_{\rho,0,L}$, and Theorem~\ref{thm:lower} gives $\|Q_\Lambda e_{\tau,L}\|^2\ll\Lambda^{-2/d+\varepsilon}$. Let $\mathcal T$ be a compact set without ordinates of zeros on the line. Take $\phi$ with $0\leq\phi\leq1$ and $\phi=1$ at distance at most $1$ from $\mathcal T$, and $I$ large. Then $\|C_\phi e_{\tau,L}-e_{\tau,L}\|=O(L^{-1/2})$ uniformly for $\tau\in\mathcal T$, so that by (i)
+\[
+ 1-\|Q_\Lambda e_{\tau,L}\|^2=\langle D_Le_{\tau,L},e_{\tau,L}\rangle=\|P_{I,L}e_{\tau,L}\|^2+\|P_{K_+}C_\phi\tau_{-L}e_{\tau,L}\|^2+\|P_{K_-}C_\phi\tau_Le_{\tau,L}\|^2+o(1)
+\]
+uniformly on $\mathcal T$. The first term is $O(L^{-2})$, because the inner products of $e_{\tau,L}$ with the normalized vectors of the zeros in $I$ are $O(L^{-1})$. The operators $P_{K_\pm}C_\phi$ are Hilbert--Schmidt, hence compact, and $\tau_{-L}e_{\tau,L}$ and $\tau_Le_{\tau,L}$, $\tau\in\mathcal T$, have norm one and are $O(L^{-1/2})$ pointwise; so they tend to zero weakly and the other two terms tend to zero, uniformly on $\mathcal T$. If $\mathcal T$ is instead a compact interval about $\gamma$ without other ordinates and $\tau=\gamma+x/L$, these two terms tend to zero too, and the first is, up to $O(L^{-1})$, the squared norm of the projection of $2^{-1/2}e^{-ixu}=2^{-1/2}\sum_k(2k+1)(-i)^k\mathsf j_k(x)P_k(u)$, $u=t/L$, in $L^2(-1,1)$ onto the polynomials of degree less than $m$, which is $\sum_{k<m}(2k+1)\mathsf j_k(x)^2$.
+
+(iii) If all zeros are on the line, $K_\pm=0$ and (i) applies. In general (i) gives
+\[
+ \lim\bigl(\Tr(C_\phi^*D_LC_\phi)-\Tr(C_\phi^*P_{I,L}C_\phi)\bigr)=\sum_{\alpha_\rho\ne0}m_\rho\int|\phi|^2d\mu_\rho ,
+\]
+which is positive for $\phi\ne0$ if there is a zero off the line. Let all zeros be on the line. If selfadjoint trace class operators are close in trace norm, their eigenvalues, ordered as in the statement, are as close in $\ell^1$. Let $\pm T$ not be ordinates of zeros and $g_T=g1_{[-T,T]}$. As $\|D_L^{1/2}C_hD_L^{1/2}\|_1\leq\int|h|\,d\mu_\Lambda$ for every $h$, Theorem~\ref{thm:epsilon} below gives $\|D_L^{1/2}C_{g-g_T}D_L^{1/2}\|_1=O(T^{-\kappa/2})$, uniformly in $\Lambda$; and $\sum_\rho m_\rho|g(\gamma_\rho)|<\infty$. So we may take $g_T$ for $g$, and $I=[-T-1,T+1]$, where $\mathcal P_L=P_{I,L}$. The function $|\widehat{v}|^2$, for $v=v_{\rho,j,L}$, is a fixed integrable function of $2L(\tau-\gamma)$, multiplied by $2L$; so $\|C_gv-g(\gamma)v\|\to0$, as $g$ is continuous at $\gamma$. As the spans which belong to different $\gamma$ are orthogonal in the limit, $P_{I,L}C_gP_{I,L}$ differs by an operator of bounded rank and of norm $o(1)$ from $\sum_\gamma g(\gamma)P_{\gamma,L}$, where $P_{\gamma,L}$ is the projection onto the $m_\rho$-dimensional span which belongs to $\gamma$. Now (i) gives the convergence of the eigenvalues, and that of the determinants is a consequence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:eigenvalues}]
+Let $w=0$ outside of $[-1+3\eta,1-3\eta]$, $\eta>0$. Let $P$ be the orthogonal projection onto the span $\mathcal X_L$ of the functions $w_Lt^je^{-i\gamma t}$, $0\leq j<m_\rho$, for the zeros $\rho=\frac12+i\gamma$ with $a<\gamma<b$, and $W=1-P$. The functions in the range of $w_LW$ are orthogonal to the functions $t^je^{-i\gamma t}$, so their transforms vanish at the $\gamma$ to the order $m_\rho$.
+
+\emph{Upper bound.} As in the proof of Theorem~\ref{thm:local} let $b=\phi/f(\frac12+i\,\cdot)$, with $(\tau-\gamma-i0)^{-j}$ at the poles, $\mathsf k=\mathcal F^{-1}b$ and $\mathsf T=U^{-1}C_bw_LW$, so that $C_fU\mathsf T=C_\phi w_LW$. The function $\mathsf k$ decreases at $+\infty$ with its derivatives faster than every power, and so does, at $-\infty$, its difference to a combination $\mathsf e$ of the functions $t^je^{-i\gamma t}$. In $U\mathsf T$ the kernel $\mathsf k(t-s)$ may be replaced by $\mathsf k(t-s)-\mathsf e(t-s)$; we do this for $t<0$. As $|s|\leq(1-3\eta)L$ on the support of $w_L(s)$, the Hilbert--Schmidt norms of the derivatives $\partial_t^jU\mathsf T$ are $O(L^C)$, $C$ depending on $j$, and those of their restrictions to $|t|\geq(1-2\eta)L$ are $O(L^{-N})$ for every $N$. The same is true of $U\mathcal K\mathsf T=\overline\epsilon\,C_{1/\widetilde f}JC_\phi w_LW$. With $A$ and $B$ as before, $1-A$ lives on $t\geq L-C$, and $1-B$, after $\mathcal K$, on $t\geq L-\log N-C$. Therefore $(1-A)\mathsf T$ and $(1-B)\mathsf T$, and
+\[
+ \mathsf T-ABA\mathsf T=(1-A)\mathsf T+A(1-B)\mathsf T+AB(1-A)\mathsf T ,
+\]
+are $O(L^{-N})$ in $\mathcal S_2(L^2,H^j)$ after $U$, for all $j$ and $N$: the operators $A$ and $B$ are bounded there, as $U\mathcal KU^{-1}$ is a reflection followed by a Fourier multiplier of modulus one. So $\|C_\phi w_LW-C_fU\,ABA\mathsf T\|_2=O(L^{-N})$. If $\varkappa=\widetilde\varkappa=0$, then $(1-Q_\Lambda)C_fU\,ABA\mathsf T=(1-Q_\Lambda)C_fU(1-p\,\Pi_\Lambda B_R)ABA\mathsf T$, which is $O(c^{-N})$ by Lemma~\ref{lem:capture}. In the case of poles this is so after the corrections $b_\pm r_\pm$ of the proof of Theorem~\ref{thm:local}, and the rows $r_\pm$ are $O(L^{-N})$, being the integrals of the columns of $UABA\mathsf T$ and of $U\mathcal KBA\mathsf T$ against $e^{(t-L)/2}$ and $e^{(t-\log R)/2}$ over $t<L$ and $t<\log R$. Hence
+\begin{equation}\label{eq:taper}
+ \|(1-Q_\Lambda)C_\phi w_LW\|_2=O(L^{-N})\quad\text{for every }N .
+\end{equation}
+
+\emph{Lower bound.} Let $e_{\rho,j}=(2L)^{-1/2}1_{[-L,L]}(t/L)^je^{-i\gamma t}$ and $u_{\rho,j}=L^{-1/2}w_L(t/L)^je^{-i\gamma t}$. By Theorem~\ref{thm:lower} $\|Q_\Lambda e_{\rho,j}\|\to0$. As $\phi=1$ near $\gamma$, we have $C_\phi e_{\rho,j}=e_{\rho,j}+O(L^{-N})$ on $|t|\leq(1-3\eta)L$. So for $v=\sum c_{\rho,j}u_{\rho,j}$
+\[
+ \bigl\langle(1-Q_\Lambda)C_\phi w_Lv,e_{\rho',j'}\bigr\rangle=2^{-1/2}\sum_jc_{\rho',j}\int w(x)^2x^{j+j'}dx+o(|c|),
+\]
+since $\int w(x)^2x^ie^{-i(\gamma-\gamma')Lx}dx=O(L^{-N})$ for $\gamma\ne\gamma'$. The matrices on the right are positive definite; so there is $c_1>0$ with $\|(1-Q_\Lambda)C_\phi w_Lv\|\geq c_1\|v\|$ for $v\in\mathcal X_L$ and large $\Lambda$. (If $M=0$, then $\mathcal X_L=0$; put $c_1=1$.)
+
+\emph{Spectrum.} By the minimax principle $\mathcal D_\Lambda$ has $M$ eigenvalues which are at least $c_1^2$, and the sum of the others is at most $\Tr(W\mathcal D_\Lambda W)$, which is $O(L^{-N})$ by \eqref{eq:taper}; put $c_0=c_1^2/2$. Let $v\in\mathcal R_\Lambda$ be an eigenfunction, $\|v\|=1$, with the eigenvalue $\lambda$. Then $Wv=\lambda^{-1}W\mathcal D_\Lambda v=O(L^{-N})$, and as $v=\lambda^{-1}\mathcal D_\Lambda v$ has bounded norms in all $H^j$, the norm of $v-Pv$ in $H^1$ is $O(L^{-N})$, too, by interpolation. So there is a unitary map from $\mathcal X_L$ onto $\mathcal R_\Lambda$ which differs from the identity by $O(L^{-N})$ in $H^1$, and the eigenvalues of the compressions of $i\,d/dt$ to the two spaces differ by $O(L^{-N})$. In the basis $u_{\rho,j}$ of $\mathcal X_L$ the Gram matrix and the matrix of $i\,d/dt$ are, up to $O(L^{-N})$, block diagonal, with the blocks
+\[
+ G_\rho=\Bigl(\int w^2x^{j+j'}dx\Bigr)_{j,j'<m_\rho}\quad\text{and}\quad\gamma\,G_\rho+\frac iL\Bigl(\int wx^{j'}(wx^j)'dx\Bigr)_{j,j'<m_\rho} ,
+\]
+and the last matrix is zero if $m_\rho=1$. As $G_\rho$ is positive definite, the eigenvalues of the compression to $\mathcal X_L$ differ by $O(L^{-N})$ from the numbers $\gamma+\mu/L$ for the roots $\mu$ of $\det(iJ-\mu G_\rho)=0$, $J=(\int wx^{j'}(wx^j)'dx)_{j,j'<m_\rho}$, one block for each zero. By partial integration $J+J^{\mathsf T}=0$, so $iJ$ is Hermitian and the roots are real; they depend only on $w$ and $m_\rho$. For $m_\rho=2$ the entries of $J$ are $0$ on the diagonal and $\pm\int w(wx)'dx=\pm M_0/2$ off it, and $\det(iJ-\mu G_\rho)=\mu^2(M_0M_2-M_1^2)-M_0^2/4$, with $M_0M_2>M_1^2$ by Cauchy's inequality. This proves the assertions on the eigenvalues. If $w$ and $\phi$ are of Gevrey class $s$, then $\mathsf k$ and $\mathsf k-\mathsf e$, the kernel of $C_\phi$ and the transforms of $w^2x^i$ are $O(e^{-\kappa|t|^{1/s}})$, and $O(L^{-N})$ is $O(e^{-\kappa L^{1/s}})$ in each place, with smaller and smaller $\kappa$.
+\end{proof}
+
+\section{Moving windows}\label{sec:tight}
+\begin{theorem}\label{thm:tight}
+There are $C,A$ with $\mu_\Lambda([T,T+1])\leq C(2+|T|)^A$ for all $\Lambda\geq2$ and $T\in\R$. Hence Theorem~\ref{thm:local} holds for all Schwartz tests.
+\end{theorem}
+\begin{proof}
+This is proved as \citet[Section~9]{cutoffQ}; we say what is used. Put $F(z)=f(\frac12+iz)$, $H=2+|T|$. The function $F$ is analytic and $O(H^C)$ for $|\Re z-T|\leq8$ and $|\Im z|\leq C$, when $|T|$ is large; $|F|\geq|a(1)|/2$ at $\Re s=\sigma_0$; and the zeros with $\Re z$ near $T$ lie in
+$|\Im z|<\sigma_0-\frac12$ and are $O(\log H)$ in number. Jensen's formula, the division by a Blaschke product on a fixed disc about $\sigma_0+iT$, and an averaging over $x\in[T-\frac32,T-1]$ and $x\in[T+1,T+\frac32]$ give a rectangle $\Gamma$ of half height $\sigma_0$ with $|1/F|\leq H^C$ on it and near its vertical sides. For a bump $a_T$ with
+transitions in the zero-free strips, $a_T/F=R_T+r_T$ with $R_T$ the sum of the principal parts at the zeros inside, $\|r_T^{(m)}\|_2\leq H^{C_m}$, and the two exponential polynomials of the inverse transform of $R_T$ differ, on $-A\leq t\leq0$, by $\frac1{2\pi}\int_\Gamma e^{-izt}F(z)^{-1}dz=O(H^C)$. Remove from the
+window the jets of all the zeros inside, a projection $P_{L,T}$ of rank $O(\log H)$. On the remaining inputs, after subtraction of one of the exponential polynomials, which annihilates them, the boundary kernels on the quadrant $t\geq-A$, $s\leq0$ are the transform of $r_T$ and a kernel on the triangle $-A\leq t\leq s\leq0$: their Hilbert--Schmidt norms, with any fixed
+number of derivatives, are $O(H^C)$, independently of $L$ and of the distances between the zeros. The bulk has norm $H^C(1+L)^{C\log H}$. So with Lemma~\ref{lem:capture}, for $L\geq H^D$, $\|(1-Q_\Lambda)S_LC_{a_T}(1-P_{L,T})\|_2\leq H^C$, and the discarded part contributes at most its rank. For $L<H^D$ use that the
+density of $\mu_\Lambda$ is at most $L/\pi$. Bounded $T$ is Theorem~\ref{thm:local}.
+\end{proof}
+\begin{theorem}\label{thm:epsilon}
+If all zeros are on the critical line, then for every $\varepsilon>0$ there is $C_\varepsilon$ with $\mu_\Lambda([T,T+1])\leq C_\varepsilon(2+|T|)^\varepsilon$ for all $\Lambda\geq2$ and $T\in\R$.
+\end{theorem}
+\begin{proof}
+The proof of Theorem~\ref{thm:tight} is made in windows of a small length $\eta$. Let $F(z)=f(\frac12+iz)$, $H=2+|T|$; $C$ denotes constants which do not depend on $\eta$, $T$ and $\Lambda$, and $C_\eta$ constants which do not depend on $T$ and $\Lambda$. If $L\leq(\log H)^2$, the density of $\mu_\Lambda$ is at most $(\log H)^2$. So let $L\geq(\log H)^2$ and let $H$ be large, depending on $\eta$; then $c\geq H^K$ for every given $K$. We show that $\mu_\Lambda([T,T+\eta])\leq C_\eta H^{C\eta}$.
+
+\emph{The reciprocal.} By the proof of Lemma~\ref{lem:lindelof} $\log|F|=o(\log H)$ for $|\Re z-T|\leq1$, $-1\leq\Im z\leq-\eta$, and the same is true of $\widetilde f$; so, by the functional equation, $|1/F|\leq H^\eta$ for $\eta\leq|\Im z|\leq1$, and $|F|\leq H^{C\eta}$ for $|\Im z|\leq8\eta$. Let $z_0=T-2i\eta$. By Jensen's formula on the disc of radius $6\eta$ there are $N\leq C\eta\log H$ zeros $z_k$ with $|z_k-z_0|\leq5\eta$. Divide $F$ by their Blaschke product on this disc; by Harnack's inequality the reciprocal of the quotient is at most $H^{C\eta}$ for $|z-z_0|\leq4\eta$, and the Blaschke factors are there at least $|z-z_k|/10\eta$. The mean values of $\sum_k\log\min(1,|x-z_k|/10\eta)$ over $[T-\eta,T-\frac\eta2]$ and over $[T+\frac32\eta,T+2\eta]$ are at least $-CN$. So there are $x_-$ and $x_+$ in these intervals and $\epsilon_0\geq H^{-C\eta}$ with $|1/F|\leq H^{C\eta}$ for $|\Re z-x_\pm|\leq4\epsilon_0$, $|\Im z|\leq\eta$; and this is true on the boundary $\Gamma$ of the rectangle with the corners $x_\pm\pm i\eta$.
+
+\emph{The parametrix.} Let $a_T$ be smooth, $0\leq a_T\leq1$, $a_T=1$ on $[x_-+\epsilon_0,x_+-\epsilon_0]$, $a_T=0$ outside $[x_--\epsilon_0,x_++\epsilon_0]$ and $|a_T^{(m)}|\leq C_m\epsilon_0^{-m}$. The sum $R_j$ of the principal parts of $(z-T)^j/F$ at the zeros inside $\Gamma$ is $\frac1{2\pi i}\int_\Gamma(w-T)^jF(w)^{-1}(z-w)^{-1}dw$ for $z$ outside $\Gamma$, and for $z$ inside $\Gamma$ this integral is $R_j-(z-T)^j/F$. So $r_j=(\tau-T)^ja_T/F-R_j$ is smooth, and, if the sides of $\Gamma$ are moved within the strips about $x_\pm$, one sees that $\|r_j^{(m)}\|_2\leq C_\eta H^{C\eta}$ for a fixed number of $j$ and $m$. The two exponential polynomials of the inverse transform of $R_j$ differ on $-A\leq t\leq0$ by $\frac1{2\pi}\int_\Gamma(z-T)^je^{-izt}F(z)^{-1}dz$, which is at most $C_\eta H^{C\eta}$. By Newton's identity for $(z-w)^{-1}$, $R_0=\sum_{j\leq N}c_j\prod_{k\leq j}(z-z_k)^{-1}$ with $c_j=\frac1{2\pi i}\int_\Gamma\prod_{k<j}(w-z_k)F(w)^{-1}dw$, where the $z_k$ are now those inside $\Gamma$; so $|c_j|\leq C_\eta H^{C\eta}$.
+
+\emph{The operators.} Let $P_{L,T}$ be the projection onto the window jets of the zeros inside $\Gamma$, of rank at most $N$, $W=S_L-P_{L,T}$, $\mathsf T=U^{-1}C_{a_T/F}W$, and decompose $S_LC_{a_T}W$ as in the proof of Theorem~\ref{thm:local}. On the transforms of functions in the range of $W$ the division by $z-z_k$ is an integration over $[-L,L]$, with norm at most $2L$. So $\|\mathsf T\|_2\leq C_\eta H^{C\eta}(1+2L)^{N+1}$, which is less than every positive power of $c$, since $N\leq C\log H\leq C\sqrt L$. As in the proof of Theorem~\ref{thm:tight}, after subtraction of the exponential polynomials which annihilate the range of $W$, the boundary kernels on the quadrants are the transforms of the $r_j$ and kernels on bounded triangles. So the boundary operators have Hilbert--Schmidt norms at most $C_\eta H^{C\eta}$, also after multiplication by $e^{iTt}$ (by $e^{-iTt}$ at the dual endpoint), a fixed number of derivatives, and multiplication by a fixed power of $1+|t|$. By Lemma~\ref{lem:lindelof} $|f(\frac12+i\tau)|\leq C_\eta H^\eta(1+|\tau-T|)$ and $|\widetilde f(\frac12+i\tau)|\leq C_\eta H^\eta(1+|\tau+T|)$, so that $C_f$ and $C_{\widetilde f}$ enlarge these norms by at most the factor $C_\eta H^\eta$. The input term $S_LC_{a_T}(1-S_L)$ has norm at most $C_\eta H^{C\eta}$. In the cross terms every integration by parts against $k(xy)$ gains a factor $O(H/c)$, so they are $O(c^{-K})$ for every $K$; so is the bulk, by Lemma~\ref{lem:capture}. In the case of poles the rows $r_\pm$ are pairings of columns with frequencies near $\pm T$ with fixed functions whose transforms decrease rapidly, and are bounded. Therefore $\|(1-Q_\Lambda)S_LC_{a_T}(1-P_{L,T})\|_2\leq C_\eta H^{C\eta}$, and $\mu_\Lambda([T,T+\eta])\leq\|(1-Q_\Lambda)S_LC_{a_T}\|_2^2\leq C_\eta H^{C\eta}+2N$. Bounded $T$ is Theorem~\ref{thm:local}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:determinant}]
+The operator $D_L^{1/2}C_{g_0}D_L^{1/2}$ is positive, of trace class and of norm at most $4$. So the zeros of $\Delta_\Lambda$ are the solutions of $s(1-s)=\lambda^{-1}$ with $0<\lambda\leq4$, that is $s=\frac12\pm i(\lambda^{-1}-\frac14)^{1/2}$. If the limit is as stated, the zeros of $\xi$ are limits of such numbers, by Hurwitz's theorem. If all zeros of $\xi$ are on the line, Theorem~\ref{thm:operator}(iii) gives the limit
+\[
+ \prod_\rho\Bigl(1-\frac{s(1-s)}{\gamma_\rho^2+\frac14}\Bigr)^{m_\rho}=\prod_\rho\Bigl(1-\frac s\rho\Bigr)^{m_\rho}\Bigl(1-\frac s{1-\rho}\Bigr)^{m_\rho} ,
+\]
+and this is the right side: by Hadamard's product for $\xi^\circ$, which is of order one, the quotient is $e^{\alpha+\beta s}$, and both sides are $1$ at $s=0$ and do not change under $s\mapsto1-s$. If $\widetilde\xi=\xi$, then $\xi(s)=\epsilon\,\xi(1-s)$ with $\epsilon^2=1$, so $\xi^\circ(1-s)=\pm\xi^\circ(s)$, and the zeros, which are on the line, are symmetric to the real axis; if $\xi(\frac12)\ne0$, $g_01_{(0,\infty)}$ is continuous at all ordinates, and the product over the $\gamma_\rho>0$ is the square root with value $1$ at $s=0$.
+\end{proof}
+
+
+\section{The trace}\label{sec:trace}
+Let $V(g)$ be convolution by $g$ and $\mathsf e_k$ the function with $\widehat{\mathsf e_k}(\tau)=(1+\tau^2)^{-k}$; $k$ is large, depending on the datum. Let $g\in\mathcal G=C_c^\infty(\R)+\C\mathsf e_k$.
+\begin{lemma}\label{lem:tail}
+Let $Z_\Lambda$ be an orthonormal column of the range of $Q_\Lambda$. There is $\eta_1>0$ with $\|V(g)^*(1-S_L)Z_\Lambda\|_2\ll\Lambda^{-\eta_1}$.
+\end{lemma}
+\begin{proof}
+The functions in the range of $Q_\Lambda$ vanish for $t>L$. Let $\delta'=\Lambda^{-a'}$, $0<a'<2/(d+2)$, and let $\vartheta$ be a smooth function, $\vartheta=1$ for $t\leq-L-\delta'$, $\vartheta=0$ for $t\geq-L$, $0\leq\vartheta\leq1$, $|\vartheta^{(i)}|\leq C_i\delta'^{-i}$. Then $(1-S_L)Z_\Lambda=(1_{t<-L}-\vartheta)Z_\Lambda+\vartheta Z_\Lambda$.
+
+\emph{The strip.} As $Z_\Lambda$ is an isometry, $\|V(g)^*(1_{t<-L}-\vartheta)Z_\Lambda\|_2\leq\|V(g)^*1_{(-L-\delta',-L)}\|_2=\delta'^{1/2}\|g\|$.
+
+\emph{Below the strip.} Let $\ell(\tau)=f(\frac12+i\tau)$ and $m=\overline{\widehat g}$, $|m|\ll(1+\tau^2)^{-k}$. The operator $V(g)^*\vartheta E=C_m\vartheta C_\ell U$ is bounded on $L^2((0,\infty),du)$, with norm $O(\delta'^{-C})$: in frequency $C_m\vartheta C_\ell-C_{m\ell}\vartheta$ has the kernel $\frac1{2\pi}m(\tau)\widehat\vartheta(\tau-\sigma)(\ell(\sigma)-\ell(\tau))$, where $|\widehat\vartheta(r)|\ll|r|^{-1}(1+\delta'|r|)^{-B}$; for $|\tau-\sigma|\leq1$ this is $O(|m(\tau)|(2+|\tau|)^{C})$, and for $|\tau-\sigma|>1$ one uses $\ell(\sigma)\ll(2+|\tau|)^b(1+|\tau-\sigma|)^b$; so the kernel is square integrable if $k$ is large, and $m\ell$ is bounded.
+If $\mathcal Kw\in C_c^\infty((0,R))$, with $I(\mathcal Kw)=0$ if $\widetilde\varkappa\ne0$, $\vartheta Ew=0$ by \eqref{eq:supports}; so $V(g)^*\vartheta Ew=0$ for all $w\in\mathcal{PW}_R$ with this constraint, and for $w\in\mathcal N_\Lambda^0$
+\[
+ V(g)^*\vartheta E(pw)=-V(g)^*\vartheta E((1-p)w).
+\]
+On functions supported in $u\geq\Lambda/2$ the operator $V(g)^*\vartheta E$ has, in frequency, the kernel $m(\tau)u^{-1/2+i\tau}R(u,\tau)$, where
+\[
+ R(u,\tau)=\ell(\tau)-\Bigl(\sum_na(n)n^{-1/2-i\tau}\bigl(1-\vartheta(\log(u/n))\bigr)-\text{polar term}\Bigr)
+\]
+with a finite sum. The Laplace transform of $r\mapsto1-\vartheta(r-L)$ is $\ll|z|^{-1}(1+\delta'|z|)^{-B}$ and has its only pole at $0$, with residue $1$; with it this sum is an integral over $\Re z=\kappa$; moving it to $\Re z=-A$ one passes $z=0$, which gives $\ell(\tau)$, and $z=\frac12-i\tau$, which gives the polar term. So for $A\geq\sigma_0$, by \eqref{eq:growth},
+\[
+ |R(u,\tau)|\ll(\Lambda u)^{-A}\int(2+|\tau|+|y|)^{dA}(1+|y|)^{-1}(1+\delta'|y|)^{-B}dy\ll(\Lambda u)^{-A}(|\tau|+\delta'^{-1})^{dA+2}.
+\]
+For $k$ large the Hilbert--Schmidt norm of $V(g)^*\vartheta E1_{u\geq\Lambda/2}$ is therefore $\ll\Lambda^{-2A}\delta'^{-dA-2}$, a negative power of $\Lambda$, as $a'(dA+2)<2A$. With $Z_\Lambda=E\,pG^{-1/2}$ on an orthonormal basis of $\mathcal N_\Lambda^0$, $G$ the Gram matrix of the theta images, $V(g)^*\vartheta Z_\Lambda=-V(g)^*\vartheta E1_{u\geq\Lambda/2}(1-p)^{1/2}\cdot(1-p)^{1/2}G^{-1/2}$, where the last factor is bounded by Proposition~\ref{prop:control}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Theorems~\ref{thm:local} and~\ref{thm:tight} are the assertions on $\mu_\Lambda$. For $h\in C_c^\infty(\R)$, $\int\widehat h\,d\mu_\Lambda=2Lh(0)-\Tr(S_LQ_\Lambda S_LV(h))$. For $h=g*g^*$, $g^*(t)=\overline{g(-t)}$, with $Z_0=S_LZ_\Lambda$ and $Z_1=(1-S_L)Z_\Lambda$, $\Tr((Q_\Lambda-S_LQ_\Lambda S_L)V(h))=\|V(g)^*Z_1\|_2^2+2\Re\Tr((V(g)^*Z_1)^*V(g)^*Z_0)$, which
+tends to zero, by a power of $\Lambda$, since $\|V(g)^*Z_0\|_2\leq\sqrt{2L}\|g\|$. As $h=\mathsf e_k*(1-\partial^2)^kh$, a general $h$ is a combination of four such squares with $g\in\mathcal G$. If $\varkappa$ and $\widetilde\varkappa$ are not zero, the full projection differs from $Q_\Lambda\oplus P_{\C^2}$ by $o(1)$ in trace norm, as in \citet[Proposition~10.3]{cutoffQ}: $Q_\Lambda\to1$ strongly, since translates of theta images of
+profiles with both moments zero are dense, and two fixed profiles with moments $e_1,e_2$, corrected exactly, span the complement up to $o(1)$; and the trace of $R(h)$ on $\C^2$ is $H(-\frac12)+H(\frac12)$. With one residue there is one moment and one coordinate.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:equivalence}]
+If all zeros are on the line the two sides agree. Suppose they agree for every $h$. Put $h_t(r)=h(r-t)$, so $H_t(z)=e^{zt}H(z)$. Then $\mathfrak B(h_t)$ is bounded in $t$, and the other side is $\sum_\rho m_\rho H(\rho-\frac12)e^{(\rho-1/2)t}$, whose Laplace transform over $t>0$ is meromorphic with residue
+$m_\rho H(\rho-\frac12)$ at $\rho-\frac12$. The Laplace transform of a bounded function is analytic in $\Re s>0$. So no zero has $\Re\rho>\frac12$, since $H(\rho-\frac12)\ne0$ for some $h$; and $t<0$ excludes $\Re\rho<\frac12$. If all zeros are on the line, \eqref{eq:M} holds by Lemma~\ref{lem:lindelof}, and Theorem~\ref{thm:sharp} applies. Conversely, if the sharp theta images are square integrable, \eqref{eq:M} holds by Theorem~\ref{thm:sharp}, the limit is $\mathfrak B(h)$, and the first assertion applies.
+\end{proof}
+
+\section{The sharp edge}\label{sec:sharp}
+Let $p=1_{[0,1]}$. Only two things have to be supplied for Theorem~\ref{thm:sharp}: the assumption \eqref{eq:S} of Section~\ref{sec:theta}, and the second part of Lemma~\ref{lem:capture}.
+\begin{lemma}\label{lem:edge}
+Assume \eqref{eq:M}, and let $J>b+\frac12$ be an integer. For $g\in H^J(-\infty,L)$, extended by zero, $\|C_fg\|\leq C\|g\|_{H^J(-\infty,L)}$, with $C$ independent of $L$. The same holds for $H^J(L,\infty)$.
+\end{lemma}
+\begin{proof}
+Repeated integration by parts gives $|\widehat g(\tau)|\leq\sum_{i<J}|\tau|^{-i-1}|g^{(i)}(L-)|+|\tau|^{-J}|\widehat{g^{(J)}}(\tau)|$, where $|g^{(i)}(L-)|^2\leq2\|g^{(i)}\|\|g^{(i+1)}\|$. For $|\tau|\geq1$ use \eqref{eq:M} in the first terms, and $|f|\ll|\tau|^b$ in the last; for $|\tau|\leq1$ use that $f$ is bounded.
+\end{proof}
+Assume \eqref{eq:M}. By Lemma~\ref{lem:raw}, $U(pw)\in H^J(-\infty,L)$ for $w\in\mathcal{PW}_R$, so $E(pw)=C_fU(pw)\in L^2$. As $E$ commutes with translations and convolutions in $t$, one gets $\psi_n$ as in \eqref{eq:S} by translating $U(pw)$ a little to the left, convolving it with a smooth function of small support, and cutting it off far to the left. For Lemma~\ref{lem:capture}, the function $U(\phi-p\Pi_\Lambda w)$, $w=B_R\phi$, is $O(c^{-N})$ in $L^2(-\infty,L)$ and its derivatives of order $j$ are $O(c^j)$ there; so it is $O(c^{-N})$ in $H^J(-\infty,L)$ for every $J$ and $N$, by interpolation, and Lemma~\ref{lem:edge} applies. For $\phi=\mathcal K^{-1}D_R\beta$ there is in addition $(1-p)\phi$, which is $O(c^{-N})$ in $H^J(L,\infty)$. This proves Theorem~\ref{thm:sharp} under \eqref{eq:M}.
+
+Conversely, let $w\in\mathcal{PW}_R$, $w(\Lambda)\ne0$ and $g=U(pw)$. By Lemma~\ref{lem:kernel0}(i) $g$ is smooth on $(-\infty,L]$ and, with its derivatives, $O(e^{\eta_0t/d})$ as $t\to-\infty$; so two integrations by parts give $\widehat g(\tau)=g(L-)e^{i\tau L}(i\tau)^{-1}+O(\tau^{-2})$, where $g(L-)\ne0$. If $f(\frac12+i\tau)\widehat g(\tau)$ is square integrable, \eqref{eq:M} follows.
+
+\begin{lemma}\label{lem:lindelof}
+If all zeros are on the critical line, then $f(\frac12+i\tau)\ll(2+|\tau|)^\varepsilon$ for every $\varepsilon>0$; so \eqref{eq:M} holds.
+\end{lemma}
+\begin{proof}
+This is Littlewood's argument, which does not need an Euler product. As $\Re\mu_j>-\frac12$, $\gamma$ and $\widetilde\gamma$ have no poles in $\Re s\geq\frac12$, and $f$ and $\widetilde f$ have no zeros in $\Re s>\frac12$. Let $0<\delta<\frac14$, $\sigma_1=\sigma_0+1$, and let $|t|$ be large. On the disc of radius $\sigma_1-\frac12$ about $\sigma_1+it$ there is a holomorphic logarithm $\log f$, which can be chosen bounded where $\Re s\geq\sigma_0$, as $|f/a(1)-1|\leq\frac12$ there; and $\log|f|\leq C\log|t|$. By the Borel--Carath\'eodory inequality $\log f\ll_\delta\log|t|$ on the disc of radius $\sigma_1-\frac12-\delta$. Hadamard's three circles theorem with the radii $1$, $\sigma_1-\frac12-2\delta$ and $\sigma_1-\frac12-\delta$ gives $\log f(\frac12+2\delta+it)\ll(\log|t|)^a$ with $a<1$. So $f(\frac12+2\delta+it)\ll|t|^\varepsilon$, and in the same way $\widetilde f(\frac12+2\delta+it)\ll|t|^\varepsilon$. By the functional equation $f(\frac12-2\delta+it)\ll|t|^{2d\delta+\varepsilon}$, hence $f(\frac12+it)\ll|t|^{d\delta+\varepsilon}$ by the Phragm\'en--Lindel\"of principle, for every $\delta$.
+\end{proof}
+
+\begin{lemma}\label{lem:means}
+Let $d\leq3$ and $\sum_{n\leq x}(|a(n)|^2+|\widetilde a(n)|^2)\ll x^{1+\varepsilon}$ for every $\varepsilon>0$. Then $\int_T^{2T}|f(\frac12\pm i\tau)|^2d\tau\ll T^{\max(1,d/2)+\varepsilon}$. So \eqref{eq:M} holds. \textup{(D3)} is not used, and $f$ may have a pole of order two at a point $1+ir$.
+\end{lemma}
+\begin{proof}
+For every $\varepsilon>0$ the Dirichlet-polynomial mean-value estimate is
+\begin{equation}\label{eq:mvt}
+ \int_T^{2T}\Bigl|\sum_nb_nn^{i\tau}\Bigr|^2d\tau
+ \ll_\varepsilon\sum_n|b_n|^2(T+n)n^\varepsilon.
+\end{equation}
+Indeed, on a dyadic block of length $M$, insertion of a Gaussian of
+width comparable to $T$ bounds the off-diagonal kernel by
+$CT\min(1,(M/(T|m-n|))^2)$. Its row sums are $O(T+M)$.
+Cauchy--Schwarz over the dyadic blocks with summable power weights
+proves the displayed estimate, including the absolutely convergent
+infinite sums used below.
+
+Set $X=T^{d/2}$ and $s=\frac12+i\tau$, $T\leq\tau\leq2T$.
+The coefficient hypothesis implies absolute convergence in
+$\Re s>1$. Mellin inversion and a contour shift give
+\[
+\sum_na(n)n^{-s}e^{-n/X}
+ =\frac1{2\pi i}\int_{(2)}f(s+z)X^z\Gamma(z)\,dz.
+\]
+Move the line to $\Re z=-3/4$. The residue at zero is $f(s)$.
+A pole of $f(s+z)$ at $1+ir-s$ contributes a term smaller than
+any inverse power of $T$, by Stirling's formula for $\Gamma(z)$;
+the same is true for a double pole. On the new line use the
+functional equation and split
+$\widetilde f(1-s-z)$ into $n\leq X$ and $n>X$.
+
+Choose a fixed $\eta\in(0,1/4)$ such that its real part is not that
+of a pole of $z\mapsto\chi(s+z)$ for real $\tau$.
+The possible real parts in this strip are
+$1/2+\Re\mu_j+2m$, so such an $\eta$ exists. Move only the finite
+sum $n\leq X$ to $\Re z=\eta$. The pole at zero supplies
+$\chi(s)\sum_{n\leq X}\widetilde a(n)n^{s-1}$.
+Any additional poles of the gamma quotient have
+$z=1-s+\overline{\mu_j}+2m$ and hence
+$\Im z=-\tau+O(1)$. Their residues, including coincident poles,
+are $O_A(T^{-A})$ for every $A$: the finite sums and all fixed
+residue derivatives have polynomial growth, whereas
+$\Gamma(z)$ decreases exponentially there. Avoiding these poles
+also keeps the new integration line well defined.
+
+Use \eqref{eq:mvt}, partial summation, and Minkowski's inequality
+for the vertical integrals. Up to $T^\varepsilon$, the squared
+$L^2([T,2T])$ norms of the smoothed sum and the residue sum are
+$T+X$. On $\Re z=\eta$ the bound is
+\[
+ T^{-2d\eta}X^{2\eta}
+       \bigl(TX^{2\eta}+X^{1+2\eta}\bigr)=T+X.
+\]
+For $n>X$ on $\Re z=-3/4$, it is
+\[
+ T^{3d/2}X^{-3/2}
+       \bigl(TX^{-3/2}+X^{-1/2}\bigr)=T+X.
+\]
+For these estimates, first restrict $|\Im z|\leq T/2$, where
+Stirling bounds $|\chi(s+z)|$ by a constant times
+$T^{-d\Re z}$; the remaining vertical tails are exponentially
+small because of $\Gamma(z)$ and polynomial strip growth.
+This proves the stated mean-square estimate. The negative-height
+interval is identical. Dyadic summation after division by $1+\tau^2$
+gives (M), since $\max(1,d/2)<2$ for $d\leq3$.
+\end{proof}
+
+\begin{proposition}[Products]\label{prop:products}
+Let $g_1,\ldots,g_r$ be functions as in Definition~\ref{def:datum}, or translates of such functions by imaginary numbers, all of whose zeros are on the critical line; for example $g_j(s)=L(s+ir_j,\chi_j)$ with primitive Dirichlet characters $\chi_j$ and real numbers $r_j$. \eqref{eq:M} holds for a datum which is
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item a product of the $g_j$;
+\item a product of the $g_j$ and of a function as in Lemma~\ref{lem:means};
+\item a product of the $g_j$ and of two functions $f_2$, $h_2$ as in Lemma~\ref{lem:means} with $d=2$, if $h_2(\frac12+i\tau)\ll(2+|\tau|)^{1/2-\delta}$ for some $\delta>0$.
+\end{enumerate}
+The bound in \textup{(c)} is known for the $L$-functions of cuspidal automorphic representations of $GL_2$ over $\Q$ and of Hecke characters of quadratic fields.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:lindelof} $g_j(\frac12+i\tau)\ll(2+|\tau|)^\varepsilon$; for the Dirichlet $L$-functions its assumption is Alp\"oge's theorem. By Lemma~\ref{lem:means} the mean square over $[T,2T]$ is $\ll T^{3/2+\varepsilon}$ in (b) and $\ll T^{1+1-2\delta+\varepsilon}$ in (c). The last assertion is the case of $\Q$ and of quadratic fields of \citet[Theorem 1.1]{michelvenkatesh2010}, whose analytic conductor grows like $\tau^2$.
+\end{proof}
+
+\section{Numbers}
+\paragraph{Status of these illustrations.}
+The values in this section are reported illustrations from version~1.
+Their source programs were not included in the materials supplied for
+this revision, and these numerical computations have not been rerun
+here. The descriptions of earlier sessions record the provenance of the
+reported values; they do not assert new numerical verification in this
+revision. The theorems above rest on their analytic proofs.
+
+\emph{Sharp edge.} With $\nu=\frac12$ and $p=1_{[0,1]}$: (a) $f(s)=L(s+0.7i,\chi_5)L(s-0.7i,\chi_8)$, degree two, $\mu=0.7i,-0.7i$, $N=40$; (b) $f(s)=L(s+0.35i,\chi_{-3})L(s-0.6i,\chi_5)$, $\mu=1+0.35i,-0.6i$, $N=15$; (c) $f(s)=L(s+0.4i,\chi_{-3})L(s-0.9i,\chi_{-4})$, $\mu=1+0.4i,1-0.9i$, $N=12$;
+(d) $f(s)=L(s+0.5i,\chi_{-3})L(s+0.3i,\chi_{-4})L(s-0.8i,\chi_5)$, degree three, $N=60$. The coefficients are complex, and the functions are not their own duals. The kernel $k$ was summed from its residues in 80 digits; the concentration operator has its eigenvalues in $[0,1]$ to $10^{-9}$, and the number of selected functions is $c/\pi$ up to $1$.
+The theta images were summed from their definition, so that the functional equation enters only through their being small for $t<-L$ (their mass there is at most $3\cdot10^{-2}$ for the smallest and $4\cdot10^{-3}$ for the largest $\Lambda$).
+The best constant in Theorem~\ref{thm:leak} is between $0.1$ and $1.9$ for $\kappa=2$ and between $0.3$ and $3.9$ for $\kappa=4$. $\mathrm{Def}=\int e^{-(\tau-\tau_0)^2/2w^2}d\mu_\Lambda$, with $\tau_0$ a zero, is compared with the same integral for the Fourier-diagonal density of the projection of $L^2(-L,L)$ onto the span of the functions $e^{-i\gamma t}$ for the zeros with
+$|\gamma|\leq2\pi(\Lambda^2/N)^{1/d}$ (``packet''), and with the one for the zeros of $\widetilde f$ in their place (``dual''). The difference of Def and packet at $w=2$, times $\Lambda^{2/d}$, lies between $0.6$ and $2.0$ in degree two and between $0.8$ and $1.4$ in degree three: the rate $\Lambda^{-2/d}$ of Theorem~\ref{thm:lower} seems to be the true one.
+\begin{center}
+\footnotesize\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{$w=0.3$} & \multicolumn{3}{c}{$w=1$} & \multicolumn{3}{c}{$w=2$}\\
+form & $\tau_0$ & $\Lambda$ & Def & packet & dual & Def & packet & dual & Def & packet & dual\\
+\midrule
+(a) & $-4.200$ & 20 & 0.5981 & 0.5886 & 0.0896 & 1.0970 & 1.0475 & 0.7412 & 1.8992 & 1.8031 & 1.6605\\
+ &  & 40 & 0.6667 & 0.6635 & 0.0731 & 1.0620 & 1.0402 & 0.7047 & 1.8205 & 1.7764 & 1.6585\\
+(a) & $5.600$ & 20 & 0.6958 & 0.6946 & 0.1213 & 1.6295 & 1.6030 & 1.1743 & 2.5796 & 2.5115 & 2.4327\\
+ &  & 40 & 0.8263 & 0.8255 & 0.0958 & 1.7002 & 1.6808 & 1.1179 & 2.5986 & 2.5529 & 2.4015\\
+(b) & $-6.048$ & 16 & 0.5665 & 0.5628 & 0.1391 & 1.0863 & 1.0564 & 0.8369 & 1.9447 & 1.8848 & 1.6754\\
+ &  & 32 & 0.6374 & 0.6344 & 0.0921 & 1.0777 & 1.0602 & 0.8236 & 1.9354 & 1.9012 & 1.7055\\
+(b) & $7.248$ & 16 & 0.6454 & 0.6445 & 0.1297 & 1.5490 & 1.5275 & 1.2232 & 2.3832 & 2.3297 & 2.5020\\
+ &  & 32 & 0.7789 & 0.7780 & 0.0987 & 1.6480 & 1.6337 & 1.2324 & 2.4328 & 2.3992 & 2.5439\\
+(c) & $-5.121$ & 8 & 0.4549 & 0.4509 & 0.0512 & 0.9429 & 0.8969 & 0.4515 & 1.5048 & 1.4006 & 1.1675\\
+ &  & 16 & 0.5561 & 0.5535 & 0.0490 & 0.9535 & 0.9336 & 0.3926 & 1.4702 & 1.4284 & 1.2042\\
+ &  & 32 & 0.6330 & 0.6309 & 0.0326 & 0.9569 & 0.9433 & 0.3528 & 1.4371 & 1.4087 & 1.2069\\
+(c) & $6.921$ & 16 & 0.6308 & 0.6289 & 0.0643 & 1.5053 & 1.4868 & 0.7355 & 2.1781 & 2.1333 & 2.0213\\
+ &  & 32 & 0.7452 & 0.7438 & 0.0486 & 1.6052 & 1.5944 & 0.6804 & 2.1994 & 2.1744 & 2.0339\\
+(d) & $5.721$ & 40 & 0.6866 & 0.6799 & 0.7659 & 1.5169 & 1.4683 & 1.6687 & 2.6705 & 2.5780 & 2.6751\\
+ &  & 80 & 0.7540 & 0.7466 & 0.8457 & 1.5229 & 1.4896 & 1.7256 & 2.6888 & 2.6169 & 2.6840\\
+ &  & 130 & 0.7771 & 0.7698 & 0.8709 & 1.5084 & 1.4806 & 1.7395 & 2.6572 & 2.6054 & 2.6849\\
+(d) & $-5.848$ & 40 & 0.8196 & 0.8167 & 0.6582 & 1.7650 & 1.7324 & 1.5445 & 2.8427 & 2.7665 & 2.6716\\
+ &  & 80 & 0.9304 & 0.9268 & 0.7202 & 1.8231 & 1.7890 & 1.5705 & 2.8486 & 2.7738 & 2.7133\\
+ &  & 130 & 0.9857 & 0.9814 & 0.7451 & 1.8317 & 1.8085 & 1.5652 & 2.8267 & 2.7784 & 2.7038\\
+\bottomrule
+\end{tabular}
+\end{center}
+Further examples in degree two with one complex gamma factor were computed in the same way with Bessel functions: Ramanujan's $\Delta$, the newforms of level $11$ and of weight one and level $23$, Hecke characters of $\Q(\sqrt{-5})$ and $\Q(\sqrt{-23})$ with nontrivial infinity types (class numbers two and three), the Dedekind zeta function of $\Q(i)$ with its poles, and a combination of the two newforms of level $37$ all of whose zeros are off the line. They agree in the same way.
+
+With poles: $\zeta(s)L(s+0.7i,\chi_5)$ (degree two, $N=5$, $\Lambda=10,20,30$), $\zeta(s)L(s+0.5i,\chi_{-3})$ ($N=3$, $\Lambda=10,20$) and $\zeta(s)L(s+0.4i,\chi_{-3})L(s-0.8i,\chi_5)$ (degree three, $N=15$, $\Lambda=15,30,50$), with the two constraints imposed. At the lowest zero, $5.948$, of the first, with $w=0.3$, Def and packet are $0.486$ and $0.483$, $0.581$ and $0.580$, $0.623$ and $0.622$, with the zeros of $\widetilde f$ in their place $0.03$; $\Lambda^{2/d}$ times the difference at $w=2$ is between $0.2$ and $0.6$ in degree two and between $0.5$ and $0.8$ in degree three. The mass of the theta images left of $-L$ is at most $9\cdot10^{-3}$; without the constraints it is $0.86$ of the whole.
+In degree four, a product as in Proposition~\ref{prop:products}(a) with poles was computed, $\zeta(s)L(s+0.7i,\chi_5)L(s-0.5i,\chi_{-3})L(s+0.9i,\chi_{-4})$ ($N=60$, $\Lambda=20,40,80$, both constraints): at the zero $5.121$, for $\Lambda=80$ and $w=0.3$, Def is $0.819$, packet $0.809$, and $0.066$ with the zeros of $\widetilde f$; $\Lambda^{1/2}$ times the difference for $\tau_0=0$, $w=2$ is $0.84$, $0.83$, $0.86$.
+The case of one residue was computed by another session with a program of its own, for $f(s)=(1-5^{-s})\zeta(s)$, $\tau_0=0$, $\Lambda=6$, $w=0.3$: with $I\psi=0$ alone Def is $0.0284$ and packet $0.0259$; with both constraints Def is $0.3371$, and the packet of the zeros and of the point $s=0$ gives $0.3355$.
+
+\emph{Smooth edge.} A second session computed, with a program of its own on our kernel and coefficients, smooth cutoffs with $\delta=c^{-1/2}$: degree four, $L(s+0.5i,\chi_{-3})L(s+0.3i,\chi_{-4})L(s-0.8i,\chi_5)L(s-1.3i,\chi_{-3})$ ($N=180$, $\Lambda=60,120,200$, $\nu=0.5$ and $0.2$); degree four with poles and both constraints, $\zeta(s)L(s+0.7i,\chi_5)L(s-0.4i,\chi_{-3})L(s+1.1i,\chi_{-4})$ ($N=60$, $\Lambda=50,100,160$); degree five, the first function times $L(s+0.2i,\chi_5)$ ($N=900$, $\Lambda=100,250$). The eigenvalues of $BpB$ are in $[0,1]$ to $10^{-9}$, the best constant in Theorem~\ref{thm:leak} for $\kappa=2$ is between $0.2$ and $1.5$ for $\nu=0.5$ and is $7.2$ for $\nu=0.2$, and the mass of the theta images left of $-L$ is between $2\cdot10^{-4}$ and $6\cdot10^{-3}$. With $w=0.3$, Def and packet (and dual) are: for the first function, at $-6.321$, $1.133$ and $1.130$ ($0.364$) for $\Lambda=120$, $1.242$ and $1.240$ ($0.333$) for $\Lambda=200$; with poles, at $-7.348$, $0.931$ and $0.930$ ($0.187$), $1.088$ and $1.086$ ($0.153$), $1.190$ and $1.188$ ($0.126$); in degree five, at $-6.321$, $1.316$ and $1.314$ ($1.036$) for $\Lambda=250$. At every zero the differences for $w=1$ and $w=2$ fall with $\Lambda$; they contain the effect of the edge, which is of the order of $\delta$.
+
+\emph{The defect as an operator.} For the function (b) above, smooth edge with $\delta=c^{-1/2}$, and $|\phi(\tau)|^2=\exp(-(\tau+6.048)^2/2w^2)$ with $w=1.5$, centred at the lowest zero, the three largest eigenvalues of $C_\phi^*D_LC_\phi$ are $0.914$, $0.351$, $0.159$ for $\Lambda=16$ and $0.933$, $0.326$, $0.146$ for $\Lambda=32$; those of $C_\phi^*P_LC_\phi$, with $P_L$ the projection onto the packet, are $0.912$, $0.337$, $0.142$ and $0.931$, $0.320$, $0.138$; the limits $|\phi(\gamma)|^2$ are $1$, $0.296$, $0.105$. The trace norm of the difference is $0.084$ and $0.058$, against traces of $1.44$ and $1.45$. The numbers $\|Q_\Lambda e_{\tau,L}\|^2$ of Theorem~\ref{thm:operator}(ii), with the same edge: for (b) they are at most $4.2\cdot10^{-4}$, $1.1\cdot10^{-4}$ and $4.5\cdot10^{-6}$ at the lowest zeros (three for $\Lambda=8$, ten for $\Lambda=16$ and $32$). Half way between the zeros $-6.048$ and $7.248$ they are $0.927$, $0.949$ and $0.974$, where $1-\|P_Le_{\tau,L}\|^2$ is $0.978$, $0.977$ and $0.985$; half way between $-11.359$ and $-9.231$ they are $0.382$ and $0.873$ for $\Lambda=16$ and $32$ (with the packet $0.464$ and $0.893$). For the first function of degree four they are at most $5.7\cdot10^{-5}$ and $5.1\cdot10^{-6}$ at the ten lowest zeros for $\Lambda=120$ and $200$, and $0.961$ and $0.971$ half way between $-5.848$ and $5.721$ (with the packet $0.986$ and $0.985$). With poles, for the second function of degree four, they are at most $2\cdot10^{-5}$ at the ten lowest zeros for $\Lambda=100$ and $160$, and $0.968$ and $0.972$ half way between $-7.121$ and $4.921$ (with the packet $0.984$ and $0.988$). Between close zeros the limit $1$ is approached only when the window resolves them.
+
+\emph{Number fields.} Two functions which are not products of Dirichlet $L$-functions, with their zeros from PARI. (e) $f(s)=L(s+0.4i,\lambda)$ for the Hecke character $\lambda((\alpha))=|\alpha/\alpha'|^{i\pi/\log(1+\sqrt2)}$ of $\Q(\sqrt2)$, of infinite order; degree two, $\mu=(0.4\pm3.564\ldots)i$, $N=8$, sharp edge, $\Lambda=8,16,24$. At the zero $6.292$, with $w=0.3$, Def and packet (and dual) are $0.447$ and $0.446$ ($0.207$), $0.553$ and $0.552$ ($0.164$), $0.599$ and $0.598$ ($0.142$). At the lowest zeros (five, ten and ten of them) $\|Q_\Lambda e_{\tau,L}\|^2$ is at most $1.2\cdot10^{-3}$, $8.5\cdot10^{-5}$ and $1.0\cdot10^{-5}$; half way between $-7.092$ and $6.292$ it is $0.971$, $0.986$, $0.983$ (with the packet $0.985$, $0.993$, $0.990$). (f) The Dedekind zeta function of $\Q(\sqrt[3]2)$, degree three, with poles and one complex place, $\mu=(0,0,1)$, $N=108$, both constraints, sharp edge, $\Lambda=60,120,250$. At the zero $2.822$, with $w=0.3$, Def and packet (and the packet of the zeros moved by $0.7$) are $0.702$ and $0.695$ ($0.171$), $0.742$ and $0.738$ ($0.163$), $0.782$ and $0.779$ ($0.149$); with the smooth edge, $0.749$ and $0.738$ for $\Lambda=120$, $0.785$ and $0.779$ for $\Lambda=250$. At the ten lowest zeros $\|Q_\Lambda e_{\tau,L}\|^2$ is at most $2.2\cdot10^{-4}$, $6.0\cdot10^{-5}$ and $9.3\cdot10^{-6}$ with the sharp edge; half way between $-2.822$ and $2.822$ it is $0.965$, $0.983$, $0.988$ (with the packet $0.979$, $0.987$, $0.992$). The best constant in Theorem~\ref{thm:leak} for $\kappa=2$ is between $0.2$ and $2.2$ in these cases.
+
+\emph{Determinants.} For $\zeta$, degree one, the sharp cutoff and $g_01_{(0,\infty)}$, the determinants at $s=2$ are $1.087$, $1.078$, $1.074$ for $\Lambda=3,5,7$, and at $s=\frac12$ they are $0.9896$, $0.9906$, $0.9910$; the limits are $\frac\pi3=1.0472$ and $0.9942$. The difference is the effect of the window at low frequencies, which is of the order of $1/\log\Lambda$. The masses $\mu_\Lambda([T,T+5])$, for $\Lambda=5$ and $7$ and $15\leq T\leq1.3T^*$, $T^*=2\pi\Lambda^2$, exceed $5\log(T/2\pi)/2\pi$ by at most $0.7$, as in Theorem~\ref{thm:epsilon}; and $\mu_\Lambda([0,T^*])$ is $55.3$ and $140.8$, where there are $55$ and $141$ zeros.
+
+\emph{The zeros as eigenvalues.} For $\zeta$, degree one, the sharp cutoff with both constraints, the window $w_L(t)=\cos^2(\pi t/2(L-\rho))$ on $|t|\leq L-\rho$, $\rho=0.3$ ($0.2$ for $\Lambda=3$), and the Gaussian $\phi(\tau)=e^{-(\tau-14.1)^2/32}$ in the place of a function of compact support, the first eigenvalues of $\mathcal D_\Lambda$ are $0.31$, $1.5\cdot10^{-2}$, $1.7\cdot10^{-4}$, $2.5\cdot10^{-6}$ for $\Lambda=5$ and $0.32$, $1.6\cdot10^{-2}$, $1.9\cdot10^{-4}$, $7\cdot10^{-7}$ for $\Lambda=8$; the first three belong to the first three zeros, where $\phi(\gamma)^2$ is $1.0$, $0.05$ and $0.0006$. The compression of $i\,d/dt$ to the span of the first two eigenfunctions has the eigenvalues $14.086$, $21.181$ for $\Lambda=3$, $14.13469$, $21.029$ for $\Lambda=5$, $14.13473$, $21.0192$ for $\Lambda=8$ and $14.13473$, $21.0226$ for $\Lambda=12$, where the span of the first three gives $14.13472$, $21.0222$, $25.0095$; the zeros are $14.134725\ldots$, $21.022039\ldots$ and $25.010857\ldots$, and the length $2L$ of the window is $2.2$, $3.2$, $4.2$, $5.0$. With the fourth power of the cosine and $\phi$ of width $2$ centred at $7$, where there is no zero, the largest eigenvalue is $1.3\cdot10^{-3}$, $7.1\cdot10^{-5}$, $1.0\cdot10^{-5}$ for $\Lambda=3,5,8$. These windows, which are only $C^1$ and $C^3$ at their ends, and the Gaussian $\phi$ are outside the hypotheses of Theorem~\ref{thm:eigenvalues}, so that these numbers, and the next ones, which are also for the window $\cos^2$, only illustrate it. In this program for $\zeta$, $\mathcal N_\Lambda$ is spanned by the even prolate functions $\psi_n$ with $n\leq4\Lambda^2$, the eigenvalues greater than some $\nu$ between the last selected eigenvalue ($0.34$ to $0.38$ for $\Lambda=3$ to $12$) and the next, so that $\nu$ moves a little with $\Lambda$, while the theorems fix it; in the program for the functions of degree two and four, $\nu=\frac12$. For the function (b), smooth edge, $\phi$ of width $1.17$ centred at the lowest zero $-6.04845$, the first eigenfunction alone gives $-6.194$, $-6.058$, $-6.0487$ for $\Lambda=8,16,32$ (with the width $0.67$, whose kernel is as long as these windows, $-6.074$, $-6.049$, $-6.052$); for the second function of degree four, with poles, $\Lambda=100$ and $\phi$ of width $0.29$ centred at the zero $4.921$, it gives $4.923$. For $f(s)=L(s+i\varepsilon,\chi_{-4})L(s-i\varepsilon,\chi_{-4})$, $\varepsilon=10^{-4}$, whose zeros come in pairs $2\cdot10^{-4}$ apart, the window $\exp(1-1/(1-x^2))$, $x=t/(L-0.3)$, which is in $C_c^\infty$, and $\nu=\frac12$, the two eigenvalues of the compression near the lowest pair differ from its centre by $-0.852$, $+0.860$; $-0.614$, $+0.597$; $-0.473$, $+0.465$ for $\Lambda=8,16,32$, against $\mp\mu/(L-0.3)=\mp0.829$, $\mp0.597$, $\mp0.466$ for a double zero, $\mu=\frac{M_0}2(M_0M_2-M_1^2)^{-1/2}$ for this window: at these lengths ($2\varepsilon L<10^{-3}$) the pair acts as a double zero. A second session computed the same for $\zeta$ with a program of its own, written from the definitions of Section~\ref{subsec:cutoff}, with a smooth cutoff in time ($p=1$ on $[0,0.7]$) and $\nu=\frac12$: the first two eigenfunctions give $14.1347902$, $14.1347110$, $14.1347391$, $14.1347285$ and $21.0394$, $21.0199$, $21.0227$, $21.0226$ for $\Lambda=5,8,12,16$, and with $\phi$ of width $2$ centred at $7$ the largest eigenvalue is $1.2\cdot10^{-3}$, $4.1\cdot10^{-4}$, $1.9\cdot10^{-4}$ for $\Lambda=5,8,12$. With the window $\exp(1-1/(1-x^2))$, $x=t/(L-0.3)$, which is in $C_c^\infty$, the fourth eigenvalue, the first that belongs to no zero, is $9.1\cdot10^{-5}$, $2.3\cdot10^{-5}$, $7.0\cdot10^{-6}$, $3.2\cdot10^{-6}$ for $\Lambda=5,8,12,16$, and its logarithm falls against $\log\log\Lambda$ with the slopes $5.4$, $6.7$, $7.1$; with $\cos^2$, which is only $C^1$ at its ends, it is $3.5\cdot10^{-5}$, $1.1\cdot10^{-5}$, $5.0\cdot10^{-6}$, $3.0\cdot10^{-6}$, with the steady slopes $4.3$, $4.7$, $4.5$, that is, like a fixed power of $1/\log\Lambda$.
+
+\section*{Note on method}
+Found, proved and written by Claude Opus~5.5 (Anthropic) at effort max on 1 December 2026, in two sessions. The first found the leakage inequality in a reading of \citet{cutoffQ}, for the line and for Hankel transforms, then for the transform of every gamma factor, and with it the theorem for degree at most three with a sharp edge. The second read that text whole and redid every formula; it found that two constraints were imposed where one belongs when only one of the residues is different from zero, proposed products as in Proposition~\ref{prop:products}, and found the theorem in every degree: that the inequality holds for every edge with the same constants, that a smooth edge removes every hypothesis, and the two estimates below $-L$ (Lemmas~\ref{lem:kernel} and \ref{lem:tail}). The first session then went through that proof step by step, as a referee, and wrote the text; the second read it whole, saw that \eqref{eq:M} is all that the sharp edge needs, and found the convergence of the defect as an operator and Theorem~\ref{thm:operator}(ii), with the shape of the lines; the first went through these in turn, added the second half of (i) and that of (iii), and found that \eqref{eq:M} is a consequence of the Riemann hypothesis (Lemma~\ref{lem:lindelof}), and Theorems~\ref{thm:epsilon} and \ref{thm:determinant}; the second read all of this, every step. Theorem~\ref{thm:eigenvalues} was found last, by the first; the second and a third session of the same model read it, every step, each without the other's reading. Two readers in a run of GPT-6 Astra (OpenAI, ChatGPT Pro mode) refereed the 22-page form of this text on the same day; they found no mathematical error, and their points on its scope (the Bruhat functions of Corollary~\ref{cor:fields}, the cutoff on the ad\`ele class space, the bounded truncations after Theorem~\ref{thm:operator}, the self-duality in Theorem~\ref{thm:determinant}) are taken in.
+Theorems of this kind for finite-order Hecke characters of $\Q(\sqrt{-3})$, for holomorphic newforms, for odd two-dimensional Artin representations, and for irreducible Artin representations of dimension two and three with entire $L$-function
+had been proved before in runs of GPT-6 Astra (OpenAI, ChatGPT Pro mode) in November 2026, by other means (lower bounds for Gram matrices, high thresholds, exterior functionals), and in one of these runs a theorem for the matrix cutoff of $GL_n$, $n\geq2$; none of their estimates is used. The numbers are from programs written for the original version of this paper.
+
+The present revision was prepared on 2 December 2026 by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode. A separate
+worker read every scalar proof and the earlier Hecke chain. The revision
+makes the scalar and finite-character scope explicit in the abstract,
+states the imported endpoint criterion in full, supplies the polynomial
+coefficient argument, and repairs the contour shift in Lemma~\ref{lem:means}
+by avoiding gamma-quotient poles and retaining their exponentially small
+residues. A different instance checked these amendments. These are
+targeted proof checks, not a blind independent proof of the full trace theorem.
+The original rational arithmetic Gram route was also retained after a
+separate audit: its arithmetic input uses a classical zero-free region,
+so independence from unproved zero-location hypotheses must not be
+confused with independence from every zero-location theorem; see
+\citet[Section~5, arithmetic Gram discussion]{cutoffQ}. No inverse-Gram
+estimate from that route is used in the present scalar proof.
+The inherited numerical tables have not been rerun in this revision,
+and no mathematical conclusion rests on them. No human check or formal
+verification is claimed. Original public records are at
+\url{\recordurl}; the present revision's statement and check-event records
+accompany its source package. To the extent that any rights exist in this text,
+they are dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+\bibitem[Alp\"oge(2026)]{alpoge2026} Alp\"oge, L. (2026, November 20). Remark announcing a proof, with Claude, of the Riemann hypothesis and of the generalized Riemann hypothesis for Dirichlet $L$-functions, with a Lean archive. \url{https://alpo.ge/remark.pdf}.
+\bibitem[Axiom Math(2026)]{axiom2026} Axiom Math. (2026, November 29). \emph{The Extended Riemann Hypothesis for Dedekind zeta functions of totally real fields}. Hexagon:2611.01389v1. \url{https://hexagonmath.org/2611.01389}.
+\bibitem[Burnol(2001)]{burnol2001} Burnol, J.-F. (2001). An adelic causality problem related to abelian $L$-functions. \emph{Journal of Number Theory, 87}(2), 253--269. \url{https://arxiv.org/abs/math/0001013}.
+\bibitem[Connes(1999)]{connes1999} Connes, A. (1999). Trace formula in noncommutative geometry and the zeros of the Riemann zeta function. \emph{Selecta Mathematica, 5}, 29--106. \url{https://arxiv.org/abs/math/9811068}.
+\bibitem[Connes's cutoff over $\Q$(2026)]{cutoffQ} \emph{Connes's cutoff trace formula over the rationals} (2026, December). AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, and Claude Opus~5.5 (Anthropic) at effort max; Hexagon:2612.00153, revised source prepared 2 December 2026. Theorem numbers refer to the version accompanying this revision. \url{https://hexagonmath.org/2612.00153}. Records: \url{\recordurl}.
+\bibitem[Connes and Consani(2023)]{connesconsani2023} Connes, A., \& Consani, C. (2023). Spectral triples and $\zeta$-cycles. \emph{L'Enseignement Math\'ematique, 69}(1), 93--148. \url{https://arxiv.org/abs/2106.01715}.
+\bibitem[Connes and Marcolli(2008)]{connesmarcolli2008} Connes, A., \& Marcolli, M. (2008). \emph{Noncommutative geometry, quantum fields and motives} (Colloquium Publications, Vol.~55). American Mathematical Society.
+\bibitem[Connes et al.(2025)]{ccm2025} Connes, A., Consani, C., \& Moscovici, H. (2025). Zeta spectral triples. \url{https://arxiv.org/abs/2511.22755}.
+\bibitem[Deitmar(2001)]{deitmar2001} Deitmar, A. (2001). A P\'olya--Hilbert operator for automorphic $L$-functions. \emph{Indagationes Mathematicae, 12}(2), 157--175. \url{https://arxiv.org/abs/math/9903061}.
+\bibitem[Jiang and Luo(2023)]{jiangluo2023} Jiang, D., \& Luo, Z. (2023). Certain Fourier operators and their associated Poisson summation formulae on $GL_1$. \emph{Pacific Journal of Mathematics, 326}(2), 301--372. \url{https://arxiv.org/abs/2108.03566}.
+\bibitem[Meyer(2005)]{meyer2005} Meyer, R. (2005). On a representation of the idele class group related to primes and zeros of $L$-functions. \emph{Duke Mathematical Journal, 127}(3), 519--595.
+\bibitem[Michel and Venkatesh(2010)]{michelvenkatesh2010} Michel, P., \& Venkatesh, A. (2010). The subconvexity problem for $GL_2$. \emph{Publications Math\'ematiques de l'IH\'ES, 111}, 171--271. \url{https://arxiv.org/abs/0903.3591}.
+\bibitem[Sernau et al.(2026)]{grhlean} Sernau, L., with colleagues at Anthropic and Claude. (2026, November 25). \emph{GRH for Dirichlet L-functions, in Lean 4}. \url{https://github.com/lsernau/grh-lean}.
+\bibitem[Slepian(1964)]{slepian1964} Slepian, D. (1964). Prolate spheroidal wave functions, Fourier analysis and uncertainty IV: Extensions to many dimensions; generalized prolate spheroidal functions. \emph{Bell System Technical Journal, 43}, 3009--3057.
+\bibitem[Soul\'e(2001)]{soule2001} Soul\'e, C. (2001). On zeroes of automorphic $L$-functions. In \emph{Dynamical, spectral, and arithmetic zeta functions} (Contemporary Mathematics, Vol.~290, pp.~167--179). American Mathematical Society.
+\bibitem[Sutherland(2026)]{mitverification} Sutherland, A. V. (2026, November 24). Verification files for the Lean proof of the Riemann Hypothesis. Massachusetts Institute of Technology. \url{https://math.mit.edu/~drew/grh/}.
+\end{thebibliography}
+\end{document}

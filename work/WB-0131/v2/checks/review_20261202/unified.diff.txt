@@ -1,0 +1,294 @@
+--- E_CONNES_2_LOWDEG/ours/paper.tex
++++ next_version/2612.00155/paper.tex
+@@ -5,7 +5,7 @@
+ \usepackage[margin=28mm]{geometry}
+ \usepackage[round,authoryear]{natbib}
+ \usepackage{booktabs,enumitem}
+-\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
++\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+ \setlength{\emergencystretch}{2em}
+ \setlength{\bibsep}{3pt plus 1pt}
+ \newtheorem{theorem}{Theorem}[section]
+@@ -19,7 +19,7 @@
+ \newcommand{\Tr}{\operatorname{Tr}}
+ \newcommand{\GR}{\Gamma_{\R}}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+-\title{Connes's cutoff trace formula over number fields\thanks{AI-produced: found, proved and written by Claude Opus~5.5 (Anthropic) at effort max; see the closing note. No human has checked this text.}}
++\title{Connes's cutoff trace formula over number fields\thanks{AI-produced: found, proved and written by Claude Opus~5.5 (Anthropic) at effort max; revised by GPT-6 Astra Pro (OpenAI), whose separate effort setting was not exposed; see the closing note. No human has checked this text.}}
+ \author{}
+ \date{2 December 2026}
+ \begin{document}
+@@ -27,12 +27,12 @@
+ \begin{abstract}
+ For a global field of positive characteristic, Connes computed in 1999 the limit of the defect of the simultaneous cutoff in time and
+ frequency on the ad\`ele class space: it is the sum of the harmonic measures of all zeros of the $L$-functions with Gr\"ossencharakter. We prove the
+-analogue over every number field, for every Hecke character, with the edge of the cutoff in time smoothed at a scale which tends to zero. In the same way we prove it for every Dirichlet series which has a functional equation with a product of
++analogue for each fixed Hecke character of every number field, using the scalar transform of its gamma factor and a time edge smoothed at a scale which tends to zero. In the same way we prove it for every Dirichlet series which has a functional equation with a product of
+ factors $\GR(s+\mu)$: for cuspidal automorphic representations of $GL_n$ over number fields, for Artin representations with entire $L$-function, with or without an Euler product. The projections
+ are onto the theta images of the functions which the gamma factor's own transform selects. The limit exists without a hypothesis on the zeros, and it is the sum over the zeros in the explicit formula
+-if and only if they are on the critical line. So Connes's trace formula holds, with these cutoffs, for every Bruhat function on the id\`ele class group of a number field which involves finitely many characters of the id\`ele classes of norm one (over $\Q$, for every Bruhat function), if and only if the Riemann hypothesis holds for its Hecke $L$-functions; it is a theorem for the characters that come from $\Q$ when the field is abelian, by Alp\"oge's theorem, and when it is totally real or CM, by one of Axiom Math.
++if and only if they are on the critical line. For these sectorwise scalar cutoffs, the trace identity is Weil's zero-evaluation formula for every finite character sum on the id\`ele class group precisely in the sectors whose completed zeros lie on the critical line. Over $\Q$ every compactly supported Bruhat function is such a sum. The identity is a theorem for the characters pulled back by the norm from $\Q$ when the field is abelian, by Alp\"oge's theorem, and when it is totally real or CM, by Axiom Math's theorem with its three published inputs. Identifying the direct sum with Connes's original adelic simultaneous cutoff, and summing infinitely many archimedean characters, are separate questions not settled here.
+ Locally in frequency the defects converge also as operators, in trace norm. So, for every real $\tau$, the plane wave of frequency $\tau$ on $[-\log\Lambda,\log\Lambda]$ is in the limit orthogonal to the range of the projection if $\frac12+i\tau$ is a zero, and contained in it if $\frac12+i\tau$ is not; and when all zeros are on the line, they are limits of eigenvalues of compressions to the defect of bounded spectral truncations of the generator of the scaling. The Fredholm determinants $\det(1-s(1-s)K_\Lambda)$ of certain such compressions $K_\Lambda$, functions of $s$ all of whose zeros are on the critical line, converge to $\xi(s)\xi(1-s)$, normalized at $s=0$, if and only if the Riemann hypothesis holds for $\xi$; for Riemann's $\xi$ this is now a theorem. Through a window which vanishes near $\pm\log\Lambda$ the zeros on the line, and no others, are seen: without a hypothesis the simple ones are, up to every power of $1/\log\Lambda$, eigenvalues of compressions of the generator of the scaling to subspaces which the defect determines.
+-With a sharp edge all this is true if the Dirichlet series divided by $1+|\tau|$ is square integrable on the critical line. This is necessary for the theta images to be so, and it is the case when all zeros are on the line, in degree at most three when the coefficients have mean square $\ll x^\varepsilon$, and for example for the Dedekind zeta function of every quartic field; so the formula with a sharp edge, too, is equivalent to the Riemann hypothesis. The proof uses an inequality for the functions limited in time and in the band of
++With a sharp edge all this is true if the Dirichlet series divided by $1+|\tau|$ is square integrable on the critical line. This is necessary for the theta images to be so, and it is the case when all zeros are on the line, in degree at most three when the partial sums of their coefficient squares are $\ll_\varepsilon x^{1+\varepsilon}$ for every $\varepsilon>0$, and for example for the Dedekind zeta function of every quartic field; so the formula with a sharp edge, too, is equivalent to the Riemann hypothesis. The proof uses an inequality for the functions limited in time and in the band of
+ such a transform: the mass that the band extension of a selected function has outside the window is at most a constant times its mass inside, weighted by any power of the distance to the origin.
+ \end{abstract}
+ 
+@@ -53,10 +53,11 @@
+ By (D1) and (D3) there is $\sigma_0\geq2$ such that for $\Re s\geq\sigma_0$ the two series converge absolutely and $|f(s)-a(1)|\leq\frac12|a(1)|$, $|\widetilde f(s)-\widetilde a(1)|\leq\frac12|\widetilde a(1)|$. By the functional equation, Stirling's formula and the Phragm\'en--Lindel\"of principle $f$ and $\widetilde f$ are of polynomial growth in vertical strips; and, with $\chi=N^{1/2-s}\epsilon\,\widetilde\gamma(1-s)/\gamma(s)$,
+ \begin{equation}\label{eq:growth}
+ \begin{gathered}
+-f(s)=\chi(s)\widetilde f(1-s),\qquad|\chi(\sigma+i\tau)|\asymp|\tau|^{d(1/2-\sigma)}\quad(|\tau|\geq1),\\
+-|f(\sigma+i\tau)|\ll_\sigma|\tau|^{d(1/2-\sigma)}\quad(\sigma\leq1-\sigma_0,\ |\tau|\geq1).
++f(s)=\chi(s)\widetilde f(1-s),\qquad|\chi(\sigma+i\tau)|\asymp|\tau|^{d(1/2-\sigma)}\quad(|\tau|\geq T_0),\\
++|f(\sigma+i\tau)|\ll_\sigma|\tau|^{d(1/2-\sigma)}\quad(\sigma\leq1-\sigma_0,\ |\tau|\geq T_0).
+ \end{gathered}
+ \end{equation}
++Here $T_0\geq1$ depends on the fixed datum; the bounds on the remaining compact height intervals are treated separately.
+ The residues of $f,\widetilde f$ at $s=1$ are written $\varkappa,\widetilde\varkappa$. The function $\xi$ has a pole at $1$ if $\varkappa\ne0$ and a pole at $0$ if $\widetilde\varkappa\ne0$. If one of them is not zero, $\widetilde\xi$ or $\xi$ has a pole at $0$, where $\widetilde f$ and $f$ are regular; so $\mu_j=0$ for some $j$, and $\gamma$ and $\widetilde\gamma$ both have a pole at $0$.
+ The two residues need not vanish together: for $f(s)=(1-5^{-s})\zeta(s)$, $\widetilde f(s)=5^{-1/2}(5^{1-s}-1)\zeta(s)$, $N=5$, they are $\frac45$ and $0$. The \emph{zeros} are the zeros $\rho=\frac12+\alpha_\rho+i\gamma_\rho$ of $\xi$, with their
+ multiplicities $m_\rho$. The harmonic measure of $\rho$ on the critical line is
+@@ -152,7 +153,7 @@
+ \[
+  T_\Lambda(h)=2\log\Lambda\,h(1,1)-\sum_{\chi\in X}\Tr(\mathcal Q_{\chi,\Lambda}R(h_\chi))+H_1(\tfrac12)+H_1(-\tfrac12),
+ \]
+-where $\mathcal Q_{\chi,\Lambda}=Q_{\chi,\Lambda}$ and $R=V$ for $\chi\ne1$, with smooth cutoffs in time. Then $\lim T_\Lambda(h)=\sum_{\chi\in X}\mathfrak B_\chi(h_\chi)$, without a hypothesis on the zeros. It is Weil's distribution
++where $\mathcal Q_{\chi,\Lambda}=Q_{\chi,\Lambda}$ and $R=V$ for $\chi\ne1$, with smooth cutoffs in time. Here $h_1=H_1=0$ if the principal character does not belong to $X$. Then $\lim T_\Lambda(h)=\sum_{\chi\in X}\mathfrak B_\chi(h_\chi)$, without a hypothesis on the zeros. It is Weil's distribution
+ $\sum_\chi\sum_{\rho}m_\rho H_\chi(\rho-\frac12)$ for every such function if and only if the Riemann hypothesis holds for every Hecke $L$-function of $F$. If $F$ is abelian over $\Q$, or totally real, or CM, it is Weil's distribution for all $h$ with sectors $\chi=\chi_0\circ N_{F/\Q}$, $\chi_0$ a Dirichlet character, the
+ principal one among them, by Alp\"oge's theorem in the first case and by \citet[Theorems 1.1 and 1.4]{axiom2026} in the others; and if $F$ is totally real also for the sectors of finite order which have the same sign at all real places \citep[Theorem 1.3]{axiom2026}. In these sectors the second part of Theorem~\ref{thm:operator}\textup{(iii)} and the limit in Theorem~\ref{thm:determinant} are theorems.
+ With sharp cutoffs the limit is the same for all sectors if $[F:\Q]\leq3$, for the sectors $\chi_0\circ N_{F/\Q}$ if $[F:\Q]=4$, and for all sectors whose $L$-function has its zeros on the line, so for those just named; and the Riemann hypothesis holds for every Hecke $L$-function of $F$ if and only if, with sharp cutoffs, the theta images are square integrable in every sector and $\lim T_\Lambda(h)$ is Weil's distribution for every such function.
+@@ -187,7 +188,22 @@
+ every number field and every Gr\"ossencharakter. Meyer's realization \citep{meyer2005} is for every global field and gives ordinary evaluation at the zeros. The first part of Connes's paper, the spectral realization of the critical zeros for every global field \citep[see also][Theorem~2.47, p.~408]{connesmarcolli2008}, has been extended to automorphic $L$-functions by \citet[Theorem~2]{soule2001}, \citet{deitmar2001} and \citet{jiangluo2023}; for a cuspidal representation of $GL_n$ over $\Q$ our transform $\mathcal K$ is the archimedean Fourier operator on $GL_1$ of the last two authors, and their Poisson summation formula is the Voronoi formula \eqref{eq:voronoi}. The cutoff is not treated there. For the circular prolate functions, which are selected when $\gamma$ is one complex factor, see \citet{slepian1964}. For the zeta function \citet{ccm2025} construct self-adjoint operators, rank-one perturbations of the scaling operator on an interval $[\lambda^{-1},\lambda]$ which depend on the primes up to $\lambda^2$, whose spectra agree numerically with the lowest zeros to a great accuracy; they propose to prove that the regularized determinants converge to Riemann's $\Xi$, which would give the Riemann hypothesis by Hurwitz's theorem. Theorem~\ref{thm:determinant} has this form, with the Riemann hypothesis as an assumption for the convergence, but its operators are others: they are compressions to the defect, and they approach the zeros slowly, since a window of length $2\log\Lambda$ resolves frequencies up to $1/\log\Lambda$. In Theorem~\ref{thm:eigenvalues} the approach is faster than every power of $1/\log\Lambda$, for compressions of the generator to subspaces which the defect determines. For the operators of \citet{ccm2025} the convergence stays open.
+ 
+ Three things are different from degree one. The raw transform is not a Fourier transform on the line; the truncated sums $\sum_{n\leq x}a(n)$ are not bounded; and $f$ is not bounded on the line by a power smaller than $\frac12$, so that the theta map is not defined in $L^2$ on a function with a jump. The first is met by Theorem~\ref{thm:leak}, the second by windows with a smooth lower end, for which the truncated sums are smaller than every power (Lemma~\ref{lem:kernel}), together with the observation that on a short strip below $-L$ only the orthonormality of the theta columns is needed (Lemma~\ref{lem:tail}), and the third by smoothing the edge in time. The constants in Theorem~\ref{thm:leak} do not depend on the shape of the edge.
+-Nothing is assumed about the size of the coefficients beyond absolute convergence somewhere, or about an Euler product. The condition \eqref{eq:M} belongs to the sharp cutoff: it says that the theta image of a function with a jump is square integrable. Earlier forms of such results for special functions of degree two and three used lower bounds for Gram matrices. For the cuspidal representations of $GL_n$ over $\Q$ and all $n\geq2$ there is another cutoff, on one type of spherical harmonics of the matrix space $M_n(\R)$, with the limits in the matrix norm and in the band of its Fourier transform; a run of ours (see the note on method) has the same limit for it.
++Nothing is assumed about the size of the coefficients beyond absolute convergence somewhere, or about an Euler product. The condition \eqref{eq:M} belongs to the sharp cutoff: it says that the theta image of a function with a jump is square integrable. Earlier forms of such results for special functions of degree two and three used lower bounds for Gram matrices.
++For a gamma factor $\Gamma(s+\alpha/2)$ with real $\alpha\geq0$,
++with any imaginary norm twist removed, write $H_c$ for the Hankel transform with kernel
++$cJ_\alpha(2c\sqrt{uv})$. The sharp scalar concentration operator here is
++\[
++ P_\Lambda H_{2\pi}P_{\Lambda/N}H_{2\pi}P_\Lambda
++ =P_\Lambda H_{2\pi/\sqrt N}P_\Lambda
++                    H_{2\pi/\sqrt N}P_\Lambda .
++\]
++Thus it agrees, after normalization, with the symmetric Hankel cutoff in
++those earlier papers: $\alpha=0$ for the finite-order Eisenstein-field
++sectors and $\alpha=k-1$ for holomorphic forms of weight $k$. Selecting eigenvalues at least $\nu$, instead of
++strictly greater than $\nu$, is also permitted by the spectral bounds
++in the present proof. The earlier threshold $1-\Lambda^{-56}$ is a
++different family; its quantitative Gram, leakage and polar-graph
++estimates remain separate results. For the cuspidal representations of $GL_n$ over $\Q$ and all $n\geq2$ there is another cutoff, on one type of spherical harmonics of the matrix space $M_n(\R)$, with the limits in the matrix norm and in the band of its Fourier transform; a run of ours (see the note on method) has the same limit for it.
+ 
+ \section{The transform of a gamma factor}
+ \subsection{The kernel}
+@@ -266,13 +282,32 @@
+ \[
+  \Phi_j(x)=-\sum_{l<K}M_{jl}x^{-2d(l+1)}+\sum_{l<J}\beta_{j,l}x^{2dl}.
+ \]
+-By \eqref{eq:far}, $\|\sum_j\overline{f_j}\Phi_j\|_{L^2(\rho,2\rho)}\leq C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. By Lemma~\ref{lem:kernel0}(i), $f_j(x)=x^j\bigl(i^jb_+(cx)e^{icx}+(-i)^jb_-(cx)e^{-icx}\bigr)+O_\rho(c^{-1})$ on $[\rho,2\rho]$. So with
++By \eqref{eq:far}, $\|\sum_j\overline{f_j}\Phi_j\|_{L^2(\rho,2\rho)}\leq C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. By Lemma~\ref{lem:kernel0}(i), on $[\rho,2\rho]$,
++\[
++ f_j(x)=x^j\bigl(i^jb_+(cx)e^{icx}+(-i)^jb_-(cx)e^{-icx}\bigr)+O_\rho(c^{-1}).
++\]
++So with
+ \[
+  \Psi_\pm(x)=\sum_j(\mp i)^jx^j\Phi_j(x)
+ \]
+ one integration by parts gives $\|\sum_j\overline{f_j}\Phi_j\|^2=|\beta_+|^2\|\Psi_+\|^2+|\beta_-|^2\|\Psi_-\|^2+O_{\rho,J}(c^{-1})(\|\Psi_+\|^2+\|\Psi_-\|^2)$ in $L^2(\rho,2\rho)$: the exponents $j-2d(l+1)$ and $j+2dl$ with $0\leq j<2d$ are distinct integers, so the coefficients of $\Psi_\pm$ are, up to powers of $i$, the $M_{jl}$ and $\beta_{j,l}$, in a space of dimension depending on $J$ only.
+-Hence for $c\geq c_0(\rho,J)$ both $\Psi_\pm$ are bounded by $C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. The coefficients of a polynomial of degree $D$ are at most $25^D$ times its $L^2$ norm on $[1,2]$ (its supremum there is at most $D+1$ times that norm; with $t=(3+x)/2$ the absolute
+-values of the coefficients in $x$ of a polynomial bounded by $1$ on $[-1,1]$ have sum at most $(1+\sqrt2)^D$, and the powers of $2t-3$ contribute $5^D$). With $x=\rho t$, applied to $t^{2dK}\Psi_\pm(\rho t)$,
++Hence for $c\geq c_0(\rho,J)$ both $\Psi_\pm$ are bounded by $C_\rho m+C\rho^{1/2}(4\rho)^{2dJ}\lambda$. The coefficient bound used here admits an explicit proof. If $P$ has
++ degree at most $D$, expand it in the orthonormal shifted Legendre basis
++$q_j(t)=\sqrt{2j+1}\,P_j(2t-3)$ of $L^2([1,2])$.
++All roots of $q_j$ lie in $(1,2)$, so its coefficients alternate in sign
++and their absolute sum is $|q_j(-1)|=\sqrt{2j+1}\,P_j(5)$.
++The integral representation of the Legendre polynomial gives
++$P_j(5)\leq(5+\sqrt{24})^j<10^j$. Thus Cauchy--Schwarz gives
++\[
++ \sum_k|[t^k]P(t)|
++ \leq\|P\|_{L^2(1,2)}
++       \Bigl(\sum_{j=0}^D(2j+1)100^j\Bigr)^{1/2}
++ \leq(D+1)10^D\|P\|_{L^2(1,2)}
++ \leq20^D\|P\|_{L^2(1,2)}
++\]
++for $D\geq1$; the constant case is immediate. In particular the
++$25^D$ bound used below is valid.
++With $x=\rho t$, applied to $t^{2dK}\Psi_\pm(\rho t)$,
+ \[
+  |M_{jl}|\leq C_{\rho,J}m+C\rho\,(100\rho)^{2dJ}\lambda ,
+ \]
+@@ -391,6 +426,46 @@
+ analytically across the line, so there is no singular factor; and since $a(1)\ne0$ and profiles may be supported near $u=1$, there is no common delay. For the dual family use \eqref{eq:voronoi}, $\widetilde a(1)\ne0$ and $NR=\Lambda$; $\widetilde\xi$ vanishes at $1-\rho$ when $\xi$ vanishes at $\rho$.
+ \end{proof}
+ 
++\paragraph{The endpoint criterion being used.}
++We recall the precise statement of \citet[Theorem~7.1]{cutoffQ}.
++Put $\mathcal H_-=L^2(-\infty,0]$, $\mathcal H_+=L^2[0,\infty)$,
++$\mathsf A_L=S_LC_\phi$, and $(\tau_rg)(t)=g(t-r)$.
++Let $M_+\subset\mathcal H_-$ and $M_-\subset\mathcal H_+$ be closed,
++and let $K_\pm$ be their orthogonal complements in the indicated
++half-lines. For orthogonal projections $Q_L$, suppose:
++\begin{enumerate}[label=\textup{(\arabic*)}]
++\item Finite-rank orthogonal input projections $P_L$ satisfy
++$\tau_{-L}P_L\tau_L\to0$ and $\tau_LP_L\tau_{-L}\to0$ strongly, and
++$\|(1-Q_L)\mathsf A_LP_L\|_2^2\to\sigma_\phi$.
++\item Fixed Hilbert--Schmidt operators $B_+,B_-$ have ranges in
++$\mathcal H_-,\mathcal H_+$, respectively, and
++\[
++\mathsf A_L(1-P_L)=F_L+\tau_LB_+\tau_{-L}
++                    +\tau_{-L}B_-\tau_L+o_{\mathcal S_2}(1),
++\]
++where $\|(1-Q_L)F_L\|_2\to0$ and
++$\|F_L\|_2\leq C(1+L)^D$ for one fixed $D$.
++\item For each fixed $v\in M_+$ and $v\in M_-$, respectively,
++$\|(1-Q_L)\tau_Lv\|\to0$ and
++$\|(1-Q_L)\tau_{-L}v\|\to0$.
++There are increasing finite-dimensional subspaces $K_{\pm,n}$ with
++dense union in $K_\pm$ such that, for each fixed $n$ and every $A>0$,
++\[
++\|Q_L\tau_LP_{K_{+,n}}\|+
++\|Q_L\tau_{-L}P_{K_{-,n}}\|=O_{n,A}(L^{-A}).
++\]
++\item $P_{K_+}C_\phi$ and $P_{K_-}C_\phi$ are Hilbert--Schmidt.
++\end{enumerate}
++Then
++\[
++\lim_{L\to\infty}\|(1-Q_L)\mathsf A_L\|_2^2
++=\sigma_\phi+\|P_{K_+}C_\phi\|_2^2+\|P_{K_-}C_\phi\|_2^2.
++\]
++We use that theorem, including its identification of the projected
++boundary operators; a bound for boundary norms alone would not
++identify the limit. No uniformity in an increasing zero packet is
++required: $L$ tends to infinity for each fixed packet first.
++
+ \begin{theorem}\label{thm:local}
+ For every $\phi\in C_c^\infty(\R)$, $\lim_{\Lambda\to\infty}\Tr(D_LC_\phi C_\phi^*)=\int|\phi|^2d\mathfrak b$.
+ \end{theorem}
+@@ -562,14 +637,66 @@
+ Let $d\leq3$ and $\sum_{n\leq x}(|a(n)|^2+|\widetilde a(n)|^2)\ll x^{1+\varepsilon}$ for every $\varepsilon>0$. Then $\int_T^{2T}|f(\frac12\pm i\tau)|^2d\tau\ll T^{\max(1,d/2)+\varepsilon}$. So \eqref{eq:M} holds. \textup{(D3)} is not used, and $f$ may have a pole of order two at a point $1+ir$.
+ \end{lemma}
+ \begin{proof}
+-We use
++For every $\varepsilon>0$ the Dirichlet-polynomial mean-value estimate is
+ \begin{equation}\label{eq:mvt}
+- \int_T^{2T}\Bigl|\sum_nb_nn^{i\tau}\Bigr|^2d\tau\ll_\varepsilon\sum_n|b_n|^2(T+n)n^\varepsilon .
+-\end{equation}
+-(For $n$ in a dyadic interval of length $M$ insert a Gaussian weight of width $T$; the terms with $m\ne n$ are $\ll T\min(1,(M/T|m-n|)^2)|b_mb_n|$, and the sum over $m$ of the first factors is $\ll T+M$. Then Cauchy's inequality over the dyadic intervals.)
+-Let $X=T^{d/2}$, $s=\frac12+i\tau$, $T\leq\tau\leq2T$. The series converge absolutely in $\Re s>1$. Shift the integral $\sum a(n)n^{-s}e^{-n/X}=\frac1{2\pi i}\int_{(2)}f(s+z)X^z\Gamma(z)dz$ to $\Re z=-\frac34$. The residue at $0$ is $f(s)$, the one at the pole of $f$ is negligible. On the new line $f(s+z)=\chi(s+z)\widetilde f(1-s-z)$, and $\widetilde f(1-s-z)$ is the sum of its terms with $n\leq X$ and with $n>X$.
+-Move the part with $n\leq X$ to $\Re z=\frac14$, which adds the residue $\chi(s)\sum_{n\leq X}\widetilde a(n)n^{s-1}$. By \eqref{eq:mvt} and partial summation the mean squares of the four terms are, up to $T^\varepsilon$: for the smoothed sum and for the residue $T+X$; for the line $\Re z=\frac14$,
+-$T^{-d/2}X^{1/2}(TX^{1/2}+X^{3/2})$; for the terms with $n>X$, $T^{3d/2}X^{-3/2}(TX^{-3/2}+X^{-1/2})$. All are $T+T^{d/2}$.
++ \int_T^{2T}\Bigl|\sum_nb_nn^{i\tau}\Bigr|^2d\tau
++ \ll_\varepsilon\sum_n|b_n|^2(T+n)n^\varepsilon.
++\end{equation}
++Indeed, on a dyadic block of length $M$, insertion of a Gaussian of
++width comparable to $T$ bounds the off-diagonal kernel by
++$CT\min(1,(M/(T|m-n|))^2)$. Its row sums are $O(T+M)$.
++Cauchy--Schwarz over the dyadic blocks with summable power weights
++proves the displayed estimate, including the absolutely convergent
++infinite sums used below.
++
++Set $X=T^{d/2}$ and $s=\frac12+i\tau$, $T\leq\tau\leq2T$.
++The coefficient hypothesis implies absolute convergence in
++$\Re s>1$. Mellin inversion and a contour shift give
++\[
++\sum_na(n)n^{-s}e^{-n/X}
++ =\frac1{2\pi i}\int_{(2)}f(s+z)X^z\Gamma(z)\,dz.
++\]
++Move the line to $\Re z=-3/4$. The residue at zero is $f(s)$.
++A pole of $f(s+z)$ at $1+ir-s$ contributes a term smaller than
++any inverse power of $T$, by Stirling's formula for $\Gamma(z)$;
++the same is true for a double pole. On the new line use the
++functional equation and split
++$\widetilde f(1-s-z)$ into $n\leq X$ and $n>X$.
++
++Choose a fixed $\eta\in(0,1/4)$ such that its real part is not that
++of a pole of $z\mapsto\chi(s+z)$ for real $\tau$.
++The possible real parts in this strip are
++$1/2+\Re\mu_j+2m$, so such an $\eta$ exists. Move only the finite
++sum $n\leq X$ to $\Re z=\eta$. The pole at zero supplies
++$\chi(s)\sum_{n\leq X}\widetilde a(n)n^{s-1}$.
++Any additional poles of the gamma quotient have
++$z=1-s+\overline{\mu_j}+2m$ and hence
++$\Im z=-\tau+O(1)$. Their residues, including coincident poles,
++are $O_A(T^{-A})$ for every $A$: the finite sums and all fixed
++residue derivatives have polynomial growth, whereas
++$\Gamma(z)$ decreases exponentially there. Avoiding these poles
++also keeps the new integration line well defined.
++
++Use \eqref{eq:mvt}, partial summation, and Minkowski's inequality
++for the vertical integrals. Up to $T^\varepsilon$, the squared
++$L^2([T,2T])$ norms of the smoothed sum and the residue sum are
++$T+X$. On $\Re z=\eta$ the bound is
++\[
++ T^{-2d\eta}X^{2\eta}
++       \bigl(TX^{2\eta}+X^{1+2\eta}\bigr)=T+X.
++\]
++For $n>X$ on $\Re z=-3/4$, it is
++\[
++ T^{3d/2}X^{-3/2}
++       \bigl(TX^{-3/2}+X^{-1/2}\bigr)=T+X.
++\]
++For these estimates, first restrict $|\Im z|\leq T/2$, where
++Stirling bounds $|\chi(s+z)|$ by a constant times
++$T^{-d\Re z}$; the remaining vertical tails are exponentially
++small because of $\Gamma(z)$ and polynomial strip growth.
++This proves the stated mean-square estimate. The negative-height
++interval is identical. Dyadic summation after division by $1+\tau^2$
++gives (M), since $\max(1,d/2)<2$ for $d\leq3$.
+ \end{proof}
+ 
+ \begin{proposition}[Products]\label{prop:products}
+@@ -586,6 +713,14 @@
+ \end{proof}
+ 
+ \section{Numbers}
++\paragraph{Status of these illustrations.}
++The values in this section are reported illustrations from version~1.
++Their source programs were not included in the materials supplied for
++this revision, and these numerical computations have not been rerun
++here. The descriptions of earlier sessions record the provenance of the
++reported values; they do not assert new numerical verification in this
++revision. The theorems above rest on their analytic proofs.
++
+ \emph{Sharp edge.} With $\nu=\frac12$ and $p=1_{[0,1]}$: (a) $f(s)=L(s+0.7i,\chi_5)L(s-0.7i,\chi_8)$, degree two, $\mu=0.7i,-0.7i$, $N=40$; (b) $f(s)=L(s+0.35i,\chi_{-3})L(s-0.6i,\chi_5)$, $\mu=1+0.35i,-0.6i$, $N=15$; (c) $f(s)=L(s+0.4i,\chi_{-3})L(s-0.9i,\chi_{-4})$, $\mu=1+0.4i,1-0.9i$, $N=12$;
+ (d) $f(s)=L(s+0.5i,\chi_{-3})L(s+0.3i,\chi_{-4})L(s-0.8i,\chi_5)$, degree three, $N=60$. The coefficients are complex, and the functions are not their own duals. The kernel $k$ was summed from its residues in 80 digits; the concentration operator has its eigenvalues in $[0,1]$ to $10^{-9}$, and the number of selected functions is $c/\pi$ up to $1$.
+ The theta images were summed from their definition, so that the functional equation enters only through their being small for $t<-L$ (their mass there is at most $3\cdot10^{-2}$ for the smallest and $4\cdot10^{-3}$ for the largest $\Lambda$).
+@@ -639,7 +774,28 @@
+ \section*{Note on method}
+ Found, proved and written by Claude Opus~5.5 (Anthropic) at effort max on 1 December 2026, in two sessions. The first found the leakage inequality in a reading of \citet{cutoffQ}, for the line and for Hankel transforms, then for the transform of every gamma factor, and with it the theorem for degree at most three with a sharp edge. The second read that text whole and redid every formula; it found that two constraints were imposed where one belongs when only one of the residues is different from zero, proposed products as in Proposition~\ref{prop:products}, and found the theorem in every degree: that the inequality holds for every edge with the same constants, that a smooth edge removes every hypothesis, and the two estimates below $-L$ (Lemmas~\ref{lem:kernel} and \ref{lem:tail}). The first session then went through that proof step by step, as a referee, and wrote the text; the second read it whole, saw that \eqref{eq:M} is all that the sharp edge needs, and found the convergence of the defect as an operator and Theorem~\ref{thm:operator}(ii), with the shape of the lines; the first went through these in turn, added the second half of (i) and that of (iii), and found that \eqref{eq:M} is a consequence of the Riemann hypothesis (Lemma~\ref{lem:lindelof}), and Theorems~\ref{thm:epsilon} and \ref{thm:determinant}; the second read all of this, every step. Theorem~\ref{thm:eigenvalues} was found last, by the first; the second and a third session of the same model read it, every step, each without the other's reading. Two readers in a run of GPT-6 Astra (OpenAI, ChatGPT Pro mode) refereed the 22-page form of this text on the same day; they found no mathematical error, and their points on its scope (the Bruhat functions of Corollary~\ref{cor:fields}, the cutoff on the ad\`ele class space, the bounded truncations after Theorem~\ref{thm:operator}, the self-duality in Theorem~\ref{thm:determinant}) are taken in.
+ Theorems of this kind for finite-order Hecke characters of $\Q(\sqrt{-3})$, for holomorphic newforms, for odd two-dimensional Artin representations, and for irreducible Artin representations of dimension two and three with entire $L$-function
+-had been proved before in runs of GPT-6 Astra (OpenAI, ChatGPT Pro mode) in November 2026, by other means (lower bounds for Gram matrices, high thresholds, exterior functionals), and in one of these runs a theorem for the matrix cutoff of $GL_n$, $n\geq2$; none of their estimates is used. The numbers are from programs written for this paper. No human has checked this text, and nothing in it is formalized. Every statement with its check events is recorded at \url{\recordurl}. To the extent that any rights exist in this text,
++had been proved before in runs of GPT-6 Astra (OpenAI, ChatGPT Pro mode) in November 2026, by other means (lower bounds for Gram matrices, high thresholds, exterior functionals), and in one of these runs a theorem for the matrix cutoff of $GL_n$, $n\geq2$; none of their estimates is used. The numbers are from programs written for the original version of this paper.
++
++The present revision was prepared on 2 December 2026 by GPT-6 Astra Pro
++(OpenAI; the runtime did not expose a separate effort setting). A separate
++worker read every scalar proof and the earlier Hecke chain. The revision
++makes the scalar and finite-character scope explicit in the abstract,
++states the imported endpoint criterion in full, supplies the polynomial
++coefficient argument, and repairs the contour shift in Lemma~\ref{lem:means}
++by avoiding gamma-quotient poles and retaining their exponentially small
++residues. A different instance checked these amendments. These are
++targeted proof checks, not a blind independent proof of the full trace theorem.
++The original rational arithmetic Gram route was also retained after a
++separate audit: its arithmetic input uses a classical zero-free region,
++so independence from unproved zero-location hypotheses must not be
++confused with independence from every zero-location theorem; see
++\citet[Section~5, arithmetic Gram discussion]{cutoffQ}. No inverse-Gram
++estimate from that route is used in the present scalar proof.
++The inherited numerical tables have not been rerun in this revision,
++and no mathematical conclusion rests on them. No human check or formal
++verification is claimed. Original public records are at
++\url{\recordurl}; the present revision's statement and check-event records
++accompany its source package. To the extent that any rights exist in this text,
+ they are dedicated to the public domain under CC0~1.0.
+ 
+ \begin{thebibliography}{99}
+@@ -647,7 +803,7 @@
+ \bibitem[Axiom Math(2026)]{axiom2026} Axiom Math. (2026, November 29). \emph{The Extended Riemann Hypothesis for Dedekind zeta functions of totally real fields}. Hexagon:2611.01389v1. \url{https://hexagonmath.org/2611.01389}.
+ \bibitem[Burnol(2001)]{burnol2001} Burnol, J.-F. (2001). An adelic causality problem related to abelian $L$-functions. \emph{Journal of Number Theory, 87}(2), 253--269. \url{https://arxiv.org/abs/math/0001013}.
+ \bibitem[Connes(1999)]{connes1999} Connes, A. (1999). Trace formula in noncommutative geometry and the zeros of the Riemann zeta function. \emph{Selecta Mathematica, 5}, 29--106. \url{https://arxiv.org/abs/math/9811068}.
+-\bibitem[Connes's cutoff over $\Q$(2026)]{cutoffQ} \emph{Connes's cutoff trace formula over the rationals} (2026, December). AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, and Claude Opus~5.5 (Anthropic) at effort max; on Hexagon from 2 December 2026. Theorem numbers as in its version of 1 December 2026. Records: \url{\recordurl}.
++\bibitem[Connes's cutoff over $\Q$(2026)]{cutoffQ} \emph{Connes's cutoff trace formula over the rationals} (2026, December). AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, and Claude Opus~5.5 (Anthropic) at effort max; Hexagon:2612.00153, revised source prepared 2 December 2026. Theorem numbers refer to the version accompanying this revision. \url{https://hexagonmath.org/2612.00153}. Records: \url{\recordurl}.
+ \bibitem[Connes and Consani(2023)]{connesconsani2023} Connes, A., \& Consani, C. (2023). Spectral triples and $\zeta$-cycles. \emph{L'Enseignement Math\'ematique, 69}(1), 93--148. \url{https://arxiv.org/abs/2106.01715}.
+ \bibitem[Connes and Marcolli(2008)]{connesmarcolli2008} Connes, A., \& Marcolli, M. (2008). \emph{Noncommutative geometry, quantum fields and motives} (Colloquium Publications, Vol.~55). American Mathematical Society.
+ \bibitem[Connes et al.(2025)]{ccm2025} Connes, A., Consani, C., \& Moscovici, H. (2025). Zeta spectral triples. \url{https://arxiv.org/abs/2511.22755}.
