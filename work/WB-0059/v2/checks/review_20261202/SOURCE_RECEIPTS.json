@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "fresh_arxiv_source_responses": [
+    {
+      "id": "math/0410034",
+      "url": "https://arxiv.org/src/math/0410034",
+      "sha256": "aa71e03f9e4db853953dead82208ab5afb6e9e9dd08931e32fc25c390a480bfb",
+      "bytes": 27816,
+      "files": [
+        "tmp/cue_derivatives_sources/math_0410034/source.tex"
+      ]
+    },
+    {
+      "id": "2407.13124v3",
+      "url": "https://arxiv.org/src/2407.13124v3",
+      "sha256": "5f14cd9bfbdc9850a784a1fd646397c6a4a2045b8521db5dcf102c9fa5bdbdd1",
+      "bytes": 165409,
+      "files": [
+        "tmp/cue_derivatives_sources/2407.13124v3/main.tex"
+      ]
+    },
+    {
+      "id": "0706.0333",
+      "url": "https://arxiv.org/src/0706.0333",
+      "sha256": "ed670eaef4d3fc9ab5b86b6c86f3e0070a96456550187ab00771949bcaade27b",
+      "bytes": 18122,
+      "files": [
+        "tmp/cue_derivatives_sources/0706.0333/source.tex"
+      ]
+    },
+    {
+      "id": "math-ph/0502043",
+      "url": "https://arxiv.org/src/math-ph/0502043",
+      "sha256": "3ffce14d2e5d0b9634af134bdba6008f809ea75b9a708b00494bdba08526c09e",
+      "bytes": 45237,
+      "files": [
+        "tmp/cue_derivatives_sources/math-ph_0502043/acp20.tex"
+      ]
+    },
+    {
+      "id": "2409.03687v2",
+      "url": "https://arxiv.org/src/2409.03687v2",
+      "sha256": "c4b1e3b971182e5cd917b393b63b299c0313fe6628126648608e2a429c606fb8",
+      "bytes": 54845,
+      "files": [
+        "tmp/cue_derivatives_sources/2409.03687v2/Simm-Wei-12-2024.bbl",
+        "tmp/cue_derivatives_sources/2409.03687v2/Simm-Wei-12-2024.tex"
+      ]
+    },
+    {
+      "id": "2611.21551v1",
+      "url": "https://arxiv.org/src/2611.21551v1",
+      "sha256": "6733760bf84d9f476e96fd8c4f5d042985aabc190974403922d8e89c528ec15f",
+      "bytes": 55234,
+      "files": [
+        "tmp/cue_derivatives_sources/2611.21551v1/main.tex"
+      ]
+    },
+    {
+      "id": "hep-th/0212051",
+      "url": "https://arxiv.org/src/hep-th/0212051",
+      "sha256": "21b871301beb2e5538156ac6fc821184de8b25efc6344792eb22ec661c867ee5",
+      "bytes": 25260,
+      "files": [
+        "tmp/cue_derivatives_sources/hep-th_0212051/source.tex"
+      ]
+    }
+  ],
+  "other_fetch_attempts": [
+    {
+      "key": "rodgers",
+      "url": "https://www.everythingequation.com/publications/haar-critical/paper.pdf",
+      "sha256": "e4955088bd3bb84a7e0aac702120e640a5837ba00f86ef3619d0f6dab82245af",
+      "bytes": 3459798,
+      "temporary_path": "/tmp/ser_cue_derivative_source_receipts/rodgers.pdf"
+    },
+    {
+      "key": "alpoge",
+      "url": "https://alpo.ge/remark.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "prior",
+      "url": "https://hexagonmath.org/2612.00029v1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "openai_removed",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "note": "No source bytes included. The hashes in raw response receipts describe downloaded containers; supplied source hashes and exact opened locators are in CITATIONS.tsv. HTTP 403 raw requests are not claimed as downloads; the corresponding pages were opened through the web tool."
+}

@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "pdf_sha256": "6151b3f88a01868140735b6500853a2a1d87a082a6a4bdbae9d20d8ee350e062",
+  "final_provenance_edit_changed_pages": [
+    19
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "png_sha256": "3b81cfc54a097a1d4a46fbc688a6b492108349122d9602268f28ae631ea94dee",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 2,
+      "png_sha256": "32335b24e646622c5546de371d1dcae53bedfb14f5ff544737926a75a9a028d6",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 3,
+      "png_sha256": "a17d9ef9fbeade8dbb884354c13bde82ef532f9eb359a574cf8368233b749ef4",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 4,
+      "png_sha256": "7908e49cf4744da5bab8e01ac9d2a84ef1fe988a5e6cd147d5ce6bfbeb80309e",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 5,
+      "png_sha256": "f22c99bfff1d246d824ff41222d7ec1fa3a5901478f92a7a5a9214920f00b6ed",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 6,
+      "png_sha256": "3e7db30d9ba50e229299bdcaba4656142fdd34f86f97dc77d803dcf534834334",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 7,
+      "png_sha256": "0afc1b82dbf8b81c81b64d4985faf67c78e12f4a270395081a60d882fa6fd1a6",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 8,
+      "png_sha256": "85e8bb0bf8e7558773d2adbd1126b9a495d8dd470dd0fdebe0be2cc82128a7b6",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 9,
+      "png_sha256": "9bc781ce1947b16ca9c4d03d3182ff3abdd22202824529cda0b14b5212bb8aee",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 10,
+      "png_sha256": "6ce42fdec24d351d289945cd3e7cdb24522e89c61b270bd56a4060c5f1abe135",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 11,
+      "png_sha256": "17177e7b9a2aa322b22c3f31c655163f90d684469ee51363f56aa9d257189a9c",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 12,
+      "png_sha256": "ba06c8bd8ab8e498676ee80bddc362593cd263e4b52b1ff7f2e6bd06ddb6e346",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 13,
+      "png_sha256": "8eec4555abfbc2cddb0b1bcceb72d97c99fef9f0de77ee5649c121b379a43bcd",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 14,
+      "png_sha256": "27f2f408ebb0275c28450c9a4a8983d12a79899fa46d168800ef26500992e14a",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 15,
+      "png_sha256": "913aadc10a4d6026a1d1c83e3f924947e59fbb2f615a457d784956bfe71d04bf",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 16,
+      "png_sha256": "94d94b082668b94c180d2850d4afbdd7590d4d7465897f119a738022e303f756",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 17,
+      "png_sha256": "91cb37f623ee22748a189c5f7c31deeefc4405abf7fcd942211db4d0ff6b3344",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 18,
+      "png_sha256": "e39ac8ba69cbfc31bca7a09adec461febacaea9e216ddb2c35ef121f8e8fef39",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 19,
+      "png_sha256": "2678c99d54f14c98771a90aa4587edfbc8e2c56aaa335fb7ab8a57799b5afc61",
+      "unchanged_from_already_visually_inspected_render": false
+    },
+    {
+      "page": 20,
+      "png_sha256": "cd22c17084dc05ff74fb3f4f7c81c0e4b044e59d3b8a193a3550f586768b4277",
+      "unchanged_from_already_visually_inspected_render": true
+    },
+    {
+      "page": 21,
+      "png_sha256": "5265166354e3d6ff0b4dd8387f2b9754e468fd4232194493726ec5377c215ceb",
+      "unchanged_from_already_visually_inspected_render": true
+    }
+  ]
+}

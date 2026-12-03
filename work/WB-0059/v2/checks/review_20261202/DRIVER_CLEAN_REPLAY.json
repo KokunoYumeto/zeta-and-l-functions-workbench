@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02T18:14:24.630077+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "scope": "The final delivered replay driver was copied with only its seven delivered file dependencies/reference outputs into a newly created otherwise empty directory, preserving relative layout. It then created its own fresh source-only program and build directories. Installed runtime dependencies were available.",
+  "input_manifest": [
+    {
+      "path": "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_clean_replay.py",
+      "sha256": "1c106749b2d107f1a276b24855b519741eb97f6d92d738693b16537c4651c594"
+    },
+    {
+      "path": "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_review_checks.py",
+      "sha256": "809eedf1e370bf235be41446f43fbb2f083eced2a2de9968d568ffa2d3de5310"
+    },
+    {
+      "path": "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_review_checks.json",
+      "sha256": "4d1c7a5fe00b75ece6c0d200d4e20d8a12e919c8c06934ac5dc4cc3e07d77e9e"
+    },
+    {
+      "path": "code/cue/SER_ALPOGE_I_ZEROS_papers_cue_exact_checks.py",
+      "sha256": "3846aa63ca1575c0e2a7b59db4ad22c6157640f67811aa8d11eec937d94a2199"
+    },
+    {
+      "path": "code/build/SER_ALPOGE_I_ZEROS_papers_build.py",
+      "sha256": "49cc8f1f68e90d0728cde3112fb8dd243e621f4e7e5efdd0cde20d106d1126e6"
+    },
+    {
+      "path": "papers/cue_derivatives/SER_ALPOGE_I_ZEROS_papers_cue_derivatives.tex",
+      "sha256": "d042683c0938e3cce496bd84a0dc589aeea3c2e5eb15dc920114393eb7d9c731"
+    },
+    {
+      "path": "papers/cue_derivatives/SER_ALPOGE_I_ZEROS_papers_cue_derivatives.pdf",
+      "sha256": "6151b3f88a01868140735b6500853a2a1d87a082a6a4bdbae9d20d8ee350e062"
+    }
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_clean_replay.py"
+  ],
+  "stdout": "{\"result\": \"PASS\", \"program_checks\": [371, 355], \"pdf_pages\": 21}\n",
+  "nested_replay_result": {
+    "date": "2026-12-02T18:13:42.490977+00:00",
+    "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "replay_driver": "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_clean_replay.py",
+    "replay_driver_sha256": "1c106749b2d107f1a276b24855b519741eb97f6d92d738693b16537c4651c594",
+    "scope": "Fresh process in temporary folders initially containing only the delivered program or TeX and builder. Installed runtime dependencies remain available.",
+    "programs": [
+      {
+        "source": "REVIEWS/E_ALPA_06_CUEMELLIN/code/SER_ALPOGE_I_ZEROS_papers_cue_derivatives_review_checks.py",
+        "source_sha256": "809eedf1e370bf235be41446f43fbb2f083eced2a2de9968d568ffa2d3de5310",
+        "checks": 371,
+        "all_passed": true,
+        "same_review_results_except_elapsed_seconds": true,
+        "stdout": "{\n  \"check_count\": 371,\n  \"all_passed\": true,\n  \"elapsed_seconds\": 10.664774656295776,\n  \"U2_schur_moments\": [\n    1,\n    5,\n    34,\n    285,\n    2766,\n    29666,\n    340740,\n    4108509\n  ],\n  \"U3_schur_moments\": [\n    1,\n    14,\n    375,\n    15510,\n    847280,\n    55331424\n  ]\n}\n"
+      },
+      {
+        "source": "code/cue/SER_ALPOGE_I_ZEROS_papers_cue_exact_checks.py",
+        "source_sha256": "3846aa63ca1575c0e2a7b59db4ad22c6157640f67811aa8d11eec937d94a2199",
+        "checks": 355,
+        "all_passed": true,
+        "same_review_results_except_elapsed_seconds": null,
+        "stdout": "{\n  \"check_count\": 355,\n  \"all_passed\": true,\n  \"elapsed_seconds\": 9.294141054153442,\n  \"U2_schur_moments\": [\n    1,\n    5,\n    34,\n    285,\n    2766,\n    29666,\n    340740,\n    4108509\n  ],\n  \"U3_schur_moments\": [\n    1,\n    14,\n    375,\n    15510,\n    847280,\n    55331424\n  ]\n}\n"
+      }
+    ],
+    "build": {
+      "tex_sha256": "d042683c0938e3cce496bd84a0dc589aeea3c2e5eb15dc920114393eb7d9c731",
+      "delivered_pdf_sha256": "6151b3f88a01868140735b6500853a2a1d87a082a6a4bdbae9d20d8ee350e062",
+      "builder_sha256": "49cc8f1f68e90d0728cde3112fb8dd243e621f4e7e5efdd0cde20d106d1126e6",
+      "pages": 21,
+      "same_page_text_as_delivered_pdf": true,
+      "fresh_build_record": {
+        "tex": "SER_ALPOGE_I_ZEROS_papers_cue_derivatives.tex",
+        "pdf": "SER_ALPOGE_I_ZEROS_papers_cue_derivatives.pdf",
+        "pdf_sha256": "c23d6ca3cf48a2953a41a80401f3ce0335e4ef5d1e317135fcdeb3a246924198",
+        "tex_sha256": "d042683c0938e3cce496bd84a0dc589aeea3c2e5eb15dc920114393eb7d9c731",
+        "largest_overfull_pt": 0,
+        "reference_warnings": [],
+        "passes": 3,
+        "bibtex": false,
+        "result": "PASS"
+      }
+    },
+    "result": "PASS"
+  },
+  "result": "PASS"
+}

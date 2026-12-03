@@ -1,0 +1,24 @@
+local_tag	paper	paper_label	kind	title	status	ledger_ids	source	proof_location	check_events	statement_tex
+cue_derivatives:rem-cue-mellin-euler-factor	cue_derivatives	rem-cue-mellin-euler-factor	remark	Ordinary and Euler derivatives	proved		papers/cue_derivatives/SER_ALPOGE_I_ZEROS_papers_cue_derivatives.tex	papers/cue_derivatives/SER_ALPOGE_I_ZEROS_papers_cue_derivatives.tex; Remark 1.1, full pointwise proof and rank-one control	S2-CUEMELLIN-PROOF-15 ; S2-CUEMELLIN-EULER-ROOT ; S2-CUEMELLIN-EXACT ; S2-CUEMELLIN-EMPTY ; S2-CUEMELLIN-SOURCES	"\label{rem-cue-mellin-euler-factor}
+For a nonzero complex number $\chi$ and nonnegative integers $h_0,h_1$,
+the first-order quantities defined in \citet[Section~3.2, the definitions of $\mathcal Z_d$,
+$\widetilde{\mathcal Z}_d$ and $\widehat{\mathcal Z}_d$]{aakp}
+satisfy
+\[
+ \widetilde{\mathcal Z}_1(\chi;h_0,h_1)
+ =|\chi|^{2h_1}\mathcal Z_1(\chi;h_0,h_1).
+\]
+Indeed, their definitions are
+\begin{align*}
+ \widetilde{\mathcal Z}_1
+   &=\E\bigl(|D_N(\chi)|^{2h_0}|\chi D_N'(\chi)|^{2h_1}\bigr),\\
+ \mathcal Z_1
+   &=\E\bigl(|D_N(\chi)|^{2h_0}|D_N'(\chi)|^{2h_1}\bigr).
+\end{align*}
+Taking the factor $|\chi|^{2h_1}$ out of the first expectation proves
+the identity.
+The scalar relation in the sentence following the definition of
+$\widehat{\mathcal Z}_d$ in arXiv:2603.29510v2 has these sides reversed.
+For $N=1$, $h_0=0$, $h_1=1$ and $\chi=1/2$, the two quantities are
+$1/4$ and $1$, so its printed right-hand side would be $1/16$ in place
+of $1$. On $|\chi|=1$ the corrected factor equals one."

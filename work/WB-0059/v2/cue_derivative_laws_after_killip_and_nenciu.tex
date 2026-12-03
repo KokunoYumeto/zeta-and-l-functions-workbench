@@ -1,0 +1,1708 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{pdftitle={CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant},pdfauthor={},pdfsubject={After Alpoge's theorem: zeros of zeta, VI},pdfkeywords={CUE, derivative moments, Verblunsky coefficients, Mellin transform, Schur functions}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{After Alp\"oge's theorem: zeros of zeta, VI}
+\fancyhead[R]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}
+\newcommand{\M}{\mathsf M}
+\newcommand{\dd}{\,d}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{CUE derivative laws after Killip and Nenciu,\\
+with a correction to an unequal-moment determinant\thanks{AI-produced. The original mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. The posted version records checks by Claude Opus~5.5 (Anthropic) at effort max; the closing section gives the scope of the present review. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an exact recursive law for the squared derivative of a Haar unitary characteristic polynomial at a fixed point of the unit circle, using Killip and Nenciu's independent Verblunsky coordinates. One complex state determines each transition, and the final conditional law is arcsine. The nonterminal Mellin integrals are holomorphic for real part greater than minus five quarters, their sharp absolute-integrability domain. In rank three, we identify the conditional measure explicitly, solve its quotient by complex conjugation with a signed imaginary lift, and prove polynomial descent of every conditional integer moment with exact degree and a Hermitian-square formula on its physical domain. We also correct the unequal-column sign in Grover, Mezzadri and Simm's characteristic-polynomial determinant and its confluent microscopic limit. Known integer moments and general confluence formulas receive their original credit. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked this AI-generated revision on 2 December 2026; no human has checked it.
+\end{abstract}
+\clearpage\tableofcontents\clearpage
+
+\section{Exact derivative laws and the division of credit}
+\label{sec-cue-mellin-introduction}
+\paragraph{Version note.}
+This is version~2 of hexagon:2612.00029 \citep{prior}, combining the
+revisions prepared in two sessions on 2 December 2026. The sharp Mellin
+domain and its full state-kernel proof, the rank-two extension, the
+scalar-phase map, and the weighted disk comparison come from
+a second session of the same model and mode (GPT-6 Astra (OpenAI), ChatGPT Pro mode, 2 December 2026).
+This session checked that producing proof, retains the ordinary--Euler
+derivative correction in Remark~\ref{rem-cue-mellin-euler-factor}, and adds
+the classical joint-moment comparisons and the direct Weyl-coordinate
+endpoint calculation in Example~\ref{ex-cue-mellin-double-collision}.
+The five earlier main results and their proofs are retained; the Mellin
+assertions in Theorems~A and~B now have the sharp complex domain
+$\Re k>-5/4$. The historical checking disclosures remain individually
+scoped in the closing section.
+
+This paper belongs to the series \emph{After Alp\"oge's theorem: the zeros of zeta}. Its results concern Haar probability measure on the unitary group and require no hypothesis on zeta. A finite list of integer moments is useful for checking a formula, but it does not itself provide an effective conditional law for noninteger moments. Our first objective is such a law. Our second is to describe exactly which information its rank-three coordinates retain. The last objective is a sign correction for an unequal-length characteristic-polynomial correlation.
+
+The \emph{circular unitary ensemble}, or CUE, is Haar probability measure on \(U(N)\). Throughout,
+\begin{equation}\label{eq-cue-mellin-observable}
+ \Phi_N(z)=\det(zI-U),\qquad X_N=|\Phi_N'(1)|^2,\qquad
+ \M_N(k)=\E X_N^k\quad(\Re k>-5/4).
+\end{equation}
+Positive real bases are raised to complex powers using their real logarithm.
+The point \(1\) is fixed before sampling \(U\); it is not a selected eigenvalue. It is also convenient to use
+\begin{equation}\label{eq-cue-mellin-phase}
+ \Lambda_N(z)=\det(I-zU^*)=(-1)^N\overline{\det U}\,\Phi_N(z).
+\end{equation}
+Consequently the absolute values of corresponding derivatives of \(\Lambda_N\) and \(\Phi_N\) agree. Write \(\D=\{z\in\mathbb C:|z|<1\}\), \(\T=\{z:|z|=1\}\), and \(d^2z\) for planar Lebesgue measure. The notation \(\sigma_a\mu\) means the pushforward of a measure \(\mu\) under \(y\mapsto ay\).
+
+\subsection{A probability kernel with one complex state}
+For \(m\ge1\), let \(\rho_m\) be the probability measure
+\[
+ d\rho_m(\beta)=\frac m\pi(1-|\beta|^2)^{m-1}\,d^2\beta
+ \quad(\beta\in\D).
+\]
+For \(0\le j\le N-1\), set
+\begin{equation}\label{eq-cue-mellin-state-definitions}
+ \mathcal A_j=\{\omega:1-j+2\Re\omega>0\},\qquad
+ \eta_j(\omega)=\frac{N-1-\bar\omega}{N-j+\omega}.
+\end{equation}
+For \(j\le N-2\), define
+\[
+ T_j(\beta;\omega)=\frac{1+\omega-\beta(j-\bar\omega)}{1-\beta}.
+\]
+The state \(\omega\) records a logarithmic derivative of an intermediate polynomial. It is not an extra independent random variable.
+We use the hypergeometric notation
+\[
+ {}_2F_1(a,b;1;t)=\sum_{n\ge0}\frac{(a)_n(b)_n}{(n!)^2}t^n
+ \quad(|t|<1),\qquad
+ (a)_n=a(a+1)\cdots(a+n-1),\quad(a)_0=1 .
+\]
+
+\begin{maintheorem}[The derivative-state law]\label{thm-cue-mellin-state-law}
+Let \(N\ge2\) be an integer. Take independent \(\beta_j\sim\rho_{N-j-1}\) for \(0\le j\le N-2\), and independently take \(\beta_{N-1}\) uniform on \(\T\). Starting from \(\omega_0=0\), define
+\(\omega_{j+1}=T_j(\beta_j;\omega_j)\) for \(j\le N-2\). Then
+\begin{equation}\label{eq-cue-mellin-product-law}
+ X_N\ \overset d=\ N^2\prod_{j=0}^{N-1}
+                  |1-\beta_j\eta_j(\omega_j)|^2.
+\end{equation}
+Every state lies in \(\mathcal A_j\), all denominators are nonzero, and
+\(|\eta_j(\omega_j)|<1\).
+
+For any starting state \(\omega\in\mathcal A_j\), use independent future variables with these same laws to define the tail product, without the factor \(N^2\), and let \(\mu_{j,\omega}\) be its law. Then
+\begin{equation}\label{eq-cue-mellin-kernel}
+ \mu_{j,\omega}=\int_{\D}
+ \sigma_{|1-\beta\eta_j(\omega)|^2}
+ \mu_{j+1,T_j(\beta;\omega)}\,d\rho_{N-j-1}(\beta)
+ \quad(j<N-1).
+\end{equation}
+At \(j=N-1\), put \(q=|\eta_{N-1}(\omega)|<1\).
+If \(q=0\), then \(\mu_{N-1,\omega}=\delta_1\); if \(q>0\), its density on
+\(((1-q)^2,(1+q)^2)\) is
+\begin{equation}\label{eq-cue-mellin-terminal-arcsine}
+ \frac{1}{\pi\sqrt{(y-(1-q)^2)((1+q)^2-y)}}.
+\end{equation}
+For every \(k\in\mathbb C\) with \(\Re k>-5/4\),
+\[
+ \M_N(k)=N^{2k}\int y^k\,d\mu_{0,0}(y),\qquad
+ \int y^k\,d\mu_{N-1,\omega}(y)={}_2F_1(-k,-k;1;q^2).
+\]
+Every tail Mellin integral $\int y^k\,d\mu_{j,\omega}(y)$ is holomorphic
+on $\Re k>-5/4$; the terminal formula is valid for every complex $k$.
+For every nonterminal tail ($j\le N-2$), absolute integrability holds
+exactly in this half-plane; for real $k\le-5/4$ its integral is $+\infty$.
+\end{maintheorem}
+The parameters \(\beta_j\) are independent; the factors in
+\eqref{eq-cue-mellin-product-law} depend on the evolving state. The theorem gives a recursive probability law, with every boundary case of its final step specified.
+
+\subsection{An explicit rank-three measure}
+For \(b\in\D\), define
+\begin{equation}\label{eq-cue-mellin-three-coordinates}
+ \lambda=\frac{(1-2\bar b)(1-b)}{(3-2b)(1-\bar b)},\qquad
+ c=\frac{\bar b(1-b)}{(3-2b)(1-\bar b)},\qquad
+ d=\frac{2-b}{3-2b}.
+\end{equation}
+The letter \(d\) in these rank-three formulas denotes a complex coordinate; in Theorem~\ref{thm-cue-mellin-unequal} it will denote an explicitly defined integer.
+\begin{maintheorem}[The rank-three law]\label{thm-cue-mellin-three-law}
+Let \(b,z,\varphi\) be independent, with densities
+\(2(1-|b|^2)/\pi\) on \(\D\), \(1/\pi\) on \(\D\), and \(1/\pi\) on \([0,\pi]\), respectively. Put
+\begin{equation}\label{eq-cue-mellin-A-B}
+ A=|1-\lambda z|^2,\qquad B=|c+\bar z d|^2,
+\end{equation}
+\begin{equation}\label{eq-cue-mellin-Xi}
+ \Theta=A+B+2\sqrt{AB}\cos\varphi,\qquad
+ \mathsf X_3=|3-2b|^2\Theta .
+\end{equation}
+Then \(A>0\), \(0\le B/A<1\), and \(\mathsf X_3\) has exactly the law of \(X_3\). Its support is \([0,144]\).
+
+Conditionally on \(b,z\), if \(B>0\), the variable \(\Theta\) has the arcsine density on
+\(((\sqrt A-\sqrt B)^2,(\sqrt A+\sqrt B)^2)\); if \(B=0\), it is the constant \(A\). For every complex \(k\) with \(\Re k>-5/4\), set
+\begin{equation}\label{eq-cue-mellin-Psi}
+ \Psi_k(b)=\frac1\pi\int_{\D}
+ A^k\,{}_2F_1(-k,-k;1;B/A)\,d^2z.
+\end{equation}
+Then
+\begin{equation}\label{eq-cue-mellin-outer-moment}
+ \M_3(k)=\frac2\pi\int_{\D}
+ (1-|b|^2)|3-2b|^{2k}\Psi_k(b)\,d^2b.
+\end{equation}
+\end{maintheorem}
+The argument \(B/A\) is strictly below one at every point of integration. For a nonnegative integer \(k\), the series terminates.
+
+\subsection{The exact quotient of the disk}
+The absolute squares of \(\lambda,c,d\) retain less information than \(b\). The following theorem describes the loss and restores it with one purely imaginary coordinate. Set
+\begin{gather}
+ u=|\lambda|^2,\quad v=|c|^2,\quad w=|d|^2,\qquad
+ h=1-3u+8v,\quad g=1-3u+2v,\label{eq-cue-mellin-invariants}\\
+ \mathfrak D=18u+32v-1-(9u-16v)^2,\qquad
+ \Omega=\{(u,v)\in\mathbb R^2:u,v\ge0,\ g>0,\ \mathfrak D\ge0\}.
+ \label{eq-cue-mellin-domain}
+\end{gather}
+\begin{maintheorem}[The quotient and its lift]\label{thm-cue-mellin-quotient}
+The map \(b\mapsto(u,v)\) defined by \eqref{eq-cue-mellin-three-coordinates} and \eqref{eq-cue-mellin-invariants} maps \(\D\) onto \(\Omega\). On \(\Omega\),
+\[
+ h>0,\qquad u<1,\qquad w=\frac{1-u+2v}{2},
+\]
+and the complete inverse fibre is
+\begin{equation}\label{eq-cue-mellin-inverse-fibre}
+ b=\frac{1-9u+32v}{4h}\ \pm\ i\frac{\sqrt{\mathfrak D}}{4h}.
+\end{equation}
+Thus a fibre has two conjugate points when \(\mathfrak D>0\), and one real point when \(\mathfrak D=0\).
+
+Define
+\begin{equation}\label{eq-cue-mellin-trace-data}
+ Z=c\bar d\bar\lambda,\qquad
+ R=\frac{9u^2-16uv-10u-16v+1}{16},\qquad P=uvw,\qquad J=Z-\frac R2 .
+\end{equation}
+Then
+\[
+ Z+\bar Z=R,\quad Z\bar Z=P,\quad \bar J=-J,\qquad
+ J^2=-\frac{(u-1)^2\mathfrak D}{1024}.
+\]
+The map \(b\mapsto(u,v,J)\) is a bijection from \(\D\) onto
+\[
+ \widetilde\Omega=\left\{(u,v,J):(u,v)\in\Omega,\ 
+       \bar J=-J,\ J^2=-\frac{(u-1)^2\mathfrak D}{1024}\right\}.
+\]
+Its inverse is
+\begin{equation}\label{eq-cue-mellin-lift-inverse}
+ b=\frac{1-9u+32v}{4h}+\frac{8J}{(u-1)h}.
+\end{equation}
+Complex conjugation corresponds exactly to \(J\mapsto-J\).
+\end{maintheorem}
+The word \emph{quotient} here means this explicit identification of the pair \(b,\bar b\), including its real fixed locus. No arithmetic or zero correspondence is implicit.
+
+\subsection{Every conditional integer moment}
+Define polynomials in \(u,v\), with \(w=(1-u+2v)/2\) and \(R,P\) as in
+\eqref{eq-cue-mellin-trace-data}, by
+\[
+ T_0=2,\qquad T_1=R,\qquad T_{\ell+1}=RT_\ell-PT_{\ell-1}.
+\]
+For integers \(s\ge0\), \(0\le m\le s\), and
+\(1\le\ell\le\min(m,s-m)\), put
+\begin{align}
+ A_{s,m}&=\sum_{p=0}^{s-m}\sum_{q=0}^{m}
+ \frac{\binom{s-m}{p}^{\!2}\binom mq^{\!2}}{p+q+1}\,
+ u^p v^{m-q}w^q,\label{eq-cue-mellin-diagonal}\\
+ B_{s,m,\ell}&=\sum_{p=0}^{s-m-\ell}\sum_{q=0}^{m-\ell}
+ \frac{\binom{s-m}{p+\ell}\binom{s-m}{p}
+       \binom m{q+\ell}\binom mq}{p+q+\ell+1}\,
+ u^p v^{m-q-\ell}w^q.\label{eq-cue-mellin-offdiagonal}
+\end{align}
+An empty sum is zero. Binomial coefficients outside their usual nonnegative range are zero.
+\begin{maintheorem}[Complete integer trace descent]\label{thm-cue-mellin-integer-descent}
+For every integer \(s\ge0\), the polynomial
+\begin{equation}\label{eq-cue-mellin-trace-descent}
+ \Psi_s^\sharp(u,v)=\sum_{m=0}^s\binom sm^{\!2}
+ \left(A_{s,m}+\sum_{\ell=1}^{\min(m,s-m)}
+              (-1)^\ell T_\ell B_{s,m,\ell}\right)
+\end{equation}
+satisfies
+\[
+ \Psi_s(b)=\Psi_s^\sharp(u,v),\qquad
+ \Psi_s^\sharp\in\mathbb Q[u,v],\qquad
+ \deg\Psi_s^\sharp=s,\qquad
+ [v^s]\Psi_s^\sharp=\frac1{s+1}\binom{2s+1}s .
+\]
+It also has a Hermitian-square expression on \(\Omega\).
+Choose either lifted value \(Z=R/2+J\) from Theorem~\ref{thm-cue-mellin-quotient}, and write
+\[
+ a=\sqrt u,\qquad b_0=\sqrt v,\qquad \rho=\sqrt w,\qquad
+ Z=ab_0\rho e^{-i\delta}.
+\]
+If \(ab_0\rho=0\), take any \(\delta\). For \(0\le m,n\le s\), define
+\begin{equation}\label{eq-cue-mellin-square-coefficient}
+ p_{s,m,n}=\sum_{j=0}^{\min(m,n)}
+ (-a)^{n-j}b_0^{m-j}\rho^j e^{-ij\delta}
+ \binom{s-m}{n-j}\binom mj .
+\end{equation}
+Then
+\begin{equation}\label{eq-cue-mellin-square-form}
+ \Psi_s^\sharp(u,v)=
+ \sum_{m=0}^s\binom sm^{\!2}\sum_{n=0}^s\frac{|p_{s,m,n}|^2}{n+1}.
+\end{equation}
+The right side is independent of the unused phase when \(ab_0\rho=0\).
+\end{maintheorem}
+The theorem is an all-order identity. Its proof accounts for each off-diagonal term, and its exact degree is proved without extrapolating from a finite calculation. The square formula holds on the constrained domain \(\Omega\); it does not assert that the polynomial is a sum of real polynomial squares on all of \(\mathbb R^2\).
+
+\subsection{An unequal-length determinant and its sign}
+Let \(K\ge L\ge1\) be integers, put \(d=K-L\), and use the ascending Vandermonde
+\[
+ \Delta(z)=\prod_{1\le i<j\le K}(z_j-z_i),\qquad
+ \Delta(w)=\prod_{1\le i<j\le L}(w_j-w_i).
+\]
+Empty products are one. Set
+\[
+ K_M(r)=\sum_{q=0}^{M-1}r^q,\qquad
+ F_{N;K,L}(z,w)=
+ \E\prod_{i=1}^K\Lambda_N(z_i)
+       \prod_{j=1}^L\overline{\Lambda_N(\bar w_j)} .
+\]
+The conjugation in this definition makes \(F_{N;K,L}\) polynomial in the independent complex variables \(z,w\).
+\begin{maintheorem}[The unequal-length correction]\label{thm-cue-mellin-unequal}
+For an integer \(N\ge1\), let \(\mathcal O_N\) be the \(K\times K\) matrix with row \(i\)
+\[
+ \bigl(z_i^dK_{N+L}(z_iw_1),\ldots,z_i^dK_{N+L}(z_iw_L),
+                       1,z_i,\ldots,z_i^{d-1}\bigr);
+\]
+the last \(d\) entries are absent if \(d=0\). Then
+\begin{equation}\label{eq-cue-mellin-unequal-finite}
+ F_{N;K,L}(z,w)=
+ (-1)^{Ld}\frac{\det\mathcal O_N}{\Delta(z)\Delta(w)}.
+\end{equation}
+The quotient extends holomorphically across all coordinate coincidences.
+
+For nonnegative integer lists
+\(\boldsymbol\mu=(\mu_1,\ldots,\mu_K)\),
+\(\boldsymbol\nu=(\nu_1,\ldots,\nu_L)\), write
+\[
+ |\boldsymbol\mu|=\sum_i\mu_i,\quad
+ |\boldsymbol\nu|=\sum_j\nu_j,\quad
+ \M_{\boldsymbol\mu,\boldsymbol\nu}(\zeta,N)
+ =\E\prod_i\Lambda_N^{(\mu_i)}(\zeta)
+           \prod_j\overline{\Lambda_N^{(\nu_j)}(\zeta)} .
+\]
+Let \(I(t)=\int_0^1e^{-tx}\,dx\), so \(I(0)=1\), and let
+\(\mathcal O_\infty(a,b)\) have row \(i\)
+\[
+ \bigl(1,a_i,\ldots,a_i^{d-1},I(a_i+b_1),\ldots,I(a_i+b_L)\bigr).
+\]
+The first \(d\) monomial entries are absent when \(d=0\).
+Then, locally uniformly for \(\tau\in\mathbb C\),
+\begin{align}
+ &N^{-(KL+|\boldsymbol\mu|+|\boldsymbol\nu|)}
+ \M_{\boldsymbol\mu,\boldsymbol\nu}(1-\tau/N,N)
+ \longrightarrow \label{eq-cue-mellin-unequal-limit}\\[-2mm]
+ &\qquad
+ (-1)^{|\boldsymbol\mu|+|\boldsymbol\nu|+Ld}
+ \left.
+ \partial_a^{\boldsymbol\mu}\partial_b^{\boldsymbol\nu}
+ \frac{\det\mathcal O_\infty(a,b)}{\Delta(a)\Delta(b)}
+ \right|_{a_i=\tau,\ b_j=\bar\tau}.\nonumber
+\end{align}
+The quotient and derivatives on the right use the holomorphic continuation.
+\end{maintheorem}
+With the displayed Vandermonde and column orders, the factor
+\((-1)^{L(K-L)}\) is necessary. It is missing in the retrieved version of
+\citet[Theorem~2.4, equations~(2.18)--(2.20), p.~8]{gms},
+arXiv:2604.03051v1. Section~\ref{sec-cue-mellin-unequal-proof} derives both formulas and gives finite and limiting counterexamples to omitting the factor. This correction does not affect their equal-length formulas, for which \(K=L\).
+
+\subsection{Earlier formulas, recent comparisons, and scope}
+\label{subsec-cue-mellin-credit}
+The Haar Verblunsky law and the Szeg\H{o} recursion are the inputs from
+\citet[Theorem~1, Proposition~3.3, equations~(2.1)--(2.3)]{kn}.
+The independent product for a characteristic-polynomial value was already
+proved by \citet[Theorem~3.2]{bhny} and by
+\citet[Theorem~1.2, Corollary~1.3, and Section~2.2]{bnr}.
+In the latter notation,
+\[
+ \det(I-U)\overset d=\prod_{r=1}^{N}
+       (1-e^{i\vartheta_r}\sqrt{B_{1,r-1}}),
+\]
+where the phases and beta variables are independent and $B_{1,0}=1$.
+The change of indices $r=N-j$ identifies these factors with $1-\beta_j$
+in the value recursion $A_{j+1}=A_j(1-\beta_j)$ below.
+Projection of our pair recursion $(A_j,B_j)$ onto $A_j$ therefore gives
+that earlier product. The additional coordinate $B_j=\Phi_j'(1)$ yields
+$\omega_j=B_j/A_j$ and $C_j=(N-j)A_j+B_j$; the telescoping recursion for
+$C_j$ proves the derivative kernel of Theorem~\ref{thm-cue-mellin-state-law}.
+This explicitly identifies the earlier independent-product method and
+the additional derivative information used here.
+
+For the classical joint moments, use the common real rotated polynomial
+\[
+ Z_U(\theta)=\det(I-e^{-i\theta}U),\qquad
+ V_U(\theta)=e^{iN(\theta+\pi)/2-i\sum_r\theta_r/2}Z_U(\theta).
+\]
+For real $\theta$, $V_U(\theta)$ is real. Put
+$c_U=e^{iN\pi/2-i\sum_r\theta_r/2}$, so
+$V_U(\theta)=c_U e^{-iN\theta/2}\Phi_N(e^{i\theta})$.
+Differentiating at zero and using $|c_U|=1$ gives the exact identities
+\begin{equation}\label{eq-cue-mellin-real-rotated-bridge}
+ c_U\Phi_N'(1)=\frac N2V_U(0)-iV_U'(0),\qquad
+ X_N=\frac{N^2}{4}V_U(0)^2+V_U'(0)^2.
+\end{equation}
+Also $Z_U'(0)$ is a unit phase times
+$V_U'(0)-iNV_U(0)/2$, so $|Z_U'(0)|^2=X_N$.
+Thus the conventions below are connected before any expectation is taken.
+Writing
+\[
+ F_N(s,h)=\E\bigl[|V_U(0)|^{2s-2h}|V_U'(0)|^{2h}\bigr],
+\]
+the binomial theorem gives, for every integer $m\ge0$,
+\begin{equation}\label{eq-cue-mellin-integer-binomial-bridge}
+ \M_N(m)=\sum_{h=0}^{m}\binom mh
+            \left(\frac{N^2}{4}\right)^{m-h} F_N(m,h).
+\end{equation}
+For an arbitrary complex order in its absolute-integrability domain,
+\eqref{eq-cue-mellin-real-rotated-bridge} instead gives the expectation
+of the same positive quadratic sum raised to that order.
+
+\citet[Theorems~1--3 and Section~2]{crs} give the positive-integer
+large-$N$ derivative-moment constants as Bessel determinants and
+combinatorial sums, both for $\Lambda_N'(1)$ and for the real-on-circle
+polynomial. Their $2m$th ordinary-derivative moment is exactly $\M_N(m)$
+by \eqref{eq-cue-mellin-phase}, with exponent $m^2+2m$.
+\citet[Section~1.1 and Theorems~1, 15--16]{dehaye} develops partition and
+rational-function formulas for the joint integer-derivative moments;
+in his notation $|\mathcal V|_N(2s,2h)=F_N(s,h)$ and
+$|\mathcal M|_N(2m,2m)=\M_N(m)$, by the displayed derivative identities.
+\citet[Theorem~2.2 and equation~(1.3)]{winn} gives finite-$N$ formulas
+for $F_N(s,h)$ at positive half-integer $h$, with $s$ a positive integer
+and $s>h-1/2$, and evaluates their large-$N$ limits.
+His $\widetilde F_N(h,s)$ is our $F_N(s,h)$.
+\citet[Theorem~1.1]{bailey} gives the Bessel-determinant and
+Painlev\'e representation for the asymptotic of $F_N(K,K-M)$,
+for integers $0\le M\le K$.
+\citet[Section~1.1 and Theorems~23--27]{kw1} treats joint even powers
+of arbitrary nonnegative derivative orders, with the first-derivative
+specializations connected by \eqref{eq-cue-mellin-phase} and
+\eqref{eq-cue-mellin-real-rotated-bridge}.
+Their continuation \citep[Section~1.1, Proposition~1 and Theorem~2]{kw2}
+proves structure and recursion formulas for the shifted Bessel
+Hankel determinants and relates them to $\sigma$-Painlev\'e~III$'$.
+These works receive credit for the classical derivative-moment theory
+on which the integer comparisons rest.
+
+\citet[Section~1.1, Theorem~1.2 and its following remark]{akw} proves
+\[
+ N^{-s^2-2h}F_N(s,h)\longrightarrow
+ \frac{G(s+1)^2}{G(2s+1)}\,2^{-2h}
+        \E|\mathsf X(s)|^{2h}\in(0,\infty),
+ \quad s>-\tfrac12,\quad 0\le h<s+\tfrac12,
+\]
+where $G$ is the Barnes function and $\mathsf X(s)$ is their
+Hua--Pickrell limiting trace variable. Their definition of $F_N$ allows
+$-1/2<h<s+1/2$; the theorem asserts the displayed range $h\ge0$,
+and the following remark records the remaining negative-$h$ extension
+as an expectation rather than a proved asymptotic.
+Formula~\eqref{eq-cue-mellin-integer-binomial-bridge} maps their integer
+specializations directly to $\M_N(m)$. The quadratic identity
+\eqref{eq-cue-mellin-real-rotated-bridge} is the exact comparison at
+noninteger orders, for which the present paper proves the complete
+fixed-rank absolute domain.
+
+The recent continuation by \citet[Theorem~1.1, Proposition~6.1 and
+Remark~6.5]{bw2025} gives a Painlev\'e~III$'$ representation of the
+large-$N$ joint moment for real $s>-1/2$ and
+$0\le\Re h<s+1/2$. The paragraph after their Theorem~1.1 explicitly
+retains the negative-$h$ convergence issue, even though their limiting
+expression extends holomorphically to $-1/2<\Re h<s+1/2$.
+\citet[Propositions~1.1--1.2 and~2.1--2.2]{bw2026} develops finite-$N$
+Painlev\'e~V and limiting formulas for the Circular Jacobi ensemble.
+At their parameter $\delta=0$ their measure is Haar, their $Z_A$ equals
+our $V_U$, their $V_A$ equals our $Z_U$, and their $F_{N,0}(s,h)$ is
+exactly $F_N(s,h)$. Their finite-$N$ trace identity in Proposition~2.1
+allows $-1/2<\Re h<s+1/2$ at real $s>-1/2$, whereas their convergence
+statement in Proposition~1.2 has $0<\Re h<s+1/2$.
+Thus \eqref{eq-cue-mellin-real-rotated-bridge} and
+\eqref{eq-cue-mellin-integer-binomial-bridge} give the same explicit
+comparison with these current results.
+
+The rank-two formula and general finite-\(N\) integer moments are already known.
+In particular, \citet[Theorem~4.2 and Remark~4.3, p.~30]{acrs}
+give the \({}_3F_2\) formula recalled in
+Example~\ref{ex-cue-mellin-rank-two}. Their Theorem~2.1, p.~6, and
+Theorem~3.3, p.~22, give general integer-moment formulas. The exact
+rank-three values listed in Section~\ref{sec-cue-mellin-descent-proof}
+are checks of this established theory, not new moment evaluations.
+More recently, \citet[Theorems~A--B, p.~4; Theorems~1.1--1.2, p.~5]{snape}
+gives exact and leading-order joint integer moments through Kostka numbers
+and nonnegative integer matrices with specified row and column sums.
+Those general formulas include the moment evaluations used as checks here.
+At rank three, \eqref{eq-cue-mellin-outer-moment} maps the conditional
+polynomials of Theorem~\ref{thm-cue-mellin-integer-descent} to those
+unconditional moments by its explicit weighted disk integral.
+\citet[Theorem~1.1 and Theorems~1.4--1.6]{sw} study noninteger interior moments and the mesoscopic and microscopic regimes. The known exponent \(m^2+2m\), with a strictly positive leading constant, will give a short normalization obstruction below.
+
+A particularly recent comparison is \citet[Proposition~9.2 and its preceding scalar-phase formulas, pp.~104--105]{rodgers}, in the cumulative edition dated 22 November 2026. The precise connection is the surjective group homomorphism
+\[
+ \mathbb T\times SU(3)\longrightarrow U(3),\qquad (e^{it},V)\longmapsto e^{it}V,
+\]
+whose kernel is $\{(\omega,\omega^{-1}I):\omega^3=1\}$.
+Product normalized Haar measure pushes forward to normalized Haar measure:
+its image is a probability measure invariant under every left translation,
+since the map is surjective. Put $S=\operatorname{tr}V$.
+For $U=e^{it}V$, the elementary-symmetric identity
+$e_2(U)=\det(U)\overline{\operatorname{tr}U}$ gives
+\begin{equation}\label{eq-cue-mellin-scalar-trace-bridge}
+ \Phi_3'(1)=3-2e^{it}S+e^{2it}\bar S.
+\end{equation}
+Indeed $\Phi_3(z)=z^3-e_1(U)z^2+e_2(U)z-e_3(U)$,
+$e_1(U)=e^{it}S$, and $e_2(U)=e^{2it}\bar S$.
+Thus its squared modulus and Theorem~\ref{thm-cue-mellin-three-law}
+are the pushforwards of the same Haar observable through these two
+explicit coordinate constructions. The phase conversion in
+\eqref{eq-cue-mellin-phase} connects the characteristic-polynomial
+conventions. Rodgers supplies the trace-domain density; the present
+formulas supply the conditional Verblunsky law and its polynomial
+integration in the first disk coordinate. The earlier rank-three
+formula receives that credit.
+
+The rank-two endpoint exponent is also already explicit in
+\citet[Lemma~4.4, p.~36]{rodgers}. In that calculation the pair measure is
+$2\pi^{-2}\sin^2\theta\,d\theta\,d\varphi$, and at its endpoint the
+mark is $R=|2-2\cos\theta e^{i\varphi}|^2$.
+For eigenvalues $u_{1,2}=e^{i(\varphi\pm\theta)}$, the exact identity
+$\Phi_2'(1)=2-u_1-u_2$ identifies this mark with $X_2$.
+The only zero is $u_1=u_2=1$, since two unit complex numbers sum to $2$
+only there. Hence his local threshold $\Re k>-5/4$ gives the rank-two
+absolute moment domain. Lemma~\ref{lem-cue-mellin-mellin-strip}
+proves that same sharp boundary for every rank and every admissible
+nonterminal state by integrating the last disk and circle jointly and
+then controlling all earlier disk variables.
+
+Rodgers also supplies an all-rank mixed circle comparison
+\citep[equations~(17.4)--(17.5), p.~174]{rodgers}. Set
+$Y_N=\sum_r\cot(\theta_r/2)$, and let $\E_s$ denote Haar expectation
+tilted by $|\Phi_N(1)|^{2s}/Z_N(s)$, where
+$Z_N(s)=\E|\Phi_N(1)|^{2s}$ and $s>-1/2$ is real. His exact formula is
+\[
+ \E\bigl[|\Phi_N(1)|^{2(s-h)}|\Phi_N'(1)|^{2h}\bigr]
+ =4^{-h}Z_N(s)\,\E_s(N^2+Y_N^2)^h,
+ \qquad \Re h<s+\tfrac12.
+\]
+His large-rank limit uses the corresponding Hua--Pickrell trace limit.
+On the real diagonal $s=h=k$, this formula covers $k>-1/2$.
+The sharp theorem here reaches $\Re k>-5/4$ at every fixed rank and
+proves the same boundary for every admissible nonterminal tail.
+A search of the primary literature on 2 December 2026 under derivative,
+angular-derivative, inverse-moment, joint-moment and Mellin terminology
+found the preceding rank-two endpoint and mixed-circle formulas.
+Against these opened results, the contribution claimed here is the
+complete state-kernel theorem and its all-rank sharp proof, with the
+rank-two threshold receiving the explicit earlier credit above.
+
+The determinant method is classical: see
+\citet[Section~2, main theorem and following confluent-parameter remark]{av} and
+\citet[Section~2, dual Cauchy identity and Schur orthogonality; Section~3.1, ``Products,'' first proposition]{bg}.
+The new point in Theorem~\ref{thm-cue-mellin-unequal} is the exact correction to the specified unequal-length formulas and its preservation through differentiation and confluence. The proof is included to settle the column convention.
+The more general derivative and confluence framework of
+\citet[Theorem~2.2 and Corollary~2.3, p.~10; Theorem~2.10, p.~16;
+Section~3.2, pp.~21--23]{aakp}
+also covers joint integer derivative correlations. Theorem~\ref{thm-cue-mellin-unequal}
+does not propose a new general confluence method: it corrects the sign for
+the specified unequal column order, including all fixed derivative orders
+in that microscopic limit.
+
+\begin{remark}[Ordinary and Euler derivatives]\label{rem-cue-mellin-euler-factor}
+For a nonzero complex number $\chi$ and nonnegative integers $h_0,h_1$,
+the first-order quantities defined in \citet[Section~3.2, the definitions of $\mathcal Z_d$,
+$\widetilde{\mathcal Z}_d$ and $\widehat{\mathcal Z}_d$]{aakp}
+satisfy
+\[
+ \widetilde{\mathcal Z}_1(\chi;h_0,h_1)
+ =|\chi|^{2h_1}\mathcal Z_1(\chi;h_0,h_1).
+\]
+Indeed, their definitions are
+\begin{align*}
+ \widetilde{\mathcal Z}_1
+   &=\E\bigl(|D_N(\chi)|^{2h_0}|\chi D_N'(\chi)|^{2h_1}\bigr),\\
+ \mathcal Z_1
+   &=\E\bigl(|D_N(\chi)|^{2h_0}|D_N'(\chi)|^{2h_1}\bigr).
+\end{align*}
+Taking the factor $|\chi|^{2h_1}$ out of the first expectation proves
+the identity.
+The scalar relation in the sentence following the definition of
+$\widehat{\mathcal Z}_d$ in arXiv:2603.29510v2 has these sides reversed.
+For $N=1$, $h_0=0$, $h_1=1$ and $\chi=1/2$, the two quantities are
+$1/4$ and $1$, so its printed right-hand side would be $1/16$ in place
+of $1$. On $|\chi|=1$ the corrected factor equals one.
+\end{remark}
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.16\linewidth}p{.36\linewidth}p{.40\linewidth}@{}}
+\toprule
+Statement & Input receiving credit & Assertion proved here\\
+\midrule
+A & Killip--Nenciu independent coordinates & Derivative state, invariant domain, and complete probability kernel\\
+B--C & A and elementary disk integration & Explicit rank-three law, exact quotient and lifted inverse\\
+D & Disk monomial orthogonality & All-order trace descent, exact degree and physical square formula\\
+E & Classical Schur correlation method; GMS formulas & Unequal-column sign correction and confluent derivative limit\\
+Rank two; integer values & Alvarez--Conrey--Rubinstein--Snaith & Recalled formula and exact consistency checks\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The relationship with zeta moments also has a recent update.
+\citet[Theorems~1.2--1.3 and Corollary~1.4]{nw},
+arXiv:2611.21551v1, prove the complex random-Euler-product derivative
+moment asymptotic for \(\Re s>0\), and identify its fixed-\(\sigma\)
+height average under Lindel\"of. Their previously unconditional range
+was \(0<\Re s<2\), with the real endpoint \(s=2\) included in the
+corollary. Alp\"oge's Riemann hypothesis theorem \citep[p.~1]{alpoge}
+implies Lindel\"of, so the full stated fixed-\(\sigma\) comparison and
+the corresponding positive real-order Simm--Wei asymptotic now hold
+without that hypothesis. This is a consequence of those existing
+results, not a new moment theorem here. The height average is taken
+first at fixed \(\sigma>1/2\), followed by \(\sigma\downarrow1/2\).
+It supplies neither a joint limit with \(\sigma\) depending on the
+height nor a law attached to an individual arithmetic zero.
+
+\section{Proof overview}
+\label{sec-cue-mellin-overview}
+The first proof differentiates the Szeg\H{o} recursion at \(1\). The ratio of the derivative to the value evolves by a fractional-linear expression involving its conjugate. A half-plane inequality keeps the ratio admissible. A second linear combination of the value and derivative telescopes, producing the factorization in Theorem~\ref{thm-cue-mellin-state-law}. Conditioning on one coefficient at a time then gives the measure recursion.
+
+At rank three, only two disk variables precede the final circle variable. Substituting the state formulas identifies the two nonnegative quantities \(A\) and \(B\). The final circle integration is an arcsine law. Writing the first disk variable as \(x+iy\) makes the three absolute-square coordinates rational in \(x\) and \(x^2+y^2\); solving those equations gives the quotient and its two inverse points.
+
+For a nonnegative integer moment, the remaining hypergeometric series is finite. Disk monomial orthogonality separates equal indices from pairs whose indices differ by an integer \(\ell\). The latter depend only on \(Z^\ell+\bar Z^\ell\), which satisfies a quadratic trace recurrence. This is why every such conditional moment becomes a polynomial in two real variables. A specialization of that polynomial proves its degree, while its original integral supplies positivity on the physical domain.
+
+The determinant proof starts from the finite Schur expansion of a Haar correlation. Padding a partition by zero parts gives the excess monomial columns. Moving those columns determines the finite sign. A uniform Riemann-sum limit and continuous division of alternating holomorphic functions by their Vandermondes then justify both collisions of variables and all fixed derivative orders in the microscopic limit.
+
+\section{The derivative-state kernel}
+\label{sec-cue-mellin-state-proof}
+We use the following known Haar model with its conventions stated explicitly.
+The monic orthogonal polynomials on the unit circle associated with a Haar unitary spectral measure have recurrence
+\begin{equation}\label{eq-cue-mellin-szego}
+ \Phi_{j+1}(z)=z\Phi_j(z)-\bar\alpha_j\Phi_j^*(z),\qquad
+ \Phi_j^*(z)=z^j\overline{\Phi_j(1/\bar z)}.
+\end{equation}
+Here \(\Phi_0=1\); the coefficients \(\alpha_j\), \(j\le N-2\), are independent with laws \(\rho_{N-j-1}\), and the last coefficient is independently uniform on \(\T\). The final monic polynomial is the characteristic polynomial of the Haar eigenvalues. These are the \(\beta=2\) specialization of
+\citet[Theorem~1 and Proposition~3.3]{kn}; their equations~(2.1)--(2.3) specify the reversal and recurrence. Only this known input, not a derivative identity, is used.
+
+\begin{lemma}[Admissible states]\label{lem-cue-mellin-admissible}
+For \(0\le j\le N-2\), if \(\omega\in\mathcal A_j\) and \(\beta\in\D\), then
+\(T_j(\beta;\omega)\in\mathcal A_{j+1}\). For
+\(0\le j\le N-1\) and \(\omega\in\mathcal A_j\), the denominator of
+\(\eta_j(\omega)\) is nonzero and \(|\eta_j(\omega)|<1\).
+\end{lemma}
+\begin{proof}
+Put \(r=1-j+2\Re\omega>0\) and \(y=\Im\omega\). Direct substitution gives the exact identity
+\begin{equation}\label{eq-cue-mellin-admissible-identity}
+ 2T_j(\beta;\omega)-j
+   =1+2iy+r\frac{1+\beta}{1-\beta}.
+\end{equation}
+Taking real parts yields
+\[
+ 1-(j+1)+2\Re T_j(\beta;\omega)
+   =1+r\frac{1-|\beta|^2}{|1-\beta|^2}>0.
+\]
+Also
+\begin{equation}\label{eq-cue-mellin-eta-gap}
+ |N-j+\omega|^2-|N-1-\bar\omega|^2
+   =(2N-j-1)(1-j+2\Re\omega)>0 .
+\end{equation}
+The coefficient \(2N-j-1\) is positive in the stated range. A zero first denominator would contradict this strict inequality; division proves the bound on \(\eta_j\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-state-law}]
+At \(1\), write \(A_j=\Phi_j(1)\), \(B_j=\Phi_j'(1)\), and
+\(\omega_j=B_j/A_j\) while the ratio is defined. Initially \(A_0=1\) and \(B_0=0\). Whenever \(A_j\ne0\), define
+\[
+ \beta_j=\bar\alpha_j\frac{\bar A_j}{A_j}.
+\]
+Conditionally on the preceding coefficients, the second factor has modulus one. The radial law of \(\bar\alpha_j\), including the final uniform circle law, is unchanged by that factor. Thus the conditional law of each \(\beta_j\) is its stated unconditional law and is independent of the past. Induction proves independence of all the \(\beta_j\).
+
+The reversed polynomial satisfies
+\((\Phi_j^*)'(1)=j\bar A_j-\bar B_j\). Evaluating and differentiating
+\eqref{eq-cue-mellin-szego} therefore gives
+\begin{equation}\label{eq-cue-mellin-value-derivative}
+ A_{j+1}=A_j(1-\beta_j),\qquad
+ B_{j+1}=A_j\{1+\omega_j-\beta_j(j-\bar\omega_j)\}.
+\end{equation}
+For \(j\le N-2\), the variable \(\beta_j\) lies in the open disk, so
+\(A_{j+1}\ne0\) whenever \(A_j\ne0\). All ratios through
+\(\omega_{N-1}\) are consequently defined, and their recursion is \(T_j\).
+Lemma~\ref{lem-cue-mellin-admissible} proves all their domain assertions.
+No terminal ratio \(\omega_N\) is needed.
+
+The combination that telescopes is
+\[
+ C_j=(N-j)A_j+B_j=A_j(N-j+\omega_j)\quad(j<N),\qquad C_N=B_N.
+\]
+By \eqref{eq-cue-mellin-value-derivative},
+\[
+ \begin{split}
+ C_{j+1}
+ &=A_j\{N-j+\omega_j-\beta_j(N-1-\bar\omega_j)\}\\
+ &=C_j\{1-\beta_j\eta_j(\omega_j)\}.
+ \end{split}
+\]
+Since \(C_0=N\), taking the squared absolute value proves
+\eqref{eq-cue-mellin-product-law}.
+
+For a general starting \(\omega\in\mathcal A_j\), the same domain lemma defines all future states. Each product factor is at most \(4\), so the tail is a nonnegative bounded random variable, at most \(4^{N-j}\). The formulas are continuous where used, hence define measurable probability kernels. Conditional expectation of a bounded Borel test function, first conditioning on \(\beta_j\), proves
+\eqref{eq-cue-mellin-kernel} as an equality of measures.
+
+At the last step rotational invariance gives
+\[
+ Y_{N-1,\omega}\ \overset d=\ 1+q^2-2q\cos V,
+ \qquad V\ \text{uniform on }[0,2\pi].
+\]
+For \(q>0\) the elementary cosine change of variable gives
+\eqref{eq-cue-mellin-terminal-arcsine}; for \(q=0\) it gives the stated atom.
+For \(q<1\) and any complex \(k\), the binomial series for
+\((1-qe^{iV})^k\) and \((1-qe^{-iV})^k\) converge absolutely and uniformly in \(V\). The analytic logarithms of the two bases are conjugate, so their sum is the real logarithm of \(|1-qe^{iV}|^2\); their product with the same exponent \(k\) is therefore \(|1-qe^{iV}|^{2k}\). Integrating their product term by term retains equal Fourier indices and gives
+\[
+ \frac1{2\pi}\int_0^{2\pi}|1-qe^{iV}|^{2k}\,dV
+   =\sum_{n\ge0}\frac{(-k)_n^2}{(n!)^2}q^{2n}.
+\]
+This proves the terminal moment formula. The full moment formula for nonnegative real $k$ follows from the distributional identity and boundedness. Lemma~\ref{lem-cue-mellin-mellin-strip} proves finiteness on the asserted half-plane; the same distributional identity then proves the formula throughout it.
+\end{proof}
+
+\paragraph{The elementary half-plane.}
+For Haar-almost every $U$, none of its eigenvalues equals one, and
+\begin{equation}\label{eq-cue-mellin-elementary-log-derivative}
+ \frac{\Phi_N'(1)}{\Phi_N(1)}
+ =\sum_{r=1}^N\frac1{1-e^{i\theta_r}}
+ =\frac N2+\frac i2\sum_{r=1}^N\cot(\theta_r/2).
+\end{equation}
+Hence $|\Phi_N'(1)|\ge(N/2)|\Phi_N(1)|$.
+The Keating--Snaith evaluation \citep[equations~(6) and~(26), pp.~59 and~63]{ks}
+\[
+ \E|\Phi_N(1)|^{2s}
+ =\prod_{r=1}^{N}\frac{\Gamma(r)\Gamma(r+2s)}{\Gamma(r+s)^2},
+ \qquad \Re s>-\tfrac12,
+\]
+therefore gives finiteness of $\M_N(k)$ for $-1/2<\Re k<0$
+by the displayed inequality; boundedness supplies every nonnegative
+real part. Thus the half-plane $\Re k>-1/2$ follows immediately from
+the classical value moments. The next proof supplies the stronger
+threshold, including all admissible intermediate states.
+
+\begin{lemma}[The sharp absolute Mellin domain]\label{lem-cue-mellin-mellin-strip}
+For every admissible state $\omega\in\mathcal A_j$, the tail product $Y$ with law $\mu_{j,\omega}$ satisfies, almost surely,
+\begin{equation}\label{eq-cue-mellin-tail-lower-bound}
+ Y\ge \frac{N^2}{4|N-j+\omega|^2}
+               \prod_{\ell=j}^{N-1}|1-\beta_\ell|^2.
+\end{equation}
+For $j\le N-2$, its Mellin integral is absolutely integrable exactly for
+$\Re k>-5/4$, and is holomorphic there. For real $k\le-5/4$ the integral
+is $+\infty$. The terminal transform, at $j=N-1$, is entire.
+In particular the sharp half-plane for $\M_N(k)$ is $\Re k>-5/4$.
+\end{lemma}
+\begin{proof}
+Start the algebra of \eqref{eq-cue-mellin-value-derivative} at
+$A_j=1$, $B_j=\omega$. All intermediate $A_\ell$ are nonzero and
+$A_N=\prod_{\ell=j}^{N-1}(1-\beta_\ell)$; its last factor vanishes
+only on the probability-zero event $\beta_{N-1}=1$.
+The telescoping computation gives
+$B_N/(N-j+\omega)=\prod_{\ell=j}^{N-1}(1-\beta_\ell\eta_\ell)$.
+Put $\omega_* =\omega_{N-1}$, $\beta=\beta_{N-1}$ and
+$r_*=2-N+2\Re\omega_*>0$. The identity
+\[
+ 2\frac{B_N}{A_N}-(N-1)
+ =1+2i\Im\omega_*+r_*\frac{1+\beta}{1-\beta}
+\]
+has real part $1$, since $|\beta|=1$ makes the last quotient purely
+imaginary. Thus $\Re(B_N/A_N)=N/2$ and
+$|B_N|\ge(N/2)|A_N|$, proving
+\eqref{eq-cue-mellin-tail-lower-bound}.
+For the sharp moment range we integrate the last disk and circle jointly.
+
+For $p>1$ define
+\[
+ I_p(q)=\frac1{2\pi}\int_{-\pi}^{\pi}|1-qe^{it}|^{-p}\,dt,
+ \qquad 0\le q<1.
+\]
+There is a constant $C_p$ such that
+\begin{equation}\label{eq-cue-mellin-circle-estimate}
+ I_p(q)\le C_p(1-q^2)^{1-p},
+ \qquad
+ I_p(q)\ge c_p(1-q^2)^{1-p}\quad(q\ge1/2).
+\end{equation}
+For $q\le1/2$ the upper bound follows from $|1-qe^{it}|\ge1/2$.
+For $q\ge1/2$ use
+$|1-qe^{it}|^2=(1-q)^2+4q\sin^2(t/2)$ and
+$|\sin(t/2)|\ge |t|/\pi$ on $[-\pi,\pi]$.
+Extending the comparison integral to the real line and substituting
+$t=(1-q)v$ gives the upper bound, since
+$\int_{\mathbb R}(1+v^2)^{-p/2}\,dv<\infty$ for $p>1$.
+For the lower bound restrict to $|t|\le1-q$, where
+$|1-qe^{it}|^2\le2(1-q)^2$.
+The factor $1+q$ converts $1-q$ to $1-q^2$ in both estimates.
+
+Put $s=N-2$ and first fix a state $\omega\in\mathcal A_s$.
+Write
+\[
+ D=2+\omega,\qquad a=N-1-\bar\omega,\qquad
+ r=3-N+2\Re\omega>0.
+\]
+Admissibility gives $|D|>|a|$. The penultimate variable $\beta$ is
+uniform in the disk, and its factor is $|D-a\beta|^2/|D|^2$.
+If $q=|\eta_{N-1}(T_s(\beta;\omega))|$, the exact recurrence for the
+admissibility parameter and the terminal denominator give
+\begin{equation}\label{eq-cue-mellin-last-two-gap}
+ 1-q^2=
+ \frac{N\{|1-\beta|^2+r(1-|\beta|^2)\}}{|D-a\beta|^2}.
+\end{equation}
+Indeed the next admissibility parameter is
+$1+r(1-|\beta|^2)/|1-\beta|^2$, and
+$1+T_s(\beta;\omega)=(D-a\beta)/(1-\beta)$.
+
+Take $2<p<5/2$. Applying \eqref{eq-cue-mellin-circle-estimate}
+and multiplying by the penultimate inverse factor bounds the last-two
+inverse moment by
+\[
+ C_{N,p}|D|^p\int_{\D}|D-a\beta|^{p-2}
+ \{|1-\beta|^2+r(1-|\beta|^2)\}^{1-p}\,d^2\beta.
+\]
+Since $p-2>0$, $|D-a\beta|\le2|D|$, and
+$|1-\beta|^2+(1-|\beta|^2)=2(1-\Re\beta)$, this is at most
+\[
+ C_{N,p}|D|^{2p-2}\min(1,r)^{1-p}
+ \int_{\D}[2(1-\Re\beta)]^{1-p}\,d^2\beta.
+\]
+The vertical disk section at $u=1-\Re\beta$ has length
+$2\sqrt{2u-u^2}$ for $0<u<2$. The last integral is therefore
+$2^{2-p}\int_0^2u^{1-p}\sqrt{2u-u^2}\,du$.
+At zero its integrand has order $u^{3/2-p}$, so it is finite for
+$p<5/2$. Thus
+\begin{equation}\label{eq-cue-mellin-last-two-bound}
+ \E Y_{s,\omega}^{-p/2}
+ \le C_{N,p}|D|^{2p-2}\min(1,r)^{1-p}.
+\end{equation}
+For the converse, fix this same state and let $\beta$ approach $1$.
+The quantity $|D-a\beta|$ is bounded above and below by positive
+constants; in fact $D-a=r>0$.
+The numerator of \eqref{eq-cue-mellin-last-two-gap} is between positive
+constant multiples of $u$, so $1-q^2$ is comparable to $u$.
+The lower bound in \eqref{eq-cue-mellin-circle-estimate}, and the positive
+lower bound for the penultimate inverse factor, show that the inverse
+moment dominates a constant times the same vertical integral near zero.
+It diverges for $p\ge5/2$, including its logarithmic endpoint.
+
+Now start at any $j\le s$, with $A_j=1$, $B_j=\omega$ and
+$C_j=N-j+\omega$. Write $D_s=N-s+\omega_s=2+\omega_s$ and
+$r_s=1-s+2\Re\omega_s$. Telescoping and $|\eta_\ell|<1$ give
+\[
+ A_s=\prod_{\ell=j}^{s-1}(1-\beta_\ell),\qquad
+ C_s=A_sD_s,\qquad |C_s|\le2^{s-j}|C_j|.
+\]
+The complete tail is $Y_{j,\omega}=|A_sD_s/C_j|^2Y_{s,\omega_s}$.
+Condition on the earlier disks and apply
+\eqref{eq-cue-mellin-last-two-bound}. Up to a constant depending on
+$N,p,j,\omega$, the result is bounded by
+\[
+ |A_s|^{-p}|D_s|^{p-2}\min(1,r_s)^{1-p}.
+\]
+When $s>j$, the exact recurrence
+$r_{\ell+1}=1+r_\ell(1-|\beta_\ell|^2)/|1-\beta_\ell|^2$
+gives $r_s>1$. For $s=j$ the factor involving $r_s$ is a fixed constant.
+Using the bound on $C_s$ and $p-2>0$ reduces the preceding expression to
+$C|A_s|^{2-2p}$.
+Each earlier disk has law $\rho_m$ with $m\ge2$.
+For $v=2p-2<3\le m+1$,
+\[
+ (1-|\beta|^2)^{m-1}|1-\beta|^{-v}
+ \le2^{m-1}|1-\beta|^{m-1-v}.
+\]
+Planar polar integration centered at $1$ is finite because $m-v>-1$.
+Independence proves finiteness for every $2<p<5/2$.
+For every smaller positive inverse exponent choose a larger one in that
+interval and use $x^{-a}\le1+x^{-b}$ for $0<a<b$.
+Boundedness $Y\le4^{N-j}$ supplies all nonnegative moments.
+For $p\ge5/2$, condition instead on all earlier disks. Their prefix is
+strictly positive and finite, and their next state is admissible.
+The last-two integral is infinite at every such state, so Tonelli's
+theorem proves divergence of the complete tail.
+
+On a compact subset of $\Re k>-5/4$, choose
+$-5/4<\sigma_0<\min\Re k$.
+For every fixed nonnegative integer $m$,
+$|y^k(\log y)^m|\le C(1+y^{\sigma_0})$ on $0<y\le4^{N-j}$,
+uniformly on that compact set. Differentiation under the integral proves
+holomorphy. Absolute convergence is exactly the condition just proved,
+since $|y^k|=y^{\Re k}$. At the terminal index the support is bounded away
+from zero, so the transform is entire. Finally $X_N=N^2Y_{0,0}$ proves
+the assertion for $\M_N$.
+\end{proof}
+
+\section{Support and the explicit rank-three measure}
+\label{sec-cue-mellin-three-proof}
+We first locate the support exactly, then identify the two disk variables and the final phase in the rank-three law.
+\begin{proposition}[The fixed-rank support]\label{prop-cue-mellin-support}
+For every \(N\ge2\), the support of \(X_N\) is exactly
+\([0,N^2 4^{N-1}]\), and \(X_N>0\) almost surely.
+\end{proposition}
+\begin{proof}
+If \(\zeta_1,\ldots,\zeta_N\) are the eigenvalues, differentiation of
+\(\Phi_N(z)=\prod_{j=1}^N(z-\zeta_j)\) gives
+\[
+ |\Phi_N'(1)|
+ \le\sum_{j=1}^N\prod_{r\ne j}|1-\zeta_r|
+ \le N2^{N-1}.
+\]
+At \(U=-I\) this upper bound is attained, and at \(U=I\) the derivative is zero because \(N\ge2\).
+The group \(U(N)\) is connected: diagonalization and continuous motion of its eigenangles give a path from each element to \(I\).
+The continuous image of this connected compact group under \(U\mapsto X_N\) is therefore the entire interval between its attained minimum and maximum.
+
+Haar measure gives positive mass to every nonempty open set. Indeed, translates of such a set cover the compact group with finitely many members, so its measure cannot be zero. Thus every neighborhood of each point in the image has positive probability; the image is exactly the support.
+Finally, in \eqref{eq-cue-mellin-product-law} all \(|\eta_j|<1\) and
+\(|\beta_j|\le1\), so no factor is zero. This proves the almost-sure assertion without contradicting zero's membership in the support.
+\end{proof}
+
+\begin{example}[The known rank-two formula]\label{ex-cue-mellin-rank-two}
+For \(U(2)\),
+\begin{equation}\label{eq-cue-mellin-U2}
+ \M_2(k)=4^k\,{}_3F_2\left(\frac12,-k,-k;1,2;1\right)
+ \qquad(\Re k>-5/4).
+\end{equation}
+This specializes \citet[Theorem~4.2 and Remark~4.3, p.~30]{acrs}, whose boundary expectation formula is stated for \(\Re k>-1\). The displayed extension to the full absolute moment domain follows as below.
+The generalized hypergeometric series in \eqref{eq-cue-mellin-U2} has coefficients
+\((1/2)_n(-k)_n^2/((1)_n(2)_n n!)\).
+An elementary equivalent probability law is
+\[
+ X_2\ \overset d=\ 4|1-\sqrt R\,e^{i\theta}|^2,\qquad
+ \theta\sim\operatorname{Unif}[0,2\pi],\quad
+ R\sim\operatorname{Beta}\left(\frac12,\frac32\right),
+\]
+with independent variables. To see the law, write the two eigenvalues as
+\(e^{i(\phi+\psi)}\) and \(e^{i(\phi-\psi)}\).
+The two-variable Weyl density makes \(\phi\) uniform and leaves a density proportional to \(\sin^2\psi\).
+Since \(\Phi_2'(1)=2-2e^{i\phi}\cos\psi\), the square \(R=\cos^2\psi\) has density
+\[
+ \frac2\pi r^{-1/2}(1-r)^{1/2}\quad(0<r<1).
+\]
+The sign of \(\cos\psi\) is absorbed into the uniform phase. Averaging first in that phase and using
+\(\E R^n=(1/2)_n/(2)_n\) recovers the known formula for nonnegative real orders. To justify its stated complex range, each series coefficient is entire in $k$, and uniform Stirling estimates on a compact set $K$ give a bound
+$C_K n^{-7/2-2\min_{k\in K}\Re k}$ for all sufficiently large $n$.
+This also holds at integral $k$: write the Pochhammer symbol using the entire factor $1/\Gamma(-k)$ and take $n$ larger than $\max_{k\in K}|k|$.
+Thus the series is locally uniformly convergent and holomorphic on
+$\Re k>-5/4$. The expectation is holomorphic there by
+Lemma~\ref{lem-cue-mellin-mellin-strip}, and agreement on
+$\Re k>-1$ gives the formula throughout the connected larger half-plane
+by the identity theorem. This rank-two simplification is useful context for the additional state retained at rank three.
+\end{example}
+
+\begin{example}[The double-eigenvalue endpoint in Weyl coordinates]
+\label{ex-cue-mellin-double-collision}
+Fix distinct spectator eigenvalues $\zeta_3,\ldots,\zeta_N$ away from one,
+with the empty list allowed for $N=2$, and put
+$G(z)=\prod_{r=3}^N(z-\zeta_r)$ and $H=G'(1)/G(1)$.
+The identity in \eqref{eq-cue-mellin-elementary-log-derivative} gives
+$\Re H=(N-2)/2$. For the remaining pair write
+$\zeta_{1,2}=e^{i(a\pm b)}$. Direct differentiation gives
+\[
+ f(a,b):=\frac{\Phi_N'(1)}{G(1)}
+ =2-2e^{ia}\cos b+(1-2e^{ia}\cos b+e^{2ia})H.
+\]
+At $(a,b)=(0,0)$, $\partial_a\Im f=-2$.
+The change of variables $t=\Im f(a,b)$ is therefore a real analytic
+local coordinate with a Jacobian bounded above and below by positive
+constants. The function $f$ is even in $b$. At $t=0$, its real part is
+$(N/2)b^2+O(b^4)$: this follows by inserting
+$a=(\Im H)b^2/2+O(b^4)$ into
+$f=-2ia+(1+H)b^2+(1-H)a^2+O((|a|+|b|)^3)$.
+In the $(t,b)$ coordinates, its real part differs from its value at
+$t=0$ by $O(|t|(|t|+b^2))$, because its $t$ derivative vanishes at
+$(0,0)$ and it is even in $b$.
+After shrinking the neighborhood this proves
+\[
+ |\Phi_N'(1)|^2\asymp t^2+b^4.
+\]
+For example, the lower estimate follows separately on $|t|\ge b^2$
+from the imaginary part and on $|t|<b^2$ from the positive leading
+coefficient $N/2$ of the real part; the upper estimate follows from
+the same expansion. These comparisons are uniform as the spectator
+angles vary over sufficiently small disjoint closed intervals away
+from one.
+
+The pair Vandermonde is $4\sin^2 b\asymp b^2$, and all the remaining
+Weyl factors are bounded above and below by positive constants.
+Consequently the local absolute moment has exactly the integrability
+of
+\[
+ \int_{|b|<\varepsilon}\int_{|t|<\varepsilon}
+       b^2(t^2+b^4)^{\sigma}\,dt\,db,
+       \qquad \sigma=\Re k.
+\]
+For $\sigma<-1/2$, substitute $t=b^2v$. The $v$ integral is bounded
+above and below by positive constants as $b\to0$, since
+$\int_{\mathbb R}(1+v^2)^\sigma\,dv<\infty$.
+The remaining integral is comparable to
+$\int_0^\varepsilon b^{4\sigma+4}\,db$, which is finite exactly for
+$\sigma>-5/4$ and diverges logarithmically at equality. For
+$\sigma\ge-1/2$, domination by $1+(t^2+b^4)^{-1}$ proves local
+finiteness. This direct Weyl calculation has the same threshold as
+the final-disk/circle proof in Lemma~\ref{lem-cue-mellin-mellin-strip}.
+It also proves endpoint divergence at every rank using a neighborhood
+of a matrix with exactly two eigenvalues at one.
+\end{example}
+
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-three-law}]
+Apply Theorem~\ref{thm-cue-mellin-state-law} with \(N=3\),
+\(\beta_0=b\), and \(\beta_1=z\). The first step gives
+\[
+ \omega_1=\frac1{1-b},\qquad \eta_0=\frac23,\qquad
+ \eta_1(\omega_1)=
+ \frac{(1-2\bar b)(1-b)}{(3-2b)(1-\bar b)}=\lambda.
+\]
+Hence the first factor, including \(N^2\), is \(|3-2b|^2\), and the second factor is \(A\). The next state is
+\begin{equation}\label{eq-cue-mellin-state-two}
+ \omega_2=
+ \frac{(2-b)/(1-b)+z\bar b/(1-\bar b)}{1-z}.
+\end{equation}
+For clarity, the two numerators that occur in its terminal ratio are
+\begin{align*}
+ (1-z)(1+\omega_2)
+ &=\frac{3-2b}{1-b}
+      -z\frac{1-2\bar b}{1-\bar b}
+   =\frac{3-2b}{1-b}(1-\lambda z),\\
+ (1-\bar z)(2-\bar\omega_2)
+ &=-\frac{\bar b}{1-\bar b}
+      -\bar z\frac{2-b}{1-b}
+   =-\frac{3-2b}{1-b}(c+\bar z d).
+\end{align*}
+Their quotient proves
+\begin{equation}\label{eq-cue-mellin-terminal-three}
+ \eta_2(\omega_2)=
+ -\frac{1-z}{1-\bar z}\frac{c+\bar z d}{1-\lambda z}.
+\end{equation}
+The admissible-state lemma gives \(|\lambda|<1\), so \(A>0\), and then
+\(|\eta_2|^2=B/A<1\).
+
+Conditioning on \(b,z\), the last circle factor has squared modulus
+\(|1-qe^{iV}|^2\), where \(q=\sqrt{B/A}\) and \(V\) is uniform. Multiplication by \(A\) gives the law of
+\(A+B+2\sqrt{AB}\cos\varphi\), with \(\varphi\) uniform on \([0,\pi]\); changing the sign of the cosine preserves its law. The independent disk densities in the statement are exactly \(\rho_2\) and \(\rho_1\). This proves the full law.
+The support follows from Proposition~\ref{prop-cue-mellin-support}.
+
+The conditional arcsine density is
+\[
+ \frac{1}{\pi\sqrt{(t-(\sqrt A-\sqrt B)^2)
+                      ((\sqrt A+\sqrt B)^2-t)}}
+\]
+on the stated interval when \(B>0\). If \(B=0\), the variable is the constant \(A\). The terminal Fourier computation in the proof of Theorem~\ref{thm-cue-mellin-state-law} gives the conditional moment
+\(A^k\,{}_2F_1(-k,-k;1;B/A)\).
+The remaining two integrations give \eqref{eq-cue-mellin-Psi} and
+\eqref{eq-cue-mellin-outer-moment}. For a fixed $b$, the last two factors form the tail from $\omega_1=1/(1-b)$, so Lemma~\ref{lem-cue-mellin-mellin-strip} proves absolute integrability for $\Re k>-5/4$. The same lemma at the initial state proves absolute integrability of the full three-factor product. Fubini therefore justifies both integrations for every complex $k$ in that half-plane; the terminal phase calculation uses the same complex exponent on its two analytic factors.
+\end{proof}
+
+\section{The disk quotient and its missing conjugation coordinate}
+\label{sec-cue-mellin-quotient-proof}
+This section solves the coordinate equations in both directions, including the real fixed locus where the two conjugate points coincide.
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-quotient}]
+Write \(b=x+iy\), \(t=x^2+y^2\), and
+\[
+ D=|3-2b|^2=9-12x+4t.
+\]
+Since \(|b|<1\), this number is positive. Taking absolute squares in
+\eqref{eq-cue-mellin-three-coordinates} cancels the equal factors
+\(|1-b|^2=|1-\bar b|^2\), giving
+\begin{equation}\label{eq-cue-mellin-real-coordinates}
+ u=\frac{1-4x+4t}{D},\qquad
+ v=\frac tD,\qquad w=\frac{4-4x+t}{D}.
+\end{equation}
+Substitution yields
+\begin{equation}\label{eq-cue-mellin-h-g}
+ h=\frac6D,\qquad g=\frac{6(1-t)}D,\qquad
+ w=\frac{1-u+2v}{2},\qquad
+ \mathfrak D=16h^2y^2.
+\end{equation}
+In particular the image lies in \(\Omega\). Solving the first two real equations gives
+\begin{equation}\label{eq-cue-mellin-x-t}
+ x=\frac{1-9u+32v}{4h},\qquad
+ t=\frac{6v}{h},\qquad
+ y^2=\frac{\mathfrak D}{16h^2}.
+\end{equation}
+
+Conversely, suppose \((u,v)\in\Omega\). Then \(h=g+6v>0\).
+Take \(x\) as in \eqref{eq-cue-mellin-x-t} and either real sign
+\(y=\pm\sqrt{\mathfrak D}/(4h)\). The polynomial identity
+\begin{equation}\label{eq-cue-mellin-disc-identity}
+ 96vh-(1-9u+32v)^2=\mathfrak D
+\end{equation}
+shows that \(x^2+y^2=6v/h<1\), because \(h-6v=g>0\).
+For this point \(b=x+iy\), direct substitution gives \(D=6/h\) and
+\(1-4x+4t=6u/h\), so \eqref{eq-cue-mellin-real-coordinates} recovers the original \(u,v\). This proves surjectivity and the full inverse fibre. Furthermore
+\[
+ 1-u=\frac{8(1-x)}D>0,
+\]
+since a point in the open disk has \(x<1\).
+
+For the lifted coordinate, simplify its defining product to
+\begin{equation}\label{eq-cue-mellin-Z-numerator}
+ Z=\frac{\mathcal N}{D^2},\qquad
+ \mathcal N=\bar b(2-\bar b)(1-2b)(3-2b).
+\end{equation}
+The expansion in real coordinates is
+\[
+ \Re\mathcal N=-4t^2+16tx-13t-6x^2+6x,\qquad
+ \Im\mathcal N=6y(x-1).
+\]
+To verify the trace without an unstated cancellation, put \(A_0=1-4x+4t\).
+The identity
+\[
+ 9A_0^2-16A_0t-10A_0D-16tD+D^2=32\Re\mathcal N
+\]
+and \eqref{eq-cue-mellin-real-coordinates} give \(Z+\bar Z=R\).
+Also \(Z\bar Z=|\lambda|^2|c|^2|d|^2=uvw=P\) directly.
+The imaginary part, using \(h=6/D\) and \(u-1=8(x-1)/D\), gives
+\begin{equation}\label{eq-cue-mellin-J-y}
+ J=Z-\frac R2=\frac{iy(u-1)h}{8}.
+\end{equation}
+Thus \(\bar J=-J\), and squaring this identity together with
+\eqref{eq-cue-mellin-x-t} gives the asserted equation for \(J^2\).
+
+Neither \(u-1\) nor \(h\) vanishes on \(\Omega\). Consequently
+\eqref{eq-cue-mellin-J-y} recovers \(y\) uniquely and gives
+\eqref{eq-cue-mellin-lift-inverse}. Conversely, for a point of
+\(\widetilde\Omega\), the number
+\[
+ y=\frac{-8iJ}{(u-1)h}
+\]
+is real and has square \(\mathfrak D/(16h^2)\). The preceding inverse construction therefore gives exactly one \(b\in\D\) producing \((u,v,J)\).
+This includes \(\mathfrak D=0\), when \(J=y=0\).
+The formulas show that conjugating \(b\) fixes \(u,v\) and negates \(J\), completing the proof.
+\end{proof}
+
+\section{Integer moments, physical positivity, and the auxiliary cubic}
+\label{sec-cue-mellin-descent-proof}
+Disk orthogonality gives the general descent; its first examples then distinguish positivity of a probability integral from positivity of a polynomial on the whole plane.
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-integer-descent}]
+When \(s\) is a nonnegative integer, the terminating hypergeometric series in
+\eqref{eq-cue-mellin-Psi} gives
+\begin{equation}\label{eq-cue-mellin-integer-integral}
+ \Psi_s(b)=\sum_{m=0}^s\binom sm^{\!2}\frac1\pi
+ \int_{\D}\left|(1-\lambda z)^{s-m}
+                      (\bar c+\bar d z)^m\right|^2\,d^2z.
+\end{equation}
+The normalized disk moments are
+\begin{equation}\label{eq-cue-mellin-disk-orthogonality}
+ \frac1\pi\int_{\D}z^n\bar z^{\,r}\,d^2z
+ =\begin{cases}(n+1)^{-1},&n=r,\\0,&n\ne r.\end{cases}
+\end{equation}
+Indeed, the angular integral is zero unless \(n=r\), and in that case the radial integral is \(2\int_0^1t^{2n+1}dt=(n+1)^{-1}\).
+
+Expand the polynomial inside \eqref{eq-cue-mellin-integer-integral}. The contribution with indices \(p,q\) is
+\[
+ (-\lambda)^p\binom{s-m}{p}\binom mq
+       \bar c^{\,m-q}\bar d^{\,q}z^{p+q}.
+\]
+In its absolute square, only pairs \((p,q),(p',q')\) with
+\(p+q=p'+q'\) survive \eqref{eq-cue-mellin-disk-orthogonality}.
+The equal pair \(p=p',q=q'\) contributes exactly \(A_{s,m}\).
+
+Every unequal pair is uniquely one of
+\((p+\ell,q),(p,q+\ell)\), or its reverse, with
+\(\ell\ge1\), \(0\le p\le s-m-\ell\), and
+\(0\le q\le m-\ell\). The common total degree is \(p+q+\ell\).
+Factoring the coefficient for the first order gives its four binomial coefficients, its disk denominator, and
+\[
+ (-1)^\ell\bar Z^\ell\,u^p v^{m-q-\ell}w^q .
+\]
+The reverse order contributes the conjugate, hence their sum contains
+\((-1)^\ell(Z^\ell+\bar Z^\ell)\).
+By Theorem~\ref{thm-cue-mellin-quotient}, the two numbers \(Z,\bar Z\) are the roots of \(t^2-Rt+P\). Their power sums are therefore \(T_\ell\), with exactly the stated initial values and recurrence.
+Summing all equal and unequal pairs proves \eqref{eq-cue-mellin-trace-descent}.
+
+The quantity \(w\) is affine in \(u,v\), so
+\(\deg A_{s,m}\le s\) and \(\deg B_{s,m,\ell}\le s-2\ell\).
+Also \(\deg R\le2\), \(\deg P\le3\), and induction in the recurrence gives
+\(\deg T_\ell\le2\ell\). Thus \(\Psi_s^\sharp\in\mathbb Q[u,v]\) has degree at most \(s\).
+To compute the coefficient of \(v^s\), specialize this polynomial identity at \(u=0\), whether or not the resulting point is physical.
+Then \(w=v+1/2\), \(P=0\), and \(R=1/16-v\), so \(T_\ell=R^\ell\) for \(\ell\ge1\).
+In every off-diagonal term only \(p=0\) survives; its degree in \(v\), including \(T_\ell\), is at most \(m\le s-\ell<s\).
+Among diagonal terms only \(m=s\) can attain degree \(s\).
+Its leading coefficient is
+\[
+ \sum_{q=0}^s\frac{\binom sq^2}{q+1}
+ =\frac1{s+1}\sum_{q=0}^s\binom sq\binom{s+1}{q+1}
+ =\frac1{s+1}\binom{2s+1}s .
+\]
+The last equality is coefficient extraction in
+\((1+t)^s(1+t)^{s+1}\). It is positive, proving exact degree, including degree zero when \(s=0\).
+
+For the square expression, rotate the disk variable so that \(\lambda z\) becomes \(az\), and multiply the second polynomial factor by a constant of modulus one. If all three moduli are positive, its transformed coefficients are
+\[
+ (1-az)^{s-m}(b_0+\rho e^{-i\delta}z)^m,
+ \qquad Z=ab_0\rho e^{-i\delta}.
+\]
+The coefficient of \(z^n\) is precisely \eqref{eq-cue-mellin-square-coefficient}. Orthogonality \eqref{eq-cue-mellin-disk-orthogonality} proves
+\eqref{eq-cue-mellin-square-form}.
+If \(a=0\), only the term \(n=j\) in each coefficient can survive, so its phase has no effect on its absolute square. If \(b_0=0\), only \(j=m\) can survive; if \(\rho=0\), only \(j=0\) can survive. These observations also cover simultaneous zeros, with the usual convention that a zeroth power is one. Hence the formula is well-defined and phase-independent in every degenerate case.
+\end{proof}
+
+\subsection{The first polynomials and the scope of their positivity}
+The first three trace polynomials are
+\begin{align}
+ \Psi_1^\sharp&=\frac{5+u+6v}{4},\label{eq-cue-mellin-Psi1}\\
+ \Psi_2^\sharp&=\frac{47}{24}+\frac{11u}{4}+\frac{28v}{3}
+              -\frac{11u^2}{8}+4uv+\frac{10v^2}{3},\label{eq-cue-mellin-Psi2}\\
+ \Psi_3^\sharp&=\frac{105}{32}+\frac{465u}{32}+\frac{75v}{2}
+              -\frac{225u^2}{32}+\frac{195uv}{4}+\frac{405v^2}{8}
+              \nonumber\\
+ &\hspace{7mm}-\frac{65u^3}{32}-\frac{15u^2v}{2}
+              +\frac{225uv^2}{8}+\frac{35v^3}{4}.
+ \label{eq-cue-mellin-Psi3}
+\end{align}
+For example, \(\Psi_1^\sharp\) follows from
+\(\pi^{-1}\int A=1+u/2\) and
+\(\pi^{-1}\int B=v+w/2\).
+For \(s=2\), the three diagonal contributions are
+\[
+ 1+2u+\frac{u^2}{3},\qquad
+ 4\left(v+\frac w2+\frac{uv}{2}+\frac{uw}{3}\right),\qquad
+ v^2+2vw+\frac{w^2}{3}.
+\]
+The only off-diagonal contribution is \(-2R\).
+Substituting \(w=(1-u+2v)/2\) and \(R\) gives
+\eqref{eq-cue-mellin-Psi2}. Thus the negative \(u^2\) coefficient is compatible with the positive integral on \(\Omega\).
+
+\begin{proposition}[Physical positivity is not global polynomial positivity]
+\label{prop-cue-mellin-not-sos}
+The polynomial \(\Psi_2^\sharp\) is strictly positive on \(\Omega\), but it is not a sum of squares of real polynomials on \(\mathbb R^2\).
+\end{proposition}
+\begin{proof}
+Every point in \(\Omega\) is represented by \(b\in\D\).
+For every \(z\in\D\), Theorem~\ref{thm-cue-mellin-three-law} gives \(A>B\ge0\), so the conditional variable \(\Theta\) is strictly positive. Its squared moment and then its disk average are strictly positive.
+On the other hand,
+\[
+ \Psi_2^\sharp(u,0)=\frac{47}{24}+\frac{11u}{4}-\frac{11u^2}{8}
+ \longrightarrow-\infty\quad(u\longrightarrow+\infty).
+\]
+A sum of real polynomial squares cannot be negative anywhere. This proves the second assertion; the ray used in it is outside the physical domain for large \(u\).
+\end{proof}
+
+\subsection{A completely explicit cubic}
+The cubic obtained from the third conditional moment has a small algebraic certificate.
+\begin{proposition}[The auxiliary \(S_3\) polynomial]\label{prop-cue-mellin-cubic}
+Define
+\begin{align}
+ Q_3(u,X)={}&-7X^3+(549u+669)X^2
+ -(6645u^2+22746u+8997)X\nonumber\\
+ &+13783u^3+125949u^2+138933u+19087.
+ \label{eq-cue-mellin-Q3}
+\end{align}
+Then
+\[
+ \Psi_3^\sharp\left(u,\frac{9u+1-X}{16}\right)
+       =\frac5{16384}Q_3(u,X).
+\]
+The polynomial \(Q_3\) is irreducible over \(\mathbb Q(u)\), and its splitting group over \(\mathbb Q(u)\) is \(S_3\).
+\end{proposition}
+\begin{proof}
+Substitute \(v=(9u+1-X)/16\) in
+\eqref{eq-cue-mellin-Psi3} and collect the four powers of \(X\); this gives the displayed identity.
+At \(u=0\), reduction modulo \(11\) gives
+\[
+ Q_3(0,X)\equiv4X^3+9X^2+X+2\pmod{11}.
+\]
+Its values at \(X=0,1,\ldots,10\) are respectively
+\[
+ 2,\ 5,\ 6,\ 7,\ 10,\ 6,\ 8,\ 7,\ 5,\ 4,\ 6 .
+\]
+It has no root in \(\mathbb F_{11}\), hence is an irreducible cubic there.
+Its leading coefficient is nonzero modulo \(11\), so the primitive characteristic-zero specialization is irreducible over \(\mathbb Q\).
+
+If \(Q_3\) factored over \(\mathbb Q(u)\), Gauss's lemma over the unique factorization domain \(\mathbb Q[u]\) would give a factorization in \(\mathbb Q[u][X]\) of positive \(X\)-degrees. The leading coefficient in \(X\) is the nonzero constant \(-7\), so each factor has a nonzero constant leading coefficient. Specializing \(u=0\) preserves their positive degrees and contradicts the preceding irreducibility. Thus \(Q_3\) is irreducible over \(\mathbb Q(u)\).
+
+The cubic discriminant at \(u=0\) is
+\[
+ 6970155466752=2^{18}\,3^3\,41\,24019.
+\]
+Its \(3\)-adic valuation is odd, so it is not a rational square.
+If the generic discriminant were a square in \(\mathbb Q(u)\), unique factorization would make its nonzero specialization at \(u=0\) a rational square as well. This is impossible.
+An irreducible cubic over a field of characteristic zero has a transitive subgroup of \(S_3\) as its splitting group; that group lies in \(A_3\) exactly when the discriminant is a square. Consequently the group is \(S_3\).
+\end{proof}
+This statement concerns the auxiliary polynomial \eqref{eq-cue-mellin-Q3}. It does not attach a Galois action to individual zeta zeros.
+
+\subsection{Known unconditional moments and exact checks}
+\begin{example}[Known integer moments and their exact verification]\label{ex-cue-mellin-integer-checks}
+The first five rank-three moments are
+\begin{equation}\label{eq-cue-mellin-five-moments}
+ \M_3(1)=14,\quad \M_3(2)=375,\quad \M_3(3)=15510,\quad
+ \M_3(4)=847280,\quad \M_3(5)=55331424.
+\end{equation}
+These are consequences of the known finite-\(N\) integer-moment theory
+\citep[Theorems~2.1 and 3.3]{acrs}. They were also checked by exact polynomial arithmetic, using a method that is described here so that the role of computation is explicit.
+
+For eigenvalues \(x_1,\ldots,x_N\), let \(e_j(x)\) be the elementary symmetric polynomial of degree \(j\), with \(e_0=1\).
+Then
+\[
+ \Phi_N'(1)=\sum_{j=0}^{N-1}(-1)^j(N-j)e_j(x).
+\]
+For a partition \(\lambda=(\lambda_1\ge\cdots\ge\lambda_N\ge0)\), the Schur polynomial is
+\[
+ s_\lambda(x)=
+ \frac{\det[x_i^{\lambda_{N+1-j}+j-1}]_{i,j=1}^N}
+      {\prod_{i<j}(x_j-x_i)},
+\]
+continued polynomially at coincident variables. Expand the \(s\)th power in this basis,
+\[
+ \left(\sum_{j=0}^{N-1}(-1)^j(N-j)e_j\right)^s
+       =\sum_{\lambda}a_\lambda s_\lambda .
+\]
+Haar orthogonality of unitary irreducible characters gives
+\(\M_N(s)=\sum_\lambda a_\lambda^2\).
+This identity is a finite integer calculation. To obtain \(a_\lambda\), multiply the symmetric polynomial by the ascending Vandermonde in the \(x_i\) and read the coefficient of
+\[
+ x_1^{\lambda_N}x_2^{\lambda_{N-1}+1}
+                 \cdots x_N^{\lambda_1+N-1},
+\]
+where \(\lambda\) is padded to length \(N\).
+The strictly increasing exponent lists in the Schur alternants are distinct, and the indicated monomial has coefficient one in its own alternant. This proves the coefficient rule and supplies an independent exact implementation of the checks in \eqref{eq-cue-mellin-five-moments}.
+The known dual Cauchy and orthogonality framework is recorded in
+\citet[Section~2]{bg}.
+
+For the first moment alone, the elementary symmetric functions are the characters of the exterior powers, so their orthogonality gives immediately
+\begin{equation}\label{eq-cue-mellin-first-moment}
+ \M_N(1)=\sum_{j=0}^{N-1}(N-j)^2
+       =\frac{N(N+1)(2N+1)}6 .
+\end{equation}
+The value \(14=9+4+1\) is a direct rank-three check. The program
+\emph{Exact CUE Mellin checks} also checks the real-coordinate identities, the trace descent at several orders, and the cubic substitution over exact rational coefficients. Those finite checks supplement the all-order proofs above.
+\end{example}
+
+\subsection{A consequence of the known moment exponents}
+\begin{corollary}[Two distinct moments cannot share one finite scale]
+\label{cor-cue-mellin-scales}
+Let \(r\ne s\) be positive integers. There is no positive deterministic sequence \(a_N\) for which both
+\[
+ \E(X_N/a_N)^r\longrightarrow c_r\in(0,\infty),
+ \qquad
+ \E(X_N/a_N)^s\longrightarrow c_s\in(0,\infty).
+\]
+If \(L_N>0\) and \(L_N/N^3\to\infty\), then \(X_N/L_N\to0\) in probability.
+\end{corollary}
+\begin{proof}
+The established microscopic moment asymptotic at the unit circle is
+\[
+ \M_N(m)\sim b_m N^{m^2+2m},\qquad b_m>0
+ \quad(m=1,2,\ldots);
+\]
+see \citet[Theorem~1]{crs}, \citet[Theorem~1.6, with \(c=0\)]{sw}, or
+\citet[Theorem~1.2, equation~(1.11)]{gms}.
+If the \(m\)th normalized moment tends to a finite positive limit, taking logarithms forces
+\[
+ \frac{\log a_N}{\log N}\longrightarrow m+2.
+\]
+The two distinct integers \(r,s\) force different limits, proving the first claim.
+For the second, \eqref{eq-cue-mellin-first-moment} and Markov's inequality give, for \(\varepsilon>0\),
+\[
+ \mathbb P(X_N/L_N>\varepsilon)
+ \le\frac{N(N+1)(2N+1)}{6\varepsilon L_N}\longrightarrow0.
+\]
+\end{proof}
+The first assertion is about convergence of two moments to positive finite values. It does not by itself rule out a weak limit whose moments fail to converge, or a limit with an infinite higher moment.
+
+\section{The unequal determinant, its correction, and confluence}
+\label{sec-cue-mellin-unequal-proof}
+We use two classical facts about Schur polynomials with their scope fixed.
+For a partition \(\lambda\), write \(|\lambda|\) for its sum and
+\(\lambda'\) for its transpose. The notation \(\lambda\subset(N^L)\) means that \(\lambda\) has at most \(L\) parts, each at most \(N\).
+The finite dual Cauchy identity is
+\begin{equation}\label{eq-cue-mellin-dual-cauchy}
+ \prod_{i=1}^K\prod_{r=1}^N(1-z_iq_r)
+ =\sum_{\lambda\subset(N^K)}
+       (-1)^{|\lambda|}s_\lambda(z)s_{\lambda'}(q).
+\end{equation}
+For Haar \(U(N)\), the characters \(s_\kappa(U)\), with \(\kappa\) of length at most \(N\), are orthonormal. These are the dual Cauchy and Schur orthogonality identities used in
+\citet[Section~2]{bg}. Their application to products of characteristic polynomials appears in that paper's Section~3.1, ``Products,'' first proposition; see also
+\citet[Section~2, main theorem and following confluent-parameter remark]{av}. We prove the particular determinant and its sign from these identities.
+
+\begin{lemma}[Division at coincident variables]\label{lem-cue-mellin-confluence}
+Suppose holomorphic functions \(f_n(a,b)\), alternating separately in each of the two finite lists \(a,b\), converge locally uniformly to \(f(a,b)\). Then each quotient \(f_n/(\Delta(a)\Delta(b))\) has a holomorphic extension, and these extensions converge locally uniformly to the extension of \(f/(\Delta(a)\Delta(b))\). All derivatives of fixed orders converge locally uniformly as well.
+\end{lemma}
+\begin{proof}
+An alternating function vanishes when any two corresponding coordinates agree. For one such pair, the holomorphic division by their difference is expressed locally by
+\[
+ \frac{F(x,\xi)-F(y,\xi)}{x-y}
+     =\int_0^1\partial_xF(y+t(x-y),\xi)\,dt.
+\]
+Use polydiscs slightly larger than the compact sets in question. Cauchy's integral formula turns local uniform convergence into local uniform convergence of derivatives there, so this division is a continuous operation on the family.
+After a division, vanishing on any remaining coincidence hyperplane follows first away from intersections with the removed hyperplanes, and then everywhere on that hyperplane by holomorphic continuity. Thus the same division can be performed successively for every factor of both Vandermondes. There are only finitely many factors. This proves the extension and local uniform convergence, including at simultaneous coincidences. A final use of Cauchy's formula proves convergence of every fixed derivative.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-unequal}]
+Apply \eqref{eq-cue-mellin-dual-cauchy} to the two characteristic-polynomial products and integrate. Haar orthogonality equates the two partitions, their signs cancel, and the shorter list restricts the common partition to length at most \(L\). Consequently
+\begin{equation}\label{eq-cue-mellin-Schur-correlation}
+ F_{N;K,L}(z,w)
+       =\sum_{\lambda\subset(N^L)}s_\lambda(z)s_\lambda(w).
+\end{equation}
+This formula is polynomial in all variables, including coincidences.
+
+Use ascending powers in the Schur alternants so that their denominators are the Vandermondes specified in the statement.
+Pad \(\lambda\) by \(d=K-L\) zero parts for its \(K\)-variable Schur polynomial. Its first \(d\) numerator columns have exponents \(0,\ldots,d-1\).
+The remaining exponents are \(d+n_1,\ldots,d+n_L\), where
+\[
+ 0\le n_1<\cdots<n_L\le N+L-1.
+\]
+The \(L\)-variable alternant has exponents \(n_1,\ldots,n_L\).
+Conversely every such strictly increasing list corresponds to exactly one
+\(\lambda\subset(N^L)\).
+Summing the product of these alternants over the list and applying the finite Cauchy--Binet formula gives
+\begin{equation}\label{eq-cue-mellin-front-finite}
+ F_{N;K,L}(z,w)=\frac{1}{\Delta(z)\Delta(w)}
+ \det\bigl(1,z_i,\ldots,z_i^{d-1},
+             z_i^dK_{N+L}(z_iw_1),\ldots,z_i^dK_{N+L}(z_iw_L)\bigr)_{i=1}^K .
+\end{equation}
+One can see this instance of Cauchy--Binet directly by expanding the last \(L\) columns multilinearly: repeated exponents have zero determinant, and summing their permutations gives exactly the \(w\)-alternant. Thus no unspecified normalization is present.
+Moving the \(L\) kernel columns past the \(d\) monomial columns requires \(Ld\) transpositions. Equation~\eqref{eq-cue-mellin-unequal-finite} follows. Its extension is also immediate from \eqref{eq-cue-mellin-Schur-correlation}.
+
+For the limit keep the monomial columns first, as in
+\eqref{eq-cue-mellin-front-finite}, and set
+\(z_i=1-a_i/N\), \(w_j=1-b_j/N\).
+Replacing \(z^r\) by \((z-1)^r\) for \(0\le r<d\) is a triangular column operation with diagonal entries one. Extracting the powers of \(-1/N\) from these columns contributes
+\[
+ (-1/N)^{d(d-1)/2}.
+\]
+From each of the last \(L\) columns extract a factor \(N\).
+The remaining kernel entries satisfy, locally uniformly in complex \(a,b\),
+\begin{equation}\label{eq-cue-mellin-Riemann}
+ \frac{(1-a/N)^d}{N}
+ \sum_{q=0}^{N+L-1}\bigl[(1-a/N)(1-b/N)\bigr]^q
+ \longrightarrow I(a+b).
+\end{equation}
+To justify the uniformity, fix a compact set. For sufficiently large \(N\), the logarithms of \(1-a/N\) and \(1-b/N\) are their analytic branches near one, and uniformly for \(q\le N+L-1\),
+\[
+ q\{\log(1-a/N)+\log(1-b/N)\}
+       =-(a+b)q/N+O(N^{-1}).
+\]
+The normalized sum differs by \(O(N^{-1})\) from the Riemann sum for
+\(\int_0^1e^{-(a+b)x}dx\); the fixed number of excess terms and the factor
+\((1-a/N)^d\) do not change its limit. This proves
+\eqref{eq-cue-mellin-Riemann}.
+
+The two Vandermondes contribute
+\[
+ (-1/N)^{K(K-1)/2+L(L-1)/2}\Delta(a)\Delta(b).
+\]
+The resulting power of \(N\) is
+\[
+ L-\frac{d(d-1)}2+\frac{K(K-1)}2+\frac{L(L-1)}2=KL.
+\]
+The resulting sign is \((-1)^{Ld}\), since
+\[
+ \frac{d(d-1)}2+\frac{K(K-1)}2+\frac{L(L-1)}2
+       \equiv Ld\pmod2.
+\]
+Thus, away from coincidences,
+\begin{equation}\label{eq-cue-mellin-holomorphic-limit}
+ N^{-KL}F_{N;K,L}(1-a/N,1-b/N)
+ \longrightarrow
+ (-1)^{Ld}\frac{\det\mathcal O_\infty(a,b)}
+                     {\Delta(a)\Delta(b)}.
+\end{equation}
+The normalized determinants in this derivation converge locally uniformly as entire functions before division. They are alternating in each list: in the \(b\) variables this follows by exchanging the corresponding kernel columns. Lemma~\ref{lem-cue-mellin-confluence} therefore promotes
+\eqref{eq-cue-mellin-holomorphic-limit} to local uniform convergence across every coincidence, and gives convergence of all fixed derivatives.
+
+Each differentiation in an original \(z_i\) or \(w_j\) is \(-N\) times differentiation in \(a_i\) or \(b_j\), respectively. The derivative lists therefore add
+\((-1)^{|\boldsymbol\mu|+|\boldsymbol\nu|}\) and
+\(N^{|\boldsymbol\mu|+|\boldsymbol\nu|}\).
+Differentiation under the original expectation is harmless because it is a finite polynomial.
+Setting \(a_i=\tau\), \(b_j=\bar\tau\) gives
+\eqref{eq-cue-mellin-unequal-limit}. The image of any compact set of \(\tau\)'s is compact in these lists, so the claimed local uniformity in \(\tau\) follows.
+\end{proof}
+
+\begin{example}[Two direct sign tests]\label{ex-cue-mellin-sign}
+For \(N=1,K=2,L=1\), write \(U=e^{i\theta}\). Direct integration of the three linear factors gives
+\[
+ F_{1;2,1}(z,w)=1+w(z_1+z_2).
+\]
+The kernel-first matrix in Theorem~\ref{thm-cue-mellin-unequal} is
+\[
+ \begin{pmatrix}
+ z_1(1+z_1w)&1\\
+ z_2(1+z_2w)&1
+ \end{pmatrix}.
+\]
+Its determinant divided by \(z_2-z_1\) is
+\(-1-w(z_1+z_2)\). The factor \((-1)^{L(K-L)}=-1\) is necessary already in this example.
+
+The same parity survives the limit even though the excess columns are then at the front. For \(K=2,L=1\), at \(a_1=a_2=b_1=0\), the unsigned limiting quotient is
+\[
+ \left.\frac{I(a_2+b_1)-I(a_1+b_1)}{a_2-a_1}\right|_{0}
+       =I'(0)=-\frac12.
+\]
+But \eqref{eq-cue-mellin-Schur-correlation} at all arguments equal to one gives
+\[
+ F_{N;2,1}(1,1)=\sum_{n=0}^{N}(n+1)
+              =\frac{(N+1)(N+2)}2,
+\]
+whose normalized limit is \(+1/2\).
+This directly checks both the finite and microscopic corrections to the specified version of \citet[Theorem~2.4, p.~8]{gms}.
+\end{example}
+
+\section{What the exact law does and does not provide}
+\label{sec-cue-mellin-scope}
+The law in Theorem~\ref{thm-cue-mellin-state-law} is finite-dimensional and exact for every \(N\).
+Its half-plane invariant prevents singular denominators, but it does not by itself give uniform control of the state as \(N\) grows.
+The rough bound \(4^{N-j}\) for a tail product is enough for finite-rank integrability and is not a useful uniform moment estimate.
+Any asymptotic use of the kernel needs additional estimates on the state distribution or its conditional transforms.
+The known moment exponents already show why a single normalization cannot make two different positive integer moments converge to positive finite values.
+
+Lemma~\ref{lem-cue-mellin-mellin-strip} determines the sharp absolute-integrability half-plane $\Re k>-5/4$ for every nonterminal state-kernel transform, in particular every fixed-rank Haar transform and the rank-three formulas. The terminal conditional transform is entire because its support is bounded away from zero. The exponent comes from integrating the final uniform disk and circle jointly, and divergence at the endpoint is proved from the same integral. This concerns the original expectation; analytic continuation beyond its absolute-integrability domain is a further question.
+
+The quotient \(\Omega\) is the exact image of one Verblunsky disk. Its lifted imaginary coordinate distinguishes conjugate points; its trace polynomials are conditional moments of a random-matrix derivative.
+Neither the quotient nor the auxiliary cubic supplies an arithmetic variable with this law.
+A transfer to zeta would need an explicit arithmetic observable, a distributional comparison in a specified regime, and the uniform integrability needed for moment passage.
+The ordered fixed-\(\sigma\) arithmetic results of \citet[Theorems~1.2--1.3]{nw} illustrate a different, precisely stated limit. They do not identify an individual zero with a point of \(\Omega\).
+
+\section*{Method, verification, and availability}
+\addcontentsline{toc}{section}{Method, verification, and availability}
+The mathematics and text are AI-produced. The earlier version was produced
+by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. An earlier revision was produced by
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026.
+One separate instance of the same model reconstructed the state kernel,
+support, and unequal-column sign and confluent limit before reading
+their producing proofs. Another independently reconstructed the
+rank-three conditional law, quotient, and all-order trace descent
+from their statements, using the state law as an input.
+The revision also includes a
+complete proof reading and a comparison with the opened primary sources
+specified above. Those are same-model checks, with their scopes recorded
+in the accompanying review; no human or general formal verification is
+claimed.
+
+On 2 December 2026 a further separate instance reconstructed all five
+main theorems before reading their proofs. Its independent finite checks
+cover five exact recurrence residuals, two adverse controls, and the
+degree bounds through order thirty. The full reconstruction was then
+compared with the producing arguments. The trace descent remains an
+all-order proof, and the rank-three law retains the state law as its
+explicitly identified input.
+
+The exact review program performs 371 checks. These include literal
+Szeg\H{o} polynomial recurrences in ranks two through seven, independent
+Weyl constant-term integrals for unequal determinant sizes, and direct
+disk monomial integration for the physical rank-three conditional
+moments. A state-free product and the unsigned unequal determinant are
+false controls and are required to fail. The finite checks supplement
+the all-order proofs; no finite list verifies an all-order theorem.
+The programs were rerun from an otherwise empty directory containing
+only the delivered program files. Every page of the compiled revision
+was visually inspected. Detailed commands, outputs and the distinction
+between exact algebra and numerical evidence accompany the manuscript.
+
+The posted version records that Claude Opus~5.5 (Anthropic) at effort max, read its proofs and pages on 30 November 2026 and checked the cited unequal-length formulas, the state identities, the trace polynomials through order five and the five integer moments. A further reading by Claude Opus~5.5 (Anthropic) at effort max, on 2 December 2026 reports sampling checks of Theorems~\ref{thm-cue-mellin-state-law} and~\ref{thm-cue-mellin-three-law} and checks of the unequal-length sign; that reading did not check Theorems~\ref{thm-cue-mellin-quotient} and~\ref{thm-cue-mellin-integer-descent}. The present review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026 checked every proof, reopened the cited mathematical sources at their stated locators, reran the exact calculations with additional invariant and cubic controls, restored the publication credit, added the ordinary--Euler derivative correction in Remark~\ref{rem-cue-mellin-euler-factor} and shortened the abstract; the earlier algebraic theorem statements are retained. The sharp-domain extension of Theorems~A and~B and its combined review are recorded next.
+
+The sharp Mellin proof and its rank-two extension were transferred from
+a second session of the same model and mode (GPT-6 Astra (OpenAI), ChatGPT Pro mode, 2 December 2026).
+That session recorded a separate reconstruction from the definitions
+and theorem statement, frozen before its producing proof was opened,
+and a subsequent comparison with the full proof. This session's
+combined referee read that producing proof and checked each state
+estimate, the endpoint divergence and both complex-exponent
+integrations; this was a proof-aware review. A separate instance in this session independently reconstructed the complete sharp statement before reading the producing proof. Its 781-line proof was frozen at 21:53 UTC and accepted after a complete reading; it proves every admissible tail, the full complex domain and terminal entireness, and derives the rank-two series endpoint and the local Weyl-coordinate endpoint independently. The combined text also
+includes the direct Weyl endpoint calculation and the opened classical
+source comparisons above.
+An additional 89-check program from the second session was replayed in
+this session from an initially empty directory containing only its
+source. Its complete output agreed with the supplied output after
+removing the elapsed-time field. It covers exact recurrence and gap
+identities, the disk endpoint and complex-exponent controls, with
+numerical quadratures explicitly recorded as diagnostics. The false
+strengthened tail bound, conjugated-exponent formula and finite
+critical-endpoint integral are required to fail. The analytic
+all-state proof is contained in the paper.
+
+\begin{samepage}
+The text is dedicated to the public domain under CC0 1.0. Programs and check records accompany the work at
+\begin{center}\small\url{\workbenchurl}.\end{center}
+The index of the records is at
+\begin{center}\small\url{\recordurl}.\end{center}
+All proofs of new assertions needed for the main results are contained in this paper. No human has checked the paper.
+\end{samepage}
+
+\begingroup\small\raggedright
+\begin{thebibliography}{99}
+% Verified 2 December 2026: Section 2, main theorem and confluence paragraph.
+\bibitem[Akemann and Vernizzi(2003)]{av}
+Akemann, G., \& Vernizzi, G. (2003).
+Characteristic polynomials of complex random matrix models.
+\emph{Nuclear Physics B, 660}, 532--556.
+\url{https://arxiv.org/abs/hep-th/0212051}
+
+% Verified 2 December 2026: Sections 2.1, 2.3 and 3.2; ordinary/Euler correction checked from definitions.
+\bibitem[Akemann et~al.(2026)]{aakp}
+Akemann, G., Angermann, G., Kieburg, M., \& Padellaro, A. (2026).
+\emph{Derivative relations for determinants, Pfaffians and characteristic
+polynomials in random matrix theory} (arXiv:2603.29510v2).
+\url{https://arxiv.org/abs/2603.29510v2}
+
+% Verified 2 December 2026: announcement p.1; exact RH scope in the supplied formal statement edition.
+\bibitem[Alp\"oge(2026)]{alpoge}
+Alp\"oge, L. (2026). [Announcement of a proof of the Riemann hypothesis
+and Dirichlet GRH]. \url{https://alpo.ge/remark.pdf}. Untitled note;
+the bracketed description is editorial.
+
+% Verified 2 December 2026: Theorems 2.1, 3.3, 4.2 and Remark 4.3.
+\bibitem[Alvarez et~al.(2025)]{acrs}
+Alvarez, E., Conrey, J. B., Rubinstein, M. O., \& Snaith, N. C. (2025).
+\emph{Moments of the derivative of the characteristic polynomial of unitary matrices}
+(arXiv:2407.13124v3).
+\url{https://arxiv.org/abs/2407.13124v3}
+
+% Verified 2 December 2026: Proposition 2.2 and Theorem 3.2.
+\bibitem[Bourgade et~al.(2008)]{bhny}
+Bourgade, P., Hughes, C. P., Nikeghbali, A., \& Yor, M. (2008).
+The characteristic polynomial of a random unitary matrix: A probabilistic approach.
+\emph{Duke Mathematical Journal, 145}(1), 45--69.
+\url{https://arxiv.org/abs/0706.0333}
+
+% Verified 2 December 2026: Section 2 dual Cauchy and Schur orthogonality; Section 3.1 first proposition.
+\bibitem[Bump and Gamburd(2006)]{bg}
+Bump, D., \& Gamburd, A. (2006).
+On the averages of characteristic polynomials from classical groups.
+\emph{Communications in Mathematical Physics, 265}, 227--274.
+\url{https://arxiv.org/abs/math-ph/0502043}
+
+% Verified 2 December 2026: Theorems A-E; supplied posted LaTeX and public record.
+\bibitem[Earlier version(2026)]{prior}
+\emph{CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant}. (2026).
+Version~1, hexagon:2612.00029, Theorems~A--E.
+\url{https://hexagonmath.org/2612.00029v1}
+
+% Verified 2 December 2026: Theorem 2.4, eqs. (2.18)-(2.20), ascending Vandermonde (2.4); Theorem 1.2.
+\bibitem[Grover et~al.(2026)]{gms}
+Grover, A., Mezzadri, F., \& Simm, N. (2026).
+\emph{Higher order derivative moments of CUE characteristic polynomials and the Riemann zeta function}
+(arXiv:2604.03051v1).
+\url{https://arxiv.org/abs/2604.03051v1}
+
+% Verified 2 December 2026: Theorem 1; Proposition 3.3; eqs. (2.1)-(2.3).
+\bibitem[Killip and Nenciu(2004)]{kn}
+Killip, R., \& Nenciu, I. (2004).
+Matrix models for circular ensembles.
+\emph{International Mathematics Research Notices, 2004}(50), 2665--2701.
+\url{https://arxiv.org/abs/math/0410034}
+
+% Verified 2 December 2026: Theorems 1.2-1.3 and Corollary 1.4.
+\bibitem[Najnudel and Wei(2026)]{nw}
+Najnudel, J., \& Wei, F. (2026).
+\emph{Complex moments of the derivative of the Riemann zeta function}
+(arXiv:2611.21551v1).
+\url{https://arxiv.org/abs/2611.21551v1}
+
+% Verified 2 December 2026: Proposition 9.2, pp.104-105 of edition dated 22 November 2026.
+\bibitem[Rodgers(2026)]{rodgers}
+Rodgers, J. (2026).
+\emph{Planar formulas and microscopic asymptotics for derivative moments of Haar unitary characteristic polynomials}
+(cumulative edition, November 22).
+\url{https://doi.org/10.5281/zenodo.24451371}
+\url{https://www.everythingequation.com/publications/haar-critical/paper.pdf}
+
+% Verified 2 December 2026: Theorems A-B and 1-2.
+\bibitem[Snape(2026)]{snape}
+Snape, G. (2026). \emph{A combinatorial approach to the CUE joint moment
+problem} (arXiv:2610.00599v1).
+\url{https://arxiv.org/abs/2610.00599v1}
+
+% Verified 2 December 2026: Theorems 1.1 and 1.4-1.6.
+\bibitem[Simm and Wei(2026)]{sw}
+Simm, N., \& Wei, F. (2026).
+On moments of the derivative of CUE characteristic polynomials and the Riemann zeta function.
+\emph{Journal of the London Mathematical Society, 113}(3), e70487.
+\url{https://doi.org/10.1112/jlms.70487}
+
+
+% Opened 2 December 2026: definitions in Section 1.1; Theorem 1.2 and its following remark.
+\bibitem[Assiotis et~al.(2022)]{akw}
+Assiotis, T., Keating, J. P., \& Warren, J. (2022).
+On the joint moments of the characteristic polynomials of random unitary matrices.
+\emph{International Mathematics Research Notices, 2022}(18), 14564--14603.
+\url{https://arxiv.org/abs/2005.13961v2}
+
+% Opened 2 December 2026: Section 1 and Theorem 1.1, with K=s and K-M=h.
+\bibitem[Bailey et~al.(2019)]{bailey}
+Bailey, E. C., Bettin, S., Blower, G., Conrey, J. B., Prokhorov, A.,
+Rubinstein, M. O., \& Snaith, N. C. (2019).
+Mixed moments of characteristic polynomials of random unitary matrices.
+\emph{Journal of Mathematical Physics, 60}, 083509.
+\url{https://arxiv.org/abs/1901.07479v1}
+
+% Opened 2 December 2026: Theorem 1.1 and following paragraph; Proposition 6.1; Remark 6.5.
+\bibitem[Bothner and Wei(2025)]{bw2025}
+Bothner, T., \& Wei, F. (2025).
+\emph{Asymptotic analysis of a family of Painlev\'e functions with
+applications to CUE derivative moments} (arXiv:2511.18118v1).
+\url{https://arxiv.org/abs/2511.18118v1}
+
+% Opened 2 December 2026: definitions (1), (3)--(4); Propositions 1.1--1.2 and 2.1--2.2.
+\bibitem[Bothner and Wei(2026)]{bw2026}
+Bothner, T., \& Wei, F. (2026).
+\emph{Joint moments of characteristic polynomials in the Circular Jacobi
+Ensemble and Painlev\'e equations} (arXiv:2608.24423v1).
+\url{https://arxiv.org/abs/2608.24423v1}
+
+% Opened 2 December 2026: Theorem 1.2, Corollary 1.3, Section 2.2.
+\bibitem[Bourgade et~al.(2007)]{bnr}
+Bourgade, P., Nikeghbali, A., \& Rouault, A. (2007).
+\emph{The characteristic polynomial on compact groups with Haar measure:
+Some equalities in law} (arXiv:0706.3057v1).
+\url{https://arxiv.org/abs/0706.3057v1}
+
+% Opened 2 December 2026: Theorems 1--3 and Section 2 conventions.
+\bibitem[Conrey et~al.(2006)]{crs}
+Conrey, J. B., Rubinstein, M. O., \& Snaith, N. C. (2006).
+Moments of the derivative of characteristic polynomials with an
+application to the Riemann zeta function.
+\emph{Communications in Mathematical Physics, 267}, 611--629.
+\url{https://arxiv.org/abs/math/0508378v2}
+
+% Opened 2 December 2026: Section 1.1; Theorems 1, 15--16; source labels thmComplexM, concise, otherMoments.
+\bibitem[Dehaye(2008)]{dehaye}
+Dehaye, P.-O. (2008). Joint moments of derivatives of characteristic polynomials.
+\emph{Algebra \& Number Theory, 2}(1), 31--68.
+\url{https://arxiv.org/abs/math/0703440v3}
+
+% Opened 2 December 2026: Equations (6) and (26), pp.59 and63, after converting their exponent to 2s.
+\bibitem[Keating and Snaith(2000)]{ks}
+Keating, J. P., \& Snaith, N. C. (2000).
+Random matrix theory and $\zeta(1/2+it)$.
+\emph{Communications in Mathematical Physics, 214}, 57--89.
+\url{https://doi.org/10.1007/s002200000261}
+
+% Opened 2 December 2026: Section 1.1; Theorems 23--27, general ordinary and real-rotated derivative moments.
+\bibitem[Keating and Wei(2023a)]{kw1}
+Keating, J. P., \& Wei, F. (2023a).
+\emph{Joint moments of higher order derivatives of CUE characteristic
+polynomials I: Asymptotic formulae} (arXiv:2307.01625v2).
+\url{https://arxiv.org/abs/2307.01625v2}
+
+% Opened 2 December 2026: Section 1.1, Proposition 1, Theorem 2 and subsequent recursion statement.
+\bibitem[Keating and Wei(2023b)]{kw2}
+Keating, J. P., \& Wei, F. (2023b).
+\emph{Joint moments of higher order derivatives of CUE characteristic
+polynomials II: Structures, recursive relations, and applications}
+(arXiv:2307.02831v2).
+\url{https://arxiv.org/abs/2307.02831v2}
+
+% Opened 2 December 2026: equations (1.1)--(1.5), Theorem 2.2 and subsequent large-rank evaluations.
+\bibitem[Winn(2012)]{winn}
+Winn, B. (2012). Derivative moments for characteristic polynomials from the CUE.
+\emph{Communications in Mathematical Physics, 315}, 531--563.
+\url{https://arxiv.org/abs/1109.0227v1}
+
+\end{thebibliography}
+\endgroup
+\end{document}

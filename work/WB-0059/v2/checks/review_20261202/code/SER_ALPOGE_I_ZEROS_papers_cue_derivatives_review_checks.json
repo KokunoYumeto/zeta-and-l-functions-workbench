@@ -1,0 +1,1888 @@
+{
+  "date": "2026-12-02",
+  "model": "GPT-6 Astra (OpenAI)",
+  "effort": "ChatGPT Pro mode",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "script_sha256": "809eedf1e370bf235be41446f43fbb2f083eced2a2de9968d568ffa2d3de5310",
+  "elapsed_seconds": 8.380724668502808,
+  "check_count": 371,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "U2 Schur coefficients",
+      "passed": true,
+      "detail": "[1, 5, 34, 285, 2766, 29666, 340740, 4108509]"
+    },
+    {
+      "name": "U2 terminating 3F2 order 0",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "U2 terminating 3F2 order 1",
+      "passed": true,
+      "detail": "5"
+    },
+    {
+      "name": "U2 terminating 3F2 order 2",
+      "passed": true,
+      "detail": "34"
+    },
+    {
+      "name": "U2 terminating 3F2 order 3",
+      "passed": true,
+      "detail": "285"
+    },
+    {
+      "name": "U2 terminating 3F2 order 4",
+      "passed": true,
+      "detail": "2766"
+    },
+    {
+      "name": "U2 terminating 3F2 order 5",
+      "passed": true,
+      "detail": "29666"
+    },
+    {
+      "name": "U2 terminating 3F2 order 6",
+      "passed": true,
+      "detail": "340740"
+    },
+    {
+      "name": "U2 terminating 3F2 order 7",
+      "passed": true,
+      "detail": "4108509"
+    },
+    {
+      "name": "U3 independent Schur coefficients",
+      "passed": true,
+      "detail": "[1, 14, 375, 15510, 847280, 55331424]"
+    },
+    {
+      "name": "Psi degree 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi degree 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi leading v coefficient 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi printed polynomial 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi printed polynomial 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi printed polynomial 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi printed polynomial 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Psi2 global non-SOS u2 coefficient",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Q3 affine substitution",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Q3 modular irreducibility certificate",
+      "passed": true,
+      "detail": "[6, 4, 7, 10, 8, 7, 2, 10, 4, 1, 7]"
+    },
+    {
+      "name": "Q3 discriminant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Q3 nonsquare specialization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Q3 Q(u) irreducibility CAS corroboration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 first eta arrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 second eta arrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 second modulus arrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 w relation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 trace relation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 norm relation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 radius identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 trace-cover factorization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 forward h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 forward g",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 forward delta",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 x inverse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 q inverse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 J inverse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=1 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=1 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=1 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=2 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=2 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=2 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=3 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=3 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=3 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=4 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=4 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=4 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=5 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=5 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=5 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss normalization m=6 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss mean m=6 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauss factorial2 m=6 s=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS unequal-sign exact correction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS printed sign fails",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS finite binomial sum k=14",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=1 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=2 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=2 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=3 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=3 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=3 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=4 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=4 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=4 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=4 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=5 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=5 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=5 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=5 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=5 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=6 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=7 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=8 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=9 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=10 L=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=11 L=11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=12 L=12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=13 L=13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GMS microscopic parity K=14 L=14",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=2, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=3, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=3, j=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=4, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=4, j=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=4, j=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=5, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=5, j=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=5, j=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=5, j=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=6, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=6, j=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=6, j=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=6, j=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=6, j=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admissible definition path rank=7, j=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Szego derivative equals state product rank=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL state-free product fails rank=7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Weyl definition vs signed determinant K=2,L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL unsigned determinant fails K=2,L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Weyl definition vs signed determinant K=3,L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Weyl definition vs signed determinant K=3,L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Weyl definition vs signed determinant K=4,L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL unsigned determinant fails K=4,L=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Weyl definition vs signed determinant K=2,L=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=0, b=1/5 + 2*I/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=1, b=1/5 + 2*I/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=2, b=1/5 + 2*I/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=3, b=1/5 + 2*I/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=4, b=1/5 + 2*I/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=0, b=-2/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=1, b=-2/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=2, b=-2/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=3, b=-2/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=4, b=-2/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=0, b=1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=1, b=1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=2, b=1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=3, b=1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Physical disk integration s=4, b=1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 exact admissible recurrence including additive one",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL omitted additive one fails at first step",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 printed cubic residue at 10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 cubic discriminant printed factorization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage2 ordinary Euler factor from N=1 definitions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FALSE CONTROL reversed ordinary Euler factor fails at N=1",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "U2_schur_moments": [
+    1,
+    5,
+    34,
+    285,
+    2766,
+    29666,
+    340740,
+    4108509
+  ],
+  "U3_schur_moments": [
+    1,
+    14,
+    375,
+    15510,
+    847280,
+    55331424
+  ],
+  "scope": "Exact finite checks, including independent defining Szego polynomials, Weyl integrals and disk integrals; false controls are explicitly required to fail. Does not replace all-order or asymptotic proofs."
+}

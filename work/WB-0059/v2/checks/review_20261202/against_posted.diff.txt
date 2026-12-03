@@ -1,0 +1,255 @@
+--- source/SER_ALPOGE_I_ZEROS_papers__supplement_2026-12-02_1731UTC/REVIEW_LETTERS/ALP_A/E_ALPA_06_CUEMELLIN/ours/paper.tex
++++ SER_ALPOGE_I_ZEROS_papers_stage2/papers/cue_derivatives/SER_ALPOGE_I_ZEROS_papers_cue_derivatives.tex
+@@ -32,22 +32,21 @@
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+ \title{CUE derivative laws after Killip and Nenciu,\\
+-with a correction to an unequal-moment determinant\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing section for
+-who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+-they are dedicated to the public domain under CC0~1.0.}}
++with a correction to an unequal-moment determinant\thanks{AI-produced. The original mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. The posted version records checks by Claude Opus~5.5 (Anthropic) at effort max; the closing section gives the scope of the present review. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+ \author{}
+-\date{30 November 2026}
++\date{2 December 2026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Killip and Nenciu represented Haar unitary characteristic polynomials by independent Verblunsky coefficients. We use that representation to give an exact state recursion for the squared derivative at a fixed point of the unit circle, together with a probability kernel whose terminal law is an arcsine measure. In rank three this yields an explicit compactly supported measure, an exact quotient by complex conjugation, and an all-order polynomial descent of its conditional integer moments. The descent has a positive Hermitian-square formula on the physical domain, although its second polynomial is not a global sum of real polynomial squares. An auxiliary cubic has splitting group \(S_3\). We also correct the column-order sign in the unequal-length determinant of Grover, Mezzadri and Simm, including its confluent microscopic limit. The known rank-two hypergeometric formula and general finite-rank integer-moment formulas are credited explicitly. All assertions concern the circular unitary ensemble (CUE) and are unconditional; no law for individual Riemann zeros is inferred.
++We give an exact recursive probability law for the squared derivative of a Haar unitary characteristic polynomial at a fixed point of the unit circle, using Killip and Nenciu's independent Verblunsky coordinates. The recursion carries one complex state and ends in an arcsine measure. In rank three it gives a compactly supported law, an explicit quotient of the parameter disk by conjugation, and a lifted inverse. Every conditional integer moment descends to a polynomial whose degree equals the moment order, with a Hermitian-square formula on the parameter domain. We also correct the column-order sign in the unequal-length determinant of Grover, Mezzadri and Simm and prove the corrected microscopic limit, including confluence and fixed derivative orders. Known rank-two and general integer-moment formulas receive explicit credit. The results are unconditional statements about the circular unitary ensemble. The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate instances checked the proofs, and no human has checked the paper.
+ \end{abstract}
+-\tableofcontents
++\clearpage\tableofcontents\clearpage
+ 
+ \section{Exact derivative laws and the division of credit}
+ \label{sec-cue-mellin-introduction}
+ This paper belongs to the series \emph{After Alp\"oge's theorem: the zeros of zeta}. Its results concern Haar probability measure on the unitary group and require no hypothesis on zeta. A finite list of integer moments is useful for checking a formula, but it does not itself provide an effective conditional law for noninteger moments. Our first objective is such a law. Our second is to describe exactly which information its rank-three coordinates retain. The last objective is a sign correction for an unequal-length characteristic-polynomial correlation.
++
++This is version~2 of hexagon:2612.00029 \citep{prior}. It incorporates that paper's exact derivative law, rank-three quotient, integer trace descent and unequal-length sign correction. The proofs below include a complete confluence argument and exact coefficient calculations, and the introduction compares these results with the recent joint-moment formulas.
+ 
+ The \emph{circular unitary ensemble}, or CUE, is Haar probability measure on \(U(N)\). Throughout,
+ \begin{equation}\label{eq-cue-mellin-observable}
+@@ -312,7 +311,7 @@
+ The Haar Verblunsky law and the Szeg\H{o} recursion are the inputs from
+ \citet[Theorem~1, Proposition~3.3, equations~(2.1)--(2.3)]{kn}.
+ The product representations of characteristic-polynomial values in
+-\citet[Theorem~3.2]{bhny} provide related probabilistic context. They concern the value itself; Theorem~\ref{thm-cue-mellin-state-law} gives the derivative with its additional state.
++\citet[Proposition~2.2 and Theorem~3.2]{bhny} provide related probabilistic context. They concern the value itself; Theorem~\ref{thm-cue-mellin-state-law} gives the derivative with its additional state.
+ 
+ The rank-two formula and general finite-\(N\) integer moments are already known.
+ In particular, \citet[Theorem~4.2 and Remark~4.3, p.~30]{acrs}
+@@ -321,14 +320,53 @@
+ Theorem~3.3, p.~22, give general integer-moment formulas. The exact
+ rank-three values listed in Section~\ref{sec-cue-mellin-descent-proof}
+ are checks of this established theory, not new moment evaluations.
++More recently, \citet[Theorems~A--B and Theorems~1--2]{snape}
++gives exact and leading-order joint integer moments through Kostka numbers
++and nonnegative integer matrices with specified row and column sums.
++Those general formulas include the moment evaluations used as checks here;
++integrating the conditional law in Theorem~\ref{thm-cue-mellin-state-law}
++recovers the unconditional moments, while its kernel specifies the
++distribution after fixing an intermediate state.
+ \citet[Theorem~1.1 and Theorems~1.4--1.6]{sw} study noninteger interior moments and the mesoscopic and microscopic regimes. The known exponent \(m^2+2m\), with a strictly positive leading constant, will give a short normalization obstruction below.
+ 
+-A particularly recent comparison is \citet[Proposition~9.2, pp.~104--105]{rodgers}, in the cumulative edition dated 22 November 2026. That proposition decomposes \(U(3)\) into a scalar phase and an \(SU(3)\) trace and expresses mixed derivative moments through the trace-domain density. It is a different explicit rank-three reduction. Theorems~\ref{thm-cue-mellin-three-law}--\ref{thm-cue-mellin-integer-descent} describe the Verblunsky conditional measure, its disk quotient, and its all-order trace polynomials; no claim to the first rank-three derivative formula is made.
++A particularly recent comparison is \citet[Proposition~9.2, pp.~104--105]{rodgers}, in the cumulative edition dated 22 November 2026. That proposition decomposes \(U(3)\) into a scalar phase and an \(SU(3)\) trace and expresses mixed derivative moments through the trace-domain density. Their coordinates are the scalar phase and special-unitary trace. Theorems~\ref{thm-cue-mellin-three-law}--\ref{thm-cue-mellin-integer-descent} describe the Verblunsky conditional measure, its disk quotient, and its all-order trace polynomials; no claim to the first rank-three derivative formula is made.
+ 
+ The determinant method is classical: see
+-\citet[Theorem~1]{av} and
+-\citet[Section~2, dual Cauchy identity and Schur orthogonality; Section~4.1]{bg}.
++\citet[Section~2, main theorem and following confluent-parameter remark]{av} and
++\citet[Section~2, dual Cauchy identity and Schur orthogonality; Section~3.1, ``Products,'' first proposition]{bg}.
+ The new point in Theorem~\ref{thm-cue-mellin-unequal} is the exact correction to the specified unequal-length formulas and its preservation through differentiation and confluence. The proof is included to settle the column convention.
++The more general derivative and confluence framework of
++\citet[Section~2.1, ``Higher order derivatives of Pfaffians'' theorem;
++Section~2.3, determinant combinatorial formula; Section~3.2, CUE example]{aakp}
++also covers joint integer derivative correlations. Theorem~\ref{thm-cue-mellin-unequal}
++does not propose a new general confluence method: it corrects the sign for
++the specified unequal column order, including all fixed derivative orders
++in that microscopic limit.
++
++\begin{remark}[Ordinary and Euler derivatives]\label{rem-cue-mellin-euler-factor}
++For a nonzero complex number $\chi$ and nonnegative integers $h_0,h_1$,
++the first-order quantities defined in \citet[Section~3.2, the definitions of $\mathcal Z_d$,
++$\widetilde{\mathcal Z}_d$ and $\widehat{\mathcal Z}_d$]{aakp}
++satisfy
++\[
++ \widetilde{\mathcal Z}_1(\chi;h_0,h_1)
++ =|\chi|^{2h_1}\mathcal Z_1(\chi;h_0,h_1).
++\]
++Indeed, their definitions are
++\begin{align*}
++ \widetilde{\mathcal Z}_1
++   &=\E\bigl(|D_N(\chi)|^{2h_0}|\chi D_N'(\chi)|^{2h_1}\bigr),\\
++ \mathcal Z_1
++   &=\E\bigl(|D_N(\chi)|^{2h_0}|D_N'(\chi)|^{2h_1}\bigr).
++\end{align*}
++Taking the factor $|\chi|^{2h_1}$ out of the first expectation proves
++the identity.
++The scalar relation in the sentence following the definition of
++$\widehat{\mathcal Z}_d$ in arXiv:2603.29510v2 has these sides reversed.
++For $N=1$, $h_0=0$, $h_1=1$ and $\chi=1/2$, the two quantities are
++$1/4$ and $1$, so its printed right-hand side would be $1/16$ in place
++of $1$. On $|\chi|=1$ the corrected factor equals one.
++\end{remark}
+ 
+ \begin{center}
+ \small
+@@ -347,9 +385,18 @@
+ 
+ The relationship with zeta moments also has a recent update.
+ \citet[Theorems~1.2--1.3 and Corollary~1.4]{nw},
+-arXiv:2611.21551v1, prove complex random-Euler-product derivative moment asymptotics and identify fixed-\(\sigma\) height averages under Lindel\"of for
+-\(\Re s>0\), unconditionally for \(0<\Re s<2\).
+-Their corollary settles the corresponding real positive-order Simm--Wei conjecture under Lindel\"of and gives the stated unconditional range, including the real endpoint \(s=2\). These are ordered limits, with the height average taken at fixed \(\sigma>1/2\). We do not reassert that conjecture as open, or identify those arithmetic limits with the finite-rank law here.
++arXiv:2611.21551v1, prove the complex random-Euler-product derivative
++moment asymptotic for \(\Re s>0\), and identify its fixed-\(\sigma\)
++height average under Lindel\"of. Their previously unconditional range
++was \(0<\Re s<2\), with the real endpoint \(s=2\) included in the
++corollary. Alp\"oge's Riemann hypothesis theorem \citep[p.~1]{alpoge}
++implies Lindel\"of, so the full stated fixed-\(\sigma\) comparison and
++the corresponding positive real-order Simm--Wei asymptotic now hold
++without that hypothesis. This is a consequence of those existing
++results, not a new moment theorem here. The height average is taken
++first at fixed \(\sigma>1/2\), followed by \(\sigma\downarrow1/2\).
++It supplies neither a joint limit with \(\sigma\) depending on the
++height nor a law attached to an individual arithmetic zero.
+ 
+ \section{Proof overview}
+ \label{sec-cue-mellin-overview}
+@@ -870,8 +917,8 @@
+        (-1)^{|\lambda|}s_\lambda(z)s_{\lambda'}(q).
+ \end{equation}
+ For Haar \(U(N)\), the characters \(s_\kappa(U)\), with \(\kappa\) of length at most \(N\), are orthonormal. These are the dual Cauchy and Schur orthogonality identities used in
+-\citet[Section~2]{bg}. Their application to products of characteristic polynomials appears in that paper's Section~4.1; see also
+-\citet[Theorem~1]{av}. We prove the particular determinant and its sign from these identities.
++\citet[Section~2]{bg}. Their application to products of characteristic polynomials appears in that paper's Section~3.1, ``Products,'' first proposition; see also
++\citet[Section~2, main theorem and following confluent-parameter remark]{av}. We prove the particular determinant and its sign from these identities.
+ 
+ \begin{lemma}[Division at coincident variables]\label{lem-cue-mellin-confluence}
+ Suppose holomorphic functions \(f_n(a,b)\), alternating separately in each of the two finite lists \(a,b\), converge locally uniformly to \(f(a,b)\). Then each quotient \(f_n/(\Delta(a)\Delta(b))\) has a holomorphic extension, and these extensions converge locally uniformly to the extension of \(f/(\Delta(a)\Delta(b))\). All derivatives of fixed orders converge locally uniformly as well.
+@@ -1014,7 +1061,33 @@
+ 
+ \section*{Method, verification, and availability}
+ \addcontentsline{toc}{section}{Method, verification, and availability}
+-The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. A separate instance of the same model independently re-proved the main statements, including the auxiliary cubic, before reading their producing proofs. Subsequent comparison with those proofs and opened primary sources was kept distinct from that independent stage. Exact finite algebra supplements the general proofs; it does not replace them. The exact programs were freshly rerun, and every PDF page was visually reviewed. The complete text was also read from expert and newcomer perspectives. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the two formulas with the source of Grover, Mezzadri and Simm's Theorem~2.4, opened the cited places of Alvarez et al.\ and of Killip and Nenciu, and checked with an exact program of its own Theorem~\ref{thm-cue-mellin-unequal} for all $1\le L\le K\le4$, $N\le4$ (Toeplitz determinants), the identities of Theorems~\ref{thm-cue-mellin-state-law}--\ref{thm-cue-mellin-quotient}, the trace descent for $s\le5$, the cubic, and the five moments. 
++The mathematics and text are AI-produced. The earlier version was produced
++by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. An earlier revision was produced by
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026.
++One separate instance of the same model reconstructed the state kernel,
++support, and unequal-column sign and confluent limit before reading
++their producing proofs. Another independently reconstructed the
++rank-three conditional law, quotient, and all-order trace descent
++from their statements, using the state law as an input.
++The revision also includes a
++complete proof reading and a comparison with the opened primary sources
++specified above. Those are same-model checks, with their scopes recorded
++in the accompanying review; no human or general formal verification is
++claimed.
++
++The exact review program performs 371 checks. These include literal
++Szeg\H{o} polynomial recurrences in ranks two through seven, independent
++Weyl constant-term integrals for unequal determinant sizes, and direct
++disk monomial integration for the physical rank-three conditional
++moments. A state-free product and the unsigned unequal determinant are
++false controls and are required to fail. The finite checks supplement
++the all-order proofs; no finite list verifies an all-order theorem.
++The programs were rerun from an otherwise empty directory containing
++only the delivered program files. Every page of the compiled revision
++was visually inspected. Detailed commands, outputs and the distinction
++between exact algebra and numerical evidence accompany the manuscript.
++
++The posted version records that Claude Opus~5.5 (Anthropic), effort max, read its proofs and pages on 30 November 2026 and checked the cited unequal-length formulas, the state identities, the trace polynomials through order five and the five integer moments. A further reading by Claude Opus~5.5 (Anthropic), effort max, on 2 December 2026 reports sampling checks of Theorems~\ref{thm-cue-mellin-state-law} and~\ref{thm-cue-mellin-three-law} and checks of the unequal-length sign; that reading did not check Theorems~\ref{thm-cue-mellin-quotient} and~\ref{thm-cue-mellin-integer-descent}. The present review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026 checked every proof, reopened the cited mathematical sources at their stated locators, reran the exact calculations with additional invariant and cubic controls, restored the publication credit, added the ordinary--Euler derivative correction in Remark~\ref{rem-cue-mellin-euler-factor} and shortened the abstract; the main theorem statements are unchanged.
+ 
+ \begin{samepage}
+ The text is dedicated to the public domain under CC0 1.0. Programs and check records accompany the work at
+@@ -1026,48 +1099,75 @@
+ 
+ \begingroup\raggedright
+ \begin{thebibliography}{99}
++% Verified 2 December 2026: Section 2, main theorem and confluence paragraph.
+ \bibitem[Akemann and Vernizzi(2003)]{av}
+ Akemann, G., \& Vernizzi, G. (2003).
+ Characteristic polynomials of complex random matrix models.
+ \emph{Nuclear Physics B, 660}, 532--556.
+ \url{https://arxiv.org/abs/hep-th/0212051}
+ 
++% Verified 2 December 2026: Sections 2.1, 2.3 and 3.2; ordinary/Euler correction checked from definitions.
++\bibitem[Akemann et~al.(2026)]{aakp}
++Akemann, G., Angermann, G., Kieburg, M., \& Padellaro, A. (2026).
++\emph{Derivative relations for determinants, Pfaffians and characteristic
++polynomials in random matrix theory} (arXiv:2603.29510v2).
++\url{https://arxiv.org/abs/2603.29510v2}
++
++% Verified 2 December 2026: announcement p.1; exact RH scope in the supplied formal statement edition.
++\bibitem[Alp\"oge(2026)]{alpoge}
++Alp\"oge, L. (2026). [Announcement of a proof of the Riemann hypothesis
++and Dirichlet GRH]. \url{https://alpo.ge/remark.pdf}. Untitled note;
++the bracketed description is editorial.
++
++% Verified 2 December 2026: Theorems 2.1, 3.3, 4.2 and Remark 4.3.
+ \bibitem[Alvarez et~al.(2025)]{acrs}
+ Alvarez, E., Conrey, J. B., Rubinstein, M. O., \& Snaith, N. C. (2025).
+ \emph{Moments of the derivative of the characteristic polynomial of unitary matrices}
+ (arXiv:2407.13124v3).
+ \url{https://arxiv.org/abs/2407.13124v3}
+ 
++% Verified 2 December 2026: Proposition 2.2 and Theorem 3.2.
+ \bibitem[Bourgade et~al.(2008)]{bhny}
+ Bourgade, P., Hughes, C. P., Nikeghbali, A., \& Yor, M. (2008).
+ The characteristic polynomial of a random unitary matrix: A probabilistic approach.
+ \emph{Duke Mathematical Journal, 145}(1), 45--69.
+ \url{https://arxiv.org/abs/0706.0333}
+ 
++% Verified 2 December 2026: Section 2 dual Cauchy and Schur orthogonality; Section 3.1 first proposition.
+ \bibitem[Bump and Gamburd(2006)]{bg}
+ Bump, D., \& Gamburd, A. (2006).
+ On the averages of characteristic polynomials from classical groups.
+ \emph{Communications in Mathematical Physics, 265}, 227--274.
+ \url{https://arxiv.org/abs/math-ph/0502043}
+ 
++% Verified 2 December 2026: Theorems A-E; supplied posted LaTeX and public record.
++\bibitem[Earlier version(2026)]{prior}
++\emph{CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant}. (2026).
++Version~1, hexagon:2612.00029, Theorems~A--E.
++\url{https://hexagonmath.org/2612.00029v1}
++
++% Verified 2 December 2026: Theorem 2.4, eqs. (2.18)-(2.20), ascending Vandermonde (2.4); Theorem 1.2.
+ \bibitem[Grover et~al.(2026)]{gms}
+ Grover, A., Mezzadri, F., \& Simm, N. (2026).
+ \emph{Higher order derivative moments of CUE characteristic polynomials and the Riemann zeta function}
+ (arXiv:2604.03051v1).
+ \url{https://arxiv.org/abs/2604.03051v1}
+ 
++% Verified 2 December 2026: Theorem 1; Proposition 3.3; eqs. (2.1)-(2.3).
+ \bibitem[Killip and Nenciu(2004)]{kn}
+ Killip, R., \& Nenciu, I. (2004).
+ Matrix models for circular ensembles.
+ \emph{International Mathematics Research Notices, 2004}(50), 2665--2701.
+ \url{https://arxiv.org/abs/math/0410034}
+ 
++% Verified 2 December 2026: Theorems 1.2-1.3 and Corollary 1.4.
+ \bibitem[Najnudel and Wei(2026)]{nw}
+ Najnudel, J., \& Wei, F. (2026).
+ \emph{Complex moments of the derivative of the Riemann zeta function}
+ (arXiv:2611.21551v1).
+ \url{https://arxiv.org/abs/2611.21551v1}
+ 
++% Verified 2 December 2026: Proposition 9.2, pp.104-105 of edition dated 22 November 2026.
+ \bibitem[Rodgers(2026)]{rodgers}
+ Rodgers, J. (2026).
+ \emph{Planar formulas and microscopic asymptotics for derivative moments of Haar unitary characteristic polynomials}
+@@ -1075,6 +1175,13 @@
+ \url{https://doi.org/10.5281/zenodo.24451371}
+ \url{https://www.everythingequation.com/publications/haar-critical/paper.pdf}
+ 
++% Verified 2 December 2026: Theorems A-B and 1-2.
++\bibitem[Snape(2026)]{snape}
++Snape, G. (2026). \emph{A combinatorial approach to the CUE joint moment
++problem} (arXiv:2610.00599v1).
++\url{https://arxiv.org/abs/2610.00599v1}
++
++% Verified 2 December 2026: Theorems 1.1 and 1.4-1.6.
+ \bibitem[Simm and Wei(2026)]{sw}
+ Simm, N., \& Wei, F. (2026).
+ On moments of the derivative of CUE characteristic polynomials and the Riemann zeta function.

@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-02T22:07:08.353373+00:00",
+  "result": "PASS",
+  "posted_sha256": "2530bd7856e6b14dd361b1d7f4de61d56f77ed8033483e71bb77183ca3b4a26c",
+  "canonical_sha256": "f6ce7325ab7f89b28cc8cc888511435efdca63f7a3e49325d7bc541a047b3fee",
+  "pdf_sha256": "d8a01c567da9a12e9dfa39a36c4dd81105691c1ca8544112088da07b5109e7a3",
+  "diff_sha256": "04bceb20f55b6bd5031f6e4e51925c546f5051b9f10df9b8a6429d2bcbb82b9f",
+  "changes_sha256": "4fe9e1c0aa9ea87cc3b31eaf1b6ca416a7e1c4970c3812973137185cc554d93e",
+  "diff_hunks": 18,
+  "root_read_full_combined_diff": true,
+  "mathematical_proposal_blocks_preserved": true,
+  "pages": 27,
+  "rank3_reconstruction_accepted_utc": "2026-12-02T22:15:05.771088+00:00"
+}
