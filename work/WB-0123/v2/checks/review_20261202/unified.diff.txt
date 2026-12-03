@@ -1,0 +1,486 @@
+--- E_CONNES_1_Q/ours/paper.tex
++++ next_version/2612.00153/paper.tex
+@@ -18,8 +18,8 @@
+ \newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+ \newcommand{\Tr}{\operatorname{Tr}}\newcommand{\supp}{\operatorname{supp}}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+-\title{Connes's cutoff trace formula over the rationals\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and by Claude Opus~5.5 (Anthropic) at effort max; the closing note says who did what. No human has checked this text.}}
++\title{Connes's cutoff trace formula over the rationals\thanks{AI-produced. The original results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
++mode) and by Claude Opus~5.5 (Anthropic) at effort max. This revision is by GPT-6 Astra Pro (OpenAI; the reasoning effort was not exposed by the runtime); the closing note says who did what. No human has checked this text.}}
+ \author{}
+ \date{2 December 2026}
+ \begin{document}
+@@ -36,24 +36,27 @@
+ measures; these converge against every Schwartz test to the sum of the harmonic
+ measures of all nontrivial zeros, with a polynomial bound for the local masses, and
+ the trace formula holds for every smooth compactly supported test, in the principal
+-sector with its two polar coordinates. No hypothesis on the position, multiplicity
+-or separation of the zeros is used. Summed over characters, the limit is Weil's
+-distribution on every Bruhat test of the id\`ele class group of $\Q$ if and only if
+-the Riemann hypothesis holds for zeta and every Dirichlet $L$-function. By
+-Alp\"oge's theorem it does, so Connes's global trace formula over $\Q$ holds for
+-these projections. The defect converges as an operator too, localized in frequency and in trace norm; for every
++sector with its two polar coordinates. The harmonic-measure limit requires no
++hypothesis on the position, multiplicity or separation of the zeros. By
++Alp\"oge's RH and Dirichlet GRH theorem, its finite-character sum equals Weil's
++distribution on every Bruhat test of the id\`ele class group of $\Q$. Thus
++Connes's global trace formula over $\Q$ holds for these projections. The defect converges as an operator too, localized in frequency and in trace norm; for every
+ real $\tau$ the plane wave $e^{-i\tau t}$ on the window is asymptotically in the range of the projection, unless
+-$\frac12+i\tau$ is a zero, and then it is asymptotically orthogonal to it. The proof combines a leakage inequality for the selected prolate
++$\frac12+i\tau$ is a zero, and then it is asymptotically orthogonal to it. The proof of the harmonic-measure limit combines a leakage inequality for the selected prolate
+ functions, Hardy model spaces at the two ends of the window, and a contour estimate
+-which is uniform in clusters of zeros. It uses no arithmetic beyond the functional
++which is uniform in clusters of zeros. This argument uses no arithmetic beyond the functional
+ equation and absolute convergence far to the right, and holds for Dirichlet series with
+ periodic coefficients, without an Euler product. There the limit is Weil's functional
+ if and only if the series is one Dirichlet $L$-function times a Dirichlet polynomial with
+ its zeros on the line (those that cancel the poles of the completed zeta function excepted); for the function of
+ Davenport and Heilbronn the limit contains the harmonic measures of the zeros off the line. A zero-free half-plane alone gives an explicit bound
+ for the difference from Weil's distribution; this difference has no fixed sign, and an
+-orthogonality statement in Connes's proof of his lemma is corrected. Numerical
+-comparisons, one of them at a zero off the line, illustrate the theorems.
++orthogonality statement in Connes's proof of his lemma is corrected. We also give the
++complete arithmetic proof of $\|G_\Lambda^{-1}\|\ll_{\chi,B}c(\log c)^{-2B}$,
++where $c=\Lambda^2/q$, using the classical zero-free region. The proved RH and
++Dirichlet GRH further give $\|G_\Lambda\|+\|G_\Lambda^{-1}\|\ll_{\chi,\varepsilon}c^\varepsilon$
++and subpolynomial condition numbers for each fixed character. Numerical
++comparisons, one of them at a zero off the line, illustrate the cutoff theorems.
+ \end{abstract}
+ \section{Connes's cutoff and the main statements}
+ \label{sec:introduction}
+@@ -84,6 +87,19 @@
+ Gram matrix, every primitive conductor, and the complete Bruhat
+ test algebra. It gives the harmonic-measure limit before applying
+ any theorem locating the zeros on the line.
++
++The arithmetic Gram argument from the original manuscript is also proved
++in full below. Proposition~\ref{prop:gram-control} gives
++$\|G_\Lambda^{-1}\|\ll_{\chi,B}c(\log c)^{-2B}$ for every fixed $B>0$,
++using M\"obius inversion and the classical zero-free region. Applying the
++proved RH and Dirichlet GRH to the standard fixed-character analytic bounds
++strengthens this to
++$\|G_\Lambda\|+\|G_\Lambda^{-1}\|\ll_{\chi,\varepsilon}c^\varepsilon$,
++with the same subpolynomial bound for the condition number
++(Corollary~\ref{cor:gram-subpolynomial}). The main harmonic-measure and
++periodic-coefficient cutoff proofs use the leakage estimate
++of Theorem~\ref{thm:leakage} and the theta control of
++Proposition~\ref{prop:theta-control}.
+ 
+ \subsection{The cutoff, the tests, and the zero measure}
+ Fix a primitive Dirichlet character $\chi$ of conductor $q$.
+@@ -222,27 +238,30 @@
+        +\int_\R h_1(t)(e^{-t/2}+e^{t/2})dt.
+ \]
+ 
+-\begin{corollary}[The rational trace formula and Weil's criterion]
++\begin{corollary}[The rational trace formula]
+ \label{cor:main-adelic}
+-For every Bruhat test, with no zero-location hypothesis,
+-\[
+-             \lim_{\Lambda\to\infty}T_\Lambda(h)
+-                      =\sum_{\chi\in F}\mathfrak B_\chi(h_\chi).
+-\]
+-This limit equals Weil's distribution for every Bruhat test if
+-and only if RH holds for zeta and every primitive Dirichlet
+-$L$-function. By Alp\"oge's theorem these hold, so the trace formula
+-holds for these projections.
++For every Bruhat test,
++\[
++ \lim_{\Lambda\to\infty}T_\Lambda(h)
++       =\sum_{\chi\in F}\mathfrak B_\chi(h_\chi)
++       =\sum_{\chi\in F}\mathfrak W_\chi(h_\chi).
++\]
++Thus these projections satisfy Connes's global trace formula over $\Q$.
+ \end{corollary}
+-The equivalence is Connes's statement. Its proof here is the
+-finite-character sum of Theorem~\ref{thm:main-dirichlet}, followed
+-by Weil's positivity criterion. The theorem used in the last sentence
+-is the Riemann hypothesis for zeta and for every Dirichlet $L$-function
+-\citep{alpoge2026}, proved in Lean and checked by several independent
+-kernels \citep{alpogeverification,mitverification,grhlean}. It enters
+-nowhere else: Theorem~\ref{thm:main-dirichlet} and the first assertion
+-of the corollary suppose nothing about the zeros and use nothing about
+-their position beyond $0\leq\Re\rho\leq1$.
++The first equality is the finite-character sum of
++Theorem~\ref{thm:main-dirichlet}. The second uses precisely the theorem
++that every nontrivial zero of zeta and of every primitive Dirichlet
++$L$-function has real part $1/2$ \citep{alpoge2026,grhlean}; the cited
++verification records describe its formal checks
++\citep{alpogeverification,mitverification}.
++Connes's historical equivalence with RH and Dirichlet GRH is recalled
++in the proof as an auxiliary statement.
++The same critical-line theorem enters the critical-line specialization
++of Theorem~\ref{thm:operator-form}, Corollary~\ref{cor:eigenvalues},
++the classification in Corollary~\ref{cor:davenport-heilbronn}, and the
++Gram estimate of Corollary~\ref{cor:gram-subpolynomial}.
++The harmonic-measure proof of Theorem~\ref{thm:main-dirichlet} uses
++no critical-line theorem.
+ 
+ \begin{theorem}[Band comparison and the sign correction]
+ \label{thm:intro-band}
+@@ -1019,10 +1038,17 @@
+ \end{remark}
+ 
+ \begin{remark}\label{rem:moebius}
+-The run in which the theorem was found took an arithmetic route instead of Theorem~\ref{thm:leakage}: M\"obius inversion of the
+-theta map, with the bound $\sum_{n\leq N}\mu(n)\chi(n)n^{-1/2-i\tau}=O_{\chi,K,B}(\sqrt N(\log N)^{-B})$ for $|\tau|\leq N^K$
+-\citep[Lemma~3.9(ii), pp.~46--47]{mstt2023}, which rests on the known zero-free region, was to bound the inverse of the Gram matrix of the
+-theta images by a power of $\log c$. The operator estimate which this needs is not proved here, and nothing in this paper uses it.
++The original manuscript used M\"obius inversion and
++\citet[Lemma~3.9(ii), pp.~46--47]{mstt2023} to prove
++$\|G_\Lambda^{-1}\|\ll_{\chi,B}c(\log c)^{-2B}$ for every fixed $B>0$.
++Proposition~\ref{prop:gram-control} below supplies that complete operator
++proof, including the fixed-character uniformity. This is the actual rate;
++it is not a bound by a power of $\log c$ alone. The argument uses the
++classical zero-free region through the cited lemma, without assuming RH
++or GRH. Corollary~\ref{cor:gram-subpolynomial} gives the stronger consequence
++of the now-proved critical-line theorem. The main cutoff proof retains
++Theorem~\ref{thm:leakage} and Proposition~\ref{prop:theta-control}, which
++supply its stated power rates without this arithmetic inverse.
+ \end{remark}
+ 
+ \begin{proposition}[Theta control]\label{prop:theta-control}
+@@ -1061,6 +1087,203 @@
+ Lemma~\ref{lem:raw-estimates}; inside the window $W\psi=\psi$. The
+ theorem with $\kappa=3$ bounds $\|(1-P_\Lambda)W\psi\|^2$ by a constant
+ times the last integral.
++\end{proof}
++
++The following two statements retain the original arithmetic route and
++record its strengthened consequence after the critical-line theorem.
++They are supplementary to the leakage proof used below.
++
++\begin{proposition}[The arithmetic inverse-Gram estimate]
++\label{prop:gram-control}
++Fix a primitive Dirichlet character $\chi$ of conductor $q$, and put
++$R=\Lambda/q$ and $c=\Lambda R$. Let $G_\Lambda$ be the Gram matrix
++of the theta images of a raw orthonormal basis of the selected space;
++in the principal sector use the two-constraint space
++$\mathcal R_\Lambda^0$. For every $B>0$ there are constants
++$C_{\chi,B}$ and $c_{\chi,B}$ such that
++\[
++ \|G_\Lambda^{-1}\|\leq C_{\chi,B}c(\log c)^{-2B}
++ \qquad(c\geq c_{\chi,B}).
++\]
++The constants are uniform in the raw vector and the choice of
++orthonormal basis. The character is fixed; no assertion of uniformity
++in growing conductor is made. The estimate uses the classical
++zero-free-region input in \citet[Lemma~3.9(ii), pp.~46--47]{mstt2023},
++but does not require RH or GRH.
++\end{proposition}
++\begin{proof}
++We first recover a uniform amount of raw mass away from the origin.
++Write $A=P_\Lambda B_RP_\Lambda$ on the selected space and set
++$w=B_RA^{-1}\psi$. Lemma~\ref{lem:raw-estimates} gives
++$P_\Lambda w=\psi$ and $\|w\|_2\leq2\|\psi\|_2$.
++Fourier Cauchy--Schwarz on the band $[-R,R]$ therefore gives
++\[
++ \sup_u|w(u)|^2\leq C R\|\psi\|_2^2.
++\]
++Here and below the parity spaces have the positive-half-line norm,
++which only changes the absolute constant. Choose an absolute $d>0$
++small enough that $Cd\leq1/2$. With $a=d/R$ we obtain
++\begin{equation}\label{eq:gram-raw-mass}
++ \int_a^\Lambda|\psi(u)|^2\,du\geq\tfrac12\|\psi\|_2^2.
++\end{equation}
++The same conclusion holds on the principal constrained subspace.
++
++For fixed $K\geq1$ and $B>0$, the cited arithmetic estimate implies
++\begin{equation}\label{eq:gram-moebius-polynomial}
++ \sup_{|\tau|\leq N^K}
++ \left|\sum_{n\leq N}\frac{\mu(n)\chi(n)}{n^{1/2+i\tau}}\right|
++ \leq C_{\chi,K,B}\sqrt N(\log N)^{-B}
++\end{equation}
++for sufficiently large $N$. To check the parameters, discard
++$n\leq2\sqrt N$ at cost $O(N^{1/4})$ and partition the remaining
++integers into dyadic intervals, allowing a shortened terminal
++interval. On an interval contained in $[Y,2Y]$ with $Y\geq2\sqrt N$,
++apply Lemma~3.9(ii) with its parameters $r=1$, $X=Y^{2K}$,
++$\alpha=1/(2K)$, and $A=B$. Then $X^\alpha=Y$ and
++$X\geq N^K$, while the fixed modulus satisfies $q\leq(\log X)^B$
++for all sufficiently large $N$. The bound is
++$C_{K,B}\sqrt Y(\log Y)^{-B}$. Since
++$\log Y\geq\tfrac12\log N$ and the dyadic square roots sum to
++$O(\sqrt N)$, summation proves \eqref{eq:gram-moebius-polynomial}.
++Its trivial bound on the whole frequency line is $2\sqrt N$.
++
++Put $N=\lceil\Lambda/a\rceil=\lceil c/d\rceil$,
++$f=U\psi$, and $e=E_\chi\psi$. In every sector $e(t)=0$ for
++$t>\log\Lambda$; in the principal sector this uses $I\psi=0$.
++For $\log a\leq t\leq\log\Lambda$, finite M\"obius inversion gives
++\begin{equation}\label{eq:gram-finite-inversion}
++ f(t)=\sum_{n\leq N}\frac{\mu(n)\chi(n)}{\sqrt n}
++                         e(t+\log n).
++\end{equation}
++Indeed the theta sum for each shifted argument is finite, and the
++coefficient of $\sqrt{e^t}\,\psi(ke^t)$ is
++$\chi(k)\sum_{n\mid k}\mu(n)$: every relevant divisor is at most
++$k\leq\Lambda/e^t\leq N$. This is $1$ at $k=1$ and $0$ otherwise.
++The identity holds almost everywhere and hence in local $L^2$;
++no evaluation of an arbitrary $L^2$ representative is required.
++
++Let $\mathcal B_N$ denote the finite translation operator in
++\eqref{eq:gram-finite-inversion}. Its Fourier multiplier, with the
++paper's convention, is precisely the polynomial in
++\eqref{eq:gram-moebius-polynomial}. Split at $|\tau|=N^{16}$.
++The low-frequency bound with $K=16$, and the trivial high-frequency
++bound, give
++\begin{align*}
++ \|\mathcal B_Ne\|_2
++ &\leq C_{\chi,B}\sqrt N(\log N)^{-B}\|e\|_2
++          +2\sqrt N\,N^{-1}\|e\|_{H^{1/16}}\\
++ &\leq C_{\chi,B}\sqrt N(\log N)^{-B}\|e\|_2
++          +C_\chi c^{-1/8}\|\psi\|_2.
++\end{align*}
++In the last line Lemmas~\ref{lem:raw-estimates} and
++\ref{lem:theta-identities} give
++$\|e\|_{H^{1/16}}\leq C_\chi(1+c)^{3/8}\|\psi\|_2$, and
++$N\asymp c$. On the other hand,
++\eqref{eq:gram-raw-mass} and \eqref{eq:gram-finite-inversion} imply
++$\|\mathcal B_Ne\|_2\geq2^{-1/2}\|\psi\|_2$.
++For sufficiently large $c$ absorb the term
++$C_\chi c^{-1/8}\|\psi\|_2$ into this lower bound. Squaring yields
++\[
++ \|E_\chi\psi\|_2^2
++ \geq C_{\chi,B}^{-1}c^{-1}(\log c)^{2B}\|\psi\|_2^2.
++\]
++Applying this to all linear combinations of a raw orthonormal
++basis proves the asserted least-eigenvalue bound for $G_\Lambda$.
++\end{proof}
++
++\begin{corollary}[Subpolynomial conditioning of the arithmetic Gram matrix]
++\label{cor:gram-subpolynomial}
++For every fixed primitive Dirichlet character $\chi$ and every
++$\varepsilon>0$, the same Gram matrices satisfy
++\[
++ \|G_\Lambda\|+\|G_\Lambda^{-1}\|
++       \leq C_{\chi,\varepsilon}c^{\varepsilon}
++\]
++for sufficiently large $c$. Their condition numbers likewise satisfy
++$\|G_\Lambda\|\,\|G_\Lambda^{-1}\|
++ \leq C_{\chi,\varepsilon}c^\varepsilon$.
++This is unconditional after the RH and Dirichlet GRH theorem of
++\citet{alpoge2026}; all constants here are for a fixed character.
++\end{corollary}
++\begin{proof}
++We use the classical fixed-character consequences of RH and Dirichlet
++GRH: for every $\eta>0$,
++\[
++ |L(1/2+i\tau,\chi)|\ll_{\chi,\eta}(2+|\tau|)^\eta,
++ \qquad
++ |L(1/2+\delta+i\tau,\chi)^{-1}|
++       \ll_{\chi,\delta,\eta}(2+|\tau|)^\eta
++\]
++for fixed $\delta>0$. The reciprocal estimate is the immediate
++fixed-strip form of \citet[Theorem~1, equations~(4)--(6), and
++Corollaries~1--2, pp.~2--3]{simonic2023}; the first follows by
++its usual functional-equation and Phragm\'en--Lindel\"of passage
++to the critical line. Both are fixed-character bounds; no uniform constant in $q$ is asserted.
++
++It is enough to prove the norm bounds for $0<\varepsilon\leq1$.
++For the upper bound apply the first estimate with
++$\eta=\varepsilon/4<1/2$ and Lemma~\ref{lem:raw-estimates}:
++\[
++ \|E_\chi\psi\|_2^2
++ \ll_{\chi,\varepsilon}\|U\psi\|_{H^{\varepsilon/4}}^2
++ \ll_{\chi,\varepsilon}c^{\varepsilon/2}\|\psi\|_2^2.
++\]
++This is stronger than the required upper bound.
++
++For the lower bound put $\delta=\varepsilon/4$,
++$\eta=\varepsilon/8$, $f_\delta(t)=e^{\delta t}U\psi(t)$ and
++$e_\delta(t)=e^{\delta t}E_\chi\psi(t)$.
++The upper support property gives
++$\|e_\delta\|_2\leq\Lambda^\delta\|E_\chi\psi\|_2$.
++Mellin summation on the line $\Re s=1/2+\delta<1$ gives
++\[
++ \widehat e_\delta(\tau)
++       =L(1/2+\delta+i\tau,\chi)\widehat f_\delta(\tau).
++\]
++The mass estimate \eqref{eq:gram-raw-mass}, with
++$a=d/R=d\Lambda/c$, gives
++\[
++ \|f_\delta\|_2\geq2^{-1/2}d^\delta
++                    \Lambda^\delta c^{-\delta}\|\psi\|_2.
++\]
++For $s=3/8$, the same sharp-endpoint estimate used in
++Lemma~\ref{lem:raw-estimates} gives
++\[
++ \|f_\delta\|_{H^s}
++       \leq C_\delta\Lambda^\delta(1+c)^s\|\psi\|_2.
++\]
++For clarity, on $t<\log\Lambda$ the derivative is the sum of
++$(\delta+1/2)e^{\delta t}U\psi$ and
++$e^{(\delta+3/2)t}w'(e^t)$, where $w$ is the band extension.
++Its $L^2$ norm is at most
++$C_\delta\Lambda^\delta(1+c)\|\psi\|_2$.
++Its value tends to zero at $-\infty$, and
++$|f_\delta(\log\Lambda-)|^2\leq2\|f_\delta\|_2
++\|f_\delta'\|_2$. Splitting the Fourier transform at $1+c$
++therefore proves the displayed fractional estimate exactly as in
++that lemma.
++
++Now split the Fourier norm of $f_\delta$ at $|\tau|=c^2$.
++The reciprocal bound on the lower frequencies and the preceding
++Sobolev bound on the higher ones imply
++\[
++ \|f_\delta\|_2
++ \leq C_{\chi,\varepsilon}c^{2\eta}\Lambda^\delta
++                    \|E_\chi\psi\|_2
++       +C_\delta\Lambda^\delta c^{-3/8}\|\psi\|_2.
++\]
++Since $\delta\leq1/4<3/8$, the last term is absorbed into
++$2^{-1/2}d^\delta\Lambda^\delta c^{-\delta}\|\psi\|_2$
++for sufficiently large $c$. It follows that
++\[
++ \|E_\chi\psi\|_2^2
++ \geq C_{\chi,\varepsilon}^{-1}
++        c^{-2\delta-4\eta}\|\psi\|_2^2
++ =C_{\chi,\varepsilon}^{-1}c^{-\varepsilon}\|\psi\|_2^2.
++\]
++This proves the inverse bound. Apply both norm bounds with
++$\varepsilon/2$ in place of $\varepsilon$ to obtain the asserted
++condition-number bound.
+ \end{proof}
+ 
+ \section{The unconditional lower bound from all zero jets}
+@@ -2728,20 +2951,25 @@
+ occur only in the principal block and cancel the explicit polar
+ integral in $T_\Lambda$.
+ 
+-If all zeros are on the line, each harmonic measure is a Dirac
+-mass, so the result equals the zero side of Weil's explicit
+-formula. Conversely, equality with Weil's distribution for all
+-Bruhat tests makes that distribution nonnegative on convolution
++By Alp\"oge's RH and Dirichlet GRH theorem, all these zeros are
++on the line. Every harmonic measure is therefore the corresponding
++Dirac mass, with its multiplicity. Thus
++$\mathfrak B_\chi=\mathfrak W_\chi$ in every sector, which proves
++the stated trace formula.
++\end{proof}
++
++\paragraph{The historical equivalence.}
++Connes's original equivalence can also be recovered from this argument.
++Before applying the critical-line theorem, equality with Weil's distribution
++for all Bruhat tests makes that distribution nonnegative on convolution
+ squares, because each $\mathfrak B_\chi$ is a positive measure.
+ Weil's criterion, in the precise global form of
+ \citet[Proposition~6.2 and Corollary~6.3]{ccm2007}, then puts all
+ nontrivial zeros in all sectors on the critical line. Finite
+-linear combinations of characters allow the sectors to be
+-tested separately. This proves the equivalence.
+-Using Alp\"oge's Dirichlet theorem, with the externally verified
+-scope described in \citet{mitverification}, gives its stated
+-trace-formula consequence.
+-\end{proof}
++linear combinations of characters allow the sectors to be tested
++separately. The reverse implication is the Dirac-mass observation
++in the preceding proof. The corollary uses the established critical-line
++theorem to give the trace formula itself.
+ 
+ The sign argument does not order $\mathfrak B$ and $\mathfrak W$.
+ It uses equality of two distributions, one of which is already
+@@ -2915,8 +3143,8 @@
+ $\Re\rho<\frac12$.
+ 
+ (ii) and (iii). Write $L(s,\omega)=\sum_\psi P_\psi(s)L(s,\psi)$ with primitive characters $\psi$ and
+-Dirichlet polynomials $P_\psi$, in the unique way of \citet[Theorem~1 and (2)]{saiasweingartner2009}.
+-If at least two of the $P_\psi$ are not zero, $L(s,\omega)$ has zeros in $\Re s>\frac12$ \citep[Theorem~2]{saiasweingartner2009};
++Dirichlet polynomials $P_\psi$, in the unique way of \citet[Theorem PDCB, p.~335; equation~(2), p.~337]{saiasweingartner2009}.
++If at least two of the $P_\psi$ are not zero, $L(s,\omega)$ has zeros in $\Re s>\frac12$ \citep[Theorem, pp.~335--336]{saiasweingartner2009};
+ they are zeros of $\xi(\cdot,\omega)$, and (ii) does not hold. If only $P=P_\chi$ is not zero, $\chi$ has the parity
+ $\epsilon$ and, with the conductor $m$ of $\chi$,
+ \[
+@@ -2932,7 +3160,7 @@
+ $\prod_{p\mid q/m}(1-\chi(p)p^{-s})$, on $\Re s=0$, enter the limit with harmonic measures of half-width $\frac12$.
+ 
+ The implication from (i) to (ii) uses (i) only for the translates of one $h$ with $H(\rho-\frac12)\ne0$ at every zero off the
+-line; after a dilation, every $h\ne0$ has this property. The same argument proves the converse in
++line; after a dilation, every $h\ne0$ has this property. The same argument proves the historical converse discussed after the proof of
+ Corollary~\ref{cor:main-adelic} directly, from the translates of one test in each sector.
+ 
+ \begin{remark}\label{rem:relaxed}
+@@ -2951,6 +3179,12 @@
+ 
+ \section{Numerical illustrations}
+ \label{sec:numerics}
++The values in this section are reported illustrations from the first
++version. The numerical source programs were not included in the package
++supplied for this revision, and these values have not been reproduced in
++this run. They are retained as illustrations; none is used as a proof or
++formal certificate.
++
+ The limit in Theorem~\ref{thm:main-dirichlet} is approached slowly, because a
+ window of length $2\log\Lambda$ separates ordinates only at the scale
+ $1/\log\Lambda$. There is a natural finite comparison. Let $P_\Lambda^{\rm zero}$
+@@ -3124,7 +3358,7 @@
+ theorems over every number field, and for the $L$-functions of $\mathrm{GL}_n$, are in \citet{cutofffields2026}.
+ 
+ \section*{Note on method}
+-The theorems and proofs were found and written by GPT-6 Astra (OpenAI, ChatGPT Pro
++The original theorems and proofs were found and written by GPT-6 Astra (OpenAI, ChatGPT Pro
+ mode) in November 2026, in a run on Connes's cutoff formula after the proof of the Riemann
+ hypothesis. Separate instances of the same model made targeted proof checks of every
+ step of the chain and re-proved parts of it from the statements; their attempts at a
+@@ -3135,8 +3369,10 @@
+ high. Claude Opus~5.5 at effort max then cut the present paper out of the
+ run's longer text, read every proof, and wrote the first part of Section~\ref{sec:numerics} and its
+ programs from the definitions of Section~\ref{sec:introduction}. The run's proof used an estimate of the
+-inverse Gram matrix by M\"obius sums and the zero-free region of Vinogradov and Korobov; Remark~\ref{rem:moebius} describes that route
+-and, since 1 December, says that its operator estimate is not proved here. A second instance of
++inverse Gram matrix by M\"obius sums and the classical zero-free region.
++The first version retained that route in Remark~\ref{rem:moebius} without
++its operator proof; the present version supplies the proof in
++Proposition~\ref{prop:gram-control}. A second instance of
+ Claude Opus~5.5 at effort max, asked for an independent reading, read every proof, recomputed the numerical
+ comparison by another method, found Theorem~\ref{thm:leakage} and Proposition~\ref{prop:theta-control},
+ which replace that estimate, and wrote Section~\ref{sec:periodic} and the computation with zeros off the
+@@ -3148,9 +3384,26 @@
+ Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. A fourth instance read these three and their proofs without the other readings. Two readers in a run of GPT-6 Astra (OpenAI,
+ ChatGPT Pro mode) refereed this text on 1 December; they found no mathematical error, and their three requests on it (Remark~\ref{rem:moebius},
+ the bound on the coefficients of a polynomial in the proof of Theorem~\ref{thm:leakage}, and the zero count in Section~\ref{sec:numerics})
+-are taken in. No human has checked this text, and
+-nothing in it is formalized. Every statement with its check events is recorded at
+-\url{\recordurl}. To the extent that any rights exist in this text, they are dedicated to the
++are taken in.
++
++For this revision on 2 December 2026, separate instances of GPT-6 Astra Pro
++(OpenAI; the reasoning effort was not exposed by the runtime) reopened the
++original arithmetic Gram proof, its analytic inputs, the replacement leakage
++and theta-control proofs, and the original rational proof chain. The complete
++arithmetic argument in Proposition~\ref{prop:gram-control} and the weighted-Mellin
++proof of Corollary~\ref{cor:gram-subpolynomial} each received a targeted check
++by an instance which did not write that proof. The fixed-character analytic
++input of the latter is classical, and its primary source was reopened.
++The revision also states the rational Weil formula in its unconditional form,
++corrects the uses of the critical-line theorem and the published
++Saias--Weingartner locators, and records the exact arithmetic dependence of
++the original route. The inherited numerical tables were retained and were
++not recomputed in this revision. These checks are targeted proof checks;
++no new human review, complete independent re-proof, or formal verification
++of the cutoff arguments is claimed. Historical records are at
++\url{\recordurl}; the present statement inventory, check events, reply and
++source diff accompany the revision package.
++To the extent that any rights exist in this text, they are dedicated to the
+ public domain under CC0~1.0.
+ 
+ \begin{thebibliography}{99}
+@@ -3246,11 +3499,16 @@
+ \bibitem[Saias and Weingartner(2009)]{saiasweingartner2009}
+ Saias, E., \& Weingartner, A. (2009). Zeros of Dirichlet series with periodic
+ coefficients. \emph{Acta Arithmetica, 140}(4), 335--344.
+-\url{https://arxiv.org/abs/0807.0783}.
++\url{https://doi.org/10.4064/aa140-4-4}.
+ \bibitem[Sernau et al.(2026)]{grhlean}
+ Sernau, L., with colleagues at Anthropic and Claude. (2026, November 25). \emph{GRH for Dirichlet L-functions, in Lean 4}
+ [Lean library; a shorter version of Alp\"oge's proof].
+ \url{https://github.com/lsernau/grh-lean}.
++\bibitem[Simoni\v{c}(2023)]{simonic2023}
++Simoni\v{c}, A. (2023). Estimates for $L$-functions in the critical
++strip under GRH with effective applications.
++\emph{Mediterranean Journal of Mathematics, 20}, Article 87.
++\url{https://doi.org/10.1007/s00009-023-02289-2}.
+ \bibitem[Sutherland(2026)]{mitverification}
+ Sutherland, A. V. (2026, November 24). Verification files for the
+ Lean proof of the Riemann Hypothesis. Massachusetts Institute of
