@@ -1,0 +1,43 @@
+change	verdict	reason	where_the_proof_is
+E_ALPA_02_WEIL_V2-h01 @@ -9,3 +9,3 @@: Title metadata	accept	Title accurately names Mori and Wiktorowicz as predecessors.	title and §1.1
+E_ALPA_02_WEIL_V2-h02 @@ -18,2 +18,3 @@: Main-corollary environment	accept	Supports three previously named test specializations.	Corollary B
+E_ALPA_02_WEIL_V2-h03 @@ -24,2 +25,3 @@: Definition environment	accept	Admissible-test definition is required for the general theorem.	Definition 1.1
+E_ALPA_02_WEIL_V2-h04 @@ -30,8 +32,11 @@: Title footnote, date, abstract and provenance	revise	Keep prior credits; state main theorem first, shorten abstract, date v3 and use exact model setting.	title; abstract; method note; REVIEW §1
+E_ALPA_02_WEIL_V2-h05 @@ -52,17 +57,23 @@: Admissible class and general main theorem	revise	General theorem proof is valid; remove unused lower hypothesis d≥5/6 because admissibility already implies d≥2/5; explicitly prove transform integrability by Gaussian cutoffs.	Theorem A; preliminary Gaussian identity; REVIEW §§3–4
+E_ALPA_02_WEIL_V2-h06 @@ -72,3 +83,3 @@: Multiplicative exponent	accept	s=2L=log μ gives e^(s/d)=μ^(1/d), with the same logarithms.	(main-mu); REVIEW §2
+E_ALPA_02_WEIL_V2-h07 @@ -77,10 +88,23 @@: Three tests and novelty/endpoint claim	revise	Wiktorowicz §4 Steps1–3 already give O(ℓ) pair error and the endpoint with logarithms; remove erroneous O(ℓ√κ) comparison.	§1.1; REVIEW §2
+E_ALPA_02_WEIL_V2-h08 @@ -92,6 +116,7 @@: Credit table	revise	Preserve named inputs; endpoint belongs to the displayed Wiktorowicz argument.	§1.1; REVIEW §2
+E_ALPA_02_WEIL_V2-h09 @@ -100,4 +125,6 @@: Distinct-zero comparison	revise	Xu .8536823046 is not current maximum; Knausgård Thm1.3 gives .8573. State specific bounds and reciprocal10000/8573.	§1.1; REVIEW §5
+E_ALPA_02_WEIL_V2-h10 @@ -106,3 +133,3 @@: Proof overview generalization	accept	Overview matches the signed average, packing and sampling proof.	§2; REVIEW §3
+E_ALPA_02_WEIL_V2-h11 @@ -112,5 +139,5 @@: Signed tail and comparison tests	accept	W≤0 outside support range allows deleting its tail in the upper bound; positive Fourier transform keeps pair terms nonnegative.	Proposition4.1
+E_ALPA_02_WEIL_V2-h12 @@ -118,18 +145,16 @@: General admissibility lemma	accept	Triangular, cosine autocorrelation and corrected polynomial-Gaussian satisfy the definition.	Lemma3.1; numerical checks
+E_ALPA_02_WEIL_V2-h13 @@ -137,17 +162,12 @@: CGL polynomial and constants	accept	Exact constant-term subtraction, rational sign certificates and1024-bit Arb energies reproduce the stated values.	Lemma3.1(3); checks
+E_ALPA_02_WEIL_V2-h14 @@ -162,20 +182,6 @@: Cosine coarse bounds and CGL proof	accept	Cosine variance/Taylor inequalities and independent polynomial sign checks establish the ranges.	Lemma3.1; REVIEW §3
+E_ALPA_02_WEIL_V2-h15 @@ -202,3 +208,3 @@: Absolute arithmetic constants	accept	MV endpoint phases have modulus one; Mori prime sums are independent of interval position.	Lemma3.2; SOURCES.tsv
+E_ALPA_02_WEIL_V2-h16 @@ -224,3 +230,3 @@: Section label	accept	Only cross-reference organization.	§4
+E_ALPA_02_WEIL_V2-h17 @@ -232,4 +238,4 @@: Uniform pair statement for W	accept	Moment M2 controls Fourier loss at h=κ^(−3/2), while weighted mean squares have O(1/κ) relative error.	Proposition4.1; REVIEW §3
+E_ALPA_02_WEIL_V2-h18 @@ -247,12 +253,16 @@: Signed averaging and weighted norm	revise	The weighted expression is a norm on the usual quotient by zero-weight functions; make that explicit.	Proposition4.1; REVIEW §4
+E_ALPA_02_WEIL_V2-h19 @@ -266,5 +276,5 @@: W≤A bound	accept	Nonnegative Fourier transform and inversion give |W(v)|≤W(0)=A.	Definition1.1 discussion
+E_ALPA_02_WEIL_V2-h20 @@ -287,3 +297,3 @@: A≥1/2 relative-error coercivity	accept	1=∫W≤∫[-1,1]W≤2A; Q≥ℓV²/(2κ).	Proposition4.1
+E_ALPA_02_WEIL_V2-h21 @@ -294,10 +304,9 @@: S versus weighted norm and Fourier expansion	accept	Absolute integrability justifies Fubini; the signed tail is deleted for an upper bound and the transformed pair terms are positive.	Proposition4.1; REVIEW §3
+E_ALPA_02_WEIL_V2-h22 @@ -306,9 +315,9 @@: Finite second moment Fourier loss	accept	1−cos x≤x²/2 gives W-hat(y)≥1−M2 y²/2.	Proposition4.1
+E_ALPA_02_WEIL_V2-h23 @@ -321,3 +330,3 @@: Multiplicity bookkeeping	accept	Ordered label pairs with equal labels included are N+2P; coincident distinct labels are counted in P.	Proposition4.1; finite multiset checks
+E_ALPA_02_WEIL_V2-h24 @@ -341,20 +350,11 @@: Scalar comparison for arbitrary d≤43/50	revise	Numerator need not itself be concave for all allowed d; compare pointwise with the concave quadratic at43/50, whose endpoint numerators are38/625 and23/625.	Lemma5.1; REVIEW §4
+E_ALPA_02_WEIL_V2-h25 @@ -362,3 +362,3 @@: General separated packing hypothesis	revise	Explicitly derive d≥2/5 from admissibility,B≤A andA≤11/10 before using dβ bounded away from zero.	Proposition5.2; REVIEW §4
+E_ALPA_02_WEIL_V2-h26 @@ -368,21 +368,19 @@: Minimum of two pair estimates and graph branches	accept	The deletion branch coversβ≥3/5 and reciprocal branchβ≤3/5; all errors remain relative after d≥2/5.	Proposition5.2
+E_ALPA_02_WEIL_V2-h27 @@ -465,3 +463,3 @@: One sampling set for general W	accept	κ=(s+1+2π)/d+O(1) and the all-interval cardinality bound give the required deficit.	Lemma6.2; REVIEW §2
+E_ALPA_02_WEIL_V2-h28 @@ -470,3 +468,3 @@: W-dependent constants	accept	Dependence only onW propagates from pair and packing constants.	Lemma6.2
+E_ALPA_02_WEIL_V2-h29 @@ -490,3 +488,3 @@: Greedy cardinality self-correction	revise	Postedv2 already has the cardinality correction; expand first-point existence, induction and diagonal limit, and give the sharp six-point example.	Lemma6.2; REVIEW §4
+E_ALPA_02_WEIL_V2-h30 @@ -527,3 +525,3 @@: Completion with exponent1/d	accept	Plancherel factor is exactlys=2L; sample scaling is sγ/(2π).	TheoremA proof; REVIEW §2
+E_ALPA_02_WEIL_V2-h31 @@ -542,10 +540,12 @@: Open problems and method record	revise	Correct endpoint credit, record this review and replay honestly, and preserve previous method credits as historical records.	§8 and method note
+E_ALPA_02_WEIL_V2-h32 @@ -553,3 +553,3 @@: Alpöge untitled bibliography	accept	Primary note p1 explicitly announces all DirichletL zero locations; zeta specialization suffices.	Alpoge2026; SOURCES.tsv
+E_ALPA_02_WEIL_V2-h33 @@ -558,2 +558,5 @@: Bui–Heath-Brown reference	accept	Primary Theorem1 gives19/27 simple; CGL Corollary3 uses it.	BHB2013; SOURCES.tsv
+E_ALPA_02_WEIL_V2-h34 @@ -561,2 +564,5 @@: Chirre–Gonçalves–de Laat reference	accept	Primary Theorem1/Corollary3 and ancillary data opened; exact corrected row replayed.	CGL2020; SOURCES.tsv
+E_ALPA_02_WEIL_V2-h35 @@ -578,2 +584,7 @@: Wiktorowicz and Xu references	revise	Open their exact theorem/step locators, correct Wiktorowicz scope, and add laterKnausgård comparison.	SOURCES.tsv; §1.1
+E_ALPA_02_WEIL_V2-c01	revise	Credit-focused rewrite is justified; endpoint priority and distinct-zero comparison need the corrections documented in this review.	REVIEW §§2,5
+E_ALPA_02_WEIL_V2-diff	revise	All35 substantive diff hunks mapped above; every numbered statement and proof checked whole.	REVIEW §3; PROOF_AUDIT.tsv
+self-correction-edit1 date	revise	Actual supplied diff changes30November to1December; postedv2 already dates1December. Date newv3 on2December.	title date
+self-correction-edit2 greedy comparison	revise	Actual postedv2 already states cardinality≥optimum−1. Preserve and fully prove it; no claim that point sets differ only in their first point.	Lemma6.2; REVIEW §4
+self-correction-edit3 method sentence	revise	Postedv2 already acknowledges the1December correction. Preserve historical credit, correct model naming, add current review.	method note
+current theorem statements RH	revise	Use Alpöge zero-location theorem as stated input and eliminate standalone RH assumptions from new theorem statements.	opening§1; TheoremA and supporting statements
+unused main-theorem hypothesis d≥5/6	revise	Delete unused lower bound. Admissibility gives d≥2/5, dβ≥6/25 on β≥3/5; the reciprocal branch and sampling parameters require only d>0. Independently accepted by root before insertion.	Theorem A; REVIEW §4; root targeted check
