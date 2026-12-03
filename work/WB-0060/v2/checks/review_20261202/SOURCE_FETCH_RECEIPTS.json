@@ -1,0 +1,85 @@
+[
+  {
+    "url": "https://arxiv.org/src/0804.2543",
+    "sha256": "a6a8e44ae720b19e37706ba9fca2d2de60a4b3df8a6772e62fad794a88bb9bc0",
+    "bytes": 183762,
+    "local_sources": [
+      "article.bbl",
+      "article.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/1311.7126",
+    "sha256": "a4477f0e6df05e9a3a199252b3928d4a458a7d289493edfd21867ecd1129e326",
+    "bytes": 14076,
+    "local_sources": [
+      "paper.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/1010.1294",
+    "sha256": "4c4c7ef33ba216814234da1985de685ed2546aa7ff9d94e118caae96a6febb3a",
+    "bytes": 106199,
+    "local_sources": [
+      "aop710.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/2202.09660v4",
+    "sha256": "c7a0838783c305e63f4438aea68f41b5f084ac874eb84f3434915627048d89e2",
+    "bytes": 898323,
+    "local_sources": [
+      "NewConjectureLMP2.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/2308.11685v2",
+    "sha256": "cb0605d576b5c6fdb70c12cbd5c9c0b91082003c7ada4952c128cbd1794b78f3",
+    "bytes": 5792126,
+    "local_sources": [
+      "BIB_weyl_heat_flow_bib.bib",
+      "poly_heat_flow_arxiv.bbl",
+      "poly_heat_flow_arxiv.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/2203.05533v3",
+    "sha256": "e680fba302c0cb883e9da81f6e88b63fda9b5672cb73a130a25f912b1770d858",
+    "bytes": 636523,
+    "local_sources": [
+      "curie_weiss_compl_final_ver_arxiv.bbl",
+      "curie_weiss_compl_final_ver_arxiv.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/2507.10193",
+    "sha256": "9ff431667de0228da3f4ad822d9b7cdd0bf6002e6533e3a202b7ba329c6ba64a",
+    "bytes": 6013006,
+    "local_sources": [
+      "DCLS_CUE.tex"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/src/2608.05185v2",
+    "sha256": "12a38938d4413fc5a023122f270fb210a8f226488017fc7dcaea578bc666a2da",
+    "bytes": 246341,
+    "local_sources": [
+      "Heat_flow_conjecture_Revision.tex",
+      "HeatFlowConjRefRevision.bib"
+    ]
+  },
+  {
+    "key": "csordas_smith_varga",
+    "url": "https://www.math.kent.edu/~varga/pub/paper_206.pdf",
+    "sha256": "21f89671068177ccf0db285c1caddf511848c28798a0b58f3edb551bfdefe8db",
+    "bytes": 1905194,
+    "pages": 23
+  },
+  {
+    "key": "bornemann_erratum",
+    "url": "https://www-m3.ma.tum.de/bornemann/errata/FredDetErratum.pdf",
+    "sha256": "b2ac5579b1b807f72a0a47c03fd5bb310721bf394f357b61a2d47246386e6dfb",
+    "bytes": 252298,
+    "pages": 1
+  }
+]

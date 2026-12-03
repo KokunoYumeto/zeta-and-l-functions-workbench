@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-12-02T18:06:11.848992+00:00",
+  "initially_empty": true,
+  "initial_files": [
+    "SER_ALPOGE_I_ZEROS_papers_certify_adjacent.py",
+    "SER_ALPOGE_I_ZEROS_papers_cue_dynamics_checks.py",
+    "SER_ALPOGE_I_ZEROS_papers_empirical_definition_controls.py"
+  ],
+  "programs": [
+    {
+      "program": "SER_ALPOGE_I_ZEROS_papers_certify_adjacent.py",
+      "command": [
+        "python",
+        "SER_ALPOGE_I_ZEROS_papers_certify_adjacent.py",
+        "--degree",
+        "128",
+        "--bits",
+        "768",
+        "--output",
+        "SER_ALPOGE_I_ZEROS_papers_certify_adjacent.json"
+      ],
+      "exit_code": 0,
+      "seconds": 1.020683765411377,
+      "source_sha256": "2382932f5dd7b9cecab7a899d2f639b20957e5a76b44aec3c83c6aa7d93d87f6",
+      "output_sha256": "3d1e81c66018569ca75bb49f04af4b5c5c155e414649fe7987187fe55705f281",
+      "matches_canonical_source": true
+    },
+    {
+      "program": "SER_ALPOGE_I_ZEROS_papers_cue_dynamics_checks.py",
+      "command": [
+        "python",
+        "SER_ALPOGE_I_ZEROS_papers_cue_dynamics_checks.py",
+        "--output",
+        "SER_ALPOGE_I_ZEROS_papers_cue_dynamics_checks.json"
+      ],
+      "exit_code": 0,
+      "seconds": 2.2276034355163574,
+      "source_sha256": "1c1bc2d695997526ba171a85aa5dc40546f5945747b9b86b3c1c5fbf6743bbe5",
+      "output_sha256": "bb4eb831e3b500fbaffd2e379f80a4173f76b1823595dd408cc6216782c4c257",
+      "matches_canonical_source": true,
+      "rerun_initial_files": [
+        "SER_ALPOGE_I_ZEROS_papers_cue_dynamics_checks.py"
+      ],
+      "note": "Final replay after replacing only the effort metadata value with ChatGPT Pro mode."
+    },
+    {
+      "program": "SER_ALPOGE_I_ZEROS_papers_empirical_definition_controls.py",
+      "command": [
+        "python",
+        "SER_ALPOGE_I_ZEROS_papers_empirical_definition_controls.py",
+        "--output",
+        "SER_ALPOGE_I_ZEROS_papers_empirical_definition_controls.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.10023784637451172,
+      "source_sha256": "5c61464357506d94f9b741272fcc95316f0afa5d5d05e0ae8b1e33ce07d39865",
+      "output_sha256": "cf4f960768901cb18794b0f434234a408bde25a920bd9f39d352442e3ca20848",
+      "matches_canonical_source": true
+    }
+  ],
+  "note": "Three existing programs replayed after model-name metadata corrections. Each source matches its canonical delivered counterpart. No mathematical program logic changed."
+}

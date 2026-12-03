@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; /root/review_cue_collisions; 2 December 2026",
+  "pdf": "papers/cue_collisions/SER_ALPOGE_I_ZEROS_papers_cue_collisions.pdf",
+  "pages": 18,
+  "inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "method": "Every rendered page inspected in five four-page contact sheets at72dpi; source text also read in full.",
+  "observations": "No clipping, overlap, missing glyph or bad page break found. Front pages, theorem statements, long equations, bibliography and closing note checked.",
+  "largest_overfull_pt": 0,
+  "unresolved_references": []
+}

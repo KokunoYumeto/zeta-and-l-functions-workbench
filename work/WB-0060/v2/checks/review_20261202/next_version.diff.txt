@@ -1,0 +1,554 @@
+--- source/SER_ALPOGE_I_ZEROS_papers__supplement_2026-12-02_1731UTC/REVIEW_LETTERS/ALP_A/E_ALPA_05_CUE/ours/paper.tex
++++ papers/cue_collisions/SER_ALPOGE_I_ZEROS_papers_cue_collisions.tex
+@@ -32,20 +32,17 @@
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+ 
+-\title{Early heat collisions and phase labels\\ in the circular unitary ensemble,\\ after Ben Arous and Bourgade\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing section for
+-who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+-they are dedicated to the public domain under CC0~1.0.}}
++\title{Early heat collisions and phase labels\protect\\ in the circular unitary ensemble,\protect\\ after Ben Arous and Bourgade\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The closing section identifies the proof checks, including the review by Claude Opus~5.5 (Anthropic), effort max. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+ \author{}
+-\date{30 November 2026}
++\date{2 December 2026}
+ \begin{document}\maketitle
+ \begin{abstract}
+-Ben Arous and Bourgade proved a Poisson limit for the smallest gaps between the eigenangles of a Haar unitary matrix. We transfer that limit to the first heat collisions and to every collision in a bounded early-time window, with an explicit interaction error and no return to reality on that window. A deterministic isolated-pair theorem keeps the full complementary divisor and an unrestricted real drift; its first two time coefficients agree with the earlier Lehmer-pair bound of Csordas, Smith and Varga. For an explicitly defined phase label, we prove joint independence of the limiting exterior phase and each fixed local gap. This gives an exact adjacent-label agreement probability between two rigorous decimal bounds near $0.66654660183721072$, and asymptotically independent distant signs using Forrester and Lebowitz's spacing local limit theorem. The random-matrix assertions are unconditional; no corresponding extreme-gap law for the Riemann zeros is asserted.
++We prove that the early collisions of a Haar-unitary characteristic polynomial under negative angular heat flow have a Poisson limit at time scale $N^{-8/3}$, by transferring Ben Arous and Bourgade's extreme-gap theorem. Every root is accounted for throughout each bounded rescaled window, and each colliding pair remains nonreal for the rest of that window. A deterministic theorem identifies the unique collision of an isolated pair, including its complementary-divisor correction and unrestricted real drift; its first two time coefficients agree with Csordas, Smith and Varga's earlier Lehmer-pair bound. We also prove independence of an exterior phase and each fixed local spacing. This gives an adjacent-sign agreement probability rigorously enclosed near $0.66654660183721072$ and, using Forrester and Lebowitz's spacing local limit, asymptotically independent distant signs. A uniform two-point Palm estimate gives mean-square convergence of the empirical positive-sign fraction to one half with error $O(N^{-2/\pi^2})$. The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate instances checked the proofs, and no human has checked the paper.
+ \end{abstract}
+-\tableofcontents
++\clearpage\tableofcontents\clearpage
+ 
+ \section{From extreme gaps to collisions and phase labels}
+-This paper belongs to the series \emph{After Alp\"oge's theorem: the zeros of zeta}. Its random-matrix theorems do not require a hypothesis on zeta. In the final application of the deterministic theorem to the completed zeta function, the zero-location statement of \citet[p.~1]{alpoge} is taken as input, rather than proved here.
++This paper belongs to the series \emph{After Alp\"oge's theorem: the zeros of zeta}. Its random-matrix theorems do not require a hypothesis on zeta. This is version~2 of \href{https://hexagonmath.org/2612.00030v1}{hexagon:2612.00030}. It includes the earlier version's Theorems~A--D, expands the argument accounting for every root after collision, and adds Theorem~\ref{thm-cue-empirical-balance}, the uniform empirical balance theorem. In the final application of the deterministic theorem to the completed zeta function, Alp\"oge's theorem \citep[p.~1]{alpoge} supplies the real initial divisor.
+ 
+ Two small gaps can have the same length and different heat dynamics because the other zeros influence their motion. The first task is to control that influence uniformly, then account for every root after the first collision. The second task concerns a sign attached to an eigenangle by a global phase: a local spacing limit alone does not determine its correlation with a neighboring sign. The joint phase--gap limit below supplies that missing information.
+ 
+@@ -162,21 +159,68 @@
+ The series converges absolutely, and rigorous bounds are
+ \[
+  \begin{gathered}
+- 0.6665466018372107200719020708703<A_{\rm adj},\\
+- A_{\rm adj}<0.6665466018372107200719020748216.
++ 0.6665466018372107200719020708703781<A_{\rm adj},\\
++ A_{\rm adj}<0.6665466018372107200719020708703783.
+ \end{gathered}
+ \]
+ \end{maintheorem}
+ The enclosure follows from finite determinants and explicit operator-norm error bounds. Its decimal width is not an estimate of an asymptotic or statistical error. The proof in Section~\ref{sec-cue-agreement} gives the exact finite expression, the truncation bounds and the arithmetic precision.
+ 
++\subsection{Empirical balance in a single matrix}
++The fair marginal in Theorem~\ref{thm-cue-labels} concerns one marked
++point. The following result controls the proportion actually observed
++among all eigenangles of one large matrix.
++\begin{maintheorem}[Empirical half proportions]\label{thm-cue-empirical-balance}
++Fix $r_0<1$. For each $N$, use the labels above with arbitrary
++$0\le r_N\le r_0$ and arbitrary real offsets $\alpha_N$.
++Almost surely no label is zero. There is a constant $C_{r_0}$,
++independent of $N,r_N,\alpha_N$, such that, for $N\ge3$,
++\begin{equation}\label{eq-cue-empirical-rate}
++ \mathbb E\left[\left(\frac1N\sum_{i=1}^N\eta_{N,i}\right)^2\right]
++                         \le C_{r_0}N^{-2/\pi^2}.
++\end{equation}
++In particular, for the observed positive-label fraction
++$L_N=N^{-1}\#\{i:\eta_{N,i}=1\}$,
++\[
++ \mathbb E(L_N-1/2)^2\le\frac{C_{r_0}}4N^{-2/\pi^2},\qquad
++ \mathbb P(|L_N-1/2|>\varepsilon)
++     \le\frac{C_{r_0}}{4\varepsilon^2}N^{-2/\pi^2}.
++\]
++Thus $L_N\to1/2$ in $L^2$ and in probability, uniformly over these
++radii and offsets.
++\end{maintheorem}
++The exponent is not asserted to be optimal. This statement concerns
++an empirical fraction; the iterated distant-neighbor limit alone does
++not supply the uniform two-point estimate needed for it.
++
+ \subsection{Credit, context and scope}
+ The extreme-gap input is due to \citet[Theorem~1.1, p.~2650; Corollary~1.2, p.~2651]{ben-arous-bourgade}. The new step in Theorem~\ref{thm-cue-collisions} is the uniform dynamical transfer: complementary-divisor control, identification of the first pair, and exhaustion of all roots on the early time window. The isolated-pair expansion in Theorem~\ref{thm-cue-isolated-pair} has the same first two time coefficients as the earlier lower bound of Csordas, Smith and Varga; it also identifies the continued pair, its drift, the unique crossing and the interval without return.
+ 
+-\citet[Section~1, general heat-flow conjecture]{HallHo2022} formulate macroscopic empirical-root predictions for heat-evolved high-degree polynomials. \citet[Section~1, planar-target theorem]{Assiotis2026} proves heat-evolved empirical-zero convergence for the stated scalar and elliptic Gaussian sources. Those are macroscopic empirical-measure statements, whereas Theorem~\ref{thm-cue-collisions} concerns the first finitely many microscopic collisions of a trigonometric CUE polynomial at scale $N^{-8/3}$.
+-
+-The determinantal and Palm kernels are established structures. \citet[Sections~2 and~4, gap-ratio subsection]{Nishigaki2026} treats consecutive CUE spacings and their ratio using Janossy densities, including finite-size corrections. Theorem~\ref{thm-cue-labels} adds an explicitly defined global phase and proves its independence jointly with a local spacing. The continuous-density local limit for distant sine-process neighbors is already proved by \citet[Theorem~1 and Section~3, ``Conditioning with fixed eigenvalues'']{ForresterLebowitz2014}; only its Fourier and sign consequences are derived here. The determinant continuity input for the numerical enclosure is classical and is stated by \citet[Section~4, first displayed perturbation bound]{Bornemann2010}.
+-
+-A recent candidate with an explicit AI-use disclosure, \citet[Theorem~2.1 and Section~9]{Anonymous2026}, studies log-concavity and positive dependence of origin-labelled sine-$\beta$ point locations. Its labels specify an ordering of points. The signs here are the oscillatory functions of $W_{N,i}$ defined above. That candidate is comparison context and is not an input to any proof here.
++\citet[Section~1.3, Conjectures~1.4 and~1.8]{HallHo2022}
++formulate macroscopic empirical-root predictions for high-degree
++polynomials. \citet[Theorem~2.6 and Sections~2.3 and~6.4]{HHJK2025}
++prove empirical-zero limits for random polynomials with the stated
++independent-coefficient profiles, and relate such limits to free
++probability, including a Haar-unitary example. Their Section~2.3
++also distinguishes the conjectural extension to actual Haar
++characteristic polynomials. \citet[Section~1, planar-target theorem]{Assiotis2026}
++proves matrix heat-flow convergence for its scalar and elliptic
++Gaussian sources. The additive flows just cited use the polynomial
++variable and $\partial_z^2$. Hall and Ho also formulate a related
++multiplicative conjecture, with operator
++$z^2\partial_z^2-(N-2)z\partial_z-N$
++(Conjecture~1.8 and Section~6).
++The CUE evolution here uses the angular variable:
++$\partial_\theta^2=-(w\partial_w)^2$ for $w=e^{i\theta}$, with
++the factor $w^{-N/2}$ in the real characteristic polynomial.
++\citet[Section~2.5.2, Theorem~2.16]{Kabluchko2024}
++already proves an empirical-root limit for trigonometric polynomials
++under $e^{-\sigma^2\partial_\theta^2/(2N)}$, at scale $N^{-1}$,
++in the direction preserving real roots. Theorem~\ref{thm-cue-collisions}
++concerns the opposite heat direction and controls the first finitely
++many angular collisions at scale $N^{-8/3}$.
++
++The determinantal and Palm kernels are established structures. \citet[Sections~2 and~4, gap-ratio subsection]{Nishigaki2026} treats consecutive CUE spacings and their ratio using Janossy densities, including finite-size corrections. Theorem~\ref{thm-cue-labels} adds an explicitly defined global phase and proves its independence jointly with a local spacing. The continuous-density local limit for distant sine-process neighbors is already proved by \citet[Theorem~1 and Section~3, ``Conditioning with fixed eigenvalues'']{ForresterLebowitz2014}; only its Fourier and sign consequences are derived here. The determinant continuity input for the numerical enclosure is classical and is stated by \citet[Section~4, equation~(4.1)]{Bornemann2010}.
+ 
+ \begin{center}\small
+ \begin{tabular}{p{0.27\textwidth}p{0.65\textwidth}}
+@@ -189,6 +233,7 @@
+ Phase and gap & Theorem~\ref{thm-cue-labels}: a joint product limit with an explicit sign correlation.\\
+ Distant labels & Forrester--Lebowitz's known local limit, followed by Corollary~\ref{cor-cue-distant-labels}.\\
+ Adjacent probability & Theorem~\ref{thm-cue-agreement}: an alternating Fredholm identity and rigorous finite-dimensional enclosure.\\
++Empirical balance & Theorem~\ref{thm-cue-empirical-balance}: a uniform two-point Palm estimate and a mean-square power bound.\\
+ \bottomrule
+ \end{tabular}
+ \end{center}
+@@ -200,7 +245,9 @@
+ 
+ For Theorem~\ref{thm-cue-collisions}, a three-point determinantal estimate excludes clusters of three on a scale larger than the extreme gaps. It bounds every complementary inverse-square sum. The resulting pair and singleton disks remain disjoint under heat flow and contain all $N$ roots. This last count is essential after the first collision, when an argument based only on real-root velocities would no longer apply. The Ben Arous--Bourgade process can then be mapped by squaring its gap coordinate.
+ 
+-For Theorem~\ref{thm-cue-labels}, even phase Fourier modes vanish by rotation. Odd modes contain an interval-parity jump. The compressed multiplication operator loses a logarithmically growing amount of Hilbert--Schmidt mass outside the CUE projection; its determinant therefore vanishes. Inserting a bounded local count observable changes that mass by only a bounded amount. This proves the required joint limit. For Theorem~\ref{thm-cue-agreement}, the Palm gap density is the second derivative of a void probability. Integrating the triangular agreement function twice produces the alternating series. Taylor approximation of the Fourier-feature operator then makes the numerical error explicit.
++For Theorem~\ref{thm-cue-labels}, even phase Fourier modes vanish by rotation. Odd modes contain an interval-parity jump. The squared Hilbert--Schmidt leakage outside the CUE projection grows logarithmically; the compressed multiplication determinant therefore vanishes. Inserting a bounded local count observable changes the corresponding norm by a bounded amount. This proves the required joint limit. For Theorem~\ref{thm-cue-agreement}, the Palm gap density is the second derivative of a void probability. Integrating the triangular agreement function twice produces the alternating series. Taylor approximation of the Fourier-feature operator then makes the numerical error explicit.
++
++For Theorem~\ref{thm-cue-empirical-balance}, an exact rotation average turns the square-wave labels into an absolutely convergent sum over odd phase harmonics. Each harmonic is a two-point Palm determinant. The symbol has two sign jumps; integrating the projection kernel near both endpoints gives their full logarithmic energy, with a bounded smooth-phase error. The resulting frequency factor is summable against the autocorrelation weights, and its spatial singularity is integrable. This proves the finite-$N$ bound with exponent $2/\pi^2$ uniformly over the stated radii and offsets.
+ \section{The collision of a pair and its complementary divisor}
+ \label{sec-cue-isolated-pair}
+ 
+@@ -269,7 +316,13 @@
+ for small absolute $\kappa$. Cauchy's formula gives the same remainder order for every fixed derivative on a smaller compact set. The correction of order $\kappa$ is even in $w$, and that of order $\kappa^{3/2}$ is odd.
+ 
+ For real $0\le\tau\le1/4$, the polynomial $w^2+2\tau-1/4$ has exactly two roots in $|w|<2$, and its modulus on the boundary is at least $15/4$. Rouch\'e's theorem therefore tracks exactly two roots of $J$ in the moving disk. Likewise $J_w=2w+O(\kappa)$ has exactly one zero there. Since $J_{ww}=2+O(\kappa)$, this critical point is a real analytic function $w_*(\tau)$. Evaluating $J_w$ at zero and using the parity just noted gives
+-$w_*(\tau)=O(\kappa^{3/2})$.
++$w_*(\tau)=O(\kappa^{3/2})$. Taylor's formula then gives
++\[
++ J(\tau,w_*(\tau))-J(\tau,0)
++ =J_w(\tau,0)w_*(\tau)+O(w_*(\tau)^2)=O(\kappa^3).
++\]
++Thus the odd cubic term changes the critical value only within the stated
++$O(\kappa^2)$ remainder.
+ 
+ The critical value $D(\tau)=J(\tau,w_*(\tau))$ satisfies
+ \[
+@@ -467,7 +520,7 @@
+ \]
+ For a contraction multiplier $w$, the operator
+ $I-(QwQ)^*(QwQ)$ is the sum of $Q(1-|w|^2)Q$ and
+-$Qw^*(1-Q)wQ$. Its determinant therefore has the same bound as
++$Qw^*(1-Q)wQ$. The determinant of $QwQ$ therefore has the same bound as
+ \eqref{eq-cue-leakage} with exponent at least
+ \[
+  \bigl(\|(1-Q)u_xQ\|_{\rm HS}-2\sqrt s\bigr)_+^2.
+@@ -505,6 +558,179 @@
+ probability $1-d_2(v)$. Their discontinuity sets have zero limiting
+ measure, which completes the proof.
+ \end{proof}
++\section{A uniform two-point estimate and empirical balance}
++\label{sec-cue-empirical-proof}
++We prove Theorem~\ref{thm-cue-empirical-balance} by a finite-dimensional
++estimate that keeps every Fourier mode and both sign discontinuities.
++
++\begin{proof}[Proof of Theorem~\ref{thm-cue-empirical-balance}]
++Put $p=2/\pi^2$, $H=r_0/(1-r_0)$ and
++$g_r(t)=\Im\log(1-re^{it})$. The convergent power series gives
++$\|g_r'\|_\infty\le H$ for all $r\le r_0$.
++Write $f(w)=\operatorname{sgn}\sin(\pi w)$ and
++$M_N=N^{-1}\sum_i f(W_{N,i})$.
++
++\paragraph{Rotation and the exact harmonic weights.}
++Rotate a fixed configuration through $t\in[0,2\pi)$ and follow its
++physical points. If $q(t)$ angles cross the chosen cut, the coordinate
++at each point changes by the same amount
++$q(t)-Nt/(2\pi)$. For a point crossing the cut, the index decrement
++by $N$ cancels the angle decrement by $2\pi$. Its exterior phase
++is unchanged. Since $q(t)$ is an integer, it multiplies every sign
++by the same factor $(-1)^{q(t)}$, which disappears on squaring.
++The squared empirical mean is one-periodic in a common phase shift.
++Haar rotation invariance therefore gives
++\begin{equation}\label{eq-cue-rotation-square}
++ \mathbb E M_N^2=\mathbb E\int_0^1
++       \left\{\frac1N\sum_i f(W_{N,i}-u)\right\}^2du.
++\end{equation}
++In particular this second moment is exactly independent of $\alpha$.
++For a fixed configuration each coordinate can be an integer at only
++finitely many rotation angles. Thus every label is almost surely
++nonzero. The same argument makes a uniformly marked coordinate
++uniform modulo one, so for every integrable one-periodic $h$,
++\begin{equation}\label{eq-cue-uniform-mod-one}
++ \mathbb E h(W_{N,I})=\int_0^1h(u)\,du.
++\end{equation}
++
++The square wave has the triangular autocorrelation
++\[
++ R(s)=\int_0^1f(u)f(u+s)\,du=1-2d_2(s)
++ =\frac8{\pi^2}\sum_{\substack{k\ge1\\k\ \mathrm{odd}}}
++                         \frac{\cos(\pi ks)}{k^2}.
++\]
++The Fourier coefficients follow by integrating the two linear pieces
++of the triangular function. The series is absolutely convergent and
++its coefficients sum to one. With $S_k=\sum_i e^{i\pi kW_{N,i}}$,
++equation~\eqref{eq-cue-rotation-square} becomes
++\begin{equation}\label{eq-cue-all-harmonics}
++ \mathbb E M_N^2=\frac8{\pi^2N^2}
++       \sum_{\substack{k\ge1\\k\ \mathrm{odd}}}
++                          \frac{\mathbb E|S_k|^2}{k^2}.
++\end{equation}
++Absolute convergence justifies the finite point sums and expectation;
++the last displayed summands are nonnegative.
++
++\paragraph{The two-point Palm determinant.}
++Use the CUE projection $P=P_N$ on
++$L^2([0,2\pi),d\theta)$ with kernel
++\[
++ P_N(x,y)=\frac1{2\pi}\sum_{j=0}^{N-1}e^{ij(x-y)},\qquad
++ |P_N(x,y)|^2=\frac{\sin^2(N(x-y)/2)}{4\pi^2\sin^2((x-y)/2)}.
++\]
++Conditioning on distinct eigenangles $x,y$ removes their two
++evaluation vectors: the reduced Palm process has the orthogonal
++projection $Q\le P$ of rank $N-2$. This follows from the Schur
++complement of the two rows in the CUE density determinant. The vectors
++are independent because constant and linear polynomials distinguish
++two distinct circle points. The density of the remaining points and
++finite determinant expansion give, for any bounded multiplier $u$,
++$\mathbb E_Q\prod u(\theta)=\det(QuQ|_{\operatorname{ran}Q})$.
++
++Let $I=(x,y)$ be the positively oriented arc, $d=|I|$ and
++$d_*=\min(d,2\pi-d)$. For odd $k$, the unwrapped index difference
++is one plus the number of unmarked points in $I$. Hence
++\begin{equation}\label{eq-cue-two-palm-mode}
++ \left|\mathbb E^{x,y} e^{i\pi k(W_y-W_x)}\right|
++ =|\det(QuQ|_{\operatorname{ran}Q})|,
++ \quad
++ u(\theta)=(-1)^{\mathbf1_I(\theta)}
++ e^{-ik[g_r(y-\theta)-g_r(x-\theta)]}.
++\end{equation}
++The marked points themselves contribute only a deterministic phase
++of modulus one. The offset cancels. The smooth phase of $u$ has
++derivative bounded by $2kH$.
++
++For a finite-rank projection $V$ and a multiplier of modulus one put
++$\mathcal D_V(u)=\operatorname{rank}V-\|VuV\|_{\rm HS}^2$.
++The squared singular values of $VuV$ lie in $[0,1]$, whence
++\[
++ |\det(VuV|_{\operatorname{ran}V})|
++ \le e^{-\mathcal D_V(u)/2}.
++\]
++Writing $P=Q+(P-Q)$ orthogonally, the squared Hilbert--Schmidt norm
++of $PuP$ is the sum of its four block norms. It follows that
++$\mathcal D_Q(u)\ge\mathcal D_P(u)-2$. Also the projection identity
++and $|u|=1$ give
++\begin{equation}\label{eq-cue-jump-energy}
++ \mathcal D_P(u)=\frac12\iint
++        |u(v)-u(w)|^2|P_N(v,w)|^2\,dv\,dw.
++\end{equation}
++These facts cost at most a factor $e$ under Palm conditioning,
++uniformly even when the two marked points approach each other.
++
++\paragraph{Both endpoint energies.}
++Choose
++\[
++ \ell=\min\left\{d_*/4,\,[8k(1+H)]^{-1}\right\}.
++\]
++Across either jump take points at positive distances $a,b$ from its
++endpoint with $a+b=s\le\ell$. These two triangular regions, and
++their reversed orientations, are disjoint. If $\psi$ is the smooth
++phase of $u$, the opposite signs give
++\[
++ |u(v)-u(w)|^2=4\cos^2((\psi(v)-\psi(w))/2)
++                        \ge4-4k^2H^2s^2.
++\]
++In~\eqref{eq-cue-jump-energy} the two orientations cancel the factor
++one half, and integration over $a+b=s$ contributes a factor $s$.
++Using $\sin(s/2)\le s/2$ for the positive term and
++$|P_N(v,w)|^2\le C/s^2$ for the error gives
++\[
++ \mathcal D_P(u)\ge\frac8{\pi^2}\int_0^{N\ell}
++                \frac{\sin^2(t/2)}t\,dt-Ck^2H^2\ell^2.
++\]
++The error is bounded absolutely. For all $X\ge0$,
++\[
++ \int_0^X\frac{\sin^2(t/2)}t\,dt\ge\tfrac12\log(1+X)-C:
++\]
++for $X\le1$ use nonnegativity, and otherwise write
++$2\sin^2(t/2)=1-\cos t$ and integrate $\cos t/t$ by parts
++on $[1,X]$. Therefore
++\begin{equation}\label{eq-cue-two-palm-leakage-rate}
++ \mathcal D_P(u)\ge\frac4{\pi^2}\log(1+N\ell)-C.
++\end{equation}
++There is no logarithmic loss in its coefficient. Since $d_*\le\pi$,
++$\ell\ge d_*/[8\pi k(1+H)]$. Combining the last bound with
++the determinant inequality proves
++\begin{equation}\label{eq-cue-all-odd-modes}
++ \left|\mathbb E^{x,y}e^{i\pi k(W_y-W_x)}\right|
++ \le C_{r_0}k^p(1+Nd_*)^{-p},
++ \qquad p=2/\pi^2,\quad k\ge1\text{ odd}.
++\end{equation}
++The estimate holds for every mode, without restricting $k$ relative
++to $N$; its right side may exceed one.
++
++\paragraph{Summation and the empirical bound.}
++The two-point intensity satisfies
++$\rho_{2,N}(x,y)\le N^2/(4\pi^2)$. Campbell's formula and
++\eqref{eq-cue-all-odd-modes} give
++\[
++ \frac1{N^2}\mathbb E|S_k|^2
++ \le\frac1N+C_{r_0}k^p
++   \iint(1+Nd_{\mathbb T}(x,y))^{-p}\,dx\,dy
++ \le\frac1N+C_{r_0}k^pN^{-p}.
++\]
++Here the last double integral is $4\pi\int_0^\pi(1+Nt)^{-p}dt$;
++it is $O(N^{-p})$ because $p<1$. Inserting this estimate into
++\eqref{eq-cue-all-harmonics} yields
++\begin{equation}\label{eq-cue-empirical-explicit-bound}
++ \mathbb E M_N^2\le\frac1N+
++ C_{r_0}N^{-p}\sum_{\substack{k\ge1\\k\ \mathrm{odd}}}k^{p-2}
++ \le C_{r_0}N^{-2/\pi^2}.
++\end{equation}
++The series converges because $p<1$. Every bound is uniform in the
++specified radii and offsets. Almost surely $M_N=2L_N-1$, so the
++mean-square conclusion follows, and Chebyshev's inequality gives
++the probability bound.
++\end{proof}
++
++The two-Palm subspace is also
++$(z-e^{ix})(z-e^{iy})\mathbb C[z]_{\le N-3}$ inside
++$\mathbb C[z]_{\le N-1}$, with its circle inner product. The proof
++uses its orthogonal projection and codimension two. It makes no
++claim about the optimal exponent or an arithmetic analogue.
++
+ \section{Distant signs from the known spacing local limit}
+ The continuous-density local limit of Forrester and Lebowitz supplies the fixed-frequency information needed for signs separated by many eigenangles.
+ 
+@@ -576,87 +802,177 @@
+  \qquad \operatorname{Tr}(T_pT_p^*)\le s(1+R)^2.
+ \]
+ The trace-class determinant perturbation inequality of
+-\citet[Section~4, first displayed perturbation bound]{Bornemann2010}
++\citet[Section~4, equation~(4.1)]{Bornemann2010}
+ therefore gives the conservative error
+ \[
+  |E(s)-\det(I-T_pT_p^*)|
+- \le\delta\exp\{1+s+s(1+R)^2\}.
++ \le\delta\exp\{1+s(1+R)^2\}.
+ \]
+ Here $\|\cdot\|_1$ denotes trace norm, the sum of singular values.
+ 
+-The finite calculation uses orthonormal Legendre polynomials
+-$L_n(u)=\sqrt{2n+1}\,P_n(2u)$ on $[-1/2,1/2]$. Their exact
+-moments follow from Rodrigues' identity
+-$P_n(2u)=n!^{-1}(d/du)^n(u^2-1/4)^n$.
+-After $n$ integrations by parts, the remaining beta integral gives
+-\[
+- M_{kn}:=\int_{-1/2}^{1/2}u^kL_n(u)du
+- =\frac{\sqrt{2n+1}\,k!}
+-        {2^k(k-n)!!(k+n+1)!!}
+-\]
+-when $k\ge n$ and $k-n$ is even, and zero otherwise.
+-The convention is $0!!=(-1)!!=1$. For the nonzero case the intermediate integral is
+-\[
+- \frac{\sqrt{2n+1}\,k!}{n!(k-n)!}
+- \int_{-1/2}^{1/2}u^{k-n}(1/4-u^2)^n\,du,
+-\]
+-which evaluates to the displayed moment.
+-The matrix of the truncated feature map, divided by $\sqrt s$, is
+-\[
+- T^{(p)}_{mn}=\sum_{k=0}^p
+-                 \frac{(2\pi is)^k}{k!}M_{km}M_{kn}.
+-\]
+-Its even block is real and its odd block purely imaginary, so its
+-Gram determinant is the product of two real determinants. This
+-provides a finite expression using rational numbers, square roots
+-and $\pi$, with no quadrature. Ball arithmetic at 180 decimal digits,
+-with $p=110$, evaluates $E(1),\ldots,E(7)$ and enlarges every ball
+-by the analytic error just proved. The alternating sums through
+-seven and six give, respectively, the asserted lower and upper
+-bounds. The program \emph{Certified CUE agreement}, its complete ball intervals and exact reproduction command are available at \url{\workbenchurl}. The mathematical enclosure is the finite expression and analytic bound proved here.
++For the finite expression rescale to $[-1,1]$ with probability
++measure $dx/2$. The feature kernel becomes
++$\sqrt{s}e^{ihxy}$, with $h=\pi s/2$ as above. For each parity
++$\epsilon\in\{0,1\}$ index by $i,j=\epsilon,\epsilon+2,\ldots\le p$
++and set
++\[
++ G_{ij}=\frac1{i+j+1},\qquad
++ V_{ii}=(-1)^{(i-\epsilon)/2}\frac{h^i}{i!}.
++\]
++Here $G$ is the exact Gram matrix of these monomials. Odd and even
++blocks are orthogonal. The truncated feature map in a parity block
++has the factor $\mathrm{i}^{\epsilon}V$, whose scalar phase cancels against
++its adjoint. Sylvester's determinant identity therefore gives
++\[
++ \det(I-T_pT_p^*)=
++ \prod_{\epsilon=0}^1\det(I-sV_\epsilon G_\epsilon
++                                      V_\epsilon G_\epsilon).
++\]
++This is a finite expression using rational arithmetic and $\pi$,
++with no quadrature or tabulated spacing data.
++
++To control the remaining integer series, the positive block operator
++$I-K$ on two adjacent intervals and its Schur complement give
++\[
++ E(s+t)\le E(s)E(t).
++\]
++Indeed the complementary Schur block is its diagonal block minus a
++positive operator, so its determinant is no greater than the
++unconditioned diagonal determinant. Finite-rank approximation gives
++the same inequality for these trace-class compressions. The sine
++compression has no eigenvalue one: such an eigenfunction would be
++both compactly supported and band limited, contradicting the entire
++Fourier transform of a compactly supported function. The determinants
++are consequently positive; alternatively the Schur inequality
++follows by positive regularization and a limit. Thus
++$E(8+j)\le E(8)E(1)^j$, and, with
++$S_7=1-2\sum_{n=1}^7(-1)^{n+1}E(n)$,
++\[
++ |A_{\rm adj}-S_7|\le\frac{2E(8)}{1-E(1)}.
++\]
++Ball arithmetic at $768$ bits with $p=128$ gives blocks of sizes
++$65$ and $64$ and encloses $E(1),\ldots,E(8)$ after adding the
++analytic determinant error above. That error is less than
++$4.695\times10^{-66}$ even at $s=8$. The resulting bounds are
++\[
++ \frac{2E(8)}{1-E(1)}<4.231\times10^{-35},\qquad
++ A_{\rm adj}\in
++ [0.6665466018372107200719020708703782
++                       \mathbin{\pm}6.03\times10^{-35}].
++\]
++This last interval lies strictly inside both endpoints in the theorem.
++The program \emph{Certified CUE agreement}, its two independently
++written finite-determinant implementations and the reproduction
++commands are available at \url{\workbenchurl}. The mathematical
++enclosure is the finite expression, interval evaluation and analytic
++error and tail bounds proved here.
+ \end{proof}
+ \section{What remains open for the Riemann zeros}
+-The deterministic statement has a direct conditional application at any simple pair of completed zeta zeros. In the heat coordinate of this series, put
++The deterministic statement applies to each adjacent simple pair of completed zeta zeros with sufficiently small complementary inverse-square mass. In the heat coordinate of this series, put
+ \[
+  \xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),
+  \qquad f(z)=\tfrac18\xi(\tfrac12+iz/2).
+ \]
+-The function $f$ is real entire of order one. The stipulated zero-location input \citep[p.~1]{alpoge} makes its zeros real; a zeta ordinate $\gamma$ corresponds to $z=2\gamma$. For any adjacent simple pair satisfying the smallness condition of Theorem~\ref{thm-cue-isolated-pair}, that theorem gives its local heat collision and full complementary-divisor correction.
+-
+-The probabilistic conclusion requires further arithmetic input. A transfer of Theorem~\ref{thm-cue-collisions} would need a marked extreme-gap limit for the zeta zeros, quantitative bounds on the complementary inverse-square sums for those pairs, and a proof that the resulting local disks exhaust all early collisions in the chosen height window. A usual fixed-scale pair-correlation statement does not by itself provide these three conclusions. No such arithmetic extreme-gap or exhaustion theorem is established here.
++The function $f$ is real entire of order one. Alp\"oge's theorem \citep[p.~1]{alpoge} makes its zeros real; a zeta ordinate $\gamma$ corresponds to $z=2\gamma$. For any adjacent simple pair satisfying the smallness condition of Theorem~\ref{thm-cue-isolated-pair}, that theorem gives its local heat collision and full complementary-divisor correction.
++
++Three arithmetic estimates remain open in this setting: a marked extreme-gap limit for the zeta zeros, quantitative bounds on the complementary inverse-square sums for those pairs, and exhaustion of all early collisions by the resulting local disks in a chosen height window. These are precisely the inputs used by the transfer argument in Section~\ref{sec-cue-collisions-proof}; no arithmetic versions of these inputs are established here.
+ 
+ For the phase labels, letting $r$ approach one with $N$ is a separate problem: the derivative bound in the proof of Theorem~\ref{thm-cue-labels} is uniform only on compact subsets of $[0,1)$. A simultaneous limit with the neighbor separation $j$ growing with $N$ would also require new quantitative estimates. Neither extrapolation is part of the present theorems.
+ 
+ \section*{Method and availability}
+-The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. Separate instances of the same model independently re-proved the four principal mathematical statements from their statements, including the analytic certificate error. The finite ball calculation was rerun separately. Complete proof readings, comparison with opened primary sources, and visual inspection of every PDF page were also performed. These are same-model checks. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed $E(1),\ldots,E(8)$ and the adjacent probability by Gauss--Legendre quadrature at 60 digits, checked the expansion of Theorem~\ref{thm-cue-isolated-pair} on explicit polynomials, and compared the label and collision statements with simulated Haar matrices. No human has checked this paper.
+-
+-The text is dedicated to the public domain under CC0 1.0. Programs, numerical certificates and check records are in the workbench at \url{\workbenchurl}; the index of the records is at \url{\recordurl}. The proofs of all new assertions are contained in this paper.
++\addcontentsline{toc}{section}{Method and availability}
++The mathematics and text are AI-produced. The earlier version was produced
++by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. This revision was produced by
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026.
++Separate instances of the same model reconstructed the five principal
++statements from their statements before reading the corresponding
++producing proofs. The complete early-collision reconstruction used a
++separate instance from the phase and numerical reconstructions.
++The empirical exponent $2/\pi^2$ was independently derived from its
++statement by another instance and then separately refereed. These
++are same-model checks; the records specify their exact scopes and
++source-exposure boundaries. The complete proofs and their external
++inputs were also read as a separate referee. No human or general
++formal verification is claimed.
++
++The interval computation was independently implemented with both
++orthogonal-polynomial and monomial Gram matrices. The stronger
++printed enclosure uses degree $128$ and $768$ Arb bits, including
++the geometric tail bound; its initially empty-folder replay gave
++identical output. A separate definition-based program applies the
++heat operator to literal cubic polynomials and a two-angle sine
++product, and constructs finite Palm Toeplitz compressions by direct
++Fourier integration. It requires the incorrect heat sign, an
++incorrect second collision coefficient, and a constant-phase surrogate
++to fail their respective controls. Two-point Palm compressions are
++also formed directly from their evaluation-vector Gram matrices.
++The 69 finite checks are
++normalization and implementation evidence, not proofs of the random
++matrix limits. Programs were rerun from an otherwise empty directory
++containing only the delivered program files, and every page of the
++compiled revision was visually inspected.
++
++The posted version was checked by Claude Opus~5.5 (Anthropic), effort max,
++on 30 November 2026; its record reports proof and page readings, quadrature,
++polynomial expansion checks and Haar-matrix comparisons. On 2 December
++2026 the same named model and setting checked the adjacent probability
++and the empirical-label numerics; that reading did not cover the
++collision theorems. The present review by GPT-6 Astra (OpenAI), ChatGPT Pro
++mode, on 2 December 2026 checked every proof, independently reconstructed
++the isolated-pair theorem from its statement, obtained a separate targeted
++check of its critical-value remainder, reran the heat, Palm and empirical
++controls and the rigorous adjacent-probability certificate, clarified the
++prior-version credit and corrected the model descriptions and records.
++
++The text is dedicated to the public domain under CC0 1.0. Programs, numerical certificates and check records accompany the work at \url{\workbenchurl}; the permanent record registry is \url{\recordurl}. The proofs of all new assertions are contained in this paper.
+ 
+ \begin{thebibliography}{99}
++\clubpenalty=10000\widowpenalty=10000\brokenpenalty=10000
++% Stage 2 verification: verified, 2026-12-02; page1.
+ \bibitem[Alp\"oge(2026)]{alpoge}
+-Alp\"oge, L. (2026, November 20). [Untitled note announcing a proof of the Riemann hypothesis]. \url{https://alpo.ge/remark.pdf}. Zero-location statement, p.~1; taken as input.
+-
+-\bibitem[Anonymous(2026)]{Anonymous2026}
+-Anonymous. (2026, November 14). \emph{Log-concavity and positive dependence in Sine-$\beta$ and Hua--Pickrell processes} (Version 0.1.0-candidate). Evidence Press. \url{https://doi.org/10.5281/zenodo.24233404}. Theorem~2.1 and Section~9. Primary manuscript: \url{https://github.com/ipitchford/sine-beta-log-concavity/blob/main/manuscript.tex}.
+-
++Alp\"oge, L. (2026). [Announcement of a proof of the Riemann hypothesis
++and Dirichlet GRH]. \url{https://alpo.ge/remark.pdf}. Untitled note;
++the bracketed description is editorial. Zero-location statement,
++p.~1; taken as input.
++
++% Stage 2 verification: verified, 2026-12-02; Section1 planar theorem, source label ThmPlanar.
+ \bibitem[Assiotis(2026)]{Assiotis2026}
+ Assiotis, T. (2026). \emph{On the heat flow conjecture for random matrices} (arXiv:2608.05185, Version~2). \url{https://arxiv.org/abs/2608.05185}. Section~1, planar-target theorem.
+ 
++% Stage 2 verification: verified, 2026-12-02; Theorem1.1 and Corollary1.2; journal pp2650–2651.
+ \bibitem[Ben Arous and Bourgade(2013)]{ben-arous-bourgade}
+ Ben Arous, G., \& Bourgade, P. (2013). Extreme gaps between eigenvalues of random matrices. \emph{The Annals of Probability, 41}(4), 2648--2681. \url{https://doi.org/10.1214/11-AOP710}. Theorem~1.1, p.~2650; Corollary~1.2, p.~2651.
+ 
++% Stage 2 verification: verified, 2026-12-02; Section4 equation(4.1), source label eq:perturb0.
+ \bibitem[Bornemann(2010)]{Bornemann2010}
+-Bornemann, F. (2010). On the numerical evaluation of Fredholm determinants. \emph{Mathematics of Computation, 79}(270), 871--915. \url{https://doi.org/10.1090/S0025-5718-09-02280-7}. Section~4, first displayed perturbation bound.
+-
++Bornemann, F. (2010). On the numerical evaluation of Fredholm determinants. \emph{\mbox{Mathematics} of Computation, 79}(270), 871--915. \url{https://doi.org/10.1090/S0025-5718-09-02280-7}. Section~4, equation~(4.1).
++
++% Stage 2 verification: verified, 2026-12-02; Definition1 and Theorem1; pp109–110.
+ \bibitem[Csordas et~al.(1994)]{csv}
+ Csordas, G., Smith, W., \& Varga, R.~S. (1994). Lehmer pairs of zeros, the de Bruijn--Newman constant $\Lambda$, and the Riemann hypothesis. \emph{Constructive Approximation, 10}, 107--129. \url{https://doi.org/10.1007/BF01205170}. Definition~1 and Theorem~1, pp.~109--110.
+ 
++% Stage 2 verification: verified, 2026-12-02; Theorem1; Section3 Conditioning with fixed eigenvalues, final bulk-spacing paragraph.
+ \bibitem[Forrester and Lebowitz(2014)]{ForresterLebowitz2014}
+ Forrester, P.~J., \& Lebowitz, J.~L. (2014). Local central limit theorem for determinantal point processes. \emph{Journal of Statistical Physics, 157}, 60--69. \url{https://doi.org/10.1007/s10955-014-1071-2}. Theorem~1 and Section~3, ``Conditioning with fixed eigenvalues.''
+ 
+-\bibitem[Hall and Ho(2022)]{HallHo2022}
+-Hall, B.~C., \& Ho, C.-W. (2022). \emph{The heat flow conjecture for polynomials and random matrices} (arXiv:2202.09660). \url{https://arxiv.org/abs/2202.09660}. Section~1, general conjecture for high-degree polynomials; current primary source consulted.
+-
++% Stage 2 verification: verified, 2026-12-02; Conjectures1.4 and1.8; Section6.
++\bibitem[Hall and Ho(2025)]{HallHo2022}
++Hall, B.~C., \& Ho, C.-W. (2025). The heat flow conjecture for polynomials and random matrices. \emph{Letters in Mathematical Physics, 115}(3), Article~60. Primary version consulted: \url{https://arxiv.org/abs/2202.09660v4}. Conjectures~1.4 and~1.8; Section~6.
++
++% Stage 2 verification: verified, 2026-12-02; Theorem2.6; Section2.3 Conjecture2.14; Section6.4.
++\bibitem[Hall et~al.(2025)]{HHJK2025}
++Hall, B.~C., Ho, C.-W., Jalowy, J., \& Kabluchko, Z. (2025).
++Zeros of random polynomials undergoing the heat flow.
++\emph{Electronic Journal of Probability, 30}, Article~159, 1--55.
++\url{https://doi.org/10.1214/25-EJP1421}.
++Primary version consulted: \url{https://arxiv.org/abs/2308.11685v2}.
++Theorem~2.6; Sections~2.3 and~6.4.
++
++% Stage 2 verification: verified, 2026-12-02; Section2.5.2 Theorem2.16.
++\bibitem[Kabluchko(2024)]{Kabluchko2024}
++Kabluchko, Z. (2024). \emph{Lee--Yang zeroes of the Curie--Weiss ferromagnet, unitary Hermite polynomials, and the backward heat flow} (arXiv:2203.05533, Version~3). \url{https://arxiv.org/abs/2203.05533v3}. Section~2.5.2, Theorem~2.16.
++
++% Stage 2 verification: verified, 2026-12-02; Sections2 and4; consecutive-spacing and ratio formulas.
+ \bibitem[Nishigaki(2026)]{Nishigaki2026}
+ Nishigaki, S.~M. (2026). Distributions of consecutive level spacings of circular unitary ensemble and their ratio: Finite-size corrections and Riemann $\zeta$ zeros. \emph{Progress of Theoretical and Experimental Physics, 2026}(2), 023A02. Primary source: \url{https://arxiv.org/abs/2507.10193}. Sections~2 and~4, gap-ratio subsection.
+ \end{thebibliography}

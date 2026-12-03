@@ -1,0 +1,13 @@
+key	url	locator	verification	use
+alpoge	https://alpo.ge/remark.pdf	page 1	verified	Untitled announcement; real-divisor input only. Opened through web retrieval; direct raw fetch returned403.
+ben-arous-bourgade	https://arxiv.org/src/1010.1294	Theorem 1.1 and Corollary 1.2; journal pp. 2650–2651	verified	Marked extreme-gap intensity u²du/(24pi) db/(2pi) and joint minimum-gap limits.
+csv	https://www.math.kent.edu/~varga/pub/paper_206.pdf	Definition 1 and Theorem 1; pp. 109–110	verified	Definition of g over all remaining signed zeros; bound ((1−5delta²g/4)^(4/5)−1)/(8g). Pages visually inspected.
+ForresterLebowitz2014	https://arxiv.org/src/1311.7126	Theorem 1; Section 3 Conditioning with fixed eigenvalues, final bulk-spacing paragraph	verified	Continuous neighbor-spacing LCLT under Palm conditioning and logarithmic variance scale; gives the distant-sign input.
+Bornemann2010	https://arxiv.org/src/0804.2543	Section 4 equation(4.1), source label eq:perturb0	verified	Trace-norm determinant perturbation with exp(1+max(trace norms)). The2010 erratum concerns Lemma4.1, not this equation.
+HallHo2022	https://arxiv.org/src/2202.09660v4	Conjectures1.4 and 1.8; Section 6	verified	Macroscopic additive and multiplicative heat programs; multiplicative operator z²D²−(N−2)zD−N is stated explicitly.
+HHJK2025	https://arxiv.org/src/2308.11685v2	Theorem 2.6; Section 2.3 Conjecture 2.14; Section 6.4	verified	Empirical-root limit for independent coefficients; actual Haar characteristic-polynomial extension appears in the stated conjecture; Haar free-probability example located.
+Kabluchko2024	https://arxiv.org/src/2203.05533v3	Section 2.5.2 Theorem 2.16	verified	Angular heat e^(−sigma² Dtheta²/(2N)) at N^−1 scale; real-root preservation and empirical limit.
+Nishigaki2026	https://arxiv.org/src/2507.10193	Sections 2 and4; consecutive-spacing and ratio formulas	verified	Conditioned CUE/Janossy kernels and finite-size gap-ratio corrections; exact local-spacing comparison.
+Assiotis2026	https://arxiv.org/src/2608.05185v2	Section 1 planar theorem, source label ThmPlanar	verified	Convergent scalar plus independent elliptic-Gaussian source, planar-target empirical-zero result.
+Bornemann2010 erratum	https://www-m3.ma.tum.de/bornemann/errata/FredDetErratum.pdf	page 1, corrected Lemma4.1	verified	Adds O(||E||_1²) to the positive-operator condition-number expansion. Checked to ensure it does not affect the certificate.
+prior2612.00030	https://hexagonmath.org/2612.00030v1	Theorems A–D and bibliography	verified	Public source opened and compared with supplied posted TeX; next-version relation carried explicitly.

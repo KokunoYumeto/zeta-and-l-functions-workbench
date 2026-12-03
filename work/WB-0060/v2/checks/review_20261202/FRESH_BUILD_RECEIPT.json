@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-12-02T18:05:22.992521+00:00",
+  "initial_files": [
+    "SER_ALPOGE_I_ZEROS_papers_cue_collisions.tex",
+    "SER_ALPOGE_I_ZEROS_papers_build.py"
+  ],
+  "command": [
+    "python",
+    "SER_ALPOGE_I_ZEROS_papers_build.py",
+    "--repair-runtime",
+    "SER_ALPOGE_I_ZEROS_papers_cue_collisions.tex"
+  ],
+  "exit_code": 0,
+  "record": {
+    "tex": "SER_ALPOGE_I_ZEROS_papers_cue_collisions.tex",
+    "pdf": "SER_ALPOGE_I_ZEROS_papers_cue_collisions.pdf",
+    "pdf_sha256": "7d15a45bbc597587d817772b02210f0dcde7cba6e9ab8a9c156a56d146582802",
+    "tex_sha256": "3bced51a3b8e298615035f3bd0d5ca8dcaec6b3b0259f9be0942a814be570e3b",
+    "largest_overfull_pt": 0,
+    "reference_warnings": [],
+    "passes": 3,
+    "bibtex": false,
+    "result": "PASS"
+  },
+  "rendered_text_identical_to_visually_inspected": true,
+  "pages": 18
+}
