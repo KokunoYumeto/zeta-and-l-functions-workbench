@@ -1,0 +1,58 @@
+{
+  "recorded_utc": "2026-12-02T17:54:39.158802+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "python_flint": "0.9.0",
+  "manifest_entries_verified": 32,
+  "scope": "Fresh offline executions; exact mathematical data compared with archived outputs; timing and runtime metadata excluded from equality.",
+  "records": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/8b137dbc257d/review/E_CXB_08_RIT/computations/portable_replay/oracle/generate_polynomial_oracles.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.21386500100197736,
+      "source_sha256": "3160df8f449c00220ea53a5e8b03106a28bd65dfb0126920d0b803ef0ed9e177",
+      "archived_results_sha256": "3890cf3f82fbd5be02e2843d805703f4a8c66aff58609b9187084752a95aadc5",
+      "fresh_results_sha256": "6eeeb8cfdae81d110feeb7787edbf5c3ca9d1c8483d1283f9f607147f62c518e",
+      "mathematical_data_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/8b137dbc257d/review/E_CXB_08_RIT/computations/portable_replay/suites/flat_math/check_flat.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 3.579407817000174,
+      "source_sha256": "a91d53f54750f2c1030be130fc65181c392d3eb740764631113f761da4bf04cf",
+      "archived_results_sha256": "6d6b452fa4d09e31201e2d567d25b7057929627c3f387fb2b777ec74ae227bce",
+      "fresh_results_sha256": "eb044dbea9c3dcef2b13c22c856a9411fab17d43bac209272e103103fe657115",
+      "mathematical_data_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/8b137dbc257d/review/E_CXB_08_RIT/computations/portable_replay/suites/check_deterministic_local.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.220951461000368,
+      "source_sha256": "3b6df9240e959d70524556f3fbacdbd42dae8ca59014ab12aff855142351fd95",
+      "archived_results_sha256": "41ac77b3ca7e3e0b112a88b67485079dd5e2a9594e47c7a5f2bca4bf6747f940",
+      "fresh_results_sha256": "31080fe972df1689092704e067311feff9915893d964b778faf25953306428cb",
+      "mathematical_data_equal": true
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/8b137dbc257d/review/E_CXB_08_RIT/computations/portable_replay/suites/check_nested_and_degree24.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.7495511239976622,
+      "source_sha256": "40e34ca7ed5aef1067a6a5b6c63031f174dfc564b3fcdb1dafcd41a56096903e",
+      "archived_results_sha256": "a20c83bb891877a910d51b6a45be17829f27699a1ca40393a13b5cb0602c8850",
+      "fresh_results_sha256": "8ba789d89f8f86f0cbc844f3ac0270e0028c8db8c6e0ac5e379b6e85f92c209f",
+      "mathematical_data_equal": true
+    }
+  ],
+  "outcome": "PASS"
+}

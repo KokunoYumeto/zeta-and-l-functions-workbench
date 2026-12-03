@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-02T17:43:38.879182+00:00",
+  "run": "/root/p01_recursion",
+  "type": "Replay of separately written exact resultant oracle generator after targeted code check",
+  "source_sha256": "3160df8f449c00220ea53a5e8b03106a28bd65dfb0126920d0b803ef0ed9e177",
+  "original_output_sha256": "3890cf3f82fbd5be02e2843d805703f4a8c66aff58609b9187084752a95aadc5",
+  "replay_output_sha256": "dac552aa2da99fa66b5f80ae8254c7eb99032e1a5ca63e4ced3b33d7dbadb595",
+  "polynomial_count": 14,
+  "status": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-02T17:39:05.432151+00:00",
+  "executed_by": "/root/p01_recursion; GPT-6 Astra Pro (OpenAI)",
+  "classification": "Replay of separately written code after full targeted code check",
+  "source_sha256": "a91d53f54750f2c1030be130fc65181c392d3eb740764631113f761da4bf04cf",
+  "fixtures_sha256": "7f175dd2cdfe82f9b53bc2efc6f4191eb3617c77162a2c2dbd4392bbb1c939d1",
+  "replay_output": "replay_by_recursion.json",
+  "replay_output_sha256": "c63c9575f16a92a50b571a969e471f2387c24c1f47cdf83588c3ccf895dcd108",
+  "fixture_count": 144,
+  "modular_evaluations": 1152,
+  "elapsed_seconds": 3.698350667953491,
+  "status": "PASS",
+  "note": "The runner writes flat_results.json; this copy preserves the separate replay before the original author refreshes its own archived result."
+}

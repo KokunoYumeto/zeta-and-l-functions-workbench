@@ -1,0 +1,5 @@
+source	url	sha256	locator	actual_check
+Siegel1972	https://matwbn.icm.edu.pl/ksiazki/aa/aa21/aa21140.pdf	fe9e6e8c01470930b8fe722d931b56371f01e5851a3bff1dd622c6b9b51c953b	Section1 printed59-60	Visually opened both pages; arbitrary real field and Satz
+BloemerETH1998	https://www.research-collection.ethz.ch/server/api/core/bitstreams/bd43f0d9-ac27-4ad1-8ab1-04a50dc6f080/content	c4a8f58e727196834827829a1f21af98072c7570026f5ea77e4a91fc35d6594d	Lemma4.6 printed9/PDF10	Read complete statement and proof, checked application
+Shoup1990	https://www.shoup.net/papers/detirred.pdf	00590fb8f0717338530b067626428781991edb840fb74c37cf846f07f50e0644	Theorem5.1 authorprinted7/PDF8	Visually opened theorem; numeric-p polynomial cost
+ShoupBook2008	https://shoup.net/ntb/ntb-v2.pdf	8e1abc54f4510c3f274dfbed07ea602a6a439ee24b2c916e61abe829b402ec06	Section20.6 Exercises20.14-20.17 printed544-545/PDF562-563	Read trace separating-set and deterministic small-characteristic factoring statements

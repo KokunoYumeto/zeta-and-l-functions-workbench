@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-02T17:22:54.200524+00:00",
+  "results": [
+    {
+      "name": "tree",
+      "url": "https://api.github.com/repos/KokunoYumeto/zeta-and-l-functions-workbench/git/trees/main?recursive=1",
+      "bytes": 108155,
+      "sha256": "59d9a12c0e15962aaa491ff3454bc1995b508da3e3d3d35d3a8633b7a0e45db4",
+      "sha": "d9f5b0a5f1572289bda1d7b0d83bdc8f1240b121",
+      "truncated": false,
+      "entries": 387,
+      "relevant_paths": [
+        "work/WB-0009/v1/finite_arithmetic_simplicity_test.pdf",
+        "work/WB-0009/v1/finite_arithmetic_simplicity_test.tex",
+        "work/WB-0018/v0.1/checks/critical_line_sign.py",
+        "work/WB-0123/v1/checks/research/arithmetic_local_independent_review.md",
+        "work/WB-0123/v1/checks/research/endpoint_criterion_final_review.md"
+      ]
+    },
+    {
+      "name": "branches",
+      "url": "https://api.github.com/repos/KokunoYumeto/zeta-and-l-functions-workbench/branches?per_page=100",
+      "bytes": 225,
+      "sha256": "2f4d8f365ad219cfec95a6b34c35729346f99cfddc032cb6e166b448ea798447",
+      "data": [
+        {
+          "name": "main",
+          "commit": {
+            "sha": "d9f5b0a5f1572289bda1d7b0d83bdc8f1240b121",
+            "url": "https://api.github.com/repos/KokunoYumeto/zeta-and-l-functions-workbench/commits/d9f5b0a5f1572289bda1d7b0d83bdc8f1240b121"
+          },
+          "protected": false
+        }
+      ]
+    },
+    {
+      "name": "tags",
+      "url": "https://api.github.com/repos/KokunoYumeto/zeta-and-l-functions-workbench/tags?per_page=100",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "data": []
+    },
+    {
+      "name": "commits",
+      "url": "https://api.github.com/repos/KokunoYumeto/zeta-and-l-functions-workbench/commits?per_page=100",
+      "bytes": 53706,
+      "sha256": "874440c38bbe904bb9b6a320b76f5eef46195bbee486f7131e1290de89029d9c",
+      "commits": [
+        {
+          "sha": "d9f5b0a5f1572289bda1d7b0d83bdc8f1240b121",
+          "date": "2026-12-02T01:47:32Z",
+          "message": "WB-0016 v2: Hexagon's public number of this version is 2 (hexagon:2611.01018v2), not 3\n\nIts internal draft number is 3 because a draft numbered 2 was never publ"
+        },
+        {
+          "sha": "dcb3a25435499ccd38c144cbabd18e9c84cfac46",
+          "date": "2026-12-02T00:14:31Z",
+          "message": "WB-0131 v1: Connes's cutoff trace formula over number fields (hexagon:2612.00155)\n\nDeposited 2 December 2026 (00:14:25 UTC).\n\nCo-Authored-By: Claude Opus 5.5 <n"
+        },
+        {
+          "sha": "e0d6f384e32235964e7332c8a88be8c1deb9a809",
+          "date": "2026-12-02T00:12:47Z",
+          "message": "WB-0123 v1: Connes's cutoff trace formula over the rationals (hexagon:2612.00153)\n\nDeposited 2 December 2026 (00:11:41 UTC).\n\nCo-Authored-By: Claude Opus 5.5 <n"
+        },
+        {
+          "sha": "5934599695729b954b57bbe5d46c7b97a2261bab",
+          "date": "2026-12-02T00:10:05Z",
+          "message": "WB-0058 v2: Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz (hexagon:2612.00031)\n\nDeposited 2 December 2026 (00:10:01 UTC).\n\nCo-Autho"
+        },
+        {
+          "sha": "fd6e73147567581332be500f654003dfb4c87596",
+          "date": "2026-12-02T00:08:28Z",
+          "message": "WB-0016 v2: Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran (hexagon:2611.01018)\n\nDeposited 2 December 2"
+        },
+        {
+          "sha": "43dc5a42a49da94ed5b24ca58dc337b0a8408228",
+          "date": "2026-12-01T00:23:48Z",
+          "message": "WB-0058 v1: A sharper lower bound for windowed Weil forms, after Mori and Montgomery-Taylor (hexagon:2612.00031)\n\nDeposited 1 December 2026 (00:23:44 UTC).\n\nCo-"
+        },
+        {
+          "sha": "f701fb57bb26384f029f03d0b3ed43926fcaf8ed",
+          "date": "2026-12-01T00:22:52Z",
+          "message": "WB-0060 v1: Early heat collisions and phase labels in the circular unitary ensemble, after Ben Arous and Bourgade (hexagon:2612.00030)\n\nDeposited 1 December 202"
+        },
+        {
+          "sha": "5a836ee6202ed8aded99fa2c5b4d7df19b446255",
+          "date": "2026-12-01T00:21:10Z",
+          "message": "WB-0059 v1: CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant (hexagon:2612.00029)\n\nDeposited 1 December 2026 (00:"
+        },
+        {
+          "sha": "48304629c3feb3bf235d066700c992e3b3908e7f",
+          "date": "2026-11-29T10:39:16Z",
+          "message": "WB-0018 v0.1: research note on root numbers as signs of Frobenius traces, and Tate-Shafarevich groups, in the twist families of Birch-Swinnerton-Dyer and of Sel"
+        },
+        {
+          "sha": "e0392f395797c5de3fc89dfd38c18e9d6f21789e",
+          "date": "2026-11-25T13:40:57Z",
+          "message": "Add .gitattributes (* -text), as the other workbenches have\n\nThis is the file the message of the previous commit (22fd9d2) names; that\ncommit held something els"
+        },
+        {
+          "sha": "22fd9d2e26ef7f8f2d4e1c4b7a63eac4999b1a6c",
+          "date": "2026-11-25T13:40:20Z",
+          "message": ".gitattributes: keep every file's bytes as committed, as the other workbenches do\n\nThe manifests hash exact bytes; without this file a checkout with automatic\nl"
+        },
+        {
+          "sha": "dd0c7f81e90c0ed8e15eb1c3334634ec1cb1e76a",
+          "date": "2026-11-25T13:39:53Z",
+          "message": "WB-0016 v1: Hilbert's Nullstellensatz is in AM from a zero-free half-plane, after Koiran\n\nDeposited as hexagon:2611.01018 (Hexagon's version identifier 2611.010"
+        },
+        {
+          "sha": "f3aba2c5f95e32165667c422cef5013da0246f12",
+          "date": "2026-11-24T12:35:15Z",
+          "message": "WB-0009 v1 deposited as hexagon:2611.00996"
+        },
+        {
+          "sha": "84a79998d833074b6f8b1f6fcacb7edd46cad09c",
+          "date": "2026-11-24T12:31:12Z",
+          "message": "Zeta and L-functions workbench: opens with WB-0009 v1, a finite arithmetic test for simplicity of the Riemann zeros, after Suzuki"
+        }
+      ]
+    }
+  ],
+  "conclusion": "No RIT entry, programs, fixture lists or experiment records identified in complete current main tree, sole branch and no tags. Explicit replacement experiments follow D009; no original replay claimed."
+}

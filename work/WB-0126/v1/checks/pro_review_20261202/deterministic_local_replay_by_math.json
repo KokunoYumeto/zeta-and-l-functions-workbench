@@ -1,0 +1,9558 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "GPT-6 Astra Pro (OpenAI), /root/p01_recursion",
+  "classification": "new explicit replacement experiments, not historical replay",
+  "source_sha256": "3b6df9240e959d70524556f3fbacdbd42dae8ca59014ab12aff855142351fd95",
+  "oracle_sha256": "3890cf3f82fbd5be02e2843d805703f4a8c66aff58609b9187084752a95aadc5",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "case_count": 36,
+  "status": "PASS",
+  "field_fixtures": [
+    {
+      "D": 1,
+      "p": 2,
+      "f": 1,
+      "g_low_to_high": [
+        0,
+        1
+      ],
+      "rank": 1,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 2,
+      "p": 3,
+      "f": 2,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "rank": 4,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 3,
+      "p": 2,
+      "f": 2,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "rank": 6,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 4,
+      "p": 3,
+      "f": 2,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "rank": 8,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 5,
+      "p": 2,
+      "f": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "rank": 20,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 6,
+      "p": 5,
+      "f": 2,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "rank": 12,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 7,
+      "p": 2,
+      "f": 3,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "rank": 21,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 8,
+      "p": 3,
+      "f": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "rank": 32,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 9,
+      "p": 2,
+      "f": 6,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "rank": 54,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 10,
+      "p": 3,
+      "f": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "rank": 40,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 11,
+      "p": 2,
+      "f": 10,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "rank": 110,
+      "irreducibility": "Rabin criterion PASS"
+    },
+    {
+      "D": 12,
+      "p": 5,
+      "f": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "rank": 48,
+      "irreducibility": "Rabin criterion PASS"
+    }
+  ],
+  "results": [
+    {
+      "id": "D01_variant0",
+      "D": 1,
+      "variant": 0,
+      "p": 2,
+      "f": 1,
+      "rank": 1,
+      "g_low_to_high": [
+        0,
+        1
+      ],
+      "w": 5,
+      "precision_exponent": 7,
+      "modulus": "128",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-5",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            1
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            3
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D01_variant1",
+      "D": 1,
+      "variant": 1,
+      "p": 2,
+      "f": 1,
+      "rank": 1,
+      "g_low_to_high": [
+        0,
+        1
+      ],
+      "w": 17,
+      "precision_exponent": 19,
+      "modulus": "524288",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-5",
+        "1"
+      ],
+      "added_integer": "131072",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            1
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            3
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          131072
+        ]
+      ],
+      "recovered_integer": "131072",
+      "status": "PASS"
+    },
+    {
+      "id": "D01_variant2",
+      "D": 1,
+      "variant": 2,
+      "p": 2,
+      "f": 1,
+      "rank": 1,
+      "g_low_to_high": [
+        0,
+        1
+      ],
+      "w": 33,
+      "precision_exponent": 35,
+      "modulus": "34359738368",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-10",
+        "1"
+      ],
+      "added_integer": "-8589934592",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            1
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1
+          ],
+          "lifted_unit_root": [
+            3
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          25769803776
+        ]
+      ],
+      "recovered_integer": "-8589934592",
+      "status": "PASS"
+    },
+    {
+      "id": "D02_variant0",
+      "D": 2,
+      "variant": 0,
+      "p": 3,
+      "f": 2,
+      "rank": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 6,
+      "precision_exponent": 8,
+      "modulus": "6561",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "-10",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            0,
+            2695
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D02_variant1",
+      "D": 2,
+      "variant": 1,
+      "p": 3,
+      "f": 2,
+      "rank": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 18,
+      "precision_exponent": 20,
+      "modulus": "3486784401",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "-10",
+        "0",
+        "1"
+      ],
+      "added_integer": "262144",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2
+          ],
+          "lifted_unit_root": [
+            0,
+            2951797766
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            2,
+            0
+          ],
+          "lifted_unit_root": [
+            3486784400,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          262144,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "262144",
+      "status": "PASS"
+    },
+    {
+      "id": "D02_variant2",
+      "D": 2,
+      "variant": 2,
+      "p": 3,
+      "f": 2,
+      "rank": 4,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 34,
+      "precision_exponent": 36,
+      "modulus": "150094635296999121",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          8,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "16",
+        "0",
+        "-40",
+        "0",
+        "1"
+      ],
+      "added_integer": "-17179869184",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            0,
+            59363986845382060
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          150094618117129937,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-17179869184",
+      "status": "PASS"
+    },
+    {
+      "id": "D03_variant0",
+      "D": 3,
+      "variant": 0,
+      "p": 2,
+      "f": 2,
+      "rank": 6,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 7,
+      "precision_exponent": 9,
+      "modulus": "512",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-125",
+        "0",
+        "0",
+        "-87",
+        "0",
+        "0",
+        "-15",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            0,
+            1
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            0,
+            379
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D03_variant1",
+      "D": 3,
+      "variant": 1,
+      "p": 2,
+      "f": 2,
+      "rank": 6,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 19,
+      "precision_exponent": 21,
+      "modulus": "2097152",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-125",
+        "0",
+        "0",
+        "-87",
+        "0",
+        "0",
+        "-15",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "524288",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            127355,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          524288,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "524288",
+      "status": "PASS"
+    },
+    {
+      "id": "D03_variant2",
+      "D": 3,
+      "variant": 2,
+      "p": 2,
+      "f": 2,
+      "rank": 6,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 35,
+      "precision_exponent": 37,
+      "modulus": "137438953472",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          16,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-64000",
+        "0",
+        "0",
+        "-5568",
+        "0",
+        "0",
+        "-120",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-34359738368",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            137438953471,
+            137438953471
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            78129270405,
+            78129270405
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          103079215104,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-34359738368",
+      "status": "PASS"
+    },
+    {
+      "id": "D04_variant0",
+      "D": 4,
+      "variant": 0,
+      "p": 3,
+      "f": 2,
+      "rank": 8,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 8,
+      "precision_exponent": 10,
+      "modulus": "59049",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-3860",
+        "0",
+        "0",
+        "0",
+        "-666",
+        "0",
+        "0",
+        "0",
+        "-20",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            9994,
+            9994
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            0,
+            1
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D04_variant1",
+      "D": 4,
+      "variant": 1,
+      "p": 3,
+      "f": 2,
+      "rank": 8,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 20,
+      "precision_exponent": 22,
+      "modulus": "31381059609",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-3860",
+        "0",
+        "0",
+        "0",
+        "-666",
+        "0",
+        "0",
+        "0",
+        "-20",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "1048576",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            2
+          ],
+          "lifted_unit_root": [
+            3944778439,
+            27436281170
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2
+          ],
+          "lifted_unit_root": [
+            0,
+            31381059608
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          1048576,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "1048576",
+      "status": "PASS"
+    },
+    {
+      "id": "D04_variant2",
+      "D": 4,
+      "variant": 2,
+      "p": 3,
+      "f": 2,
+      "rank": 8,
+      "g_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "w": 36,
+      "precision_exponent": 38,
+      "modulus": "1350851717672992089",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          32,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "65536",
+        "0",
+        "0",
+        "0",
+        "-15810560",
+        "0",
+        "0",
+        "0",
+        "-170496",
+        "0",
+        "0",
+        "0",
+        "-320",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-68719476736",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            2,
+            1
+          ],
+          "lifted_unit_root": [
+            1160129213035707371,
+            190722504637284718
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          1350851648953515353,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-68719476736",
+      "status": "PASS"
+    },
+    {
+      "id": "D05_variant0",
+      "D": 5,
+      "variant": 0,
+      "p": 2,
+      "f": 4,
+      "rank": 20,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 9,
+      "precision_exponent": 11,
+      "modulus": "2048",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-3125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21875",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-57500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-25",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            496,
+            252,
+            958,
+            643
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            208,
+            1972,
+            1434,
+            505
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D05_variant1",
+      "D": 5,
+      "variant": 1,
+      "p": 2,
+      "f": 4,
+      "rank": 20,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 21,
+      "precision_exponent": 23,
+      "modulus": "8388608",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-3125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21875",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-57500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-25",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "2097152",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "lifted_unit_root": [
+            4323539,
+            0,
+            0,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          2097152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "2097152",
+      "status": "PASS"
+    },
+    {
+      "id": "D05_variant2",
+      "D": 5,
+      "variant": 2,
+      "p": 2,
+      "f": 4,
+      "rank": 20,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 37,
+      "precision_exponent": 39,
+      "modulus": "549755813888",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          64,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-104857600000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "22937600000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1884160000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3584000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-137438953472",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            387547358597,
+            428277167754,
+            513825082737,
+            536225721596
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            282754712735,
+            413087884222,
+            471993355299,
+            509176329140
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          412316860416,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-137438953472",
+      "status": "PASS"
+    },
+    {
+      "id": "D06_variant0",
+      "D": 6,
+      "variant": 0,
+      "p": 5,
+      "f": 2,
+      "rank": 12,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 10,
+      "precision_exponent": 12,
+      "modulus": "244140625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4281690",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3137919",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-618280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-16221",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-30",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            3
+          ],
+          "lifted_unit_root": [
+            132984561,
+            188562593
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            2
+          ],
+          "lifted_unit_root": [
+            104712436,
+            209424872
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D06_variant1",
+      "D": 6,
+      "variant": 1,
+      "p": 5,
+      "f": 2,
+      "rank": 12,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 22,
+      "precision_exponent": 24,
+      "modulus": "59604644775390625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4281690",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3137919",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-618280",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-16221",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-30",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "4194304",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            2,
+            3
+          ],
+          "lifted_unit_root": [
+            10256555963781157,
+            49348088811609468
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            4
+          ],
+          "lifted_unit_root": [
+            14426598493384311,
+            45178046282006314
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          4194304,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "4194304",
+      "status": "PASS"
+    },
+    {
+      "id": "D06_variant2",
+      "D": 6,
+      "variant": 2,
+      "p": 5,
+      "f": 2,
+      "rank": 12,
+      "g_low_to_high": [
+        1,
+        1,
+        1
+      ],
+      "w": 38,
+      "precision_exponent": 40,
+      "modulus": "9094947017729282379150390625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          128,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "68719476736",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4597429630402560",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "52645544853504",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-162078392320",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-66441216",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1920",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-274877906944",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            2,
+            4
+          ],
+          "lifted_unit_root": [
+            6233329169104819086481359282,
+            3371711320480355793812327939
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "chosen_residue_root": [
+            2,
+            1
+          ],
+          "lifted_unit_root": [
+            5064273612826113481410596747,
+            7079610315277697930280493686
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          9094947017729282104272483681,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-274877906944",
+      "status": "PASS"
+    },
+    {
+      "id": "D07_variant0",
+      "D": 7,
+      "variant": 0,
+      "p": 2,
+      "f": 3,
+      "rank": 21,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "w": 11,
+      "precision_exponent": 13,
+      "modulus": "8192",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-78125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-11026463",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-966420105",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "152278889",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5622715",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-71505",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-35",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            6232,
+            4580,
+            2177
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            1480,
+            5068,
+            8011
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D07_variant1",
+      "D": 7,
+      "variant": 1,
+      "p": 2,
+      "f": 3,
+      "rank": 21,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "w": 23,
+      "precision_exponent": 25,
+      "modulus": "33554432",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-78125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-11026463",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-966420105",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "152278889",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5622715",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-71505",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-35",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "8388608",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            9183188,
+            26751581,
+            27751046
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            19927324,
+            26545343,
+            8705602
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          8388608,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "8388608",
+      "status": "PASS"
+    },
+    {
+      "id": "D07_variant2",
+      "D": 7,
+      "variant": 2,
+      "p": 2,
+      "f": 3,
+      "rank": 21,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "w": 39,
+      "precision_exponent": 41,
+      "modulus": "2199023255552",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          256,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-43980465111040000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-48494897126967345152",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-33205941961375088640",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "40877053007888384",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-11791688007680",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1171537920",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4480",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-549755813888",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            956860877070,
+            582127917299,
+            1773750492707
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            2121782623258,
+            1708328680369,
+            1464931240129
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          1649267441664,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-549755813888",
+      "status": "PASS"
+    },
+    {
+      "id": "D08_variant0",
+      "D": 8,
+      "variant": 0,
+      "p": 3,
+      "f": 4,
+      "rank": 32,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 12,
+      "precision_exponent": 14,
+      "modulus": "4782969",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-9367948840",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-55934491556",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-106183945240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4907319238",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-46491160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-308132",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-40",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "lifted_unit_root": [
+            215988,
+            3175510,
+            3655902,
+            2983730
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "lifted_unit_root": [
+            2884413,
+            1988914,
+            2308421,
+            3554295
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D08_variant1",
+      "D": 8,
+      "variant": 1,
+      "p": 3,
+      "f": 4,
+      "rank": 32,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 24,
+      "precision_exponent": 26,
+      "modulus": "2541865828329",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-9367948840",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-55934491556",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-106183945240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4907319238",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-46491160",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-308132",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-40",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "16777216",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            521013380151,
+            1717685349584,
+            445257277215,
+            1310377467262
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            1459998402837,
+            255853371803,
+            578899561525,
+            39245489319
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          16777216,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "16777216",
+      "status": "PASS"
+    },
+    {
+      "id": "D08_variant2",
+      "D": 8,
+      "variant": 2,
+      "p": 3,
+      "f": 4,
+      "rank": 32,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 40,
+      "precision_exponent": 42,
+      "modulus": "109418989131512359209",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          512,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "18446744073709551616",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-675031854480797924054794240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-15744159708047484687220736",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-116750482474510046986240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "21076775638241640448",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-779992233410560",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-20193738752",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-10240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-1099511627776",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            35624012656239719374,
+            35176421628939270108,
+            67708763732647558272,
+            89613556499826334651
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          109418988032000731433,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-1099511627776",
+      "status": "PASS"
+    },
+    {
+      "id": "D09_variant0",
+      "D": 9,
+      "variant": 0,
+      "p": 2,
+      "f": 6,
+      "rank": 54,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 13,
+      "precision_exponent": 15,
+      "modulus": "32768",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-1953125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8341540119",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-51842498441130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-38601235001634",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-7886477002500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "127764453996",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-362753610",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1311786",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-45",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            18460,
+            5366,
+            17568,
+            6449,
+            586,
+            18795
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "lifted_unit_root": [
+            9172,
+            29090,
+            8672,
+            4019,
+            15390,
+            13217
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D09_variant1",
+      "D": 9,
+      "variant": 1,
+      "p": 2,
+      "f": 6,
+      "rank": 54,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 25,
+      "precision_exponent": 27,
+      "modulus": "134217728",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-1953125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8341540119",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-51842498441130",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-38601235001634",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-7886477002500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "127764453996",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-362753610",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1311786",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-45",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "33554432",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            28245112,
+            121923620,
+            55886778,
+            46460009,
+            75195981,
+            132169805
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "lifted_unit_root": [
+            75732072,
+            50459884,
+            133910126,
+            129073243,
+            78144135,
+            80720007
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          33554432,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "33554432",
+      "status": "PASS"
+    },
+    {
+      "id": "D09_variant2",
+      "D": 9,
+      "variant": 2,
+      "p": 2,
+      "f": 6,
+      "rank": 54,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "w": 41,
+      "precision_exponent": 43,
+      "modulus": "8796093022208",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          1024,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-4722366482869645213696000000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "39391809473478071797341512269824",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-478162650442605747734435636183040",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-695378030277599319814733561856",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-277480741325976455086080000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8779906424065864237056",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-48687965357998080",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-343876829184",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-23040",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-2199023255552",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            2121768396654,
+            181957226219,
+            3116886169424,
+            7790217469806,
+            148142882295,
+            8023464735618
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            2558915725322,
+            615488345121,
+            7242630959088,
+            1768118841354,
+            4333299616453,
+            6953631696582
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          6597069766656,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-2199023255552",
+      "status": "PASS"
+    },
+    {
+      "id": "D10_variant0",
+      "D": 10,
+      "variant": 0,
+      "p": 3,
+      "f": 4,
+      "rank": 40,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 14,
+      "precision_exponent": 16,
+      "modulus": "43046721",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-33969723337550",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2706404307113505",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-81638189180035200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-12222716740401990",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-460761090682800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2932826580510",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2727385200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5541495",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            33685713,
+            13814817,
+            5377201,
+            3367602
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "lifted_unit_root": [
+            36448818,
+            35759983,
+            41624893,
+            30364883
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D10_variant1",
+      "D": 10,
+      "variant": 1,
+      "p": 3,
+      "f": 4,
+      "rank": 40,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 26,
+      "precision_exponent": 28,
+      "modulus": "22876792454961",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-33969723337550",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2706404307113505",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-81638189180035200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-12222716740401990",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-460761090682800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2932826580510",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2727385200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5541495",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "67108864",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "lifted_unit_root": [
+            11925457713243,
+            15629690972910,
+            18101700410672,
+            18760575531897
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "lifted_unit_root": [
+            20197226764056,
+            15689245689608,
+            15427300527413,
+            20917404490321
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          67108864,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "67108864",
+      "status": "PASS"
+    },
+    {
+      "id": "D10_variant2",
+      "D": 10,
+      "variant": 2,
+      "p": 3,
+      "f": 4,
+      "rank": 40,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 42,
+      "precision_exponent": 44,
+      "modulus": "984770902183611232881",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2048,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "1267650600228229401496703205376",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-42052480643000146148767214624069333811200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3271842045185756603788008670375056506880",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-96381362076492388133848146630200524800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-14091832974727558567810484655882240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-518770869076470349092303667200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3224676927521270016245760",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2928507559398604800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-5810678661120",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-51200",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-4398046511104",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "lifted_unit_root": [
+            87551740436669227470,
+            367700408102941732423,
+            41171923806384554060,
+            521718136173130304742
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "lifted_unit_root": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          984770897785564721777,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-4398046511104",
+      "status": "PASS"
+    },
+    {
+      "id": "D11_variant0",
+      "D": 11,
+      "variant": 0,
+      "p": 2,
+      "f": 10,
+      "rank": 110,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "w": 15,
+      "precision_exponent": 17,
+      "modulus": "131072",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-48828125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-6144697526011",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-6868923732653740835",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "38221391228888093589",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-64603957512906824760",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2526856252317501324",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-22986048241603920",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "62148361335258",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-20008704045",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-23277815",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-55",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            84624,
+            78074,
+            97446,
+            122299,
+            76900,
+            87543,
+            46578,
+            74293,
+            130227,
+            118978
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            79152,
+            29022,
+            85634,
+            86841,
+            91276,
+            80781,
+            43910,
+            70423,
+            52065,
+            79734
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D11_variant1",
+      "D": 11,
+      "variant": 1,
+      "p": 2,
+      "f": 10,
+      "rank": 110,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "w": 27,
+      "precision_exponent": 29,
+      "modulus": "536870912",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "-48828125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-6144697526011",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-6868923732653740835",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "38221391228888093589",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-64603957512906824760",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2526856252317501324",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-22986048241603920",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "62148361335258",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-20008704045",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-23277815",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-55",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "134217728",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            310357836,
+            242813939,
+            229241508,
+            186767751,
+            99223208,
+            366978100,
+            237384908,
+            87287337,
+            347083557,
+            190358424
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            423284484,
+            110511905,
+            231976268,
+            118682557,
+            273280952,
+            28065660,
+            67052420,
+            492653523,
+            95118439,
+            24077576
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          134217728,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "134217728",
+      "status": "PASS"
+    },
+    {
+      "id": "D11_variant2",
+      "D": 11,
+      "variant": 2,
+      "p": 2,
+      "f": 10,
+      "rank": 110,
+      "g_low_to_high": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "w": 43,
+      "precision_exponent": 45,
+      "modulus": "35184372088832",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          4096,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "-129807421463370690713262408230502400000000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-7976273415238410644827917728406160215075979264",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4353697646310222257081157423336840693230841364480",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11828947639857903910032342390910219229262249984",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-9762674035829945410322907347729504765214720",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-186449082390215179999592957846105358336",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-828159666364861271384473007554560",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1093325534965448711054819328",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-171873459017235824640",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-97634232565760",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-112640",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-8796093022208",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 1,
+          "unit": 1,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            25764261148886,
+            3236677207607,
+            17446392042616,
+            30401596242663,
+            3669730878187,
+            2470523899346,
+            5580338305400,
+            81896426302,
+            16787691061401,
+            25875240470192
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "lifted_unit_root": [
+            19148216266642,
+            31940538298957,
+            19346102983848,
+            33509619812573,
+            13470271907657,
+            22666385342502,
+            4173684777896,
+            12005074254986,
+            12097189543331,
+            14415619095696
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          26388279066624,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-8796093022208",
+      "status": "PASS"
+    },
+    {
+      "id": "D12_variant0",
+      "D": 12,
+      "variant": 0,
+      "p": 5,
+      "f": 4,
+      "rank": 48,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 16,
+      "precision_exponent": 18,
+      "modulus": "3814697265625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-184250879020078260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-288293629568132460894",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-212827381080923499763100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "159723842876487043469415",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-33158079935499837169800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-399640883392016326380",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1027916853099863400",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1248274676645415",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-144360378500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-97347894",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-60",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "0",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              4,
+              3
+            ],
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              0,
+              4,
+              3,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              4
+            ],
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              3,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              2,
+              0,
+              3
+            ],
+            [
+              4,
+              4,
+              4,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "lifted_unit_root": [
+            1204103372500,
+            2649634436906,
+            3642128566882,
+            737674756894
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              3,
+              4,
+              2
+            ],
+            [
+              2,
+              4,
+              1,
+              1
+            ],
+            [
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              4,
+              4
+            ],
+            [
+              3,
+              2,
+              1,
+              3
+            ],
+            [
+              4,
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              1,
+              3,
+              4
+            ],
+            [
+              4,
+              3,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            0,
+            4,
+            0
+          ],
+          "lifted_unit_root": [
+            1752637519476,
+            276143184810,
+            1015051942659,
+            2862368423220
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "0",
+      "status": "PASS"
+    },
+    {
+      "id": "D12_variant1",
+      "D": 12,
+      "variant": 1,
+      "p": 5,
+      "f": 4,
+      "rank": 48,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 28,
+      "precision_exponent": 30,
+      "modulus": "931322574615478515625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "theta": "root0+root1",
+      "polynomial_coefficients_low_to_high": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-184250879020078260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-288293629568132460894",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-212827381080923499763100",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "159723842876487043469415",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-33158079935499837169800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-399640883392016326380",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1027916853099863400",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1248274676645415",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-144360378500",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-97347894",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-60",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "268435456",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              4,
+              3
+            ],
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              0,
+              4,
+              3,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              4
+            ],
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              3,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              2,
+              0,
+              3
+            ],
+            [
+              4,
+              4,
+              4,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            2,
+            4,
+            3
+          ],
+          "lifted_unit_root": [
+            903180275742480982500,
+            749711914597633228142,
+            3553265268354648149,
+            898578474986728262208
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              3,
+              4,
+              2
+            ],
+            [
+              2,
+              4,
+              1,
+              1
+            ],
+            [
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              4,
+              4
+            ],
+            [
+              3,
+              2,
+              1,
+              3
+            ],
+            [
+              4,
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              1,
+              3,
+              4
+            ],
+            [
+              4,
+              3,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            2,
+            3,
+            3
+          ],
+          "lifted_unit_root": [
+            602034666853058320736,
+            727356077225599462057,
+            273743472817481776508,
+            693464303238641751248
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          268435456,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "268435456",
+      "status": "PASS"
+    },
+    {
+      "id": "D12_variant2",
+      "D": 12,
+      "variant": 2,
+      "p": 5,
+      "f": 4,
+      "rank": 48,
+      "g_low_to_high": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w": 44,
+      "precision_exponent": 46,
+      "modulus": "142108547152020037174224853515625",
+      "oracle": "P_D(T)=Res_X(X^D-2,(T-X)^D-3); exact quotient-zero certificate",
+      "input_roots": [
+        [
+          8192,
+          12
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "theta": "root0+2*root1",
+      "polynomial_coefficients_low_to_high": [
+        "22300745198530623141535718272648361505980416",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1003157203523451411751842522224021781287021507733576744960",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-383207963428407672793625019321644334083950269501165010944",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-69066433887292105941760900636782109921708991141484953600",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "12654626580821137725667756627875577864012929894973440",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-641370543405944498087436568312643276134730956800",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1887250712914874147532792650655055982100480",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1185107444886629807205641930303078400",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "351358085537269836241164042240",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-9920369671930904576000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1633226644783104",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-245760",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "added_integer": "-17592186044416",
+      "root_records": [
+        {
+          "base": 2,
+          "valuation": 0,
+          "unit": 2,
+          "residue_roots": [
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              4,
+              3
+            ],
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              0,
+              4,
+              3,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              4
+            ],
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              3,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              2,
+              0,
+              3
+            ],
+            [
+              4,
+              4,
+              4,
+              1
+            ]
+          ],
+          "chosen_residue_root": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "lifted_unit_root": [
+            113815750312088260020430614720625,
+            86439784707683141307295677318733,
+            106644971844736658698385209804976,
+            82073698380063435723316494394042
+          ],
+          "Dth_power_verified": true
+        },
+        {
+          "base": 3,
+          "valuation": 0,
+          "unit": 3,
+          "residue_roots": [
+            [
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              3,
+              4,
+              2
+            ],
+            [
+              2,
+              4,
+              1,
+              1
+            ],
+            [
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              4,
+              4
+            ],
+            [
+              3,
+              2,
+              1,
+              3
+            ],
+            [
+              4,
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              1,
+              3,
+              4
+            ],
+            [
+              4,
+              3,
+              2,
+              2
+            ]
+          ],
+          "chosen_residue_root": [
+            1,
+            4,
+            2,
+            1
+          ],
+          "lifted_unit_root": [
+            16126417611234385106818144262601,
+            75410332938779065294792180572689,
+            68918789723682350970155272371797,
+            39911726108761937918837437947041
+          ],
+          "Dth_power_verified": true
+        }
+      ],
+      "result_coordinates": [
+        [
+          142108547152020037156632667471209,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "recovered_integer": "-17592186044416",
+      "status": "PASS"
+    }
+  ],
+  "elapsed_seconds": 1.1453053849982098,
+  "scope": "Exact fixed small-degree local-ring evaluation; irreducible fixtures enumerated and Rabin-verified; trace root splitting and Hensel lifting implemented; no general Shoup-construction runtime claim."
+}

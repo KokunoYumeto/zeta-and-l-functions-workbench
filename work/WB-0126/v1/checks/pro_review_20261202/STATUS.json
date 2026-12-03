@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-02T17:55:01.811673+00:00",
+  "status": "COMPLETE",
+  "completed": [
+    "Original assigned proofs targeted-check PASS",
+    "Exact inserted division/register and mixed-root clauses targeted-check PASS",
+    "Known-result imports separately checked against primary statements",
+    "144 flat fixtures x8 proven160-bit primes =1152 evaluations; separate replay PASS",
+    "36 deterministic local-ring cases; separate code check and replay PASS",
+    "12 nested fixtures x40 proven200-bit primes =480 evaluations; separate code check and replay PASS",
+    "25 degree24 primes x8 root configurations =200 configurations; separate code check and replay PASS",
+    "14 exact polynomial oracles; separate code check and replay PASS",
+    "Final exact source and numerical paragraph receipt PASS",
+    "Packaged portable runner executed all four programs, all exact mathematical data matched",
+    "Companion manifest and exclusion check PASS"
+  ],
+  "historical_programs": "Not identified in complete cited workbench tree; D009 explicit replacement scope",
+  "remaining": [],
+  "final_manuscript_sha256": "767ec6112ae2dbc42a6b2bb92f26ce4b75f22f16997128cdfe5aec689cba72a9"
+}

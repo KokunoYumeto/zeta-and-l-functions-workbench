@@ -1,0 +1,2116 @@
+% Run NEG_NIGHT (GPT-6 Astra (OpenAI), ChatGPT Pro mode, 21-22 November 2026), checkpoint 15, paper_parts/checked.tex:
+% statements NN-C048, NN-C051 and NN-C052 with their proofs, as the run wrote them (excerpt for the records of hexagon WB-0126).
+
+% lines 8948-9527
+\begin{proposition}[NN-C048]
+Assume the designated input A, in its Riemann-hypothesis and primitive
+Dirichlet-GRH scope. Let $m\ge3$ be supplied in binary together with its
+prime factorization. Use one coherent primitive generator
+$\zeta=\exp(2\pi i/m)$: the allowed constant leaves are explicitly
+written rational numbers and powers $\zeta^a$, with binary integer
+exponents. Thus roots of unity of orders dividing $m$ may be used when
+they are expressed as powers of this same generator. Further constant
+arithmetic is part of the described computation.
+
+For a straight arithmetic circuit with $+,-,\times,\div$, Boolean input
+$x\in\{0,1\}^n$, all executed divisions defined, and promised rational
+integer output $g(x)$ satisfying $|g(x)|\le2^w$, there is a uniform
+Las Vegas algorithm returning $g(x)$ in expected time polynomial in
+the description length, $n$, and $w$. The numerical conductor $m$ and
+the global degree $\varphi(m)$ need not be polynomially bounded.
+The supplied factorization is verified, not computed by factoring $m$.
+
+The same constant model permits exact-zero register programs with
+copying, the four arithmetic operations, exact-zero tests, and
+polynomial-time ordinary Boolean control. If $T$ bounds the executed
+primitive steps on every Boolean input, and divisions on actually
+visited characteristic-zero paths are defined, their accepting bits
+or promised bounded integer outputs have a uniform bounded-error
+simulation in worst-case time $\operatorname{poly}(L+n+T+w)$, with
+success probability at least $31/32$ on each input. Here $L$ is the
+explicit program and constant-description length, including the
+binary conductor and its factorization. This is a bounded-error
+claim for branching, not a Las Vegas claim.
+
+Consequently polynomially bounded uniform families give $\mathrm{ZPP}$
+for straight Boolean outputs, and $\mathrm{BPP}$ or $\mathrm{FBPP}$
+for zero-test programs. Polynomial-description nonuniform families
+have the corresponding deterministic $\mathrm{FP}/\mathrm{poly}$
+simulation. This result uses only abelian Dirichlet GRH from A;
+neither E nor conditional M is used. It introduces no input-dependent
+root operations, order tests, or independently chosen incompatible
+roots of unity.
+
+\emph{Without supplied factorization.} In the binary-conductor model of NN-C048, omit the supplied
+factorization of $m$. The integer $m\ge3$, all exponents and all
+rational leaves are still explicit binary inputs, and powers of
+roots of unity still use one coherent primitive generator.
+Under the same designated input A, bounded integer evaluation
+with defined computed divisions and exact-zero register control
+has a uniform $\mathrm{FBPP}$ simulation, with success at least
+$31/32$ and worst-case time $\operatorname{poly}(L+n+T+w)$.
+Straight circuits are the special case with $T$ their gate count;
+Boolean outputs give $\mathrm{BPP}$. No Las Vegas conclusion is
+asserted without exact order certification.
+\end{proposition}
+\paragraph{Exact inputs.}
+A: Alpoge, Remark; designated RH and primitive Dirichlet-GRH input theorems. riemannHypothesis and riemannZeta\_eq\_zero\_re, Main.lean lines 4 and 6; LFunction\_eq\_zero\_re\_of\_isPrimitive, Main.lean line 12; supplied map Section 3.
+
+Ernvall-Hytonen and Palojarvi, Explicit bound for the number of primes in arithmetic progressions assuming the generalized Riemann hypothesis, arXiv:2003.01925v4 (2022). Corollary 2, printed p 2, exact uniform prime-count error; Theorem 3, pp 2--3, modulus/divisor Dirichlet-GRH scope; complete Theorem 1 proof pp 44--46 and complete Corollary 2 proof p 46.
+
+Balaji--Perifel--Shirmohammadi--Worrell, Cyclotomic Identity Testing and Applications, arXiv:2007.13179v2 (2021). Classical background: Theorem 1, p 2, and full proof pp 7--8, GRH randomized CIT; Proposition 7 and Theorem 8, pp 5--6, norm and specialization method; Proposition 5, p 4, and Proposition 10, p 7, partial-factor primitive-root sampling; complete Sections 2--3, pp 4--8 read.
+
+J. S. Milne, Fields and Galois Theory, version 5.10. Proposition 5.8, pp 64--65; Lemma 5.9, p 65; Theorem 5.10, p 66, faithful cyclotomic order and conjugacy. Exercise 1-3(d/e), p 26, solution p 131, and Proposition 4.19, p 53, finite-field cyclicity. Norm definition p 82, Proposition 5.44 and Corollary 5.45, p 83, Remark 5.47, p 84.
+
+Agrawal--Kayal--Saxena, PRIMES is in P, Annals of Mathematics 160 (2004), 781--793. Algorithm p 784; Theorem 4.1 and correctness chain 4.2--4.9, pp 785--789; Theorem 5.1 and polynomial bit-cost proof, pp 789--790.
+
+Keith Conrad, Hensel's Lemma. Theorem 2.1, complete simple-root proof pp 1--3; finite-precision Remark 2.3, p 3; binary exponentiation implements the high-degree binomial without expansion.
+
+Stacks Project, Finite and integral ring extensions; Local structure of etale ring maps. Lemma 10.36.7, tag 00GO, integral closure under arithmetic; Definition 10.144.1, tag 00UB, and Lemma 10.144.2, tag 00UC, simple-root etale charts.
+
+NN-C043, NN-C044 and NN-C047. Earlier audited norm/fraction and finite-precision interfaces; numerical-lcm and advice boundaries; exact PosSLP selection comparison. The binary-conductor sampler and coherent rank-one specialization are proved in full here.
+
+EGA IV, fourth part, Publications Mathematiques IHES32 (1967). Printed p.111,18.2.1--18.2.2; base-change equation18.2.1.2; primary PDF page110 (zero-based109).
+
+\begin{proof}
+All logarithms without a subscript in the prime estimates are natural.
+For a positive integer $b$, put $\ell_2(b)=\lfloor\log_2b\rfloor+1$.
+We give the sampling and arithmetic bounds explicitly, because
+polynomial dependence on the numerical conductor would not prove
+the statement.
+
+Cyclotomic identity testing by modular specialization is classical:
+Balaji--Perifel--Shirmohammadi--Worrell,
+\emph{Cyclotomic Identity Testing and Applications},
+arXiv:2007.13179v2, Theorem1,p2 and full proofpp7--8, gives the
+GRH-based randomized identity test. Its Proposition7 and Theorem8,
+pp5--6, give the norm and specialization method. We credit that
+method here; the deduction below supplies exact bounded-integer
+recovery with defined divisions, finite-precision lifts, and
+explicitly controlled execution paths. The cited classical CIT
+theorem itself is not a new finding in this register.
+
+\paragraph{The faithful order and an effective bad-prime budget.}
+The classical cyclotomic facts, with exact locators Milne,
+\emph{Fields and Galois Theory}, version5.10, Proposition5.8,
+pp64--65, Lemma5.9,p65, and Theorem5.10,p66, give
+\[
+ \mathcal O=\mathbb Z[\zeta]
+       \simeq\mathbb Z[U]/(\Phi_m(U)),\qquad
+ K=\mathbb Q(\zeta),\qquad [K:\mathbb Q]=N=\varphi(m)\le m.
+\]
+In particular the order is a domain, all conjugates of $\zeta^a$
+have absolute value one, and any polynomial identity of these
+constants is an identity in this order after clearing rational
+denominators. We use these classical statements by their cited
+theorems; the algorithm will not expand $\Phi_m$ or an $N$-element
+basis. The supplied factorization computes $N$ with polynomially
+many bit operations. Its prime factors and their product are
+checked by the polynomial-time primality algorithm of
+Agrawal--Kayal--Saxena and ordinary integer arithmetic.
+
+Fix the requested input. Let $S$ bound the arithmetic or copy steps,
+including any constant arithmetic. For a straight circuit its gate
+count suffices; for a program we will use $S=T$. Attach an unreduced
+fraction $A/B$ with $A,B\in\mathcal O$ to each actual value. Rational
+leaves use their displayed numerator and positive denominator,
+powers of $\zeta$ use denominator one, and the Boolean inputs use
+denominator one. Addition or subtraction uses
+\[
+ (A_1B_2\mathbin{\pm}A_2B_1)/(B_1B_2),
+\]
+multiplication uses $(A_1A_2)/(B_1B_2)$, and division uses
+$(A_1B_2)/(B_1A_2)$. Every actual denominator is nonzero by the
+division promise. A copy keeps the same pair.
+
+Take $L\ge2$ large enough to include every literal bit length and
+the complete description. If every conjugate of every component
+so far has logarithmic absolute value at most $H_j$, one arithmetic
+step increases this bound to at most $2H_j+1$. Therefore the
+uniform bounds
+\[
+ H=(L+3)2^{S+1},\qquad V=L+n+S+1
+\]
+bound respectively every component's
+$\log_2\max(1,|\sigma(A)|,|\sigma(B)|)$ and the number of initial
+or newly assigned values on the actual path. Let $C$ be the product
+of the positive displayed rational denominators. It has polynomial
+bit length and is directly computable. For the analysis only, let
+\[
+ W_x=2mC\prod_z |N_{K/\mathbb Q}(z)|,
+\]
+where $z$ runs through all nonzero numerator components and all
+denominator components on this actual path, with repetitions
+allowed. The norm-product formula gives
+\[
+ \log_2 W_x < B,
+ \qquad B=\ell_2(2mC)+2VNH+1.                         \tag{C048.1}
+\]
+All norm factors are nonzero integers because their arguments are
+algebraic integers. There are fewer than $B$ prime divisors of
+$W_x$. The integer $B$ has polynomial bit length in $L+n+S$ and
+is computed without following the exact algebraic path, expanding
+any component, or computing a norm. The norm and integrality
+interfaces are Milne, norm definitionp82, Proposition5.44 and
+Corollary5.45,p83, Remark5.47,p84, and Stacks Lemma10.36.7,
+tag00GO, as already audited in NN-C044.
+
+If an algebraic integer $z\in\mathcal O$ is nonzero and
+$p\nmid N_{K/\mathbb Q}(z)$, its image under every ring homomorphism
+$\mathcal O\to\mathbb Z/p^e\mathbb Z$ is a unit. Indeed its monic
+integer minimal polynomial has constant coefficient $c_0$ prime
+to $p$, since its norm to $\mathbb Q$ is, up to sign, a positive
+power of $c_0$. The minimal-polynomial identity expresses $z^{-1}$
+as $-c_0^{-1}$ times an integer polynomial in $z$. This proves the
+unit assertion directly and does not require computing the
+minimal polynomial.
+
+\paragraph{A completely explicit progression-prime sampler.}
+Ernvall-Hyt\"onen--Paloj\"arvi,
+\emph{Explicit bound for the number of primes in arithmetic
+progressions assuming the generalized Riemann hypothesis},
+arXiv:2003.01925v4, Corollary2,printedp2, proves under Dirichlet GRH
+that for $q\ge3$, $t\ge q$ and $(a,q)=1$,
+\[
+ \begin{aligned}
+ \left|\pi(t;q,a)-\frac{\operatorname{li}(t)}{\varphi(q)}\right|
+ &\le\left(\frac1{8\pi\varphi(q)}+\frac1{6\pi}\right)\sqrt t\log t\\
+ &\quad +(0.184\log q+12969.946)\sqrt t-237.934.
+ \end{aligned}
+                                                               \tag{C048.2}
+\]
+The exact scope is explicit in the source's Theorem3,pp2--3:
+Dirichlet GRH for the modulus and its divisors suffices. A supplies
+the primitive statements and RH; imprimitive $L$-functions differ
+from the inducing primitive functions by elementary Euler factors,
+whose zeros lie on real part zero, so they add no zero in the
+nontrivial open critical strip. No Dedekind zeta hypothesis for
+general number fields is being substituted here.
+
+Using $\log q\le\log t$ and $\log t>1$ in (C048.2) gives the
+deliberately coarse bound
+\[
+ \left|\pi(t;q,a)-\frac{\operatorname{li}(t)}{\varphi(q)}\right|
+       \le20000\sqrt t\log t.                              \tag{C048.3}
+\]
+Choose the following integers, using the computable budget in
+(C048.1):
+\[
+ k=\ell_2(m)+\ell_2(B+2)+32,\qquad X=2^{8k^2}.             \tag{C048.4}
+\]
+Then $k\ge32$, $m<2^k$, $B<2^k$, $X\ge m$, and
+$\log(2X)<9k^2$. Subtract (C048.3) at $X$ and $2X$ and use
+$\operatorname{li}(2X)-\operatorname{li}(X)
+\ge X/\log(2X)$. The number $P_X$ of primes $p$ in $[X,2X)$ with
+$p\equiv1\pmod m$ satisfies
+\[
+ P_X\ge\frac{X}{\varphi(m)\log(2X)}
+              -50000\sqrt X\log(2X).                     \tag{C048.5}
+\]
+The endpoints are powers of two greater than two, so they cause
+no prime-counting discrepancy. For $k\ge32$ the elementary bound
+$k^4\le2^k$ yields
+\[
+ 100000m(\log(2X))^2
+ <2^{24+k}k^4\le2^{24+2k}<2^{4k^2}=\sqrt X.
+\]
+Since $\varphi(m)\le m$, the error in (C048.5) is at most half
+its main term. In particular
+\[
+ P_X\ge\frac{X}{2\varphi(m)\log(2X)}
+       >\frac{X}{18mk^2}>64B.                              \tag{C048.6}
+\]
+For the final inequality, $k^2\le2^k$ and $m,B<2^k$ reduce it
+to $2^{8k^2}>1152\,2^{3k}$, which holds for $k\ge32$.
+
+Sample integers uniformly from
+\[
+ \{1+jm:X\le1+jm<2X\}
+\]
+and retain the first one certified prime by AKS. The index interval
+is computed by integer division, and uniform index sampling uses
+the usual rejection of out-of-range random bit strings. There
+are at most $X/m+1\le2X/m$ candidates. By (C048.6) the prime
+probability on each candidate is at least
+\[
+ \frac{m}{4\varphi(m)\log(2X)}
+       \ge\frac1{4\log(2X)}.                              \tag{C048.7}
+\]
+All candidates have $O(k^2)$ bits, and $k$ is polynomially
+bounded in the input length and $S$. Thus this is a uniform
+expected polynomial-time sampler. Its retained prime is exactly
+uniform among the progression primes in the interval. By (C048.6),
+\[
+             \Pr(p\mid W_x)<1/64.                         \tag{C048.8}
+\]
+This proves a density and runtime bound, rather than only the
+existence of one small prime. Neither $W_x$ nor its factors are
+computed. Notice also that $p>m$ and $p$ is odd.
+
+\paragraph{A certified primitive root and its coherent lift.}
+Write the distinct supplied prime factors of $m$ as
+$\ell_1<\cdots<\ell_r$. Choose $a$ uniformly in
+$\mathbb F_p^\times$ and set
+\[
+           \theta=a^{(p-1)/m}.
+\]
+The cyclicity of $\mathbb F_p^\times$ makes $\theta$ uniform in
+its subgroup $\mu_m$. Its order is exactly $m$ if and only if
+$\theta^{m/\ell_i}\ne1$ for every $i$. These tests require only
+binary exponentiation and the supplied factorization of $m$;
+factoring $p-1$ is unnecessary. Their success probability is
+\[
+ \frac{\varphi(m)}m=\prod_{i=1}^r(1-1/\ell_i)
+       \ge\prod_{i=1}^r\frac{i}{i+1}=\frac1{r+1},           \tag{C048.9}
+\]
+because $\ell_i\ge i+1$. Thus the expected number of certified
+trials is at most $r+1\le\ell_2(m)+1$. The classical cyclicity
+locator is Milne Exercise1-3(d/e),p26, solutionp131, used in
+Proposition4.19,p53.
+
+For integer output use $e=w+2$. Lift $\theta$ to
+$\theta_e\in\mathbb Z/p^e\mathbb Z$ satisfying
+$\theta_e^m=1$. The derivative $m\theta^{m-1}$ is nonzero modulo
+$p$, so simple-root Hensel lifting applies. At doubled precision
+one performs the usual Newton correction, computing the power
+and derivative by binary exponentiation and the unit inverse by
+extended Euclid or Newton inversion. Its bit cost is polynomial
+in $e,\log p,\log m$. This is exactly the finite-precision
+simple-root interface of Conrad, \emph{Hensel's Lemma},
+Theorem2.1,pp1--3, and Remark2.3,p3.
+
+Although $\Phi_m$ is not computed, the lift satisfies
+$\Phi_m(\theta_e)=0$. Indeed
+\[
+                 U^m-1=\prod_{d\mid m}\Phi_d(U)
+\]
+is the classical integer polynomial identity. Modulo $p$, the
+polynomial on the left is separable and $\theta$ has exact order
+$m$. Every factor with $d<m$ therefore takes a nonzero value at
+$\theta$, and its value at $\theta_e$ is a unit. The product
+vanishes modulo $p^e$, so its remaining factor vanishes. Hence
+\[
+  \zeta\longmapsto\theta_e
+       \quad\hbox{defines}\quad
+  \mathcal O\longrightarrow\mathbb Z/p^e\mathbb Z.         \tag{C048.10}
+\]
+Every constant power is evaluated through this one homomorphism.
+Binary exponents, including negative exponents, are first reduced
+modulo $m$ by ordinary integer division.
+No enumerations of divisors of $m$, cyclotomic coefficients,
+global basis vectors, or independent branch choices are required.
+
+\paragraph{Exact completion and expected termination.}
+If a displayed rational denominator is divisible by $p$, discard
+this trial and sample a new prime. Otherwise evaluate the entire
+straight circuit modulo $p^e$. Before each division test whether
+the divisor is a unit by reduction modulo $p$. If it is not,
+discard the trial. A unit is inverted by extended Euclid modulo
+$p^e$. Every retained arithmetic value has polynomial bit length,
+regardless of the sizes of its characteristic-zero conjugates.
+
+Every completed trial returns the correct integer, including a
+trial at a prime dividing $W_x$. To see this, induct on the
+fraction recurrences: the image of each $B$ is a unit whenever
+the modular computation has reached that gate, and the stored
+value is the image of $A/B$. At a division, the previously
+stored divisor is a unit precisely when the image of its
+numerator is a unit, so the induction continues. At the output,
+\[
+                     A_{\rm out}-g(x)B_{\rm out}=0
+                       \quad\hbox{in }\mathcal O,
+\]
+because it holds in the actual fraction field and the order is
+faithful. Applying (C048.10) proves that the final residue is
+$g(x)\bmod p^e$. Since $p^e>2^{w+1}$, its balanced representative
+in the promised interval is unique and equals $g(x)$.
+
+For a prime not dividing $W_x$, every actual nonzero fraction
+component has unit image by the minimal-polynomial argument.
+Therefore no rational or computed divisor fails, for every
+possible certified primitive $\theta$. Such a trial always
+completes. By (C048.8), independently resampling each failed
+trial gives completion probability exceeding $63/64$ per trial.
+The sampler and primitive-root search have uniform polynomial
+expected cost, and all remaining arithmetic has polynomial
+deterministic cost. Success and runtime can be correlated within
+a trial, but renewal over independent trials bounds total
+expected cost by the uniform one-trial cost divided by $63/64$.
+Termination holds with probability one, and every returned value
+is exact. This proves the Las Vegas claim.
+
+\paragraph{Zero-test paths and family consequences.}
+For a program, use $S=T$ in (C048.1) and form $W_x$ only in the
+analysis from its one actual characteristic-zero path. Sample
+one progression prime and its certified primitive root as above.
+Execute at most $T$ modular steps, testing a register for zero
+modulo $p$ and returning a fixed default output on a failed
+division, invalid final integer representative, or failure to
+halt by the step bound. These rules give polynomial deterministic
+execution cost even on an incorrect path. A good prime makes
+every actual nonzero fraction component a unit. Thus actual
+zeros remain zero, actual nonzeros remain nonzero modulo $p$,
+and induction on the control steps proves that the modular path,
+halt and output are correct. No promise is needed on divisions
+on unvisited characteristic-zero branches.
+
+The uncapped sampler, primitive-root search and capped program
+execution have a uniform polynomial expected bit-cost bound
+$P(L+n+T+w)$. Fix such a bound for the specified implementations
+and truncate the whole simulation after $64P$ bit steps, returning
+the default on timeout. Coupling with the same untruncated random
+process and using Markov's inequality bounds the timeout
+probability by $1/64$. The probability that the sampled prime
+is bad is separately less than $1/64$. Hence the total error is
+less than $1/32$. A bad prime may cause an undetected zero
+collision and a different successful branch, which is why this
+part makes only the stated bounded-error assertion.
+
+Uniform family conclusions follow from the explicit algorithms.
+For completeness, the nonuniform conclusion uses bounded-time
+amplification: truncate the straight Las Vegas algorithm with
+failure default, or use the proved program simulation, and repeat
+$r=2(n+2)$ times independently. A strict-majority output is wrong
+with probability at most $2^r(1/32)^{r/2}<2^{-n-2}$ after choosing
+the straight-circuit truncation constant to give error at most
+$1/32$. A union bound over all $2^n$ Boolean inputs yields one
+polynomial-length tuple of random tapes that works on every
+input. It and the polynomial description form deterministic
+polynomial advice. This does not select one tape uniformly from
+all descriptions, or make the input-A theorem independently
+verified. Conductors one and two, if desired, reduce directly to
+the same rational-fraction argument and the ordinary dyadic
+prime sampler already proved in NN-C043.
+
+\paragraph{Factorization-free bounded-error extension.}
+The partial-factor primitive sampling idea is classical in
+Balaji--Perifel--Shirmohammadi--Worrell,
+\emph{Cyclotomic Identity Testing and Applications},
+arXiv:2007.13179v2: Proposition5,p4, Proposition10,p7, and
+Theorem1 with complete proofpp7--8. We give the quantitative
+transfer needed for bounded outputs, divisions and visited
+zero-test paths. Sampling directly in the cyclic group $\mu_m$
+makes the conditional probabilities below exact for every $m$,
+without a sufficiently-large-input qualification.
+
+Use the same integral fraction bounds $H,V,C$ as in NN-C048,
+but replace the unavailable $N=\varphi(m)$ in its computable
+budget by the upper bound $m$:
+\[
+              B=\ell_2(2mC)+2VmH+1.                    \tag{C048.12}
+\]
+For the actual characteristic-zero path its integer $W_x$ still
+satisfies $\log_2W_x<B$, since its true field degree is at most
+$m$. The binary length of $B$ is polynomial. The identical
+progression sampler (C048.4)--(C048.8) does not use a factorization
+or a computed totient; $\varphi(m)$ occurs only in its analysis.
+Consequently it gives a uniform progression prime with
+$\Pr(p\mid W_x)<1/64$ in expected polynomial time.
+
+Put $b=\ell_2(m)$ and $Y=256b$. By trial division find all prime
+divisors $\ell\le Y$ of $m$. This is polynomial work in $b$:
+enumerate integers up to $Y$, certify primality or sieve them,
+and divide the binary integer $m$ by each such prime. The
+exponents in the factorization are not needed. Let $r_0$ be
+the number of these small prime divisors.
+
+For the sampled prime choose $a\in\mathbb F_p^\times$
+uniformly, and set $\theta=a^{(p-1)/m}$. Reject this root trial
+only if
+\[
+               \theta^{m/\ell}=1
+                 \quad\hbox{for some tested }\ell.       \tag{C048.13}
+\]
+As before $\theta$ is exactly uniform in the cyclic group
+$\mu_m$. Relative to an arbitrary fixed generator, its exponent
+is uniform in $\mathbb Z/m\mathbb Z$, including exponent zero.
+The Chinese remainder theorem shows that divisibility of this
+exponent by the distinct prime divisors of $m$ consists of
+independent events, each with probability $1/\ell$. Therefore
+the probability of passing (C048.13) is
+\[
+ \prod_{\ell\mid m,\,\ell\le Y}(1-1/\ell)
+          \ge\frac1{r_0+1}.                              \tag{C048.14}
+\]
+The elementary product bound is the same one proved in (C048.9).
+Thus the conditioned root is generated in expected polynomial
+time. Conditioning on these small-prime tests does not change
+the marginal divisibility probability for any untested prime.
+The number of distinct prime divisors of $m$ is at most $b$.
+A union bound hence gives, for every sampled $p$,
+\[
+ \Pr(\operatorname{ord}(\theta)<m\mid\text{passes})
+ \le\sum_{\ell\mid m,\,\ell>Y}\frac1\ell
+       <\frac b{256b}=\frac1{256},                       \tag{C048.15}
+\]
+with value zero when there are no such primes. There is no
+need to know or enumerate the untested factors in this bound.
+
+Every sampled $\theta$, primitive or not, satisfies
+$\theta^m=1$ and is nonzero. Since $p>m$, simple-root Hensel
+lifting for $U^m-1$ is always valid. Lift to precision $e=w+2$
+and run the same modular evaluation, capped at $T$ primitive
+steps, with defaults on failed divisions, invalid final integer
+representatives and nonhalting. This run has polynomial cost
+even when the root is nonprimitive. If the prime is good and
+the root is primitive, the entire proof of NN-C048 applies:
+the root induces the faithful order homomorphism, all nonzero
+actual path components are units, and the exact path and final
+bounded integer are preserved.
+
+The untruncated prime/root sampling and capped execution have
+a uniform polynomial expected cost bound $P$. Truncate the
+whole randomized computation at $128P$ bit steps. Coupling
+with the untruncated process, Markov's inequality bounds the
+timeout probability by $1/128$. Combine it with the bad-prime
+bound and the conditional nonprimitive-root bound, the latter
+uniform in $p$. The total error is strictly less than
+\[
+            \frac1{64}+\frac1{256}+\frac1{128}
+                    =\frac7{256}<\frac1{32}.             \tag{C048.16}
+\]
+The algorithm is therefore worst-case polynomial and has the
+claimed success probability. Amplification and fixed-tape advice
+follow exactly as in NN-C048.
+
+Unlike the certified primitive-root construction, a retained
+root here may lie on a proper-order cyclotomic component. In
+that event a completed computation can give an incorrect value
+without a failed divisor. This is a second source of two-sided
+error, in addition to bad-prime zero collisions, and explains
+the precise loss of the Las Vegas guarantee. The statement
+does not supply the missing factorization or a uniform
+algorithm for selecting arbitrary algebraic components.
+\end{proof}
+\paragraph{Status and complexity impact.}
+Complete bounded-output and control-path deduction from designated A and the cited classical algorithms; complete self and root/GCT peer readings recorded. Complete deduction-proof review by root: passed; imported input theorems are not claimed independently proved. The result removes the numerical-conductor restriction for this
+coherent cyclotomic presentation: only its binary length and a
+supplied factorization enter the runtime. Computed divisions and
+bounded intermediate-description size are allowed without any
+intermediate value-height bound, because the norm budget is used
+only through its logarithmic bit length. The presentation remains
+special: arbitrary algebraic constants, incoherent independent
+root selections, and principal roots of computed radicands are
+not included. In particular the PosSLP selection family of
+NN-C047 is outside it. The imported prime-density theorem and
+modular cyclotomic identity-testing method are classical; the
+recorded deduction is their integration
+with faithful succinct cyclotomic evaluation and the complete
+bit-cost and exact-versus-bounded-error distinctions.
+
+The fully proved extension removes the supplied factorization for the bounded-error simulation by the classical partial-factor primitive-root method, with explicit combined error $7/256$. Exact Las Vegas recovery retains certified full order. This distinction is part of the theorem's scope.
+
+\paragraph{Geometric and representation dictionary.}
+Let $R=\mathbb Z[1/m]$. The primitive-character cover of the
+constant cyclic group of order $m$ is the finite etale scheme
+\[
+ \begin{gathered}
+ \mathcal P_m=\operatorname{Spec}R[U]/(\Phi_m(U)),
+ \qquad \operatorname{rank}_R\mathcal P_m=\varphi(m),\\
+ \operatorname{Gal}(\mathbb Q(\zeta_m)/\mathbb Q)
+                   \simeq(\mathbb Z/m\mathbb Z)^\times.
+ \end{gathered}
+\]
+It has the alternative succinct presentation
+\[
+ R[U,V_1,\ldots,V_r]\big/
+ \big(U^m-1,\ V_i(U^{m/\ell_i}-1)-1\ (1\le i\le r)\big).
+                                                               \tag{C048.11}
+\]
+Binary powering presents these equations by circuits of total
+size polynomial in $\log m$ and the supplied factorization size.
+To verify the presentation, decompose $U^m-1$ by its cyclotomic
+factors over $R$. They are pairwise comaximal: in every residue
+characteristic prime to $m$ their roots are disjoint because
+$U^m-1$ is separable, and the same holds over $\mathbb Q$; the
+finite free Chinese-remainder map is therefore an isomorphism
+on every fiber and hence an isomorphism. On a proper divisor
+component $d<m$, some $\ell_i$ has $d\mid m/\ell_i$, so inverting
+$U^{m/\ell_i}-1$ removes that component. On the primitive
+component each of these functions is a unit on every fiber,
+so its inversion changes nothing. This proves (C048.11).
+
+For $p\equiv1\pmod m$ the fiber consists of $\varphi(m)$
+rational points, one for each primitive character over
+$\mathbb F_p$. The certified primitive-root and Hensel algorithms
+construct one compatible point over $\mathbb Z/p^e\mathbb Z$
+without listing the other points or expanding the rank-$\varphi(m)$
+algebra. A says exactly enough about abelian Dirichlet factors
+to supply the explicit progression density (C048.6)--(C048.8).
+The resulting local coefficient algebra has rank one, even
+when the generic cover has exponential rank in its succinct
+description.
+
+On each actual Boolean input path, the circuit gives rational
+sections of this faithful cover. Its nonzero integral numerator
+and denominator sections have nonzero integer norms with the
+budget (C048.1). A prime avoiding their norms makes their
+pullbacks units under every chosen primitive point. Every
+completed straight-circuit evaluation preserves its rational
+integer section exactly; good primes additionally preserve the
+itinerary through the zero loci and principal opens of an
+exact-zero program. The scalar is the trace of multiplication
+in the rank-one local coefficient algebra. This is the literal
+finite locally free algebra trace of EGA IV4,
+18.2.1--18.2.2,p111, with base change in equation18.2.1.2.
+The finite-etale simple-root description is also Stacks
+Definition10.144.1,tag00UB, and Lemma10.144.2,tag00UC.
+This computation does not build a global trace matrix of
+exponential rank or extract multiplicities from purity.
+
+\emph{Factorization-free geometric statement.} Over $R=\mathbb Z[1/m]$, replace the primitive-character cover
+in (C048.11) by the explicitly presented finite etale open and
+closed subscheme of $\mu_m$ obtained by inverting only
+$U^{m/\ell}-1$ for the prime divisors $\ell\le256\ell_2(m)$.
+The full-order component remains among its components. For
+every splitting prime, a uniform point of this partial cover
+lies in the primitive component with probability greater than
+$255/256$, by the exact cyclic-group calculation (C048.15).
+All points lift simply over $\mathbb Z/p^e\mathbb Z$; those
+on the primitive component preserve the actual coefficient
+order. A norm-good prime additionally preserves every principal
+open and zero locus visited by the actual program.
+
+Thus the effective finite-cover statement and (C048.16) give
+the claimed bounded-error pullback algorithm without computing
+the complete conductor factorization. A proper-order component
+need not preserve a rational identity of the primitive generic
+component, so no zero-error geometric specialization claim is
+made for it. The grading-character, finite-etale and rank-one
+trace locators are exactly those of NN-C048; the partial-factor
+sampling mechanism is credited to the primary CIT theorem above.
+
+
+
+
+% lines 10247-10666
+\begin{proposition}[NN-C051]
+Assume the designated input A, in its Dirichlet-GRH scope.
+Let an integer arithmetic circuit use $+,-,\times$ and constant
+leaves $a_i^{1/d_i}$, where $a_i\ge0$ and $d_i\ge1$ are
+explicit binary integers and each root is the nonnegative real
+root. Its numerical zero-identity problem is in uniform coRP.
+The worst-case bit cost is polynomial in the total binary input
+length, with no bound on the numerical root degrees, circuit
+degree, output magnitude, or joint number-field degree.
+The algorithm always reports Zero on a zero instance, and reports
+Nonzero with probability at least $31/32$ otherwise.
+
+The same zero test applies to rational constants and computed
+divisions on the promise that every actual division is defined.
+For an arithmetic circuit with such divisions and promised
+rational-integer output $g$, $|g|\le2^w$, a uniform exact Las Vegas
+algorithm computes $g$ in expected time polynomial in the binary
+description length and $w$. Every completed trial is correct.
+Exact-zero register control with a polynomial step bound and
+rational-integer outputs bounded by $2^w$ has a worst-case
+polynomial bounded-error simulation, with success at least
+$31/32$; this last conclusion is not a one-sided or Las Vegas
+assertion for general branching programs. Boolean input bits
+may be supplied to the arithmetic and program parts; their
+length is included in the input length.
+
+All radicals here are flat: their radicands are explicitly written
+rational integers, not values produced by earlier root or
+arithmetic gates. No factorization of a radicand, root degree, or
+prime-minus-one is required. Neither E nor conditional M is used.
+\end{proposition}
+\paragraph{Exact inputs.}
+A: supplied designated theorem. Riemann hypothesis and GRH for primitive Dirichlet L-functions, only for quantitative progression-prime density.
+
+Johannes Blomer, A probabilistic zero-test for expressions involving roots of rational numbers, ETH Technical Report 299, 27 May 1998. Lemma 4.6, printed p 9: exact common-degree relative-minimal-polynomial statement for pairwise coprime positive integer radicands. Statement checked in the primary report reproduced at Academia; no successful institutional-PDF or original-page visual audit claimed.
+
+Balaji--Nosan--Shirmohammadi--Worrell, Identity Testing for Radical Expressions, arXiv:2202.07961v4. Section 2.1, p 4, full binary-degree input model; Theorem 1 and Section 3, conditional coNP background; Section 5, p 16, finite-field extension discussion. Exact comparison only, not a premise of the new local-point construction.
+
+NN-C043, NN-C048, NN-C049 and NN-C050. Earlier reviewed norm budgets, defined-division fraction conversion, quantitative reduced-class prime sampler, certified quadratic roots, exact accepted-trial integer recovery, and capped actual-path control. The full binary-degree rank-two construction is proved here.
+
+Ernvall-Hytonen--Palojarvi, Explicit bound for the number of primes in arithmetic progressions, arXiv:2003.01925v4. Corollary 2, printed p 2; Theorem 3, pp 2--3, exact modulus/divisor GRH scope.
+
+Rabin, Probabilistic Algorithms in Finite Fields, MIT/LCS/TR-213 (1979). Section 2, root setup and Theorem 4, printed pp 12--15; certified quadratic roots over an explicitly given rank-two field.
+
+J. S. Milne, Fields and Galois Theory, version 5.10. Finite-field cyclicity: Exercise 1-3(d/e), p 26, solution p 131, used in Proposition 4.19, p 53. Norms: definition p 82, Proposition 5.44 and Corollary 5.45, p 83, Remark 5.47, p 84.
+
+Keith Conrad, Hensels Lemma. Theorem 2.1, printed pp 1--3, and finite-precision Remark 2.3, p 3.
+
+Stacks Project. Definition 10.144.1, tag 00UB, and Lemma 10.144.2, tag 00UC, monic etale charts.
+
+EGA IV, fourth part, Publications Mathematiques IHES32 (1967). Printed p.111,18.2.1--18.2.2; base-change equation18.2.1.2; primary PDF page110 (zero-based109).
+
+\begin{proof}
+\leavevmode
+\paragraph{Factorization-free normalization.}
+Replace leaves with $a_i=0,1$ or $d_i=1$ by the corresponding
+explicit integers. For the remaining positive radicands, perform
+gcd refinement to write
+\[
+                 a_i=\prod_{j=1}^r m_j^{e_{ij}},
+                 \qquad (m_j,m_k)=1\quad(j\ne k),
+                                                               \tag{C051.1}
+\]
+with $m_j>1$. Here is a sufficient elementary polynomial-time
+implementation. Begin with the list of radicands and its identity
+exponent table. For two distinct entries $x,y$ having $g=(x,y)>1$,
+replace them by $g,x/g,y/g$, omit entries equal to one, and merge
+equal entries, updating the exponent table by the exact product
+identities. Equal entries may also be merged directly. The product
+of the entries in the current list decreases by a factor at least
+two at every operation. Its initial binary logarithm is at most
+the sum of the input radicand lengths. Thus only polynomially many
+operations occur, with polynomially many integer gcds and entries
+of polynomial bit length. Every exponent stays at most
+$\log_2 a_i$, since every surviving base is at least two.
+
+For each $m_j$, compute the largest $h_j\ge1$ such that
+$m_j=b_j^{h_j}$ with $b_j$ an integer. Testing every
+$h\le\lfloor\log_2m_j\rfloor$ by exact integer root search is
+polynomial time: binary search and powering with a cutoff at
+$m_j$ suffice. The maximal root $b_j$ is not a perfect power,
+and the $b_j$ remain pairwise coprime. Replace $e_{ij}$ by
+$f_{ij}=h_je_{ij}$. All these integers still have polynomial
+binary length. Put
+\[
+ D=\operatorname{lcm}_i d_i,\qquad
+ \beta_j=b_j^{1/D}>0,\qquad
+ a_i^{1/d_i}=\prod_j\beta_j^{f_{ij}D/d_i}.                 \tag{C051.2}
+\]
+The last equality is an equality of positive real numbers.
+Each exponent is an explicitly computable integer. Repeated
+squaring implements every power in a number of gates polynomial
+in its binary length. Since $\log D\le\sum_i\log d_i$, the
+resulting circuit has polynomial description length. If no
+radical remains, set $D=2$ and $r=0$; the empty list of roots
+then gives $\mathcal O=\mathbb Z$ and $N=1$, so the same
+arguments below cover identities, divisions, and register
+control. Thus in all cases we may assume $D\ge2$.
+
+Since $b_j$ is not a perfect power, the gcd of its prime
+valuation exponents is one. This fact is used in the proof,
+not computed by factorization. Hence $b_j^{t/D}$ is an integer
+only when $D\mid t$. Bl\"omer's Lemma 4.6 therefore gives
+\[
+ [\mathbb Q(\beta_1,\ldots,\beta_j):
+       \mathbb Q(\beta_1,\ldots,\beta_{j-1})]=D.
+                                                               \tag{C051.3}
+\]
+Successive monic division shows that
+\[
+ \mathcal O=\mathbb Z[Y_1,\ldots,Y_r]/(Y_j^D-b_j)
+                                                               \tag{C051.4}
+\]
+is free of rank $N=D^r$, on the monomials of separate degrees
+less than $D$. Its map to the actual field
+$K=\mathbb Q(\beta_1,\ldots,\beta_r)$ becomes an isomorphism
+after tensoring with $\mathbb Q$, by (C051.3), and so is injective
+over $\mathbb Z$. Thus it is a faithful integral order. The
+algorithm never constructs its exponential basis. Every tuple
+in any commutative target ring satisfying $Y_j^D=b_j$ defines a
+homomorphism from this actual order. In particular every actual
+zero identity is preserved by every such tuple.
+
+\paragraph{A small local field for binary degrees.}
+Write $D=2^e m$, where $m$ is odd, and put $q=2D$. Compute by
+the Chinese remainder theorem the unique class $c\pmod q$ with
+\[
+       c\equiv2\pmod m,\qquad
+       c\equiv-1\pmod {2^{e+1}}.                         \tag{C051.5}
+\]
+The condition modulo $m=1$ is omitted. This class is coprime
+to $q$ and is found with extended Euclid, without factoring $m$.
+Let $p>q$ be any prime in this class which does not divide
+$\prod_jb_j$. For $m>1$,
+\[
+                         (m,p-1)=1,
+\]
+because $p-1\equiv1\pmod m$. Thus every $b_j\bmod p$ has a
+unique $m$th root $u_j\in\mathbb F_p$, computed as
+$b_j^v$ where $mv\equiv1\pmod {p-1}$. If $m=1$, put
+$u_j=b_j\bmod p$ instead. Binary exponentiation has polynomial
+bit cost. If $e=0$, set $F=\mathbb F_p$; the $u_j$ already
+satisfy the required $D$th-power equations there.
+
+Suppose $e\ge1$. Then $p\equiv-1\pmod {2^{e+1}}$ implies
+\[
+             v_2(p-1)=1,\qquad v_2(p^2-1)\ge e+2.
+                                                               \tag{C051.6}
+\]
+Use the field $F=\mathbb F_p[Z]/(Z^2+1)$, which has degree two
+since $p\equiv3\pmod4$. The cyclicity of $F^\times$ and
+(C051.6) imply that any element whose order has 2-primary part
+at most $2^{e+1}$ is a square in $F$. The initial $u_j$ lies
+in $\mathbb F_p^\times$, so its order has 2-primary part at
+most two. After $h$ successive choices of square roots its
+2-primary order is at most $2^{h+1}$. Consequently every next
+square root required through $h=e$ exists, for every earlier
+choice of signs. Choose and certify those $e$ quadratic roots
+to obtain $\bar\beta_j\in F$ with
+\[
+                     \bar\beta_j^{2^e}=u_j,
+                     \qquad \bar\beta_j^D=b_j.           \tag{C051.7}
+\]
+Certified quadratic root finding is the already audited Rabin
+interface from NN-C043: MIT/LCS/TR-213, Section 2, root setup,
+Theorem 4 and its complexity discussion, printed pp.~12--15.
+Only degree-two polynomials over the explicit two-coordinate
+field are used. There are $re$ root searches and $e\le\log_2D$,
+so their total expected bit cost is polynomial. Every returned
+root is verified by squaring. Field cyclicity is Milne,
+\emph{Fields and Galois Theory} v5.10, Exercise 1-3(d/e), p.~26,
+solution p.~131, and Proposition 4.19, p.~53.
+
+Equations (C051.4) and (C051.7) give a genuine homomorphism
+$\mathcal O\to F$. Neither its surjectivity nor splitting of
+all conjugates is required. In particular the odd part of $D$
+need not divide $p^2-1$.
+
+\paragraph{Norm budgets with polynomial binary length.}
+Let $L\ge2$ bound the total length after the preceding polynomial
+normalization, and let $s$ be the number of arithmetic gates.
+Every conjugate of an initial integer or radical leaf has
+$\log_2\max(1,|z|)\le L$. For a division-free circuit, addition
+increases a current bound by at most one and multiplication
+at most doubles it. Therefore
+\[
+ H=(L+3)2^{s+2},\qquad
+ \log_2|N_{K/\mathbb Q}(\alpha)|\le NH
+                 \quad(\alpha\ne0)                     \tag{C051.8}
+\]
+for its output algebraic integer $\alpha$. Its norm is a
+nonzero rational integer. The exact norm interfaces are Milne,
+definition p.~82, Proposition 5.44 and Corollary 5.45, p.~83,
+and Remark 5.47, p.~84, as checked in NN-C043--C049.
+
+Put $W_0=2D\prod_jb_j$ and
+\[
+                   B=\ell_2(W_0)+NH+1,
+                   \qquad \ell_2(u)=\lfloor\log_2u\rfloor+1.
+                                                               \tag{C051.9}
+\]
+For nonzero $\alpha$, the integer
+$W=W_0|N_{K/\mathbb Q}(\alpha)|$ has fewer than $B$ distinct
+prime divisors. Both $N=D^r$ and $B$ are computable integers
+of polynomial binary length; the norm and $W$ are not computed.
+
+The completely explicit sampler in NN-C048, equations
+(C048.2)--(C048.8), applies to every reduced residue class,
+not only the class one used in that finding. With the present
+$q,c,B$, set
+\[
+ k=\ell_2(q)+\ell_2(B+2)+32,\qquad X=2^{8k^2}.
+                                                               \tag{C051.10}
+\]
+Under A, the same proof gives more than $64B$ primes in
+$[X,2X)$ congruent to $c\pmod q$. Uniform integer sampling
+in that progression, followed by exact AKS certification,
+retains a uniform prime in expected polynomial time, since
+each candidate is prime with probability at least
+$1/(4\log(2X))$. In particular
+\[
+                            \Pr(p\mid W)<1/64.           \tag{C051.11}
+\]
+This is a density assertion, not just a least-prime bound.
+The classical input is Ernvall-Hyt\"onen--Paloj\"arvi,
+arXiv:2003.01925v4, Corollary 2, printed p.~2, with the
+modulus/divisor scope stated in Theorem 3, pp.~2--3. A supplies
+precisely those primitive Dirichlet statements and RH.
+AKS correctness and polynomial bit complexity were fully
+audited for NN-C043. Every sampled integer has $O(k^2)$ bits.
+
+\paragraph{The one-sided zero test.}
+Sample $p$ as above. If it divides $W_0$, report Zero.
+Otherwise construct the certified roots (C051.7), evaluate
+the normalized circuit in $F$, and report Nonzero precisely
+when its value is nonzero. A zero in $K$ always maps to zero,
+by faithfulness of (C051.4), even at a prime dividing another
+factor of $W$. If $\alpha\ne0$ and $p\nmid W$, its image
+under every order homomorphism is a unit: the constant
+coefficient $c_0$ of its monic integer minimal polynomial is
+prime to $p$, because its field norm is a signed positive
+power of $c_0$. The polynomial equation expresses the inverse
+as $-c_0^{-1}$ times a polynomial in the image. Thus every
+certified root choice gives Nonzero at a good prime.
+
+The entire untruncated procedure has an effective uniform
+polynomial expected bit-cost bound $P(L)$. Cap it after
+$64P(L)$ steps and report Zero on timeout. Markov's inequality
+bounds timeout probability by $1/64$. Coupling capped and
+uncapped runs on the same random tape, (C051.11) and a union
+bound give nonzero success greater than $31/32$. Zero inputs
+never give a false Nonzero, including on timeout. This proves
+worst-case coRP, not just expected-time identity testing.
+
+For defined computed divisions, replace every value by a
+numerator/denominator pair of division-free circuits. Addition,
+multiplication and division use respectively
+\[
+ (A_1B_2\mathbin\pm A_2B_1,B_1B_2),\quad
+ (A_1A_2,B_1B_2),\quad(A_1B_2,B_1A_2).                   \tag{C051.12}
+\]
+The replacement has linear gate overhead, with sharing
+preserved. Rational leaves have their explicit numerator
+and denominator. On the definedness promise every actual
+denominator is nonzero, so the output is zero exactly when
+its final numerator is zero. Apply the division-free test
+to that numerator. The promise is stated, not decided here.
+
+\paragraph{Exact bounded-integer evaluation.}
+For this conclusion keep all fractions in (C051.12) in the
+proof, and bound all their conjugate numerator/denominator
+heights by $H=(L+3)2^{s+2}$, enlarging $s$ to include the
+constant-size pair operations. Set $V=2(L+s+1)$, which bounds
+the number of fraction components. In the analysis use
+\[
+ W=W_0\prod_{\substack{z\text{ a component}\\z\ne0}}
+                  |N_{K/\mathbb Q}(z)|,
+ \qquad B=\ell_2(W_0)+VNH+1.                            \tag{C051.13}
+\]
+This budget is effective even though the zero components,
+their norms and the product are not computed. The same sampler
+has bad-prime probability less than $1/64$. Reject a trial
+immediately if its prime divides $W_0$.
+
+Take precision $p^h$, where $h=w+2$. In the even-degree case
+use the finite unramified algebra
+\[
+                  A_h=(\mathbb Z/p^h\mathbb Z)[Z]/(Z^2+1);
+\]
+in the odd-degree case use $\mathbb Z/p^h\mathbb Z$.
+Lift each root from (C051.7) to a root of $Y^D-b_j$ in
+$A_h$ by Newton--Hensel iteration. The derivative
+$D\bar\beta_j^{D-1}$ is a unit, and powering costs
+polynomial time in $\log D$, $h$ and $\log p$.
+The simple-root Newton proof is exactly the finite-precision
+interface already checked in NN-C043--C046; its classical
+locator is Conrad, \emph{Hensel's Lemma}, Theorem 2.1,
+pp.~1--3, and Remark 2.3, p.~3. It applies to this finite
+unramified coefficient algebra by the same polynomial Taylor
+identity. All arithmetic uses at most two coordinates.
+
+Evaluate the original fraction circuit in $A_h$, aborting
+and resampling if a requested inverse is not a unit.
+At a good prime every actual nonzero denominator is a unit,
+so evaluation completes. At any prime where it completes,
+the faithful order homomorphism and the actual integer-output
+identity give exactly $g\bmod p^h$ in the scalar coordinate.
+Indeed the formal identity $A_{\rm out}-gB_{\rm out}=0$
+holds in $\mathcal O$, and the image of $B_{\rm out}$ is a
+unit. This proves exactness even for completed bad-prime
+trials. Since $p^h>2^{w+1}$, balanced residue recovery gives
+the unique promised integer $g$. No probabilistic rounding
+or sign choice is involved. Independent trials terminate
+almost surely and have polynomial expected total bit cost,
+because every good prime succeeds and each root search has
+polynomial expected cost uniformly in the sampled prime.
+
+\paragraph{Exact-zero program control.}
+For a program with bound $T$ on its actual execution length,
+use the same argument on its characteristic-zero execution
+path: include every nonzero tested numerator and denominator
+in (C051.13). The number of factors is at most a polynomial
+in the constant description and $T$, and their logarithmic
+conjugate heights are bounded by $(L+3)2^{O(T+L)}$.
+Its computable upper bound $B$ still has polynomial binary
+length. At a good prime, induction on the execution steps
+shows that every zero predicate, chosen branch and division
+is correct. No correctness is asserted for paths selected
+at bad primes.
+Cap simulated steps at $T$ and bit operations at a fixed
+polynomial cap. Couple to the true-path computation at the
+same random tape. Its polynomial expected cost permits a
+$64$-fold Markov cap, with at most $1/64$ timeout probability;
+the bad-prime probability is below $1/64$. This gives the
+stated $31/32$ bounded-error simulation. The polynomial cap
+also bounds wrong-path computation. This is the actual-path
+argument of NN-C043--C044 with the new rank-two root
+construction, and does not claim a Las Vegas branch oracle.
+
+\paragraph{Classical input and exact comparison.}
+The algebraic input is Bl\"omer, \emph{A probabilistic zero-test
+for expressions involving roots of rational numbers}, ETH
+Technical Report 299, 27 May 1998, Lemma 4.6, printed p.~9,
+\url{https://doi.org/10.3929/ethz-a-006652870}.
+It states that for pairwise coprime positive integers $b_j$ and
+common degree $D$, the minimal polynomial of the selected real
+$D$th root of $b_j$ over the preceding real radical field is
+$X^{t_j}-c_j$, where $t_j$ is the least positive integer for which
+$b_j^{t_j/D}=c_j$ is an integer. We import this classical lemma;
+its statement is about arbitrary numerical $D$.
+The proof below establishes the normalization and binary costs
+needed here without assuming an efficient factorization algorithm.
+
+Balaji--Nosan--Shirmohammadi--Worrell,
+\emph{Identity Testing for Radical Expressions},
+arXiv:2202.07961v4, Section 2.1, p.~4, defines the binary-degree
+RIT problem. Its Theorem 1 and Section 3 use completely split
+primes to obtain a GRH-conditional coNP upper bound. Its
+Section 5, p.~16, discusses the cost of large finite-field
+extensions. The construction below only needs a point of a
+faithful order in a field of degree at most two; it does not
+require that all conjugates split in that field. This is a
+comparison of exact models and arguments, not a historical
+priority claim.
+\end{proof}
+\paragraph{Status and complexity impact.}
+Root-authored complete deduction from A; root self-reading and independent complete complexity-agent peer review recorded; no historical-priority claim. Complete deduction-proof review by complexity agent (root-developed proof): passed; imported input theorems are not claimed independently proved. Under A the full flat binary-degree numerical RIT language
+has a one-sided randomized polynomial-time identity test.
+The bounded-integer division promises give exact expected
+polynomial-time functions, and zero-control promises give
+BPP/FBPP. Polynomial-description families have the usual
+FP/poly simulation by amplification and a union bound over
+their Boolean inputs, exactly as in NN-C043. Arbitrary
+nested even roots, arbitrary selected complex components,
+and real sign/order comparisons remain outside this theorem.
+The result proves neither deterministic PIT nor an equality
+or separation between P and NP or between VP and VNP. Its
+new reduction is the removal of the numerical-degree and
+large-residue-field gates for the specified flat positive
+radical presentations under A.
+
+NN-C053 subsequently removes A from this flat-radical theorem through an unconditional allowed-residue sampler. Its degree-at-most-two residue point also gives exact bounded-integer recovery from a single sufficiently large prime; the high-precision construction here remains a valid historical method.
+
+\paragraph{Geometric and representation dictionary.}
+Over $R=\mathbb Z[1/(D\prod_jb_j)]$, the coefficient scheme
+\[
+       \mathcal X=\operatorname{Spec}
+          R[Y_1,\ldots,Y_r]/(Y_j^D-b_j)
+\]
+is finite locally free of degree $D^r$ and etale, because
+$DY_j^{D-1}$ is a unit. It is a torsor under $\mu_D^r$;
+the separate monomial basis gives its character grading after
+splitting that group scheme. Its generic algebra is the
+actual positive-radical number field, by the classical
+degree lemma and (C051.3). The finite locally free trace and
+its base-change dictionary are EGA IV4, 18.2.1--18.2.2, p.~111,
+equation 18.2.1.2; the monic etale chart is Stacks
+Definition 10.144.1, tag 00UB, and Lemma 10.144.2, tag 00UC,
+with the SGA 1, Expose I, Section 3 relative-differentials
+criterion. These are the same exact interfaces already
+recorded in NN-C046--C049.
+
+At every admissible progression prime, the proof constructs
+an $\mathbb F_{p^2}$-point of this scheme, or already an
+$\mathbb F_p$-point in the odd case, in expected polynomial
+bit time from its succinct presentation. This does not say
+that the entire cover splits over that field. The norm of a
+section is the determinant of its multiplication map, by
+Milne FT's norm definition, p.~82; determinant specialization
+follows directly from its polynomial expression. If
+this norm is invertible on the base, every point pulls the
+section back to a unit. Hensel lifts these points to the
+explicit length-$h$ unramified local algebras. Thus neither
+the exponential global rank nor the number of geometric
+points has to be written out by the evaluator. No purity,
+Frobenius-sign distribution or canonical GCT multiplicity
+is inferred from these point constructions.
+
+
+
+
+% lines 10668-11774
+\begin{proposition}[NN-C052]
+Assume designated input A in its RH and primitive Dirichlet-GRH scope.
+A straight circuit has explicitly written rational leaves, Boolean
+input bits, the operations $+,-,\times,\div$, and unique real $d$th-root
+gates for explicitly written odd binary degrees $d\ge3$. Root gates
+may depend on the input and on earlier root values. Their radicands
+may be zero or negative. There is no full-relative-degree,
+irreducibility, or algebraic-independence promise.
+
+On the promise that every actual division is defined, its exact
+numerical zero-identity problem has a uniform promise-coRP algorithm:
+zeros always receive \emph{Zero}, and nonzeros receive \emph{Nonzero}
+with probability at least $31/32$, in worst-case polynomial bit time.
+In particular the division-free numerical identity problem for this
+syntactically specified real odd-root model is a full coRP language
+under A, with no semantic root promise.
+
+If the output on the supplied input is a rational integer $g(x)$
+with $|g(x)|\le2^w$, a uniform exact Las Vegas algorithm computes
+it in expected bit time
+\[
+                  \operatorname{poly}(L+n+U+w).             \tag{C052r.1}
+\]
+Here $L$ is the full binary description length, $n$ the Boolean
+input length and $U$ the gate count. Every completed trial is
+correct, and termination has probability one. The algorithm
+uses only arithmetic in one prime field $\mathbb F_p$, with
+$p>2^{w+1}$ for bounded-output evaluation. No local-field
+extension or high-precision local algebra is constructed.
+
+For a $U$-step register program with these operations, exact-zero
+tests and ordinary Boolean control, defined actual divisions and
+bounded integer outputs have a worst-case polynomial BPP/FBPP
+simulation with success at least $31/32$. Each root instruction
+has a fixed explicitly written degree; a degree is not a value
+computed by a real register. This conclusion remains bounded-error
+because residue collisions can change control at bad primes.
+Its bit cost is polynomial in $L+n+U+w$; the class statements
+refer to polynomially bounded step and output-bit parameters.
+
+There is no numerical-degree, radical-depth, formal-degree,
+intermediate-height, or joint-number-field-degree bound. No
+factorization of radicands, root degrees or prime-minus-one is
+needed. Root choices are the unique real odd roots; arbitrary
+complex branches and sign/order tests are outside the theorem.
+Only defined divisions and the stated output/step bounds remain
+semantic promises. Neither E nor conditional M is used.
+
+\paragraph{Mixed initialization extension, still under A.}
+Assume A. The strongest NN-C052 theorem remains valid when the
+straight circuit or register program is first supplied with a list
+of flat constants
+\[
+                 a_i^{1/e_i}\ge0,
+       \qquad a_i\in\mathbb Z_{\ge0},\quad e_i\ge1,
+                                                        \tag{C052f.1}
+\]
+where every radicand and degree is explicitly written in binary
+and the selected root is the nonnegative real root. Degrees
+\(e_i\) may be even and are not numerically bounded. These
+constant roots may be shared arbitrarily by the computation.
+Every subsequent radical gate is the unique real odd root
+of an earlier value, with its odd degree explicitly given in
+the instruction. Subsequent radicands may depend on input,
+may be zero or negative, and may involve all the initialized
+constants and earlier roots.
+
+In this mixed model, division-free numerical identity is a
+full coRP language under A. Defined divisions give the same
+promise-coRP identity test. Bounded rational integer outputs
+have exact Las Vegas evaluation in expected polynomial bit
+time, and bounded-step exact-zero control has BPP/FBPP
+simulation. The success and error conventions of NN-C052
+are unchanged. Polynomial-description families have the
+same ZPP/BPP and polynomial-advice consequences under the
+same output and step bounds.
+
+The algorithm still uses one prime field, with polynomial
+binary prime length, and uses no radicand or degree
+factorization, dense root-polynomial representation, or
+constructed number-field or local-field basis. Flat
+nonnegative rational constants are also allowed by replacing
+\((a/b)^{1/e}\), with explicit \(a\ge0,b>0\), by
+\(a^{1/e}/b^{1/e}\). The listed flat radicands must be
+explicit rational numbers, not values of arithmetic circuits.
+Input-dependent or nested even-root gates are not asserted.
+
+\paragraph{Definedness and full-language classification (root-authored).}
+Consider the full syntax of straight arithmetic circuits with explicitly
+written rational leaves, Boolean inputs, the operations
+\(+, -,\times,\div\), and unique real roots of explicitly written odd
+binary degrees. Evaluate every listed gate in its specified acyclic order;
+the circuit is undefined if a division by zero is encountered, even at a
+gate whose value is not ultimately used. No promise that divisions are
+defined is imposed. Polynomial-time syntactic validation is understood.
+
+There is a deterministic polynomial-size compilation into division-free
+circuits of the same real odd-root kind, producing two values \(V,Z\),
+such that
+\[
+ \begin{aligned}
+ V\ne0&\quad\Longleftrightarrow\quad
+                       \text{every original gate is defined},\\
+ Z\ne0&\quad\Longleftrightarrow\quad
+                       \text{the circuit is defined and its output is nonzero}.
+ \end{aligned}                                                    \tag{C052d.1}
+\]
+Consequently, without E, A or M, definedness and defined nonzero output
+are full \(\mathrm{RP}\) languages, whereas undefinedness and the union
+``undefined or defined with zero output'' are full \(\mathrm{coRP}\)
+languages. The three-way classification into undefined, defined zero and
+defined nonzero belongs to bounded-error polynomial time. In particular
+the exact language ``defined with zero output'' is in
+\(\mathrm{BPP}\), without a definedness promise.
+
+More precisely, for any error parameter \(0<\epsilon<1/4\), the
+classification algorithm has polynomial running time in the description,
+input length and \(\log(1/\epsilon)\). It reports every genuinely undefined circuit
+as undefined with probability one. It never reports nonzero on a defined
+zero. Each other error has total probability at most \(2\epsilon\).
+
+The same compilation and conclusions hold with any of the already
+proved flat-real initialization models: under A for the general mixed
+model, and unconditionally for the fixed-prime-alphabet subclass of
+NN-C053. The compiler adds no new root degrees and no new flat radicals.
+The result concerns numerical values at the given Boolean input; it
+does not give an identity test for a polynomial in unrestricted
+indeterminates or an algorithm for order comparisons.
+
+The same compiler also inherits the reviewed NN-C053 growing-alphabet quadratic-residue subclass, unconditionally when all subsequent odd degrees are coprime to three: it preserves the flat leaves and every root degree. No other mixed-model hypothesis is removed.
+\end{proposition}
+\paragraph{Exact inputs.}
+A: supplied designated theorem. RH and GRH for primitive Dirichlet L-functions, only for the quantitative reduced-class prime-density interface; no nonabelian GRH premise.
+
+L. J. Mordell, On the linear independence of algebraic numbers, Pacific Journal of Mathematics 3 (1953), 625--630. Section 2, Lemma and complete proof, original printed pp 627--628: minimal binomial for a real radical over a real field. Original publisher pages visually read by author and root.
+
+Johannes Blomer, Simplifying Expressions Involving Radicals, dissertation (1993). Theorem 3.3 and entire proof, original printed p 24, same real-field least-positive-exponent statement. Printed nonnegative is read as positive; the published Mordell lemma is the primary imported anchor.
+
+J. S. Milne, Algebraic Number Theory, version 3.08. Proposition 7.31 and full proof, p 120, simple-root lifting in a complete DVR; Theorem 7.38 and full proof, p 123, finite extensions and completeness; Corollary 7.42 and full proof, p 124, ramification and residue degrees; Proposition 7.55 and full proof, pp 129--130, Eisenstein extensions and total ramification.
+
+J. S. Milne, Fields and Galois Theory, version 5.10. Proposition 2.4, p 28, extending an embedding by a root of the transported minimal polynomial; norm definition p 82, Proposition 5.44 and Corollary 5.45, p 83, Remark 5.47, p 84; finite-field cyclicity Exercise 1-3(d/e), p 26, solution p 131, used in Proposition 4.19, p 53.
+
+Stacks Project, Integral and finite ring maps. Lemmas 10.36.3--10.36.7, tags 00GN/00GO, transitivity of integrality and ring closure.
+
+Ernvall-Hytonen--Palojarvi, Explicit bound for the number of primes in arithmetic progressions, arXiv:2003.01925v4. Corollary 2, printed p 2; Theorem 3, pp 2--3, exact modulus/divisor GRH scope. Full Theorem 1 and Corollary 2 proofs, pp 44--46, previously audited for NN-C048.
+
+Agrawal--Kayal--Saxena, PRIMES is in P, Annals of Mathematics 160 (2004), 781--793. Algorithm p 784; Theorem 4.1 and correctness chain 4.2--4.9, pp 785--789; Theorem 5.1, pp 789--790, polynomial bit cost.
+
+NN-C043--NN-C051. Earlier reviewed integral-fraction, norm-unit and quantitative prime-sampling interfaces are background. The actual-component totally ramified lift, zero-radicand compatibility and one-large-prime exact readout are proved in full here; narrower C052 drafts are retained as dated history.
+
+NN-C051 and its classical Blomer1998 Lemma 4.6 input. Exact factorization-free positive flat-radical normalization and faithful common-degree order. The mixed initialization uses this reviewed order; the original source-access qualifications in NN-C051 are retained.
+
+Keith Conrad, Using Quadratic Reciprocity (CTNT 2024). Printed p 1, equations (1.1)--(1.3), main reciprocity law and both supplementary laws. Applied to the explicit minus-one progression; the classical law is not re-proved.
+
+J. S. Milne, Algebraic Number Theory, version 3.08. Examples 8.18--8.19 and complete following application, the quadratic reciprocity law, printed pp 143--144, including both supplementary laws. Official primary text read for the mixed initialization.
+
+EGA IV, fourth part, Publications Mathematiques IHES32 (1967). Printed p.111,18.2.1--18.2.2; base-change equation18.2.1.2; primary PDF page110 (zero-based109).
+
+Stacks Project, The spectrum of a ring. Lemmas 10.17.4--10.17.7, tags 00E2--00E5: full short proofs of pullback of principal opens, spectrum of localization, principal localization and quotient. Applied to the explicit sections V and Z in the root-authored definedness compiler.
+
+\begin{proof}
+We give the full construction, its exact-error guarantees and its
+binary costs. For a straight circuit fix the supplied Boolean
+input $x$. For a program also fix its actual execution path,
+only for the analysis. Its step bound $U$ includes initialization.
+Let
+\[
+        m=\operatorname{lcm}(3,\text{all displayed root degrees}).
+                                                               \tag{C052r.2}
+\]
+Euclidean gcd computes this odd integer in polynomial bit time;
+$\log m=O(L)$. Equivalently one may supply any odd binary multiple
+of all degrees, including its bit length in $L$. Empty root lists
+give $m=3$. Degrees one can be replaced by identity gates.
+
+\paragraph{Actual integral fractions, field degrees and heights.}
+Assign an unreduced fraction $A_v/B_v$ to every actual value,
+with integral numerator and nonzero integral denominator.
+Rational leaves use their integer numerator and denominator;
+input bits use denominator one. The arithmetic rules are
+\[
+\begin{array}{c|cc}
+ & A & B\\ \hline
+ u\mathbin\pm v&A_uB_v\mathbin\pm A_vB_u&B_uB_v\\
+ uv&A_uA_v&B_uB_v\\
+ u/v&A_uB_v&B_uA_v.
+\end{array}                                                   \tag{C052r.3}
+\]
+At a real root $\alpha=(A/B)^{1/d}$ introduce the scaled value
+\[
+           \gamma=B\alpha,
+ \qquad \gamma^d=AB^{d-1},
+ \qquad (A_{\rm new},B_{\rm new})=(\gamma,B).              \tag{C052r.4}
+\]
+Inductively all fraction components are algebraic integers.
+For the root step, (C052r.4) is a monic integral relation over
+the preceding integral ring; integrality is transitive and
+closed under ring operations. These are the exact classical
+interfaces Stacks Lemmas 10.36.3--10.36.7, tags 00GN/00GO.
+A zero radicand gives $\gamma=0$ and changes no number field.
+
+Let $K_x\subset\mathbb R$ be the field generated by all actual
+root values on this input/path. Scaling by the nonzero preceding
+$B$ does not change the generated field. Since each actual
+relative degree is at most its displayed degree,
+\[
+ \begin{aligned}
+ [K_x:\mathbb Q]&\le N_0:=m^U,\\
+ H&=(L+n+3)2^{U+2},\qquad V=2(L+n+U+1).
+ \end{aligned}                                             \tag{C052r.5}
+\]
+The second and third quantities bound every conjugate logarithmic
+height of a fraction component and their total number. Indeed,
+an arithmetic operation in (C052r.3) changes a bound $H_0$ into
+at most $2H_0+1$, while every complex embedding satisfies
+\[
+ |\sigma\gamma|
+   =\bigl(|\sigma A||\sigma B|^{d-1}\bigr)^{1/d}
+   \le2^{H_0}.                                             \tag{C052r.6}
+\]
+This includes $A=\gamma=0$. All leaves have the initial bound
+$L+n+1$, so (C052r.5) is sufficient. The components in (C052r.3)
+are used for analysis; an expanded characteristic-zero circuit
+or its enormous integer values are not computed.
+
+The actual order
+$\mathcal O_x=\mathbb Z[\gamma_1,\ldots,\gamma_r]\subset K_x$
+is finite and torsion-free over $\mathbb Z$, hence finite free,
+with rational span $K_x$ and rank $[K_x:\mathbb Q]$. All fraction
+components belong to it. It need not equal the displayed monic
+quotient algebra, and its rank need not be $\prod_jd_j$.
+
+Form in the analysis only
+\[
+ \begin{aligned}
+ W_x&=2m\prod_{\substack{z\text{ an actual fraction component}\\z\ne0}}
+                    |N_{K_x/\mathbb Q}(z)|,\\
+ B_*&=\ell_2(2m)+VN_0H+1,
+ \qquad \ell_2(t)=\lfloor\log_2t\rfloor+1.
+ \end{aligned}                                             \tag{C052r.7}
+\]
+Every norm factor is a nonzero integer and has logarithm at
+most $N_0H$. Thus $\log_2W_x<B_*$. We use Milne, \emph{Fields
+and Galois Theory}, version 5.10, norm definition p.~82,
+Proposition 5.44 and Corollary 5.45, p.~83, and Remark 5.47,
+p.~84, for the determinant, conjugate-product and integrality
+facts. Only $N_0,H,V,B_*$ are computed. Their binary lengths
+are polynomial in $L+n+U$, even if their numerical values and
+the actual field degree are exponential. Neither actual zero
+testing, norm evaluation nor a number-field basis is needed.
+
+\paragraph{A residue point on the actual component at every prime.}
+Fix any prime $p>m$ with $p\equiv2\pmod m$, without any
+norm-goodness assumption. Then
+\[
+       \gcd(a,p-1)=1\quad\text{for every positive }a\mid m.
+                                                               \tag{C052r.8}
+\]
+We prove that every completed modular straight computation
+comes from a homomorphism of the actual localized order to
+$\mathbb F_p$. The proof inductively constructs an embedding
+of the actual preceding real number field into a finite totally
+ramified extension $E/\mathbb Q_p$ with residue field
+$\mathbb F_p$. This extension is not represented or computed.
+Initially $E=\mathbb Q_p$ with its usual rational embedding.
+Write $\mathcal O_E$ for its complete discrete valuation ring.
+
+In such an $E$, the $a$th-power map on $\mathcal O_E^\times$
+is bijective for every $a\mid m$. Its reduction is bijective
+on $\mathbb F_p^\times$ by finite-field cyclicity and (C052r.8).
+The derivative of $T^a-u$ at a unit root is a unit, since
+$p>a$. Milne ANT Proposition 7.31 therefore gives a unique
+lift of the unique residue root. This is an existence proof
+in a complete DVR, not an algorithm in an expanded extension.
+
+Suppose all earlier computed residues agree with the reduction
+of such an actual-field embedding $\iota$. The fraction
+denominators of completed gates are units in $\mathcal O_E$.
+At the next root step use (C052r.4). If the actual $\gamma=0$,
+retain $E$ and its embedding and give the new scaled value zero.
+Otherwise Mordell's real-field lemma identifies the actual
+minimal polynomial over the preceding real field as
+\[
+                  T^r-c,
+ \qquad c=\gamma^r,\qquad r\mid d.                        \tag{C052r.9}
+\]
+The divisibility follows as well by Euclidean division of $d$
+by $r$: a nonzero remainder would put a smaller positive power
+of the nonzero $\gamma$ in the preceding field, contradicting
+minimality. The algorithm does not compute $r$ or $c$.
+
+Since $\gamma$ is an algebraic integer, $c$ is integral over
+$\mathbb Z$. Its image under $\iota$ lies in $\mathcal O_E$;
+this follows directly from its monic integer equation and the
+valuation inequality. It is nonzero. Choose a uniformizer
+$\pi$ of $E$ and write, only in the proof,
+\[
+       \iota(c)=\pi^v u,\quad v\in\mathbb Z_{\ge0},
+       \quad u\in\mathcal O_E^\times.
+\]
+Let $u_r\in\mathcal O_E^\times$ be the unique $r$th root of
+$u$. Put $g=\gcd(r,v)$, using $\gcd(r,0)=r$, and $t=r/g$.
+If $t=1$, set $E'=E$ and $\theta=\pi$. If $t>1$, choose
+$\theta$ with $\theta^t=\pi$ and set $E'=E(\theta)$.
+This polynomial is Eisenstein. By Milne ANT Proposition 7.55,
+$E'/E$ has degree $t$ and is totally ramified. By Theorem 7.38
+it is complete, and Corollary 7.42 shows its residue field is
+still $\mathbb F_p$. The element
+\[
+                       y=u_r\theta^{v/g}                   \tag{C052r.10}
+\]
+is integral and satisfies $y^r=\iota(c)$, including $v=0$.
+It is a root of the transported actual minimal polynomial.
+Milne FT Proposition 2.4, p.~28, therefore extends $\iota$
+to the actual next field, sending $\gamma$ to $y$.
+Every local extension made this way has degree at most $r\le d$;
+the whole conceptual tower remains finite. Its possible
+exponential rank is never charged as an algorithmic operation,
+because none of its data are constructed.
+The field-embedding construction itself also works when a preceding
+denominator is not a unit; units are needed only for the residue
+interpretation of a completed modular fraction computation.
+
+The new element $y$ satisfies the transported displayed
+equation $y^d=\iota(A)\iota(B)^{d-1}$. Its residue lies in
+$\mathbb F_p$. By (C052r.8) the $d$th-power map is a bijection
+on \emph{all} of $\mathbb F_p$, including zero. Hence that
+residue is precisely the unique $d$th root of
+$\bar A\bar B^{d-1}$ used in the modular calculation.
+The residue of the actual root $\alpha=\gamma/B$ is therefore
+the unique $d$th root of $\bar A/\bar B$.
+This proves compatibility even when $A$ has zero residue but
+is not zero in the actual number field. A root need not lift
+to $\mathbb Q_p$; its totally ramified lift is sufficient.
+
+At arithmetic gates the residue map preserves addition,
+subtraction and multiplication. A completed division has
+nonzero divisor residue and hence a unit divisor. The rules
+(C052r.3) show inductively that every unreduced denominator
+remains a unit whenever the modular computation completes.
+Rational leaf denominators are checked in the same manner.
+Thus every completed straight trial, at \emph{every} sampled
+prime, gives a genuine homomorphism
+\[
+  \mathcal O_x[\text{executed denominators}^{-1}]
+        \longrightarrow\mathcal O_E
+        \longrightarrow\mathbb F_p.                       \tag{C052r.11}
+\]
+The preceding field embeddings are compatible throughout.
+This proves preservation of all actual algebraic relations;
+agreement with the displayed root equations alone would not
+have sufficed.
+
+\paragraph{The modular algorithm and its binary cost.}
+Evaluate the circuit directly in $\mathbb F_p$, rejecting a
+trial on a zero rational-leaf denominator or a division by
+zero. For a root of displayed degree $d$, compute the inverse
+$b_d$ of $d$ modulo $p-1$ and use
+\[
+                    a\longmapsto a^{b_d},                 \tag{C052r.12}
+\]
+with zero mapped to zero. Extended Euclid and binary powering
+take polynomial bit time in $\log p+\log d$. This is the
+unique root function on $\mathbb F_p$. No root gate is rejected
+merely because its numerator or radicand residue is zero.
+The fractions, local fields, uniformizers, actual minimal
+polynomials, valuations and field embeddings above are proof
+devices, not hidden computations. Each fixed-prime trial has
+polynomial worst-case bit cost in the description, gate count
+and $\log p$.
+
+\paragraph{Sampling enough large progression primes under A.}
+For bounded-output evaluation use its integer bit bound $w$;
+for identity testing put $w=0$. Define
+\[
+ k=\ell_2(m)+\ell_2(B_*+2)+w+34,
+ \qquad X=2^{8k^2}.                                       \tag{C052r.13}
+\]
+In particular every prime in $[X,2X)$ exceeds both $m$ and
+$2^{w+1}$. The bit length $O(k^2)$ is polynomial in
+$L+n+U+w$. The exact quantitative interface already proved
+in NN-C048--C050 is Ernvall-Hyt\"onen--Paloj\"arvi,
+arXiv:2003.01925v4, Corollary 2, p.~2, with Theorem 3,
+pp.~2--3, specifying the primitive Dirichlet hypotheses.
+Its coarse bound for any reduced residue class gives
+\[
+ \left|\pi(t;m,a)-\frac{\operatorname{li}(t)}{\varphi(m)}\right|
+     \le20000\sqrt t\log t\quad(t\ge m).
+\]
+Subtracting at $X$ and $2X$ yields
+\[
+ P_m:=\#\{p\in[X,2X):p\equiv2\pmod m\}
+       \ge\frac{X}{2\varphi(m)\log(2X)}>64B_*.            \tag{C052r.14}
+\]
+For completeness the error is at most
+$50000\sqrt X\log(2X)$. Since $k\ge32$, $m,B_*<2^k$ and
+$\log(2X)<9k^2$, the inequality
+$100000m(\log(2X))^2<2^{24+2k}<\sqrt X$ makes the error
+less than half the main term. The remaining strict inequality
+uses $k^2\le2^k$ and $2^{8k^2}>1152\,2^{3k}$.
+Only A's primitive Dirichlet statements and RH are used;
+there is no GRH assumption for a nonabelian number field.
+
+Sample uniformly among the integers $2+jm$ in the interval
+and retain the first prime certified by AKS. There are at
+most $2X/m$ candidates, so each is prime with probability at
+least $1/(4\log(2X))$. The retained prime is exactly uniform
+among the $P_m$ primes. AKS has polynomial bit cost in its
+input length, so this sampler has an effective polynomial
+expected bit-cost bound. The values $\varphi(m)$ and a
+factorization of $m$ or $p-1$ are not computed.
+
+By (C052r.7), fewer than $B_*$ distinct primes divide $W_x$.
+Consequently the retained prime is good, meaning $p\nmid W_x$,
+with probability greater than $63/64$. At a good prime, every
+nonzero actual fraction component has nonzero residue under
+every homomorphism (C052r.11). To see this without a basis,
+its monic integer minimal polynomial has constant term
+prime to $p$, because its field norm is a signed positive
+power of that term. The polynomial equation expresses the
+element's inverse as an integer polynomial in it divided
+by that constant term. Its image is therefore a unit.
+Induction now shows every good straight trial completes;
+in a program it follows the actual path and completes.
+
+\paragraph{One-sided identities and exact integer recovery.}
+For identity testing use one sampled prime and the direct
+modular computation. Return Zero on a failed division.
+An actual zero maps to zero in every completed trial by
+(C052r.11), at bad primes as well as good ones. If the output
+is nonzero, a good prime makes its fraction numerator and
+denominator units, and the trial returns Nonzero.
+Let $P$ be an effective polynomial bound on the untruncated
+trial's expected cost. Cap it at $64P$, defaulting to Zero.
+Markov bounds timeout by $1/64$; the bad-prime probability
+is less than $1/64$. Coupling the capped and uncapped trials
+gives success greater than $31/32$ on nonzero instances and
+no false Nonzero on zero instances. No output height or
+formal-degree bound was used. With division-free syntax
+all real odd-root gates are defined, so this is a full
+coRP language under A, not an irreducibility promise class.
+
+For promised integer output $g(x)$, every completed trial
+returns $g(x)\bmod p$ by (C052r.11), since the residue map
+fixes rational integers modulo $p$. The choice
+$p>2^{w+1}$ makes its balanced representative exactly $g(x)$.
+This uses one residue, not a simulation modulo $p^{w+2}$.
+The latter would require extra care for ramified roots and
+is unnecessary. Repeating independent trials on failed
+division has completion probability greater than $63/64$
+per trial and polynomial expected trial cost. The renewal
+bound gives expected polynomial total time and almost-sure
+termination. Every returned integer is correct, including
+one obtained at a norm-bad prime. Zero radicands create no
+failure condition and require no separate recognition step.
+
+\paragraph{Control, input dependence and nonuniform families.}
+For a register program use the same bounds (C052r.5)--(C052r.7)
+along its actual path. They are uniform over all inputs and
+all paths of length at most $U$. At a good prime every
+nonzero actual numerator is a unit and every actual zero
+numerator maps to zero. Induction preserves each zero test,
+chosen branch, defined division and root gate, even when a
+root occurs after control has branched. No common field
+for the $2^n$ Boolean inputs is assumed: each analysis uses
+its own $K_x$ and the same computable bound $B_*$.
+
+Stop any modular path after $U$ steps, with a fixed default
+on division failure, absent halt or an out-of-range output.
+A wrong path still has polynomial modular bit cost because
+its degrees are fixed instruction data dividing $m$.
+Cap the whole trial at $64P$ as above. Outside norm-badness
+and timeout it follows the true path and returns the true
+bounded output. Their union has probability less than $1/32$.
+At a bad prime a nonzero may have zero residue and alter
+control without a failed division; no Las Vegas claim is
+made for arbitrary zero-test programs.
+
+Uniform polynomial-size straight Boolean families therefore
+lie in ZPP under A, and zero-test program families lie in
+BPP or FBPP. For nonuniform families with polynomial description,
+step bounds and output-bit bounds,
+cap and amplify by $O(n+1)$ independent repetitions and take
+the majority of the bounded outputs. A union bound over
+$2^n$ inputs provides one polynomial-length tape list correct
+for all inputs. With the original description it is
+polynomial advice, yielding $\mathrm{FP}/\mathrm{poly}$.
+These conclusions apply only to the specified operation
+model and its defined-division/output/step promises.
+
+\paragraph{Full proof of the mixed initialization extension.}
+We prove the initial actual-field compatibility first, then
+check every parameter needed to reuse the strongest NN-C052
+algorithm. No finite-field point on a merely displayed,
+possibly nonfaithful presentation is assumed sufficient.
+
+\paragraph{A faithful real initial order of succinct degree.}
+Replace constants of radicand zero or one, and roots of
+degree one, by their explicit rational values. Apply the
+complete NN-C051 normalization to the remaining positive
+integer radicands. It produces pairwise coprime integers
+\(b_1,\ldots,b_r>1\), each not a perfect power, and a
+common degree \(D\ge2\), such that the selected constants
+are monomials with nonnegative integer exponents in
+\(\beta_j=b_j^{1/D}>0\). All exponents have polynomial
+binary length. Repeated squaring implements these
+monomials using polynomially many gates. If no root
+remains, use \(D=2,r=0\), with empty product one.
+
+More explicitly, NN-C051 uses only integer gcd refinement
+and exact perfect-power tests on the written radicands;
+it does not factor them. The product of the intermediate
+gcd bases decreases at every genuine split. Thus the total
+number and bit lengths of the bases and of their exponent
+matrix are polynomial. The maximal perfect-power roots
+remain pairwise coprime. The common degree is the lcm of
+the original \(e_i\), computed by Euclid, so \(\log D\)
+is at most their total bit length. Its classical degree
+lemma and separate monic division identify
+\[
+ \begin{aligned}
+ \mathcal O_0
+    &=\mathbb Z[Y_1,\ldots,Y_r]/(Y_j^D-b_j),\\
+ K_0&=\mathbb Q(\beta_1,\ldots,\beta_r)\subset\mathbb R
+ \end{aligned}                                           \tag{C052f.2}
+\]
+as a faithful finite free order and its field of fractions,
+of rank \(D^r\). We import that proved normalization and
+degree statement, not an independence-recognition promise.
+The potentially exponential basis is not constructed.
+The auxiliary field \(K_0\) may be larger than the field
+generated by the original listed constants. It is generated
+by their explicit normalized positive radicals and contains
+their actual values, so an embedding of this field preserves
+every relation among the original constants as well.
+
+Let \(L'\) and \(U'\) include this polynomial preprocessing
+and the initialization gates. They are polynomial in the
+original description length and the given gate/step bound.
+For a register program all initialized constants may be
+prepared before control begins. This does not introduce
+input-dependent even roots.
+
+\paragraph{A progression that places the initial roots in one field.}
+Let \(m\) be the odd lcm of three and all subsequent
+odd-root instruction degrees. Put
+\[
+                 Q=8Dm\prod_{j=1}^r b_j.                 \tag{C052f.3}
+\]
+Its binary length is polynomial in \(L'\). It need not
+be squarefree and is computed without factorization.
+Fix any prime \(p>Q\) with \(p\equiv-1\pmod Q\).
+Then \(p\nmid Dm\prod b_j\), \(p\equiv7\pmod8\),
+and \(p\equiv-1\pmod D\) and modulo every \(b_j\).
+
+Every \(b_j\) is a nonzero square modulo \(p\).
+Here is the direct substitution in the imported
+reciprocity laws. For any odd prime \(\ell\mid b_j\),
+\(p\equiv-1\pmod\ell\) and \(p\equiv3\pmod4\),
+so
+\[
+ \left(\frac{\ell}{p}\right)
+ =(-1)^{(\ell-1)/2}\left(\frac p\ell\right)
+ =(-1)^{(\ell-1)/2}\left(\frac{-1}\ell\right)=1.
+                                                        \tag{C052f.4}
+\]
+If two divides \(b_j\), its supplementary symbol is one
+because \(p\equiv7\pmod8\). Multiplicativity proves
+the assertion for all exponents. This use of prime
+factors is only a proof of the congruence property;
+none are found by the algorithm.
+
+Set \(t=(p-1)/2\). It is odd. Every odd prime divisor of
+\(D\) is coprime to \(t\), since \(p-1\equiv-2\)
+modulo that prime. The factor two is also coprime to
+\(t\). Consequently
+\[
+      (D,t)=1,\qquad (m,p-1)=1.                           \tag{C052f.5}
+\]
+Extended Euclid computes \(u=D^{-1}\bmod t\). Define
+\[
+                 c_j=b_j^u\bmod p.                       \tag{C052f.6}
+\]
+The nonzero squares form a group of order \(t\). Since
+\(b_j\) lies in this group, \(c_j^D=b_j\pmod p\).
+Thus all the initial common-degree roots are obtained
+by binary powering in \(\mathbb F_p\), even when
+\(D\) is even or exponentially large. No quadratic
+root search is needed. The bit cost is polynomial in
+\(L'+\log p\), including the modular inverse.
+
+\paragraph{Actual-field coherence, including at bad norm primes.}
+The polynomial \(T^D-b_j\) has derivative
+\(D c_j^{D-1}\ne0\pmod p\). By simple-root Hensel,
+there exists a root \(\widehat c_j\in\mathbb Z_p\)
+reducing to \(c_j\). This lift is only used in the proof;
+the algorithm computes neither its digits nor a degree-
+\(D\) polynomial representation. Since (C052f.2) is
+faithful, the tuple defines a genuine homomorphism
+\[
+        \mathcal O_0\longrightarrow\mathbb Z_p,
+               \qquad \beta_j\longmapsto\widehat c_j.
+                                                        \tag{C052f.7}
+\]
+Inverting nonzero rational integers extends this to a
+unital map \(K_0\to\mathbb Q_p\). Its source is a field,
+so it is injective. It is therefore an actual embedding,
+not an arbitrary independent choice of conjugates that
+might violate prior algebraic relations. The monomial
+normalization sends every listed positive root to its
+compatible image under this one embedding.
+
+Now run the strongest NN-C052 actual-component argument
+starting with \(K_0\to\mathbb Q_p\). The actual
+preceding field at each new gate is a subfield of
+\(\mathbb R\), so Mordell's real minimal-binomial
+theorem still applies. If \(\gamma=B\alpha\ne0\)
+is a scaled real odd root of displayed degree \(d\),
+its actual minimal polynomial is \(T^s-c\) with
+\(s\mid d\). Equation (C052f.5) gives the needed
+bijectivity on residue-field units for every such
+\(s\). The proof therefore adjoins only existentially
+the necessary totally ramified Eisenstein extensions,
+keeping residue field \(\mathbb F_p\). Zero roots
+retain the field and are sent to zero.
+
+Arithmetic and each completed division preserve the
+actual localized order as in NN-C052. At odd root gates
+the computed root is the unique \(d\)th root in
+\(\mathbb F_p\), obtained using \(d^{-1}\bmod(p-1)\).
+Thus every completed straight trial, at every prime of
+the chosen progression, is induced by
+\[
+ \mathcal O_x[\text{executed denominators}^{-1}]
+             \longrightarrow\mathcal O_E
+             \longrightarrow\mathbb F_p,                \tag{C052f.8}
+\]
+where \(E/\mathbb Q_p\) is finite totally ramified.
+No norm-goodness assumption was used for this
+compatibility. The actual selected initial field is
+real even though its chosen \(p\)-adic embedding does
+not preserve an ordering; the real-field lemma concerns
+the source, not an ordering on the target.
+
+\paragraph{Uniform field, height and sampler bounds.}
+For any fixed input or actual path, its field satisfies
+\[
+                  [K_x:\mathbb Q]\le N_0:=D^r m^{U'}.
+                                                        \tag{C052f.9}
+\]
+Every conjugate of an initial \(\beta_j\) has modulus
+\(b_j^{1/D}\le2^{L'}\). Use the same integral-fraction
+rules and scaled-root construction as NN-C052. With
+\[
+ H=(L'+n+3)2^{U'+2},\qquad V=2(L'+n+U'+r+1),
+                                                        \tag{C052f.10}
+\]
+every nonzero actual fraction component has all
+conjugates bounded by \(2^H\), and there are at most
+\(V\) components. Define only in the analysis
+\[
+ \begin{aligned}
+ W_x&=2Q\prod_{z\ne0}|N_{K_x/\mathbb Q}(z)|,\\
+ B_*&=\ell_2(2Q)+VN_0H+1.
+ \end{aligned}                                           \tag{C052f.11}
+\]
+The product is over encountered fraction components.
+Then \(\log_2W_x<B_*\). The binary lengths of every
+computed bound, including \(N_0\) and \(B_*\), are
+polynomial in \(L'+n+U'\). The actual field, its
+degree, basis, integral components and norms are
+not computed.
+
+For bounded output use its bit bound \(w\), and use
+\(w=0\) for identity testing. Set
+\[
+ k=\ell_2(Q)+\ell_2(B_*+2)+w+34,
+               \qquad X=2^{8k^2}.                        \tag{C052f.12}
+\]
+The complete NN-C052 sampler calculation is valid
+with modulus \(Q\) and reduced class \(-1\) in place
+of modulus \(m\) and class two: it used only that
+the class is reduced. Under A it gives
+\[
+ \#\{p\in[X,2X):p\equiv-1\pmod Q\}
+             \ge\frac{X}{2\varphi(Q)\log(2X)}>64B_*.
+                                                        \tag{C052f.13}
+\]
+Uniform arithmetic-progression candidates and AKS
+therefore sample an exactly uniform retained prime
+with polynomial expected bit cost. Each such prime
+exceeds \(Q\) and \(2^{w+1}\). Fewer than \(B_*\)
+primes divide the analysis-only \(W_x\), so norm-
+goodness has probability greater than \(63/64\).
+The modulus and the arithmetic description of the
+candidate progression require only polynomial binary
+storage; their numerical sizes
+are never charged as enumeration bounds. Neither
+\(\varphi(Q)\) nor its factorization is needed.
+
+\paragraph{Error guarantees and class scope.}
+At a norm-good prime the NN-C052 minimal-polynomial
+inverse argument makes every nonzero actual component
+a unit. Hence every actual defined division completes,
+and every exact-zero branch follows the true path.
+At an arbitrary prime, (C052f.8) still proves that
+a completed straight trial sends a true zero to zero
+and a rational integer output to its correct residue.
+The balanced representative at \(p>2^{w+1}\) is
+therefore the exact bounded integer, regardless of
+norm-goodness. Retrying failed divisions gives the
+same exact Las Vegas renewal bound. Capping one
+trial at 64 times its effective expected polynomial
+bound and defaulting to Zero gives promise-coRP;
+division-free syntax has no semantic undefinedness,
+so its identity problem is a full coRP language.
+
+For control programs use the analysis-only \(K_x,W_x\)
+of the actual input path, with the uniform bounds
+above. A bad prime can change a zero test, so a step
+cap and timeout give BPP/FBPP, not a zero-error
+claim. The same amplification and fixed-tape union
+bound give the family/advice statements. The bit
+cost is polynomial in the original description,
+input length, step bound and output-bit bound,
+because the normalization overhead was polynomial.
+
+For explicit nonnegative rational flat radicands,
+the replacement in the theorem uses only the
+positive integer numerator and denominator root
+leaves of the same binary degree. Their positive
+real ratio is the required real root. The added
+division is defined. For \(e>1\), the denominator
+root is a unit from (C052f.3)--(C052f.7), with
+denominator one trivial. If \(e=1\), preprocessing
+instead gives an ordinary explicit rational leaf;
+its denominator need not divide \(Q\) and is handled
+by the usual modular denominator check and norm
+budget. Thus this optional syntax does not introduce
+a new root-selection promise.
+
+\paragraph{Exact classical inputs for mixed initialization.}
+We use the factorization-free normalization and faithful
+common-degree order proved in NN-C051, including its imported
+classical degree input: Bl\"omer, ETH Technical Report 299
+(27 May 1998), Lemma 4.6, printed p.~9, with the exact source
+access and audit qualifications already recorded there.
+The new elementary specialization uses quadratic reciprocity
+and its supplementary laws. An explicit primary statement is
+Keith Conrad, \emph{Using Quadratic Reciprocity (CTNT 2024)},
+p.~1, equations (1.1)--(1.3),
+\url{https://ctnt-summer-math.media.uconn.edu/wp-content/uploads/sites/1632/2024/06/CTNT-usingQR.pdf}.
+Milne, \emph{Algebraic Number Theory}, version 3.08,
+Examples 8.18--8.19 and the complete following application
+``the quadratic reciprocity law'', printed pp.~143--144,
+give the Frobenius proof and both supplementary laws.
+We import that classical law rather than re-prove it.
+The simple-root lift is Milne ANT Proposition 7.31, p.~120;
+the real minimal-binomial and totally ramified interfaces
+are exactly the fully audited NN-C052 inputs. The prime
+sampler remains the reduced-class consequence of A and
+Ernvall-Hyt\"onen--Paloj\"arvi Corollary 2, p.~2, with
+the exact primitive-character scope in Theorem 3, pp.~2--3.
+
+\paragraph{Complete proof of total definedness classification.}
+Here is the total compilation and its full error analysis.
+
+\paragraph{A total division-free pair at every gate.}
+For each original gate \(j\), create two division-free expressions
+\(A_j,B_j\). A rational leaf \(a/b\), with explicitly written nonzero
+integer \(b\), gives \((A_j,B_j)=(a,b)\). An input bit gives \((x,1)\).
+For an allowed flat algebraic leaf \(\alpha\), use \((\alpha,1)\).
+The arithmetic rules, with both input pairs already constructed, are
+\[
+ \begin{array}{c|cc}
+ \text{gate}&A_j&B_j\\ \hline
+ u+v&A_uB_v+A_vB_u&B_uB_v\\
+ u-v&A_uB_v-A_vB_u&B_uB_v\\
+ uv&A_uA_v&B_uB_v\\
+ u/v&A_uB_v&B_uA_v.
+ \end{array}                                                       \tag{C052d.2}
+\]
+Negation changes only the sign of \(A_u\). At a real odd-root gate
+\(j=\operatorname{root}_d(u)\), put
+\[
+ A_j=\operatorname{root}_d(A_uB_u^{d-1}),\qquad B_j=B_u.
+                                                                    \tag{C052d.3}
+\]
+For \(d=1\) simply copy the pair. For \(d>1\) the power in
+(C052d.3) is constructed by repeated squaring with \(O(\log d)\)
+multiplications. There is only one new root gate, of the original degree.
+The new expressions are defined over the reals for every Boolean input,
+including when some \(B_j\) is zero: all root degrees are odd, and
+there are no divisions. Circuit sharing is retained. Thus the number
+of new gates is bounded by a constant times the original arithmetic
+gate count plus \(\sum_j\log(d_j+1)\), together with the linear-size
+products below. New integer literals are the already encoded rational
+numerators and denominators, or \(0,1\).
+This is polynomial in the original binary description length.
+
+Whenever the original computation up to a gate is defined, induction
+gives \(B_j\ne0\) and its value is \(A_j/B_j\). The arithmetic cases
+follow from (C052d.2). For (C052d.3), let \(y\) be the original real
+root, so that \(y^d=A_u/B_u\). Then
+\[
+                         (B_uy)^d=A_uB_u^{d-1}.
+\]
+The real \(d\)th root is unique for odd \(d\); hence
+\(A_j=B_uy\), including when \(B_u<0\) or \(A_u=0\).
+No positivity or nonzero-radicand hypothesis was used.
+
+\paragraph{One section records every possible failed division.}
+Let \(\mathcal D\) be the set of all original division gates, and
+let \(v(j)\) denote the denominator input of gate \(j\). Define
+\[
+             V=\prod_{j\in\mathcal D}A_{v(j)},\qquad
+             Z=V A_{\mathrm{out}},                           \tag{C052d.4}
+\]
+where an empty product is one. These are division-free circuits with
+linear further overhead.
+
+If \(V\ne0\), every factor \(A_{v(j)}\) is nonzero. Induct through
+the original gates. All earlier denominators \(B_u\) are nonzero;
+at each division the denominator value \(A_v/B_v\) is nonzero.
+Therefore the whole original computation is defined, and the pair
+identities proved above hold at every gate. Conversely, if the
+original computation is defined, each denominator value is nonzero,
+so each \(A_{v(j)}\ne0\) and \(V\ne0\). Equivalently, at the first
+failed original division all earlier pair identities are valid and
+its denominator numerator is exactly zero, forcing \(V=0\).
+Later total pair computations cannot undo this zero factor.
+
+On \(V\ne0\), the final \(B_{\mathrm{out}}\ne0\), so the original
+output is nonzero exactly when \(A_{\mathrm{out}}\ne0\).
+On \(V=0\) the constructed \(Z\) is zero. This proves both exact
+equivalences (C052d.1), with the specified treatment of unused gates.
+
+\paragraph{The error directions and complete languages.}
+Amplify the division-free zero test by independent repetitions,
+declaring Nonzero if any repetition returns Nonzero. An actual zero
+always returns Zero. A nonzero returns Zero with probability at most
+\(\epsilon\), after \(O(\log(1/\epsilon))\) repetitions.
+Each repetition has the already proved polynomial worst-case cap.
+
+Apply this test separately to \(V\) and \(Z\). Accepting definedness
+on a Nonzero result for \(V\) has no false positives, and accepts a
+defined input with probability at least \(1-\epsilon\); this is RP.
+The same argument for \(Z\) gives RP for defined nonzero output.
+Taking complements gives the stated coRP languages.
+
+For the three-way classifier, first test \(V\). If its result is
+Zero, report Undefined. Otherwise test \(Z\): its Zero result means
+Defined-zero, and its Nonzero result means Defined-nonzero.
+For an actually undefined circuit, \(V=0\), so Undefined is certain.
+For a defined zero, \(V\ne0,Z=0\); its only possible error is
+Undefined, with probability at most \(\epsilon\). For a defined
+nonzero, \(V\ne0,Z\ne0\), and the union bound bounds the probability
+of any incorrect classification by \(2\epsilon\). This does not
+require independence between the two amplified tests. Fixing, for
+example, \(\epsilon=1/12\) proves the BPP assertion for the defined-zero
+language and the bounded-error three-way classification.
+
+All compiled root gates retain the original degrees, and flat radical
+leaves remain unchanged. Thus substituting any already proved
+division-free mixed-model tester proves its corresponding assertion.
+The compiler cannot remove the hypothesis of a tester to which it
+is applied; in particular a growing-alphabet mixed theorem is not
+made unconditional by denominator clearing alone.
+
+The same compiler also inherits the reviewed NN-C053 growing-alphabet quadratic-residue subclass, unconditionally when all subsequent odd degrees are coprime to three: it preserves the flat leaves and every root degree. No other mixed-model hypothesis is removed.
+
+\paragraph{Exact inputs for the compiler.}
+The probabilistic input is the complete unconditional division-free
+real odd-root zero test proved in NN-C052 and NN-C053. Its zero answer
+is certain on an actual zero; on a nonzero its zero-answer probability
+is at most \(1/32\) after the stated polynomial cap. The mixed-model
+versions use precisely their previously stated hypotheses. The compiler
+below is proved explicitly because division can fail, root degrees are
+binary, and denominator clearing must remain meaningful even after a
+failed original gate. No additional number-theoretic theorem is needed.
+
+\paragraph{Exact classical inputs and historical scope.}
+We import the real-field minimal-binomial theorem from Mordell,
+\emph{On the linear independence of algebraic numbers}, Pacific
+Journal of Mathematics 3 (1953), 625--630, Section 2, Lemma and
+complete proof, pp.~627--628. The original publisher scan is
+\url{https://msp.org/pjm/1953/3-3/pjm-v3-n3-p10-p.pdf}.
+Bl\"omer's 1993 dissertation, \emph{Simplifying Expressions
+Involving Radicals}, Theorem 3.3, p.~24, gives the same fact with
+the least positive exponent and its divisibility explicitly.
+The printed word ``nonnegative'' there must read ``positive''.
+No proof of that classical theorem is re-registered here.
+
+The new local-field interfaces are Milne, \emph{Algebraic Number
+Theory}, version 3.08, Proposition 7.31 and full proof, p.~120
+(simple roots in any complete DVR); Theorem 7.38 and full proof,
+p.~123, with Corollary 7.42, p.~124 (finite extensions, completeness
+and residue degree); Proposition 7.55 and full proof, pp.~129--130
+(Eisenstein extensions are totally ramified). The official text is
+\url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}.
+The earlier NN-C052 drafts established narrower assertions by
+requiring unit root radicands and lifting into $\mathbb Q_p$.
+They remain valid. Here a totally ramified extension is used
+only to prove correctness of the residue computation. A larger
+residue characteristic replaces high precision for integer recovery.
+\end{proof}
+\paragraph{Status and complexity impact.}
+Complete deductions proved. Base and mixed initialization have full author/root/peer readings with corrections separated. Root-authored 216-line definedness compiler has full root/analytic/complexity readings. NN-C053 makes the base, fixed-alphabet mixed subclass and growing-alphabet later-degree-coprime-three subclass unconditional. Remaining general mixed initialization retains A. No formal-verification or historical-priority claim. Complete deduction-proof review by root: passed; imported input theorems are not claimed independently proved. This removes both full relative degree and nonzero radicands
+from real odd-root straight computations, and permits
+input-dependent nested roots at arbitrary binary degrees.
+The main improvement is a proof of actual-component
+compatibility at \emph{every completed prime}, using an
+unconstructed totally ramified tower, followed by a single
+large-prime readout. It gives a full coRP numerical identity
+language for division-free syntax and exact expected-time
+bounded integer evaluation with defined divisions. The
+earlier unramified, nonzero-root approaches are valid
+special cases but no longer delimit this theorem.
+
+The real odd-root convention and defined-division promises
+remain precise limitations. Principal even roots can encode
+the chosen-component/sign problem of NN-C047, so this proof
+does not extend them by an arbitrary finite-field root
+choice. It supplies neither real order tests nor elimination
+of arbitrary algebraic or complex constants. Numerical
+coRP identity testing is not deterministic symbolic PIT;
+no unrestricted $P$-versus-$NP$ or $VP$-versus-$VNP$
+equality or separation is asserted.
+
+NN-C053 subsequently removes A from this real odd-root base theorem by an unconditional allowed-residue sampler. Its separate fixed-alphabet extension also makes the corresponding restricted mixed initialization unconditional; the general growing-alphabet mixed theorem retains its own A premise.
+
+The separately proved mixed extension allows explicitly written nonnegative rational flat radicals of arbitrary binary degrees, including even degrees, as initial constants before the real odd-root computation. It constructs a degree-one point in a stricter minus-one prime progression. Its A premise remains in force for a growing radicand-prime alphabet. NN-C053 separately supplies an unconditional construction when that alphabet is fixed, with effective constants depending on it. Computed even radicands and arbitrary complex branch selection remain outside.
+
+NN-C053 further proves an unconditional quadratic-residue construction for arbitrary growing flat-radicand alphabets when every subsequent computed odd degree is coprime to three. Initial flat degrees may contain three. The general case with growing alphabet and later degrees divisible by three retains its A-dependent route.
+
+This removes a semantic definedness promise for bounded-error
+classification and supplies full one-sided languages for two natural
+unions of strata. The distinction between the ordinary zero output
+and undefinedness is maintained. The symbol Undefined is a failure
+marker, not an identification of the supported zero with the external
+additive identity of a split-zero semiring. No total zero-error
+definedness algorithm, exact evaluator on arbitrary undefined inputs,
+general real-sign test, polynomial identity test in free variables,
+or collapse of P versus NP or VP versus VNP follows. The contribution
+to the Boolean/algebraic transfer gate is precisely the explicit
+polynomial compilation and the full-language randomized guarantees.
+
+The same compiler also inherits the reviewed NN-C053 growing-alphabet quadratic-residue subclass, unconditionally when all subsequent odd degrees are coprime to three: it preserves the flat leaves and every root degree. No other mixed-model hypothesis is removed.
+
+For the separate task of exact order and principal-root selection, NN-C047 credits the existing full real binary-root theorem and proves its tagged-control/output corollary; NN-C054 treats principal complex binary roots. Those are PosSLP-oracle results and do not replace the no-oracle randomized bounds proved here.
+
+\paragraph{Geometric and representation dictionary.}
+For every supplied input and actual path, the real odd-root
+description defines an actual order
+$\mathcal O_x\subset K_x\subset\mathbb R$, finite free over
+$\mathbb Z$ with rank at most $m^U$. The triangular monic
+presentation maps onto this order but need not be faithful.
+For every $p>m$ with $p\equiv2\pmod m$, the proof constructs
+only existentially a compatible actual-field embedding into
+a finite totally ramified $E/\mathbb Q_p$ with residue
+$\mathbb F_p$. Whenever the explicit modular division tests
+complete, the actual geometric specialization is
+\[
+ \mathcal O_x[\text{executed denominators}^{-1}]
+       \longrightarrow\mathcal O_E
+       \longrightarrow\mathbb F_p.                        \tag{C052r.15}
+\]
+Thus the computed point belongs to the actual selected
+component, including when a displayed root equation has
+repeated roots on the special fiber. No rational-point
+lifting to $\mathbb Z_p$ is asserted at such a prime.
+The finite cover $\operatorname{Spec}\mathcal O_E\to
+\operatorname{Spec}\mathbb Z_p$ can be ramified; neither
+its rank, its basis nor its nonreduced special fiber is
+constructed. A zero root step is not called an etale chart.
+Milne ANT 7.31, 7.38, 7.42 and 7.55 supply the exact
+complete-DVR and ramification dictionary used here.
+
+For an integral section $z\in\mathcal O_x$, its norm is
+$\det(m_z)$, the determinant of its multiplication map;
+this is Milne FT's norm definition, p.~82, with the
+conjugate-product formula on pp.~83--84. Matrix determinant
+commutes with specialization because it is an integer
+polynomial in the matrix entries. At a norm-good prime
+the determinant is invertible, so every encountered
+nonzero section pulls back to a unit. The separate algebra
+trace and its base-change formula are EGA IV4,
+18.2.1--18.2.2, p.~111, equation 18.2.1.2; that locator is
+used for trace, not as a definition of the determinant norm.
+On the rank-one target $\mathbb F_p$, scalar multiplication
+has trace equal to its scalar. If $A/B=g\in\mathbb Z$,
+the actual order identity $A-gB=0$ survives (C052r.15),
+and $p>2^{w+1}$ uniquely recovers the bounded integer.
+
+For a promised family on all Boolean inputs, the orders
+$\mathcal O_x$ form a finite locally free algebra over the
+split Boolean base $\prod_x\mathbb Z$, with ranks allowed
+to differ on its clopen components. The algorithm fixes
+one input and does not construct this exponentially large
+family. Exact-zero programs select an itinerary of zero
+loci and principal opens, preserved at norm-good primes.
+The actual selected component need not carry the entire
+$\mu_d$ action of a displayed root cover, and successive
+coefficient-dependent covers need not have a product torus
+action. No canonical GCT multiplicity, purity assertion,
+or fast global norm/trace computation follows from these
+residue-point constructions.
+
+\paragraph{Mixed flat initialization, under A.}
+The initial flat presentation is the actual finite free
+real order \(\mathcal O_0\) in (C052f.2), of rank
+\(D^r\), with its separate monomial grading after
+adjoining the relevant roots of unity. Away from
+\(D\prod b_j\), its binomial charts are etale.
+For every prime \(p>Q\) in the explicit reduced
+class \(-1\bmod Q\), (C052f.6) constructs an
+\(\mathbb F_p\)-point by binary powering. Its
+simple lifts give the actual embedding
+\(K_0\hookrightarrow\mathbb Q_p\). This is one
+point of the initial cover, not a claim that all
+its conjugates split over \(\mathbb F_p\).
+
+The subsequent real odd-root description defines
+an actual finite free order \(\mathcal O_x\) in
+the real field \(K_x\). Its displayed monic cover
+need not be faithful or etale at zero-root fibers.
+Every completed trial is the genuine point
+(C052f.8), through an unconstructed totally ramified
+complete DVR. This point preserves every relation
+in the actual localized order, including those
+between the initial even radicals and the later
+odd-root tower. The preceding real order need not
+be stable under every torus action suggested by
+the syntactic binomial covers.
+
+The multiplication determinant norm and conjugate
+formula are Milne FT, p.~82 and pp.~83--84;
+determinant specialization is its elementary
+polynomial-in-entries identity. The separate
+algebra trace and its base change are EGA IV4,
+18.2.1--18.2.2, p.~111, equation 18.2.1.2.
+At a good prime every encountered nonzero section
+pulls back to a unit. On the rank-one residue
+target the trace of a scalar is that scalar,
+and the actual relation \(A-gB=0\) plus the large
+prime bound recovers the bounded integer.
+
+This theorem enlarges the allowed coefficient
+presentation but not the gate convention for
+computed even radicals. A succinct arithmetic
+radicand is not an explicitly written integer:
+replacing it by its potentially enormous value
+would invalidate the polynomial description bound.
+The principal-root/sign obstruction NN-C047
+therefore remains outside this mixed theorem.
+No deterministic identity algorithm, unrestricted
+complex-root selection, sign test, purity or
+GCT multiplicity assertion is inferred.
+
+\paragraph{The three actual constructible strata.}
+Fix a Boolean input. Let \(\mathcal O_x\) be the actual integral
+order generated by all values in the compiled division-free circuit;
+these values are algebraic integers when rational leaves are represented
+by the integer pairs in (C052d.2). In a mixed model the initial faithful
+order and its fixed explicit denominator localization can instead be
+retained. The actual relations, rather than an independently chosen
+component of a formal binomial tower, define this order. Let \(b\) be
+the product of the explicitly written nonzero rational-leaf denominators,
+and put \(X_x=\operatorname{Spec}\mathcal O_x[b^{-1}]\). This
+localization does not change the real characteristic-zero classification.
+The two compiled values \(V,Z\) are global sections. The original
+rational computation lives on the principal open \(D(V)\): every
+\(B_j\) is a unit there because it is a product of the rational-leaf
+denominators and powers or products of the denominator numerators
+that divide \(V\). The original output is consequently the regular
+section \(A_{\mathrm{out}}/B_{\mathrm{out}}\) on \(D(V)\).
+
+The three constructible strata are
+\[
+        V(V),\qquad D(V)\cap V(A_{\mathrm{out}}),\qquad D(Z).
+                                                                    \tag{C052d.5}
+\]
+The notation \(V(f)\) in (C052d.5) denotes a zero locus, whereas the
+unparenthesized \(V\) is the compiled section. Their pullbacks to the
+specified real point express exactly Undefined, Defined-zero and
+Defined-nonzero. Their set-theoretic union identities are
+\(V(Z)=V(V)\cup V(A_{\mathrm{out}})\) and
+\(D(Z)=D(V)\cap D(A_{\mathrm{out}})\), since \(Z=VA_{\mathrm{out}}\).
+These formulas include the case \(V=0\), when \(D(V)\) is empty.
+
+The exact affine localization and closed-subscheme interfaces are
+Stacks Project Lemmas 10.17.4--10.17.7, tags 00E2--00E5:
+\url{https://stacks.math.columbia.edu/tag/00E2},
+\url{https://stacks.math.columbia.edu/tag/00E3},
+\url{https://stacks.math.columbia.edu/tag/00E4}, and
+\url{https://stacks.math.columbia.edu/tag/00E5}.
+Their complete short proofs specify pullback of principal opens and
+the prime ideals of a localization or quotient. For the arithmetic
+specializations and trace/base-change dictionary one retains exactly
+the EGA IV, fourth part, 18.2.1--18.2.2, printed p.~111, interface
+of NN-C052; the determinant norm remains the separately cited Milne
+field-norm interface. No trace is being used to decide which of the
+three strata contains the real point. The decision algorithm is the
+proved finite-residue zero test applied to its two explicit sections.
+
+
+
+

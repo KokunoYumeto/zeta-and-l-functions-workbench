@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode/effort not exposed by runtime; run /root/p01_math",
+  "classification": "explicit verified replacement exact integer experiments",
+  "source_sha256": "a91d53f54750f2c1030be130fc65181c392d3eb740764631113f761da4bf04cf",
+  "fixtures_sha256": "7f175dd2cdfe82f9b53bc2efc6f4191eb3617c77162a2c2dbd4392bbb1c939d1",
+  "results_sha256": "6d6b452fa4d09e31201e2d567d25b7057929627c3f387fb2b777ec74ae227bce",
+  "fixture_count": 144,
+  "modular_evaluations": 1152,
+  "all_pass": true,
+  "FLINT_version": "3.6.0",
+  "no_historical_replay_claim": true,
+  "not_theoretical_X_sampler": true,
+  "refreshed_after_separate_replay": true
+}

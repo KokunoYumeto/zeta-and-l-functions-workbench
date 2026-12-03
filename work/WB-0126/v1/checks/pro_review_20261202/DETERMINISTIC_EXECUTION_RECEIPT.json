@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-02T17:49:49.158585+00:00",
+  "reviewer": "GPT-6 Astra Pro (OpenAI), /root/p01_recursion; separate mode and effort setting not exposed",
+  "classification": "new original implementation of explicit replacement fixtures; computation after reading submitted proofs; not historical replay",
+  "command": "python review/E_CXB_08_RIT/computations/check_deterministic_local.py",
+  "working_directory": "/workspace/scratch/8b137dbc257d",
+  "python": "3.12.16",
+  "source_sha256": "3b6df9240e959d70524556f3fbacdbd42dae8ca59014ab12aff855142351fd95",
+  "oracle_sha256": "3890cf3f82fbd5be02e2843d805703f4a8c66aff58609b9187084752a95aadc5",
+  "results_file": "deterministic_local_results.json",
+  "results_sha256": "41ac77b3ca7e3e0b112a88b67485079dd5e2a9594e47c7a5f2bca4bf6747f940",
+  "exit_code": 0,
+  "reported_elapsed_seconds": 4.210494815997663,
+  "outcome": "PASS"
+}

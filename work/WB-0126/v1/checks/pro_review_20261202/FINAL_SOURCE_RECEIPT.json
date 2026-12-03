@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-12-02T17:54:31.985123+00:00",
+  "reviewer": "GPT-6 Astra Pro (OpenAI), /root/p01_recursion; separate mode/effort not exposed",
+  "manuscript": "next_version/paper.tex",
+  "manuscript_sha256": "767ec6112ae2dbc42a6b2bb92f26ce4b75f22f16997128cdfe5aec689cba72a9",
+  "classification": "targeted proof check and computation-data comparison after reading submitted proofs",
+  "statements": [
+    "thm:nested",
+    "lem:local",
+    "prop:reduction",
+    "cor:value",
+    "prop:det",
+    "cor:divisions",
+    "rem:mixed",
+    "lem:real import",
+    "lem:order import",
+    "replacement computation paragraph"
+  ],
+  "outcome": "PASS",
+  "findings": [
+    "Local minimal-binomial,Hensel,total-ramification proof remains correct",
+    "Norm and height bounds,compatible reductions and bounded recovery unchanged and correct",
+    "Deterministic D1 branch and precise numeric-p Shoup locators inserted correctly",
+    "Division/register distinction and actual-path argument correctly bounded",
+    "Mixed remark has explicit D,J,M and residue-degree-two hypotheses",
+    "All numerical counts agree with exact outputs and separate replays",
+    "Original missing fixtures explicitly distinguished from new replacements"
+  ],
+  "separate_replays": [
+    "flat_math/REPLAY_BY_RECURSION_RECEIPT.json",
+    "POLYNOMIAL_ORACLE_REPLAY_RECEIPT.json",
+    "DETERMINISTIC_REPLAY_BY_MATH_RECEIPT.json",
+    "NESTED_DEGREE24_REPLAY_BY_MATH_RECEIPT.json"
+  ],
+  "not_claimed": [
+    "Independent mathematical re-proof before reading original proof",
+    "Replay of unavailable original experiments",
+    "Independent review of root-owned prime theorem in this receipt"
+  ]
+}

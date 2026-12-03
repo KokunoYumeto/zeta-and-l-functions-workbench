@@ -1,0 +1,19 @@
+{
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode/effort not exposed",
+  "date_utc": "2026-12-02T17:51:51.827704+00:00",
+  "classification": "Separate replay and targeted code check of recursion reviewer implementation; not independent implementation",
+  "source_sha256": "40e34ca7ed5aef1067a6a5b6c63031f174dfc564b3fcdb1dafcd41a56096903e",
+  "oracle_sha256": "3890cf3f82fbd5be02e2843d805703f4a8c66aff58609b9187084752a95aadc5",
+  "author_output_sha256": "a20c83bb891877a910d51b6a45be17829f27699a1ca40393a13b5cb0602c8850",
+  "replay_output_sha256": "e2abb032d7705787e2c241e4e7153cf4e05058aadde75bf410c9bc3f37e60f8d",
+  "original_files_unchanged": true,
+  "exact_results_match_excluding_elapsed_time": true,
+  "nested_evaluations": 480,
+  "degree24_configurations": 200,
+  "degree24_root_equations": 600,
+  "degree24_identities": 400,
+  "degree24_plus_one": 400,
+  "outcome": "PASS",
+  "stdout": "{\"source_sha256\": \"40e34ca7ed5aef1067a6a5b6c63031f174dfc564b3fcdb1dafcd41a56096903e\", \"elapsed_seconds\": 1.64341339400562, \"outcome\": \"PASS\"}\n12 fixtures x 40 proven 200-bit primes = 480 nested evaluations; 25 proven 160-bit primes x 8 configurations = 200 degree-24 configurations, all PASS\n",
+  "stderr": ""
+}
