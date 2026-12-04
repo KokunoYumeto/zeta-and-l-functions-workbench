@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-12-01T22:35:28.517133+00:00",
+  "checker": "The same heat-paper instance performing a fresh program replay; not another independent proof review.",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "ChatGPT Pro mode",
+  "program": "code/heat/SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py",
+  "program_sha256": "977ea315623bbb9ab951049c4ef91632912552ab18b7d7d361515d04a5d8c6dc",
+  "input_unchanged_through_run": true,
+  "empty_directory_manifest_before_copy": [],
+  "initial_manifest_after_copy": [
+    {
+      "file": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py",
+      "bytes": 7085,
+      "sha256": "977ea315623bbb9ab951049c4ef91632912552ab18b7d7d361515d04a5d8c6dc"
+    }
+  ],
+  "cwd": "/tmp/ser_heat_final_kernel_rnlthx05",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py"
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5"
+  },
+  "started_utc": "2026-12-01T22:35:17.217974+00:00",
+  "finished_utc": "2026-12-01T22:35:28.517133+00:00",
+  "elapsed_seconds": 11.299102570999821,
+  "return_code": 0,
+  "stdout": "{\n  \"date\": \"2026-12-01\",\n  \"model\": \"GPT-6 Astra (OpenAI), ChatGPT Pro mode\",\n  \"effort\": \"not exposed\",\n  \"status\": \"PASS\",\n  \"scope\": \"Exact Taylor divisions from rational J/I numerators; full vertex polynomial; tensor Bernstein bounds; beta integration; rational gap and count constants.\",\n  \"analytic_inputs_reproved\": false,\n  \"bernstein_certificate_repeated_here\": true,\n  \"kernel_monomials\": 62,\n  \"kernel_degree\": 4,\n  \"bernstein_minimums\": {\n    \"A_low\": \"5060984/81860625\",\n    \"B_low\": \"4133699/13097700\",\n    \"U_low\": \"167144539/6682500\",\n    \"A_high\": \"64264/3898125\",\n    \"B_high\": \"38706253/491163750\",\n    \"U_high\": \"1492032128/245581875\"\n  },\n  \"upper_integral_numerator\": \"1505515846753/536481792000\",\n  \"a0\": \"1543/2304\",\n  \"rational_gap\": \"5046955580047/1348324666343424\",\n  \"count_lower_fraction\": \"1/12960000000000\",\n  \"false_controls_rejected\": 4\n}\n",
+  "stderr": "",
+  "output": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.json",
+  "output_sha256": "35c9d7f73d16262a63ec36045fc963259b117243956bfabe8bde7ee686002126",
+  "delivered_output_sha256": "35c9d7f73d16262a63ec36045fc963259b117243956bfabe8bde7ee686002126",
+  "byte_identical_to_delivered": true,
+  "final_manifest": [
+    {
+      "file": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.json",
+      "bytes": 850,
+      "sha256": "35c9d7f73d16262a63ec36045fc963259b117243956bfabe8bde7ee686002126"
+    },
+    {
+      "file": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py",
+      "bytes": 7085,
+      "sha256": "977ea315623bbb9ab951049c4ef91632912552ab18b7d7d361515d04a5d8c6dc"
+    }
+  ],
+  "scope": "Exact Taylor divisions from rational J/I numerators; full vertex polynomial; tensor Bernstein bounds; beta integration; rational gap and count constants.",
+  "status": "PASS",
+  "historical_receipt": "The earlier clean-replay receipt is retained unchanged; it omitted argv. This fresh receipt supplies current execution provenance without retroactively filling that omission."
+}

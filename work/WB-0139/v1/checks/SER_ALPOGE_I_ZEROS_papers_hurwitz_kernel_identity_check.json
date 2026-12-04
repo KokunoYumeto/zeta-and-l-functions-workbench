@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "ChatGPT Pro mode",
+  "status": "PASS",
+  "scope": "Exact Taylor divisions from rational J/I numerators; full vertex polynomial; tensor Bernstein bounds; beta integration; rational gap and count constants.",
+  "analytic_inputs_reproved": false,
+  "bernstein_certificate_repeated_here": true,
+  "kernel_monomials": 62,
+  "kernel_degree": 4,
+  "bernstein_minimums": {
+    "A_low": "5060984/81860625",
+    "B_low": "4133699/13097700",
+    "U_low": "167144539/6682500",
+    "A_high": "64264/3898125",
+    "B_high": "38706253/491163750",
+    "U_high": "1492032128/245581875"
+  },
+  "upper_integral_numerator": "1505515846753/536481792000",
+  "a0": "1543/2304",
+  "rational_gap": "5046955580047/1348324666343424",
+  "count_lower_fraction": "1/12960000000000",
+  "false_controls_rejected": 4
+}

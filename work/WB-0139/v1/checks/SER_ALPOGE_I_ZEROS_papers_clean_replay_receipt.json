@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "ChatGPT Pro mode",
+  "python": "3.12.14",
+  "status": "PASS",
+  "runs": [
+    {
+      "program": "SER_ALPOGE_I_ZEROS_papers_heat_checks.py",
+      "program_sha256": "eeb61831d9bc3c3159d5ec454561a6fe31e85619f7db59898161a2a04d3dc05b",
+      "empty_directory_before_copy": true,
+      "inputs_after_copy": [
+        "SER_ALPOGE_I_ZEROS_papers_heat_checks.py"
+      ],
+      "working_directory": "/workspace/scratch/30291ea91dd6/replay_heat/SER_ALPOGE_I_ZEROS_papers_heat_checks_a86tmww2",
+      "return_code": 0,
+      "stderr": "",
+      "output": "SER_ALPOGE_I_ZEROS_papers_heat_checks.json",
+      "output_sha256": "3267e704a39563e2e6a57dc893f9dee4423651a84427ecabe27eb2db820fe7b8",
+      "byte_identical_to_delivered": true,
+      "status": "PASS",
+      "scope": "Exact finite algebra and nonrigorous numerical witnesses only. Does not verify unknown zeta simplicity, astronomical recurrence locations, external SDP certificates, or asymptotic theorems."
+    },
+    {
+      "program": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py",
+      "program_sha256": "977ea315623bbb9ab951049c4ef91632912552ab18b7d7d361515d04a5d8c6dc",
+      "empty_directory_before_copy": true,
+      "inputs_after_copy": [
+        "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.py"
+      ],
+      "working_directory": "/workspace/scratch/30291ea91dd6/replay_heat/SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check_rng1czkn",
+      "return_code": 0,
+      "stderr": "",
+      "output": "SER_ALPOGE_I_ZEROS_papers_hurwitz_kernel_identity_check.json",
+      "output_sha256": "35c9d7f73d16262a63ec36045fc963259b117243956bfabe8bde7ee686002126",
+      "byte_identical_to_delivered": true,
+      "status": "PASS",
+      "scope": "Exact Taylor divisions from rational J/I numerators; full vertex polynomial; tensor Bernstein bounds; beta integration; rational gap and count constants."
+    }
+  ]
+}

@@ -1,0 +1,2152 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{Zeros at small negative heat time}
+\fancyhead[R]{\thepage}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}\newcommand{\dd}{\,d}
+\newcommand{\cMT}{c_{\mathrm{MT}}}\newcommand{\cD}{c_{\mathrm D}}\newcommand{\cC}{c_{\mathrm C}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\hypersetup{pdftitle={The zeros at small negative heat time, after Montgomery, Taylor and Dobner},pdfauthor={},pdfsubject={After Alpoge's theorem: the zeros},pdfkeywords={Riemann zeta function, de Bruijn Newman heat flow, simple zeros, pair correlation, Dirichlet L-functions, Dedekind zeta functions}}
+\title{The zeros at small negative heat time,\\after Montgomery, Taylor and Dobner}
+\author{}
+\date{Reviewed 2 December 2026\qquad CC0 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+Starting from the pair-correlation estimates of Montgomery, Taylor, and Chirre, Gon\c{c}alves and de Laat, we prove that in every sufficiently high dyadic interval a proportion arbitrarily close to $0.6792$ of the Riemann zeros remains real, simple and distinct throughout one common negative heat interval of length comparable to the inverse square of the height logarithm. The cumulative proportion can approach $0.6845$. Alp\"oge's theorem and Rodgers--Tao place the de Bruijn--Newman transition at zero. At each sufficiently small negative time $-a$, every sufficiently high real-coordinate interval of length at most a double exponential in $a^{-1/2}$ contains a simple nonreal conjugate pair. The starting height has the same bound, for zeta, every fixed primitive nonprincipal Dirichlet character and every fixed number field. Disjoint windows give a positive lower linear count at each such fixed time. The first nonreal zeta height tends to the first multiple endpoint or diverges, and its finite-limit drift is computed. The proofs combine centered persistence with Dobner's Dirichlet-series approximation. This AI-produced paper was written and checked by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1--2 December 2026; no human has checked it.
+\end{abstract}
+\tableofcontents
+
+\section{The transition at zero and the questions below it}
+\label{sec-hs-introduction}
+The de Bruijn--Newman constant is now zero. Indeed, Alp\"oge's theorem locates every nontrivial zeta zero on the critical line \citep[p.~1 and the named zeta statement]{alpoge,sernau}, while \citet[Theorem~1]{rt} proved the opposite inequality for that constant. The remaining question is how real and nonreal zeros coexist just below the transition. A simplicity proportion at time zero does not by itself give a common time interval for the corresponding branches.
+
+\subsection{Normalization and the common real branches}
+We use the normalization of \citet[Section~1, equations (1)--(4)]{rt}:
+\begin{align}
+ \xi(s)&=\frac{s(s-1)}2\pi^{-s/2}\Gamma(s/2)\zeta(s),
+ &H_0(z)&=\frac18\xi\!\left(\frac12+\frac{iz}{2}\right),
+ \label{eq-hs-normalization}\\
+ H_t(z)&=\int_0^\infty e^{tu^2}\Phi(u)\cos(zu)\,du,
+ &\partial_tH_t&=-\partial_z^2H_t,
+ \label{eq-hs-flow}\\
+ \Phi(u)&=\sum_{n\ge1}(2\pi^2n^4e^{9u}-3\pi n^2e^{5u})
+                         e^{-\pi n^2e^{4u}}.\nonumber
+\end{align}
+For $u\ge0$ each term of $\Phi$ is positive, and the sum decays faster than any Gaussian. Thus $H_t$ is entire jointly in $(t,z)$ and is even and real entire for real $t$. Decreasing the parameter to $t=-a$ applies $e^{aD^2}$, where $D=d/dz$. An ordinary ordinate $\gamma$ corresponds to $x=2\gamma$.
+
+Every zero occurrence is counted separately when a zero has multiplicity greater than one. Put
+\begin{equation}\label{eq-hs-counts}
+ N_H(X)=\#\{x:0<x\le X,\ H_0(x)=0\},\qquad
+ M_T=N_H(2T)-N_H(T),\qquad L=\log T.
+\end{equation}
+The classical Riemann--von Mangoldt formula in this coordinate is
+\begin{equation}\label{eq-hs-rvm}
+ N_H(X)=\frac X{4\pi}\log\frac X{4\pi}-\frac X{4\pi}
+          +O(\log(X+2)),\qquad M_T\sim\frac{T\log T}{4\pi}.
+\end{equation}
+See \citet[Section~3, equations (37)--(40)]{rt}; here it is used only at time zero. The classical Montgomery--Taylor constant is
+\begin{equation}\label{eq-hs-mt-constant}
+ \cMT=\frac32-\frac1{\sqrt2}\cot\!\left(\frac1{\sqrt2}\right)
+       =0.6725007\ldots .
+\end{equation}
+Its value and Taylor's contribution appear in \citet[p.~381]{mont75}. We use the improved pair-correlation constants
+\[
+ \cD=0.6792,\qquad \cC=0.6845,
+\]
+of \citet[Theorem~1, Lemma~8, and Section~4.1.1]{cgl}. The two constants apply to different height windows, as specified next.
+
+\begin{maintheorem}[One common negative interval]\label{thm-hs-common}
+For every $0<\eta<\cD$ there are constants $c_\eta,T_\eta>0$ with the following properties for every $T\ge T_\eta$.
+\begin{enumerate}[label=(\roman*)]
+\item A set $\mathcal C_T$ of at least $(\cD-\eta)M_T$ distinct simple zeros in $(T,2T)$ follows real analytic, simple, pairwise distinct zero branches throughout
+\begin{equation}\label{eq-hs-common-time}
+ -\frac{c_\eta}{(\log T)^2}\le t\le0,
+\end{equation}
+and all these branches remain in $(T,2T)$.
+\item A set $\mathcal D_T$ of at least $(\cC-\eta)N_H(T)$ distinct simple zeros in $(0,T)$ has the same properties throughout \eqref{eq-hs-common-time}, with all branches remaining in $(0,T)$.
+\end{enumerate}
+Each branch $z_x(t)$ extends analytically to a neighborhood of the displayed closed time interval, starts at $z_x(0)=x$, and satisfies $H_t(z_x(t))=0$ and $H'_t(z_x(t))\ne0$. Consequently, if $a(T)>0$ and $a(T)(\log T)^2\to0$, the corresponding lower limiting proportions throughout $[-a(T),0]$ are at least $\cD$ and $\cC$, respectively.
+\end{maintheorem}
+
+The theorem follows the same initial set for the whole interval. Its time scale is the square of the mean spacing, but the constant may depend on the desired density loss. It provides neither a numerical $T_\eta$ nor a statement about all remaining zeros. The density constants are inherited from the proved pair-test inequalities of Chirre, Gon\c{c}alves and de Laat. Their cumulative GRH improvement cannot simply be subtracted to obtain the same improvement in every dyadic window. We prove the window statement with the Fourier cutoff argument below. For comparison, a fully evaluated elementary cosine test gives the slightly smaller constant $\cMT$ in both windows.
+
+\subsection{A simple nonreal pair in every high window}
+To state the other main result with its arithmetic scope, fix one of the following completions:
+\begin{align}
+ \mathcal X_\zeta(s)&=\xi(s),\nonumber\\
+ \mathcal X_\chi(s)&=\epsilon_\chi^{-1/2}
+ (q/\pi)^{(s+e_\chi)/2}\Gamma((s+e_\chi)/2)L(s,\chi),\label{eq-heat-completions}\\
+ \mathcal X_K(s)&=s(s-1)Q_K^s\Gamma(s/2)^{r_1}
+                         \Gamma(s)^{r_2}\zeta_K(s),\nonumber
+\end{align}
+where $\chi$ is primitive and nonprincipal of conductor $q$, $e_\chi=(1-\chi(-1))/2$, and $\epsilon_\chi$ is its root number. Either square root may be chosen. For the number field $K$, let $(r_1,r_2)$ be its signature, let $D_K$ be its absolute discriminant, and set
+$Q_K=D_K^{1/2}\pi^{-r_1/2}(2\pi)^{-r_2}$.
+The real entire initial function and its heat family are
+\[
+ h_{F,0}(z)=\mathcal X_F((1+iz)/2),\qquad h_{F,t}=e^{-tD^2}h_{F,0}.
+\]
+For zeta, $h_{\zeta,t}=8H_t$, which has the same zeros. These are precisely the Fourier heat families in \citet[Section~2, equations (4)--(6)]{dobner}. For a nonreal character the Fourier kernel is Hermitian; evenness is not asserted.
+
+\begin{maintheorem}[Simple nonreal pairs in every high window]\label{thm-heat-general-height}
+For each fixed choice $F=\zeta$, $F=L(s,\chi)$ as above, or $F=\zeta_K$
+for an arbitrary number field, there are constants $C_F,a_F>0$ and
+positive functions $H_F(a),B_F(a)$ such that, for every $0<a<a_F$,
+\[
+ H_F(a)+B_F(a)\le\exp\!\left(\exp\frac{C_F}{\sqrt a}\right).
+\]
+For every real $H\ge H_F(a)$, the function $h_{F,-a}$ has a simple zero
+$z$ with
+\[
+ H\le\Re z\le H+B_F(a),\qquad \Im z\le-\frac12,
+\]
+and its conjugate is a second simple zero at the same real coordinate.
+Let $\mathcal P_F(a,T)$ count these distinct conjugate pairs with
+$0<\Re z\le T$ and one member below $\Im z=-1/2$. Then for
+$T\ge H_F(a)$,
+\[
+ \mathcal P_F(a,T)\ge
+ \left\lfloor\frac{T-H_F(a)}{2B_F(a)}\right\rfloor,
+ \qquad
+ \liminf_{T\to\infty}\frac{\mathcal P_F(a,T)}T
+       \ge\frac1{2B_F(a)}>0.
+\]
+The assertion uses no Riemann hypothesis or simplicity assumption.
+All constants refer to one fixed object, with its fixed conductor,
+degree and discriminant.
+\end{maintheorem}
+
+Dobner proved nonreal zeros at each negative time
+\citep[Theorem~2 and Section~3.1]{dobner}. His Theorem~5 gives almost
+periods with positive lower separation and bounded upper
+$\limsup\tau_m/m$; together with his translated Rouch\'e disks these
+already give a qualitative positive lower linear count. Here a finite
+Fourier recurrence gives an explicit length for \emph{every} additive
+return window, uniformly as $a\downarrow0$, and a universal simple pole
+profile supplies simple pairs. Equations~\eqref{eq-heat-window-phase-length}
+and \eqref{eq-heat-explicit-window} give the constants in the proof.
+Taking $H=H_F(a)$ recovers the former double-exponential upper bound
+for the first constructed pair.
+
+\subsection{The first nonreal height}
+Define
+\[
+ T_{\rm off}(a)=\inf\{\Re z>0:H_{-a}(z)=0,\ \Im z\ne0\},
+\]
+and let $x_*$ be the least positive multiple zero of $H_0$, with $x_*=+\infty$ when every zero is simple.
+
+\begin{maintheorem}[The finite-height alternative]\label{thm-heat-first-height}
+For all sufficiently small $a>0$, $T_{\rm off}(a)$ is an attained positive finite minimum, and
+\[
+ \lim_{a\downarrow0}T_{\rm off}(a)=x_*
+\]
+in the extended positive real line. If $x_*<\infty$, write $m=\operatorname{ord}_{x_*}H_0$ and
+\[
+ \ell_*=\left.\frac{d}{dz}\log\!\left(\frac{H_0(z)}{(z-x_*)^m}\right)\right|_{z=x_*}.
+\]
+Then $T_{\rm off}(a)=x_*-2\ell_*a+O(a^2)$. In particular, divergence of the first nonreal height is equivalent to simplicity of all time-zero zeros.
+\end{maintheorem}
+
+This describes either possible endpoint configuration. It does not decide whether a multiple zeta zero exists. Its finite-height assertion needs a global exclusion of zeros arriving from arbitrarily large imaginary coordinate; local convergence alone would not suffice.
+
+\subsection{The deterministic persistence theorem}
+The local analytic result does not depend on zeta or pair correlation.
+
+\begin{maintheorem}[A disk independent of linear drift]\label{thm-hs-local}
+Let $f\not\equiv0$ be real entire of order at most one with all zeros real, and let $x$ be a simple zero. Set
+\begin{equation}\label{eq-hs-local-data}
+ \ell_x=\frac{f''(x)}{2f'(x)},\qquad S_x=\sum_{\substack{f(y)=0\\y\ne x}}\frac1{(x-y)^2},
+\end{equation}
+where every other zero occurs with its multiplicity. For any $V>0$ with $S_x\le V$, there is a holomorphic simple-zero section $\zeta_x(a)$ of $e^{aD^2}f$ on a neighborhood of
+\begin{equation}\label{eq-hs-local-disk}
+ |a|\le2^{-16}/V
+\end{equation}
+such that $\zeta_x(0)=x$ and
+\begin{equation}\label{eq-hs-drift-bound}
+ \zeta_x(a)=x-2a\ell_x+w_x(a),\qquad |w_x(a)|<1/(32\sqrt V).
+\end{equation}
+The section is real for real $a$. There is no bound on $\ell_x$.
+\end{maintheorem}
+
+\subsection{Earlier work and what is used}
+All analytic proofs needed here are included. Arithmetic certificates, total positivity and the exact growing-degree Jensen detection threshold belong to \emph{Finite tests for the simplicity of the Riemann zeros, after Suzuki and Montgomery--Taylor}, hexagon:2611.00996; they answer a different finite-data question. The circular analogue is studied in \emph{Early heat collisions and phase labels in the circular unitary ensemble}, hexagon:2612.00030; its random-matrix law supplies no zeta hypothesis here.
+
+Montgomery's restricted pair-correlation theorem is the number-theoretic input to the real branches \citep[Theorem and equations (2)--(4), pp.~181--182]{mont73}. The stronger time-zero simplicity proportions $19/27$ and $0.7127406684$ of \citet[Section~1, main theorem]{buihb} and \citet[Theorem~1]{xu} do not automatically improve Theorem~\ref{thm-hs-common}: the proof needs quantitative separation and crowding control for the same selected zeros. Alp\"oge--Furman and Lamzouri prove time-zero simplicity proportions without RH \citep[Theorem~A]{af}\citep[Theorem~1.1]{lamzouri}; the heat argument here uses the now established real-rootedness of the entire initial function.
+
+Rodgers--Tao's zero dynamics operates on an interval where every zero is real and simple \citep[Theorem~11]{rt}. Theorem~\ref{thm-hs-local} instead follows a selected root using the initial canonical product and remains valid when other zeros have become nonreal. The positive upper bounds for the Newman constant obtained by Polymath and the recent computations are overtaken as bounds by $\Lambda=0$ \citep[Theorem~1.1]{polymath}\citep[Section~1.3]{planat}; they concern a different time range from the persistence theorem. The positive-time implication of \citet[Theorem~1.1 and the discussion immediately following it]{caceres} starts from a hypothetical off-line zeta zero at time zero and bounds the global Newman constant. Its premise is absent after Alp\"oge's theorem. Its distinction between the lifetime of one specified zero and the time when every zero is real is relevant here as well.
+
+A paper posted on 2 December 2026 by \citet[Theorem~2.1, pp.~2--3]{raymond2026} reports a certified positive Newman constant for the principal partial zeta function of $K=\mathbb Q(\sqrt{-15})$. Its equation~(2.1) identifies the function exactly as
+\[
+ Q_{15}(s)=\tfrac12\{\zeta(s)L(s,\chi_{-15})+L(s,\chi_{-3})L(s,\chi_5)\},
+ \qquad \zeta_K(s)=\zeta(s)L(s,\chi_{-15}).
+\]
+Its equations~(2.2)--(2.3) use the same coordinate $z=-i(2s-1)$ and heat equation $\partial_tH=-\partial_z^2H$ as here. That paper determines the last collision for this displayed partial-zeta combination; Theorem~\ref{thm-heat-general-height} supplies a negative-time upper height for the displayed full Dedekind zeta function. Its finite certificates are not an input to our proofs.
+
+\section{Proof overview}
+\label{sec-hs-overview}
+A close neighbor limits the lifetime of a real zero, whereas a large regular logarithmic derivative produces a translation. Hadamard factorization separates those effects. Removing the linear exponential leaves a canonical product controlled globally by the reciprocal-square sum. Exact heat conjugation removes the translation, and a Gaussian Rouch\'e estimate gives Theorem~\ref{thm-hs-local}. Montgomery--Taylor's cosine test, and the stronger fixed tests of Chirre, Gon\c{c}alves and de Laat, then select isolated simple zeros. A second nonnegative bandlimited test without real zeros controls their reciprocal-square sums. An endpoint deletion and a drift bound give one common set of real branches.
+
+To find a nonreal pair, consider the smoothed Dirichlet series in Dobner's approximation. Near the pole $s=1$, the scale $s=1+\sqrt a\,w$ produces the entire profile $\int_0^\infty e^{-v^2/4-wv}\,dv$. Every zero of this profile is simple. A finite Fourier prime-phase argument reproduces its zero pattern in every sufficiently high additive interval of one explicit length. For a nonprincipal character the prime phases remove its coefficients; positive ideal coefficients and the pole of a Dedekind zeta function yield the number-field case. The exact completed-function map carries these returns to heat windows, and separated alternating windows count distinct pairs.
+
+Finally, the initial real-zero product excludes heat zeros in cones whose angles are a constant times $\sqrt a$, with a vanishing contribution from sufficiently remote zeros. This turns bounded real height into compactness. Near a multiple endpoint, the rescaled heat equation gives a Hermite polynomial; the next two terms determine the common real drift of its nonreal branches. These facts identify the first nonreal cluster and prove Theorem~\ref{thm-heat-first-height}.
+\section{A holomorphic disk for one zero}
+\label{sec-hs-local-proof}
+This section proves Theorem~\ref{thm-hs-local}; all its constants are independent of the linear drift.
+
+\subsection{The entire heat transform}
+\begin{lemma}[Heat series and translation]\label{lem-hs-heat-series}
+If $q$ is entire of order strictly less than two, then
+\[
+ \mathcal Hq(a,z)=\sum_{n\ge0}\frac{a^n}{n!}q^{(2n)}(z)
+\]
+converges normally on compact subsets of $\C^2$ and equals
+\begin{equation}\label{eq-hs-gaussian}
+ \mathcal Hq(a,z)=\E q(z+\sqrt{2a}\,Z),\qquad Z\sim N(0,1).
+\end{equation}
+The value is independent of the choice of square root. If $\ell\in\C$, then
+\begin{equation}\label{eq-hs-conjugation}
+ \mathcal H(e^{\ell z}q)(a,z)
+ =e^{a\ell^2+\ell z}\mathcal Hq(a,z+2a\ell).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Choose $\rho<2$ larger than both the order of $q$ and $1$. Then
+$|q(z)|\le C\exp(C|z|^\rho)$ for a constant $C$. On $|z|\le R$, Cauchy's estimate with radius $r_n=n^{1/\rho}$ gives
+\[
+ |q^{(2n)}(z)|\le (2n)!\,C_R e^{C' n}n^{-2n/\rho}.
+\]
+The $n$th root of $|a|^n|q^{(2n)}(z)|/n!$ is at most $C_{A,R}n^{1-2/\rho}$ for $|a|\le A$. It tends to zero. This proves normal convergence and joint holomorphy.
+
+For bounded $a,z$, the Gaussian integrand is dominated by
+$C_{A,R}\exp(C_{A,R}|Z|^\rho)$, which is integrable against the standard Gaussian measure. Taylor expansion in the increment is absolutely integrable: Cauchy's estimate at twice the increment bounds the sum of absolute Taylor terms by a constant times the same type of subquadratic exponential. Odd Gaussian moments vanish and
+$\E Z^{2n}=(2n)!/(2^n n!)$, giving \eqref{eq-hs-gaussian}. The formula is unchanged by replacing $\sqrt{2a}$ with its negative.
+
+Both sides of \eqref{eq-hs-conjugation} are entire in $(a,z)$, solve $\partial_aF=\partial_z^2F$, and have initial value $e^{\ell z}q(z)$. For the right side this follows by differentiating the displayed expression; the resulting operator on $q$ is $D^2+2\ell D+\ell^2$. The Taylor coefficients in $a$ of any holomorphic solution are fixed recursively by its initial value. The two entire functions therefore agree.
+\end{proof}
+
+\subsection{A centered product estimate}
+\begin{lemma}[The product after removal of the drift]\label{lem-hs-centered}
+Suppose $f$ satisfies Theorem~\ref{thm-hs-local}, with $x=0$, $f'(0)=1$, and $S_0\le1$. Put $\ell=f''(0)/2$. Then
+\begin{equation}\label{eq-hs-centered-product}
+ f(z)=ze^{\ell z}P(z),\qquad
+ P(z)=\prod_{y\ne0}(1-z/y)e^{z/y},\qquad P(0)=1,\quad P'(0)=0.
+\end{equation}
+The product is over all complementary occurrences. It satisfies, for every $z\in\C$,
+\begin{equation}\label{eq-hs-product-bounds}
+ |P(z)|\le e^{|z|^2/2},\qquad
+ |P(z)-1|\le e\,|z|^2 e^{|z|^2}.
+\end{equation}
+In particular, $g(z)=zP(z)$ has order at most one and
+\begin{equation}\label{eq-hs-cubic-remainder}
+ |g(z)-z|\le e\,|z|^3e^{|z|^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Hadamard factorization for order at most one gives \eqref{eq-hs-centered-product}; see \citet[Theorem~3.15, p.~80]{mcmullen}. A genus-zero factorization, when available, may be written in genus-one form by absorbing its convergent linear exponential into $\ell$. The normalization at zero and the second derivative identify that exponential with $\ell=f''(0)/2$. The product converges normally because $\sum y^{-2}\le1$. A finite or empty product is allowed. Moreover $g=e^{-\ell z}f$ has order at most one.
+
+For every $u\in\C$,
+\[
+ |(1-u)e^u|^2
+ =(1-2\Re u+|u|^2)e^{2\Re u}
+ \le e^{|u|^2}.
+\]
+Multiplying over the zeros gives the first estimate in \eqref{eq-hs-product-bounds}. Since $P(0)=1$ and $P'(0)=0$, Cauchy's formula for the second-order remainder on a circle of radius $R>|z|$ gives
+\[
+ |P(z)-1|\le
+ \frac{|z|^2 e^{R^2/2}}{R(R-|z|)}.
+\]
+Choose $R=1+|z|$ and use $(1+|z|)^2/2\le1+|z|^2$. This gives the second estimate and then \eqref{eq-hs-cubic-remainder}.
+\end{proof}
+
+\subsection{The uniform contour estimate}
+\begin{proof}[Proof of Theorem~\ref{thm-hs-local}]
+First reduce to Lemma~\ref{lem-hs-centered} by setting
+\[
+ F_0(u)=\frac{\sqrt V}{f'(x)}f(x+u/\sqrt V),\qquad b=aV.
+\]
+Its complementary zeros are $\sqrt V(y-x)$, whose reciprocal squares sum to $S_x/V\le1$, and its drift is $\ell_x/\sqrt V$. Direct differentiation gives
+\begin{equation}\label{eq-hs-rescaling}
+ (\mathcal HF_0)(b,u)
+ =\frac{\sqrt V}{f'(x)}
+   (\mathcal Hf)(a,x+u/\sqrt V).
+\end{equation}
+It is therefore enough to prove the assertion for $x=0,V=1,f'(0)=1$.
+
+Write $f=ze^{\ell z}P$ and $g=zP$ as in Lemma~\ref{lem-hs-centered}, and define
+\[
+ F(a,w)=\mathcal Hg(a,w).
+\]
+By Lemma~\ref{lem-hs-heat-series},
+\[
+ \mathcal Hf(a,z)=e^{a\ell^2+\ell z}F(a,z+2a\ell).
+\]
+Thus it suffices to find one simple zero of $F(a,\cdot)$ in $|w|<1/32$ for every $|a|\le2^{-16}$.
+
+Set $r=1/32$, $|w|=r$, $\sigma=\sqrt{2|a|}\le1/128$, and
+$W=w+\sqrt{2a}\,Z$. The loose bound on $\sigma$ is convenient and valid on the entire parameter disk. We have
+\[
+ |W|^2\le2r^2+2\sigma^2 Z^2,\qquad
+ |W|^3\le4(r^3+\sigma^3|Z|^3).
+\]
+Since $\E W=w$, \eqref{eq-hs-gaussian} and \eqref{eq-hs-cubic-remainder} give
+\[
+ |F(a,w)-w|\le e\,\E(|W|^3e^{|W|^2}).
+\]
+For $q=2\sigma^2\le1/8192$, elementary Gaussian integration yields
+\[
+ \E e^{qZ^2}=(1-2q)^{-1/2}<2,\qquad
+ \E(|Z|^3e^{qZ^2})
+   =2\sqrt{2/\pi}(1-2q)^{-2}<4.
+\]
+Also $e e^{2r^2}<4$. Consequently
+\begin{equation}\label{eq-hs-rouche}
+ \begin{aligned}
+ |F(a,w)-w|
+ &<16(2r^3+4\sigma^3)\\
+ &\le32(1/32)^3+64(1/128)^3
+   =\frac{33}{32768}<\frac1{32}.
+ \end{aligned}
+\end{equation}
+Every estimate is uniform for $|a|\le2^{-16}$ and $|w|=r$.
+
+Rouch\'e's theorem now gives exactly one zero, counted with multiplicity, of $F(a,\cdot)$ in $|w|<r$. That zero is simple. Its local holomorphic sections, given by the implicit-function theorem, agree by uniqueness in the disk. The strict uniform margin in \eqref{eq-hs-rouche}, compactness of the parameter-and-contour set, and continuity of $F$ preserve the same inequality on a neighborhood of the closed parameter disk. Thus the section extends through every boundary point.
+
+At $a=0$ the section is $w=0$. For real $a$, $F(a,\cdot)$ is real entire, and conjugation preserves its unique zero in the centered disk. That zero is real. Undoing the exact translation gives $\zeta_0(a)=-2a\ell+w(a)$, with $|w(a)|<1/32$. Finally \eqref{eq-hs-rescaling} gives \eqref{eq-hs-drift-bound} and the radius $2^{-16}/V$.
+
+If $S_x=0$, the product is empty and the same proof applies for every $V>0$; indeed the branch is an exact translation. No positive lower bound on $S_x$ was used.
+\end{proof}
+
+\begin{example}[Arbitrarily large drift]\label{ex-hs-drift}
+For $f(z)=ze^{\ell z}$ with any real $\ell$, the only zero is simple, $S_0=0$, and
+\[
+ e^{aD^2}f(z)=e^{a\ell^2+\ell z}(z+2a\ell).
+\]
+The branch is $\zeta_0(a)=-2a\ell$ for all complex $a$. Thus an absolute displacement estimate independent of $\ell$ would fail even in this one-zero example. The translated estimate in Theorem~\ref{thm-hs-local} has zero remainder.
+\end{example}
+
+\begin{example}[The inverse-square scale]\label{ex-hs-quadratic}
+For $f(z)=z^2-d^2$ with $d>0$, the zero $x=d$ has
+$S_x=1/(4d^2)$ and
+\[
+ e^{aD^2}f(z)=z^2-d^2+2a,\qquad
+ \zeta_\pm(a)=\pm\sqrt{d^2-2a}.
+\]
+The two zeros collide at $a=d^2/2=1/(8S_x)$ and then cease to be real for real $a>d^2/2$. Hence a universal persistence radius expressed as a constant times $S_x^{-1}$ cannot have a constant larger than $1/8$. The explicit $2^{-16}$ in Theorem~\ref{thm-hs-local} is conservative.
+\end{example}
+
+\section{Restricted pair correlation in a dyadic interval}
+\label{sec-hs-pair-correlation}
+This section fixes the Fourier normalization and proves the localization needed to select the initial centers. All zeros of $H_0$ are real by Alp\"oge's theorem \citep{alpoge,sernau}.
+
+The value $H_0(0)$ is nonzero: for $0<s<1$, the alternating Dirichlet series $\sum_{n\ge1}(-1)^{n-1}n^{-s}$ is strictly positive by pairing successive terms, and equals $(1-2^{1-s})\zeta(s)$. In particular $\zeta(1/2)\ne0$, while the other factors of $\xi(1/2)$ are nonzero.
+
+For an integrable function $p$ put
+\[
+ \widehat p(\alpha)=\int_{\R}p(u)e^{-2\pi i\alpha u}\dd u,\qquad
+ C(p)=\widehat p(0)+\int_{\R}|\alpha|\widehat p(\alpha)\dd\alpha.
+\]
+Call $p$ \emph{admissible} if it is continuous, real and even, $p(u)=O((1+u^2)^{-1})$, and $\widehat p$ is continuous with compact support in $(-1,1)$. All constants in statements involving $p$ may depend on this fixed function.
+
+Let
+\begin{equation}\label{eq-hs-weight}
+ W(d)=\frac{16}{16+d^2},\qquad
+ Q_{cT}^{(T)}(p)=
+ \sum_{0<x,y\le cT}p\!\left(\frac{(x-y)L}{4\pi}\right)W(x-y),
+\end{equation}
+where both sums run over positive zero occurrences of $H_0$.
+
+\begin{theorem}[Montgomery's restricted form factor]\label{thm-hs-montgomery}
+Let $\gamma,\gamma'$ run over positive zeta-zero ordinates, counted with multiplicity. For
+\[
+ F_Y(\alpha)=
+ \left(\frac{Y}{2\pi}\log Y\right)^{-1}
+ \sum_{0<\gamma,\gamma'\le Y}
+ Y^{i\alpha(\gamma-\gamma')}\frac4{4+(\gamma-\gamma')^2},
+\]
+and every fixed $\beta<1$, one has, uniformly for $|\alpha|\le\beta$,
+\begin{equation}\label{eq-hs-montgomery}
+ F_Y(\alpha)
+ =(1+o(1))Y^{-2|\alpha|}\log Y+|\alpha|+o(1)
+ \qquad(Y\to\infty).
+\end{equation}
+\end{theorem}
+This is the theorem of \citet[p.~181, Theorem and equation (2)]{mont73}, reflected evenly in $\alpha$. We use it as a known result. The Fourier convention and its convolution form are on printed p.~182, and the multiplicity convention is explicit on p.~191.
+
+\begin{lemma}[Normalization and localization]\label{lem-hs-dyadic}
+For every fixed $c>0$ and every admissible $p$,
+\begin{equation}\label{eq-hs-cumulative-pair}
+ Q_{cT}^{(T)}(p)=(C(p)+o(1))N_H(cT).
+\end{equation}
+If $I_T=(T,2T]$, then
+\begin{equation}\label{eq-hs-dyadic-pair}
+ Q_{I_T}^{(T)}(p):=
+ \sum_{x,y\in I_T}p\!\left(\frac{(x-y)L}{4\pi}\right)W(x-y)
+ =(C(p)+o(1))M_T.
+\end{equation}
+\end{lemma}
+\begin{proof}
+In \eqref{eq-hs-weight} set $x=2\gamma$, $y=2\gamma'$, and $Y=cT/2$. Fourier inversion gives
+\[
+ Q_{cT}^{(T)}(p)
+ =\frac{Y\log Y}{2\pi}
+   \int_{\R}\widehat p(\alpha)
+        F_Y\!\left(\frac{\alpha L}{\log Y}\right)\dd\alpha.
+\]
+Because the support of $\widehat p$ lies in $[-\beta,\beta]$ for some $\beta<1$ and $\log Y/L\to1$, Theorem~\ref{thm-hs-montgomery} applies uniformly on that support, for all sufficiently large $T$.
+
+Its concentrated term integrates to
+\[
+ \log Y\int_{\R}\widehat p(\alpha)e^{-2L|\alpha|}\dd\alpha
+ =\frac{\log Y}{L}
+   \int_{\R}\widehat p(v/L)e^{-2|v|}\dd v
+ \longrightarrow\widehat p(0).
+\]
+Here continuity at zero and boundedness of $\widehat p$ justify dominated convergence, and $\int e^{-2|v|}\dd v=1$. The other main term tends to $\int|\alpha|\widehat p(\alpha)\dd\alpha$; the uniform errors have integral $o(1)$. Equation~\eqref{eq-hs-rvm} gives $Y\log Y/(2\pi)\sim N_H(cT)$ and proves \eqref{eq-hs-cumulative-pair}.
+
+For localization, subtract the cumulative sums at $2T$ and $T$. Their difference is $Q_{I_T}^{(T)}(p)$ plus twice the cross sum with $0<x\le T<y\le2T$. We show that this cross sum is $o(M_T)$ in absolute value.
+
+Equation~\eqref{eq-hs-rvm} implies
+\begin{equation}\label{eq-hs-unit-count}
+ \#\{y:H_0(y)=0,\ U<y\le U+1\}\ll\log(U+2)
+ \quad(U\ge0),
+\end{equation}
+with occurrences counted. Cross pairs with $|x-y|\le1$ lie in the two unit intervals adjacent to $T$, so their total contribution is $O(L^2)$. For the other pairs, the decay of $p$ and $W\le1$ give
+\[
+ \left|p\!\left(\frac{(x-y)L}{4\pi}\right)W(x-y)\right|
+ \ll\frac1{L^2(x-y)^2}.
+\]
+For each fixed $x$, grouping $y$ into unit distance intervals and using \eqref{eq-hs-unit-count} bounds $\sum_{|x-y|>1}(x-y)^{-2}$ by $O(L)$. There are $O(TL)$ choices of $x$. Thus the far cross sum is $O(T)$, and both contributions are $o(M_T)$. Subtracting \eqref{eq-hs-cumulative-pair} now proves \eqref{eq-hs-dyadic-pair}.
+\end{proof}
+
+\section{Selecting a cohort with bounded crowding}
+\label{sec-hs-selection}
+We use two nonnegative tests for different purposes: the first controls the number of close neighbors, and the second bounds their weighted number at all local distances.
+
+\subsection{The classical cosine test}
+Set $\theta=1/\sqrt2$ and define
+\begin{equation}\label{eq-hs-cosine}
+ \psi(s)=
+ \frac{\cos(\sqrt2s)}{\sqrt2\sin\theta}
+       \mathbf1_{[-1/2,\,1/2]}(s),\qquad
+ g(u)=\int_{\R}\psi(s)e^{2\pi ius}\dd s,\qquad f(u)=|g(u)|^2.
+\end{equation}
+We record the precise normalization of the known test.
+
+\begin{lemma}[Montgomery--Taylor test]\label{lem-hs-cosine}
+The function $f$ in \eqref{eq-hs-cosine} is even and nonnegative, satisfies $f(0)=1$ and $f(u)=O((1+u^2)^{-1})$, and has continuous Fourier transform supported in $[-1,1]$. Moreover
+\begin{equation}\label{eq-hs-cosine-value}
+ C(f)=\frac12+\frac1{\sqrt2}\cot\theta=2-\cMT.
+\end{equation}
+For $0<b<1$, $p_b(u)=f(bu)$ is admissible and
+\begin{equation}\label{eq-hs-dilated-cosine}
+ C(p_b)=b^{-1}A+bB,\qquad
+ A=\int_{\R}\psi(s)^2\dd s,\quad
+ B=\iint_{\R^2}|s-t|\psi(s)\psi(t)\dd s\dd t.
+\end{equation}
+In particular $C(p_b)\to2-\cMT$ as $b\uparrow1$.
+\end{lemma}
+\begin{proof}
+The identity \eqref{eq-hs-cosine-value} is the classical cosine-test value of \citet[p.~381]{mont75}. We give the short normalization calculation, since \eqref{eq-hs-cosine} uses the Fourier convention of this paper. The integral of $\psi$ is one. Integration by parts on its compact interval gives $g(u)=O((1+|u|)^{-1})$, and Fourier convolution gives $\widehat f=\psi*\psi$. These facts prove the qualitative assertions and identify $C(f)=A+B$.
+
+For $|s|\le1/2$ put $Q(s)=\int|s-t|\psi(t)\dd t$. In the interior, $Q''=2\psi$ and $\psi''=-2\psi$, so the even function $Q+\psi$ is constant. At $s=1/2$ its value is
+$1/2+\psi(1/2)=1/2+\cot\theta/\sqrt2$. Multiplication by $\psi$ and integration, using $\int\psi=1$, gives \eqref{eq-hs-cosine-value}. Finally $\widehat p_b(\alpha)=b^{-1}\widehat f(\alpha/b)$ gives \eqref{eq-hs-dilated-cosine}. No extremal or optimality assertion is needed.
+\end{proof}
+
+\subsection{The improved pair tests and the window distinction}
+For an even real Schwartz function $g$ with $g\ge0$, $g(0)=1$, and
+$\widehat g(\alpha)\le0$ when $|\alpha|\ge1$, set
+\begin{align}
+ B(g)&=\widehat g(0)+\int_{-1}^{1}|\alpha|\widehat g(\alpha)\,d\alpha,\label{eq-heat-CGL-B}\\
+ \widetilde B(g)&=B(g)+2\int_1^{3/2}(3/2-\alpha)\widehat g(\alpha)\,d\alpha.\label{eq-heat-CGL-Btilde}
+\end{align}
+The fixed polynomial--Gaussian certificates in \citet[Theorem~1 and Section~4.1.1]{cgl} give one such function with $B(g)\le1.3208$, and another with $\widetilde B(g)\le1.3155$. These are certified analytic inequalities, with interval verification described in that section. Their Lemma~8 proves, before discarding the off-diagonal terms, the full pair-sum bounds
+\begin{equation}\label{eq-heat-CGL-known}
+ \sum_{0<\gamma,\gamma'\le Y}
+ g\!\left(\frac{(\gamma-\gamma')\log Y}{2\pi}\right)
+ \frac4{4+(\gamma-\gamma')^2}
+ \le\bigl(\widetilde B(g)+o(1)\bigr)N(Y).
+\end{equation}
+Here the second, GRH, assertion uses \citet[Section~3, Theorem, equation~(3.1), p.~34]{ggos}; Dirichlet GRH follows from Alp\"oge's theorem. For each fixed auxiliary error $\delta>0$ their displayed proof gives $O_g(\delta)+o(1)$, and letting $\delta\downarrow0$ gives the stated upper limit. We use these known fixed-function bounds, not an inference from a simple-zero proportion.
+
+\begin{lemma}[Pair upper bounds in the two windows]\label{lem-heat-CGL-window}
+For every $\epsilon>0$ there is an even nonnegative Schwartz test $k$ with $k(0)=1$ such that
+\begin{equation}\label{eq-heat-CGL-dyadic}
+ Q_{I_T}^{(T)}(k)\le(1.3208+\epsilon+o(1))M_T.
+\end{equation}
+For the second certificate $g$ above, put
+$k_T(u)=g(u\log(T/2)/\log T)$. Then $k_T\to g$ locally uniformly, every $k_T$ is nonnegative with $k_T(0)=1$, and
+\begin{equation}\label{eq-heat-CGL-cumulative}
+ Q_T^{(T)}(k_T)\le(1.3155+o(1))N_H(T).
+\end{equation}
+\end{lemma}
+\begin{proof}
+For the dyadic window define the real even Fourier pair form
+\[
+ \mathcal F_{I_T}(\alpha)=\frac1{M_T}
+ \sum_{x,y\in I_T}e^{i\alpha(x-y)L/2}W(x-y).
+\]
+It is nonnegative for every real $\alpha$. Indeed,
+$W(d)=\int_\R 2e^{-4|v|}e^{ivd}\,dv$, and substitution expresses the numerator as the integral of a squared absolute value against the nonnegative weight $2e^{-4|v|}dv$.
+Take the first certificate $g$, and for $0<b<1$ put $k(u)=g(bu)$. Then
+$\widehat k(\alpha)=b^{-1}\widehat g(\alpha/b)\le0$ for $|\alpha|\ge b$.
+Choose an even $C^\infty$ cutoff $\chi_b$ with $0\le\chi_b\le1$, equal to one on $[-b,b]$ and supported in $(-1,1)$. The test $p_b$ defined by
+$\widehat p_b=\chi_b\widehat k$ is Schwartz and admissible. Fourier inversion and nonnegativity give the exact inequality
+\[
+ \frac{Q_{I_T}^{(T)}(k)}{M_T}
+ =\int_\R\widehat k(\alpha)\mathcal F_{I_T}(\alpha)\,d\alpha
+ \le\int_\R\widehat p_b(\alpha)\mathcal F_{I_T}(\alpha)\,d\alpha
+ =\frac{Q_{I_T}^{(T)}(p_b)}{M_T}.
+\]
+Lemma~\ref{lem-hs-dyadic} evaluates the last expression as $C(p_b)+o(1)$.
+As $b\uparrow1$, choose these cutoffs with the stated properties. Dominated convergence on $[-1,1]$ gives
+\[
+ C(p_b)=b^{-1}\widehat g(0)+
+ \int_{-1}^{1}|\alpha|\chi_b(\alpha)b^{-1}\widehat g(\alpha/b)\,d\alpha
+ \longrightarrow B(g)\le1.3208.
+\]
+Fixing $b$ sufficiently close to one proves \eqref{eq-heat-CGL-dyadic}.
+For the cumulative claim set $Y=T/2$ in \eqref{eq-heat-CGL-known} and use $x=2\gamma$; the argument of $g$ becomes exactly the argument of $k_T$ in \eqref{eq-hs-weight}. This proves \eqref{eq-heat-CGL-cumulative}, including the harmless logarithmic rescaling, without asserting a GRH bound for a dyadic Fourier pair form.
+\end{proof}
+
+\begin{lemma}[The same pair test for a fixed primitive character]
+\label{lem-heat-character-simple}
+For a fixed primitive Dirichlet character $\chi$, let $N_\chi(T)$
+count the positive-ordinate nontrivial zero occurrences of $L(s,\chi)$
+up to height $T$, and let $N_{\chi,s}(T)$ count its simple zeros there.
+Then
+\begin{equation}\label{eq-heat-character-simple}
+ \liminf_{T\to\infty}\frac{N_{\chi,s}(T)}{N_\chi(T)}\ge0.6792.
+\end{equation}
+This assertion includes the trivial primitive character of conductor
+one. It uses Alp\"oge's zero-location theorem. No uniformity in the
+conductor and no transfer of the constant $0.6845$ are asserted.
+\end{lemma}
+\begin{proof}
+We specify both the normalization and the support passage. List the
+positive ordinates with multiplicity as $\gamma_1\le\gamma_2\le\cdots$
+and put $y_j=\gamma_j\log\gamma_j/(2\pi)$. For an even Schwartz
+function $p$ with Fourier transform supported in $(-1,1)$,
+\citet[Theorems~1.1--1.2, equations (1.3)--(1.5), pp.~3--5]{rudnick}
+give
+\begin{equation}\label{eq-heat-character-RS}
+ \frac1N\sum_{\substack{1\le j,k\le N\\j\ne k}}p(y_j-y_k)
+ \longrightarrow
+ \int_\R p(u)\left(1-\left(\frac{\sin\pi u}{\pi u}\right)^2\right)du.
+\end{equation}
+Indeed their degree is $m=1$ and their correlation order is two;
+the test $p(x_1-x_2)$ has Fourier support on $(\alpha,-\alpha)$
+with $2|\alpha|<2$. The coefficient hypothesis (1.7) is automatic
+for $m=1$, and the theorem applies to each fixed primitive
+character, including nonreal characters. Their distinct indices
+are distinct occurrence labels, so equal ordinates remain in the
+off-diagonal sum. Their interval-cutoff passage under RH applies
+here by Alp\"oge's theorem. Finitely many small ordinates do not
+affect the limit.
+
+Write $\mathcal Q_N(p)=N^{-1}\sum_{j,k\le N}p(y_j-y_k)$.
+Adding its $N$ diagonal terms to \eqref{eq-heat-character-RS} and
+using the Fourier transform of $(\sin\pi u/(\pi u))^2$ gives
+\begin{equation}\label{eq-heat-character-fullpair}
+ \mathcal Q_N(p)\longrightarrow
+ p(0)+\int_\R p(u)\left(1-\left(\frac{\sin\pi u}{\pi u}\right)^2\right)du
+ =\widehat p(0)+\int_{-1}^1|\alpha|\widehat p(\alpha)\,d\alpha.
+\end{equation}
+There is no extra factor $N$ in this definition or limit.
+
+Take the first fixed certificate $g$ preceding
+Lemma~\ref{lem-heat-CGL-window}. For $0<b<1$ put $k_b(u)=g(bu)$,
+and choose an even smooth function $\chi_b$, equal to one on
+$[-b,b]$, with $0\le\chi_b\le1$ and compact support in $(-1,1)$.
+Define $p_b$ by
+$\widehat p_b(\alpha)=\chi_b(\alpha)b^{-1}\widehat g(\alpha/b)$.
+For every finite $N$ the function
+\[
+ \mathcal F_N(\alpha)=\frac1N
+       \left|\sum_{j=1}^N e^{2\pi i\alpha y_j}\right|^2
+\]
+is nonnegative. Fourier inversion therefore gives the exact comparison
+\begin{align*}
+ \mathcal Q_N(k_b)-\mathcal Q_N(p_b)
+ &=\int_\R(1-\chi_b(\alpha))b^{-1}\widehat g(\alpha/b)
+                  \mathcal F_N(\alpha)\,d\alpha\le0.
+\end{align*}
+The integrand is zero for $|\alpha|\le b$ and nonpositive
+elsewhere. All transforms are integrable, so this finite-sum
+inversion has no limiting interchange.
+For fixed $b$, \eqref{eq-heat-character-fullpair} bounds
+$\limsup_N\mathcal Q_N(k_b)$ by
+\[
+ B_b=b^{-1}\widehat g(0)+\int_{-1}^1
+       |\alpha|\chi_b(\alpha)b^{-1}\widehat g(\alpha/b)\,d\alpha.
+\]
+As $b\uparrow1$, every fixed $|\alpha|<1$ eventually lies in
+$[-b,b]$; hence $\chi_b(\alpha)\to1$. Boundedness of
+$b^{-1}\widehat g(\alpha/b)$ for $b\ge1/2$ and $|\alpha|\le1$
+justifies dominated convergence and gives $B_b\to B(g)\le1.3208$.
+
+Now take $N=N_\chi(T)$, so every multiplicity block at the cutoff
+is complete. If its distinct zero multiplicities are $m_1,\ldots,m_r$,
+then $k_b\ge0$ and $k_b(0)=1$ imply
+\[
+ N\mathcal Q_N(k_b)\ge\sum_{i=1}^r m_i^2
+ \ge N+\sum_{m_i\ge2}m_i
+ =2N-N_{\chi,s}(T).
+\]
+First let $T\to\infty$ at fixed $b$, then let $b\uparrow1$.
+This proves \eqref{eq-heat-character-simple}.
+The stronger cumulative zeta constant uses the additional estimate
+of Goldston, Gonek, \"Ozl\"uk and Snyder for Fourier frequencies
+between one and three halves; \eqref{eq-heat-character-RS} alone
+does not supply that input for $L(s,\chi)$.
+\end{proof}
+
+\begin{lemma}[Isolated simple centers]\label{lem-hs-isolation}
+For every $\varepsilon>0$ there are $\delta>0$ and $T_0$ such that, for $T\ge T_0$, at least $(\cD-\varepsilon)M_T$ occurrences $x\in I_T$ have no other occurrence $y\in I_T$ with
+\begin{equation}\label{eq-hs-isolation}
+ \left|\frac{(x-y)L}{4\pi}\right|\le\delta.
+\end{equation}
+These occurrences are distinct simple zeros.
+\end{lemma}
+\begin{proof}
+Choose $\epsilon>0$ and $\kappa>0$ sufficiently small that
+\[
+ 1-\frac{1.3208+\epsilon-1}{1-\kappa}>\cD-\frac{\varepsilon}{2}.
+\]
+Choose the fixed test $k$ from Lemma~\ref{lem-heat-CGL-window}. Since $k(0)=1$, continuity gives $\delta>0$ such that, for all large $T$,
+\[
+ k(u)W(4\pi u/L)\ge1-\kappa
+ \quad\text{when }|u|\le\delta.
+\]
+Call an occurrence bad if it has another occurrence satisfying \eqref{eq-hs-isolation}. The other occurrence may have the same numerical coordinate. For each bad occurrence, its row in the ordered pair sum has an off-diagonal-label contribution at least $1-\kappa$. Every summand is nonnegative. The diagonal-label contribution is exactly $M_T$, including at multiple zeros. Therefore
+\[
+ (1-\kappa)\#\{\text{bad occurrences}\}
+ \le Q_{I_T}^{(T)}(k)-M_T.
+\]
+Equation~\eqref{eq-heat-CGL-dyadic} gives the required good count after increasing $T_0$. A multiple zero has a different occurrence at distance zero, so every good occurrence is a simple zero. Two good occurrences cannot represent the same coordinate.
+\end{proof}
+
+\subsection{A positive test without real zeros}
+\begin{lemma}[A positive band-limited majorant]\label{lem-hs-positive-test}
+The function
+\begin{equation}\label{eq-hs-positive-test}
+ h(u)=\left|\frac{\sin(\pi(u+i)/2)}{\pi(u+i)}\right|^2
+     =\frac{\sin^2(\pi u/2)+\sinh^2(\pi/2)}
+            {\pi^2(1+u^2)}
+\end{equation}
+is admissible, nonnegative, and satisfies
+\begin{equation}\label{eq-hs-positive-lower}
+ h(u)\ge\frac{c_h}{1+u^2},\qquad
+ c_h=\frac{\sinh^2(\pi/2)}{\pi^2}>0.
+\end{equation}
+Its Fourier transform is supported in $[-1/2,1/2]$.
+\end{lemma}
+\begin{proof}
+The first expression in \eqref{eq-hs-positive-test} equals the squared modulus of
+\[
+ \int_{-1/4}^{1/4}e^{-2\pi s}e^{2\pi ius}\dd s.
+\]
+Its Fourier transform is the autocorrelation of the compactly supported $L^2$ function $e^{-2\pi s}\mathbf1_{[-1/4,1/4]}(s)$. That autocorrelation is continuous and supported in $[-1/2,1/2]$. The second expression in \eqref{eq-hs-positive-test} proves evenness, decay, and \eqref{eq-hs-positive-lower}.
+\end{proof}
+
+\begin{proposition}[One cohort with a uniform reciprocal-square bound]\label{prop-hs-energy}
+For every $0<\varepsilon<\cD$ there are $C_\varepsilon>0$ and $T_0$ such that, for $T\ge T_0$, a set $\mathcal A_T$ of distinct simple zeros in $(T+1,2T-1)$ satisfies
+\begin{equation}\label{eq-hs-energy-cohort}
+ \#\mathcal A_T\ge(\cD-\varepsilon)M_T,\qquad
+ S_x:=\sum_{\substack{H_0(y)=0\\y\ne x}}\frac1{(x-y)^2}
+       \le C_\varepsilon L^2
+ \quad(x\in\mathcal A_T).
+\end{equation}
+The sum defining $S_x$ includes both positive and negative complementary occurrences.
+\end{proposition}
+\begin{proof}
+Apply Lemma~\ref{lem-hs-isolation} with loss $\varepsilon/3$, and retain its $\delta$. For an occurrence $x\in I_T$ define the nonnegative quantity
+\[
+ A_x=\sum_{\substack{y>0,\ y\ne x\\|x-y|\le1}}
+          h\!\left(\frac{(x-y)L}{4\pi}\right),
+\]
+where $y\ne x$ here excludes only the same occurrence label. This definition is meaningful at all centers, even before simplicity has been selected.
+
+For $T>2$, all pairs in these sums lie in $(0,3T]$. Since $W(d)\ge16/17$ for $|d|\le1$, Lemmas~\ref{lem-hs-dyadic} and \ref{lem-hs-positive-test} give
+\begin{equation}\label{eq-hs-energy-average}
+ \sum_{x\in I_T}A_x\le\frac{17}{16}Q_{3T}^{(T)}(h)
+                  \le C_0M_T
+\end{equation}
+for a constant $C_0$ and all large $T$. Markov's inequality removes at most $\varepsilon M_T/3$ centers and leaves $A_x\le3C_0/\varepsilon$. Removing the two unit strips adjacent to $T$ and $2T$ costs $O(L)<\varepsilon M_T/3$ further centers by \eqref{eq-hs-unit-count}. Thus the remaining centers have the asserted cardinality and location.
+
+At such a center, every complementary zero with $0<|x-y|\le1$ is positive and lies in $I_T$. The isolation property gives
+$|u|>\delta$ for $u=(x-y)L/(4\pi)$. By \eqref{eq-hs-positive-lower},
+\[
+ \frac1{u^2}
+ \le\frac{1+\delta^{-2}}{1+u^2}
+ \le\frac{1+\delta^{-2}}{c_h}h(u).
+\]
+It follows that
+\begin{equation}\label{eq-hs-local-energy}
+ \sum_{0<|x-y|\le1}\frac1{(x-y)^2}
+ \le\frac{L^2}{16\pi^2}
+       \frac{1+\delta^{-2}}{c_h}\frac{3C_0}{\varepsilon}.
+\end{equation}
+
+We also bound all remote terms. For positive $y\le4T$ and $|x-y|>1$, grouping in unit distance intervals and using \eqref{eq-hs-unit-count} gives $O(L)\sum_{n\ge1}n^{-2}=O(L)$. For $Y\ge2$, the same counting bound gives
+\begin{equation}\label{eq-hs-tail}
+ \sum_{y>Y}y^{-2}
+ \ll\sum_{n\ge\lfloor Y\rfloor}\frac{\log(n+2)}{(n+1)^2}
+ \ll\frac{\log(Y+2)}{Y}.
+\end{equation}
+When $y>4T$, $|x-y|\ge y/2$, so this tail contributes $O(L/T)$. Finally, negative zeros have the form $-y$ with $y>0$ and the same multiplicities. The part with $y\le T$ contributes at most $N_H(T)/T^2=O(L/T)$ to $\sum(x+y)^{-2}$; \eqref{eq-hs-tail} bounds the rest by $O(L/T)$. The nonzero central value verified in Section~\ref{sec-hs-pair-correlation} excludes a zero at the origin. Combining these estimates with \eqref{eq-hs-local-energy} proves \eqref{eq-hs-energy-cohort}, after enlarging $C_\varepsilon$.
+\end{proof}
+
+\section{Drift, endpoints, and the common interval}
+\label{sec-hs-common-proof}
+This section keeps the selected zeros inside their original height interval and proves Theorem~\ref{thm-hs-common}.
+
+\begin{lemma}[Drift at an energy-controlled center]\label{lem-hs-drift}
+Suppose $T<x<2T$ is a simple zero of $H_0$ and $S_x\le C L^2$, where $C>0$ is fixed. Then
+\begin{equation}\label{eq-hs-drift}
+ \left|\frac{H_0''(x)}{2H_0'(x)}\right|\le B_C L^2
+\end{equation}
+for a constant $B_C$ and all sufficiently large $T$.
+\end{lemma}
+\begin{proof}
+The paired Hadamard product is
+\begin{equation}\label{eq-hs-paired-product}
+ H_0(z)=H_0(0)\prod_{y>0}\left(1-\frac{z^2}{y^2}\right),
+\end{equation}
+with positive zero occurrences repeated. Indeed, order one permits a genus-one product, pairing $y$ with $-y$ cancels the elementary exponentials, and evenness removes the remaining linear exponential; see \citet[Theorem~3.15]{mcmullen}.
+
+Divide \eqref{eq-hs-paired-product} by $z-x$ and differentiate its logarithm at $x$. Since $x$ is simple,
+\begin{equation}\label{eq-hs-drift-series}
+ \ell_x=\frac{H_0''(x)}{2H_0'(x)}
+       =\frac1{2x}
+        +\sum_{\substack{y>0\\y\ne x}}\frac{2x}{x^2-y^2}.
+\end{equation}
+The tail is absolutely convergent, as follows from \eqref{eq-hs-tail}. The term $1/(2x)$ is the contribution of the partner $-x$ and must not be omitted.
+
+For $0<|x-y|\le1$, the absolute summand is at most $2/|x-y|$. There are $O(L)$ such occurrences by \eqref{eq-hs-unit-count}. Cauchy--Schwarz and the hypothesis on $S_x$ give a total $O_C(L^{3/2})$. For $0<y\le4T$ with $|x-y|>1$, the same bound and grouping into unit distance intervals give
+\[
+ O(L)\sum_{1\le n\le4T}\frac1n=O(L^2).
+\]
+For $y>4T$, the summand is $O(T/y^2)$, whose sum is $O(L)$ by \eqref{eq-hs-tail}. These estimates prove \eqref{eq-hs-drift}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-hs-common}]
+Fix $0<\eta<\cD$. Apply Proposition~\ref{prop-hs-energy} with $\varepsilon=\eta/2$. Write $C=C_{\eta/2}>0$ and choose $B>0$ from Lemma~\ref{lem-hs-drift} for that value of $C$. Every selected center has
+\[
+ S_x\le C L^2,\qquad |\ell_x|\le B L^2.
+\]
+Set
+\begin{equation}\label{eq-hs-time-choice}
+ c_\eta=\frac{2^{-16}}{C},\qquad
+ R_\eta=2c_\eta B+2.
+\end{equation}
+Theorem~\ref{thm-hs-local}, with $V=CL^2$, gives each center a simple holomorphic section of $H_{-a}$ on a neighborhood of
+$|a|\le c_\eta/L^2$. On that disk,
+\begin{equation}\label{eq-hs-total-displacement}
+ |\zeta_x(a)-x|
+ \le 2|a|\,|\ell_x|+|w_x(a)|
+ <2c_\eta B+\frac1{32\sqrt C\,L}
+ <R_\eta-1
+\end{equation}
+for all sufficiently large $T$.
+
+Delete the centers within distance $R_\eta$ of either endpoint $T$ or $2T$. Equation~\eqref{eq-hs-unit-count}, applied to finitely many unit intervals depending only on $\eta$, shows that this costs $O_\eta(L)$ centers. Increase $T_\eta$ until the cost is at most $\eta M_T/2$. The resulting $\mathcal C_T$ has size at least $(\cD-\eta)M_T$. For real $0\le a\le c_\eta/L^2$, the sections are real by Theorem~\ref{thm-hs-local}, and \eqref{eq-hs-total-displacement} puts them strictly inside $(T,2T)$.
+
+Distinct selected sections cannot meet. If two of them met at any parameter in the closed disk, their common zero would be simple. The implicit-function theorem would make the two sections equal on a neighborhood of that parameter. The identity theorem then makes them equal throughout the disk, contradicting their distinct values at zero. This reasoning also applies at a boundary point, because both sections extend holomorphically through it. Thus $z_x(t)=\zeta_x(-t)$ has every asserted property on \eqref{eq-hs-common-time}.
+
+For the limiting assertion, fix $\eta>0$. The hypothesis $a(T)L^2\to0$ implies $a(T)\le c_\eta/L^2$ for all sufficiently large $T$. The same cohort therefore survives on $[-a(T),0]$, so the lower limiting proportion is at least $\cD-\eta$. Letting $\eta\downarrow0$ proves the claimed lower bound $\cD$.
+
+
+For part (ii), run the bad-occurrence argument on all occurrences in $(0,T]$, using \eqref{eq-heat-CGL-cumulative}. Local uniform convergence $k_T\to g$ supplies a fixed isolation radius, so at least $(\cC-\eta/4)N_H(T)$ occurrences are isolated at scale $1/L$. Choose a fixed $\rho>0$ so small that $N_H(\rho T)\le(\eta/4)N_H(T)$ for all sufficiently large $T$, and delete those lower occurrences. Also delete the centers in $(T-1,T]$, at a cost $O(L)$. The remaining centers lie in $(\rho T,T-1]$, so every neighbor within distance one lies inside the original isolation window $(0,T]$. The same positive test $h$ in Lemma~\ref{lem-hs-positive-test}, summed over $(0,2T]$, bounds the total local crowding by $O(N_H(T))$. Markov's inequality deletes at most $(\eta/4)N_H(T)$ centers while giving $S_x\le C_\eta L^2$. The remote-zero estimates in Proposition~\ref{prop-hs-energy} hold uniformly for $\rho T\le x\le T$, because $\rho$ is fixed. The proof of Lemma~\ref{lem-hs-drift} likewise gives $|\ell_x|\le B_\eta L^2$ there. Apply the same persistence disk and delete a fixed-width strip at the two endpoints $\rho T$ and $T$; together with the earlier unit strip, its $O_\eta(L)$ occurrences cost less than the remaining $\eta N_H(T)/4$. After decreasing $c_\eta$ and increasing $T_\eta$, the branches stay in $(\rho T,T)\subset(0,T)$ and have all the required properties. The argument for the lower limiting cumulative proportion is identical, with $\cC$ in place of $\cD$.
+\end{proof}
+
+\section{Uniform angular confinement}
+\label{sec-heat-angular}
+This section prevents nonreal zeros at bounded real height from escaping in the imaginary direction. The paired product \eqref{eq-hs-paired-product} and the count \eqref{eq-hs-rvm} are the only arithmetic inputs. In particular, multiplicities are allowed throughout.
+\begin{lemma}[A global canonical-product remainder]
+\label{lem-heat-product-remainder}
+For a nonreal $z$, set
+\[
+ L(z)=\frac{H_0'}{H_0}(z),\qquad
+ S(z)=\sum_j\left(\frac1{|z-x_j|^2}+\frac1{|z+x_j|^2}\right)>0.
+\]
+The entire function
+\[
+ R_z(h)=\frac{H_0(z+h)}{H_0(z)e^{L(z)h}}
+\]
+satisfies, for every $h\in\mathbb C$,
+\begin{align}
+ |R_z(h)|&\le \exp\bigl(S(z)|h|^2/2\bigr),
+                  \label{eq-heat-R-global}\\
+ |R_z(h)-1|&\le
+     8S(z)|h|^2\exp\bigl(2S(z)|h|^2\bigr).
+                  \label{eq-heat-R-difference}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+The paired product and logarithmic derivative give the locally
+uniformly convergent canonical product
+\[
+ R_z(h)=\prod_{\xi\in\{x_j,-x_j\}}
+           \left(1+\frac h{z-\xi}\right)
+                       \exp\left(-\frac h{z-\xi}\right).
+\]
+The sum of $|z-\xi|^{-2}$ is finite; pairing makes the relation
+with $L(z)$ explicit. No unrecorded exponential term remains.
+For every complex $v$,
+\[
+ |1+v|^2\le\exp(2\operatorname{Re}v+|v|^2),
+ \qquad |(1+v)e^{-v}|\le e^{|v|^2/2}.
+\]
+Multiply this inequality over finite products and take their
+locally uniform limit to obtain \eqref{eq-heat-R-global}.
+
+Also $R_z(0)=1$ and $R_z'(0)=0$. Put $S=S(z)$ and
+$Q(v)=R_z(v/\sqrt S)$. On $|v|=1$, $|Q(v)|\le e^{1/2}$.
+Cauchy's coefficient estimate and the vanishing linear
+coefficient give, for $|v|\le1/2$,
+\[
+ |Q(v)-1|
+       \le e^{1/2}\sum_{k\ge2}|v|^k
+       \le2e^{1/2}|v|^2<4|v|^2.
+\]
+For $|v|\ge1/2$, the first bound instead gives
+$|Q(v)-1|\le2e^{|v|^2/2}\le8|v|^2e^{2|v|^2}$.
+The same latter bound covers $|v|\le1/2$, proving
+\eqref{eq-heat-R-difference}.
+\end{proof}
+
+\begin{lemma}[A numerical zero-free test for the Gaussian convolution]
+\label{lem-heat-gaussian-nonzero}
+For $a>0$ and nonreal $z$, put
+\[
+                A_z=aS(z),\qquad B_z=a^2|L(z)|^2S(z).
+\]
+If $A_z\le2^{-10}$ and $B_z\le2^{-10}$, then $H_{-a}(z)\ne0$.
+More precisely,
+\begin{equation}\label{eq-heat-relative-Gaussian-bound}
+ \left|\frac{H_{-a}(z)}{H_0(z)e^{aL(z)^2}}-1\right|
+ \le16e^{16B_z}
+ \left\{\frac{4B_z}{\sqrt{1-16A_z}}+
+             \frac{2A_z}{(1-16A_z)^{3/2}}\right\}
+ \le\frac7{16}<1.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The theta integral gives the exact convolution
+\[
+ H_{-a}(z)=\frac1{\sqrt{4\pi a}}
+             \int_{\mathbb R}e^{-u^2/(4a)}H_0(z+u)\,du.
+\]
+Let $p=2aL(z)$ and translate the integration line to
+$\mathbb R+p$. The integrand is entire. On the vertical ends,
+the Gaussian quadratic decay dominates the order-one bound
+$|H_0(w)|\le\exp(C|w|\log(|w|+3))$ for fixed $z,p,a$.
+Thus the end integrals tend to zero. A real part of $p$ only
+reparametrizes the translated horizontal line. There is no
+logarithm to continue and no obstruction from zeros crossed
+in this deformation: $R_z$ itself is entire.
+Completing the square gives
+\[
+ \frac{H_{-a}(z)}{H_0(z)e^{aL(z)^2}}
+          =\mathbb E R_z(p+U),\qquad U\sim N(0,2a).
+\]
+With $S=S(z)$, \eqref{eq-heat-R-difference} and
+$|p+U|^2\le2|p|^2+2U^2$ show that the error is at most
+\[
+ 16S e^{4S|p|^2}
+       \mathbb E\bigl[(|p|^2+U^2)e^{4SU^2}\bigr].
+\]
+The two elementary Gaussian integrals are
+\[
+ \mathbb E e^{4SU^2}=(1-16aS)^{-1/2},\qquad
+ \mathbb E U^2e^{4SU^2}
+                       =2a(1-16aS)^{-3/2}.
+\]
+Since $S|p|^2=4B_z$, these give the first inequality in
+\eqref{eq-heat-relative-Gaussian-bound}.
+For $A_z,B_z\le2^{-10}$, bound $e^{16B_z}<2$,
+$(1-16A_z)^{-1/2}<2$, and
+$(1-16A_z)^{-3/2}<3$. The right side is then at most
+$256B_z+192A_z\le448/1024=7/16$.
+The denominator is nonzero by the real-zero theorem, and this strict relative
+bound proves the assertion.
+\end{proof}
+
+\begin{lemma}[Uniform cone bounds with a vanishing radial tail]
+\label{lem-heat-cone-logderivative}
+There is a constant $C\ge1$ such that, whenever
+$0<q\le1$, $r=|z|$ and $|\operatorname{Im}z|\ge qr$,
+\begin{align}
+ S(z)&\le Cq^{-2}\frac{\log(r+3)}{r+1},
+                 \label{eq-heat-S-cone}\\
+ |L(z)|&\le Cq^{-1}\log(r+3).
+                 \label{eq-heat-L-cone}
+\end{align}
+Consequently
+\[
+ |L(z)|^2S(z)
+       \le C^3q^{-4}\frac{\log^3(r+3)}{r+1}.
+\]
+\end{lemma}
+
+\begin{proof}
+By evenness and conjugation we may assume
+$\operatorname{Re}z\ge0$. Choose a fixed positive $r_0$ with
+$2r_0<x_1$. For $r\le r_0$, the product gives bounded $S(z)$
+and $L(z)=O(r)$, which are absorbed by the claimed constants.
+For $r\ge r_0$ split the positive zeros into
+$x_j<r/2$, $r/2\le x_j\le2r$, and $x_j>2r$.
+
+In the first range, $|z\pm x_j|\ge r/2$. The contribution to
+$S$ is at most $8N(r/2)/r^2\ll\log(r+3)/r$.
+Using the paired logarithmic derivative
+\[
+                  L(z)=-2z\sum_j\frac1{x_j^2-z^2},
+\]
+the same range contributes $O(N(r/2)/r)=O(\log(r+3))$.
+In the middle range, $|z-x_j|\ge qr$ and, since
+$\operatorname{Re}z\ge0$, $|z+x_j|\ge r$.
+Its contributions are at most
+$2q^{-2}N(2r)/r^2$ to $S$ and
+$2q^{-1}N(2r)/r$ to $|L|$.
+Finally partial summation of the count bound gives
+\[
+             \sum_{x_j>2r}x_j^{-2}
+                          \ll\frac{\log(r+3)}r.
+\]
+This last range contributes at most eight times that sum to
+$S$, and $O(r)$ times that sum to $|L|$.
+Combine the bounds and compare $r$ with $r+1$ for $r\ge r_0$.
+
+No simplicity or root-separation estimate is used.
+\end{proof}
+
+\begin{theorem}[Angular confinement and a vanishing tail]\label{thm-heat-angular}
+Write
+\[
+ \alpha(-a)=\sup_{\substack{H_{-a}(z)=0\\\Re z>0}}|\arg z|.
+\]
+There are constants $C,a_0>0$ such that $\alpha(-a)\le C\sqrt a$ for $0<a\le a_0$. More precisely,
+\begin{equation}\label{eq-heat-angular-tail}
+ \lim_{R\to\infty}\sup_{0<a\le1}
+ \sup_{\substack{H_{-a}(z)=0,\ \Re z>0\\|z|\ge R}}
+           \frac{|\arg z|}{\sqrt a}=0,
+\end{equation}
+where an empty supremum is zero.
+\end{theorem}
+\begin{proof}
+The functions
+$\log(r+3)/(r+1)$ and $\log^3(r+3)/(r+1)$ are bounded on
+$[0,\infty)$ and tend to zero at infinity. The last lemma
+therefore gives absolute constants $C_1,C_2$ with
+\[
+                  S(z)\le C_1q^{-2},\qquad
+                  |L(z)|^2S(z)\le C_2q^{-4}
+\]
+on the stated cones. Choose a constant $K\ge1$ such that
+$C_1/K^2\le2^{-10}$ and $C_2/K^4\le2^{-10}$.
+For $q=K\sqrt a\le1/2$, Lemma~\ref{lem-heat-gaussian-nonzero}
+excludes every zero with $|\operatorname{Im}z|\ge q|z|$.
+There are no imaginary-axis zeros, since $H_{-a}(iy)>0$.
+Hence
+\[
+                 \alpha(-a)\le\arcsin(K\sqrt a)\le2K\sqrt a
+                    \qquad(0<a\le1/(4K^2)).
+\]
+This proves the first assertion.
+
+For the sharper tail statement, fix $0<\varepsilon<1/2$.
+In the cone with $q=\varepsilon\sqrt a$, $0<a\le1$, the
+two parameters in the Gaussian nonvanishing test obey
+\[
+ A_z\le\frac C{\varepsilon^2}
+               \frac{\log(r+3)}{r+1},\qquad
+ B_z\le\frac{C^3}{\varepsilon^4}
+               \frac{\log^3(r+3)}{r+1}.
+\]
+Both are at most $2^{-10}$ for $r\ge R_\varepsilon$,
+uniformly in $a$. A zero of that size must therefore have
+$|\arg z|\le\arcsin(\varepsilon\sqrt a)
+\le2\varepsilon\sqrt a$. Let $\varepsilon$ decrease to zero
+to obtain \eqref{eq-heat-angular-tail}.
+
+\end{proof}
+\section{A quantitative upper height for a negative-time nonreal zero}
+
+\subsection{Dobner's approximation}
+Write
+\[
+ \Xi_{-a}(s)=8H_{-a}(-i(2s-1)),\qquad
+ \gamma(s)=\frac{s(s-1)}2\pi^{-s/2}\Gamma(s/2),
+ \qquad a>0.
+\]
+Thus \(\Xi_0(s)=\xi(s)=\gamma(s)\zeta(s)\), and the
+parameter \(-a\) is exactly the heat parameter used throughout this
+article. \citet[Theorem~4, equations (10)--(13)]{dobner} gives the following special case.
+There are absolute constants \(C_D,Y_D>0\) such that, uniformly for
+\(0<a\le1\), \(1/2\le\Re s\le2\), and \(y=\Im s\ge Y_D\),
+\begin{equation}\label{eq-heat-Dobner}
+ \frac{\Xi_{-a}(J_a(s))}{\gamma_a(s)}
+   =F_a(s)+O\!\left(C_Dy^{-1/5}e^{40/a}\right),
+\end{equation}
+where the constant in the displayed \(O\) may be absorbed into
+\(C_D\), and
+\begin{align*}
+ F_a(s)&=\sum_{n\ge1}e^{-a(\log n)^2/4}n^{-s},\\
+ J_a(s)&=s+\frac a4\operatorname{Log}\frac{s}{2\pi},
+ &\gamma_a(s)&=\gamma(s)
+       \exp\!\left(\frac{(s-J_a(s))^2}{a}\right).
+\end{align*}
+The logarithm is principal in the upper half-plane. The constants in
+this interface are independent of \(a\), as stated in that theorem. Its Section~3.1 uses qualitative almost periodicity.
+The finite recurrence bound below is proved directly.
+
+\begin{theorem}[A double-exponential heat-zero height bound]
+\label{thm-heat-height}
+There are absolute constants \(C,a_0>0\) such that for every
+\(0<a<a_0\), the function \(H_{-a}\) has a simple nonreal zero \(z_a\)
+satisfying
+\[
+ 0<\Re z_a\le \exp\!\left(\exp\frac{C}{\sqrt a}\right),
+ \qquad \Im z_a\le-\frac12.
+\]
+Its complex conjugate is another simple zero with the same positive
+real part. This statement is unconditional.
+
+In particular, if
+\[
+ T_{\rm off}(a)=\inf\{\Re z>0:H_{-a}(z)=0,\ \Im z\ne0\},
+\]
+then
+\[
+       T_{\rm off}(a)\le
+            \exp\!\left(\exp\frac{C}{\sqrt a}\right).
+\]
+If every zero of \(H_0\) is simple, one additionally has
+\(T_{\rm off}(a)\to\infty\) as \(a\downarrow0\).
+The upper bound concerns a zero at the specified time \(-a\);
+it does not identify that zero's collision time or collision center.
+\end{theorem}
+
+\begin{lemma}[A simple pole-scaling zero]
+\label{lem-heat-profile}
+The entire function
+\[
+              E(w)=\int_0^\infty e^{-v^2/4-wv}\,dv
+\]
+has a simple nonreal zero. If \(K\) is fixed, then uniformly for
+\(|w|\le K\) and sufficiently small \(a>0\),
+\begin{equation}\label{eq-heat-profile}
+       F_a(1+\sqrt a\,w)=a^{-1/2}E(w)+\mathcal E_a(w),
+              \qquad |\mathcal E_a(w)|\le7.
+\end{equation}
+The displayed numerical error bound applies whenever
+\(\Re(1+\sqrt a\,w)\ge1/2\),
+\(|1+\sqrt a\,w|\le2\), and \(0<a\le1\).
+\end{lemma}
+
+\begin{proof}
+Uniform domination on compact sets proves that \(E\) is entire, and
+completing the square gives
+\[
+             |E(w)|\le2\sqrt\pi e^{|w|^2}.
+\]
+Suppose \(E\) had no zeros. Hadamard's factorization theorem
+\citep[Theorem~3.15, p.~80]{mcmullen}, together with the displayed growth bound, would give
+\(E=e^g\) with \(g\) a polynomial of degree at most two.
+
+On the positive real axis, substitution \(u=xv\) and dominated
+convergence give
+\[
+ xE(x)=\int_0^\infty e^{-u-u^2/(4x^2)}\,du\longrightarrow1.
+\]
+Consequently \(\Re g(x)=-\log x+o(1)\), which is impossible for a
+real polynomial of degree at most two. Hence \(E\) has a zero.
+For every real \(x\), its defining integral is strictly positive,
+so all its zeros are nonreal. Integration by parts gives
+\[
+                         E'(w)=2wE(w)-2.
+\]
+At any zero the derivative equals \(-2\), so every zero is simple.
+
+For the second assertion put
+\(s=1+\sqrt a\,w\) and
+\(f_s(u)=e^{-a(\log u)^2/4}u^{-s}\), for \(u\ge1\).
+The elementary sum--integral comparison on each interval
+\([n,n+1]\) yields
+\[
+ \left|\sum_{n\ge1}f_s(n)-\int_1^\infty f_s(u)\,du\right|
+       \le |f_s(1)|+\int_1^\infty|f_s'(u)|\,du.
+\]
+Under the displayed hypotheses the last expression is at most
+\[
+ 1+2\int_1^\infty u^{-3/2}\,du
+      +\frac a2\int_1^\infty(\log u)u^{-3/2}\,du
+             \le1+4+2=7.
+\]
+Finally \(v=\sqrt a\log u\) gives the exact identity
+\[
+             \int_1^\infty f_s(u)\,du=a^{-1/2}E(w).
+\]
+This proves \eqref{eq-heat-profile}.
+\end{proof}
+
+\begin{lemma}[A finite quantitative almost period]
+\label{lem-heat-recurrence}
+Fix a compact disk \(D\) in the \(w\)-plane and a number \(\mu>0\).
+There are fixed constants \(R>0\) and an integer \(Q\ge2\), depending
+only on \(D,\mu\), with the following property.
+For all sufficiently small \(a>0\), put
+\(N=\lceil e^{R/\sqrt a}\rceil\).
+For every prescribed real \(Y>0\), there is a number
+\[
+       Y\le\tau\le YQ^{N-1}
+\]
+such that, uniformly for \(w\in D\),
+\begin{equation}\label{eq-heat-recurrence}
+ \big|F_a(1+\sqrt a\,w+i\tau)
+          -F_a(1+\sqrt a\,w)\big|
+                    \le\frac{\mu}{16\sqrt a}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choose \(K\ge1\) with \(|w|\le K\) on \(D\).
+For \(K\sqrt a\le1/2\) the positive function
+\[
+        u\longmapsto
+        e^{-a(\log u)^2/4}u^{-1+K\sqrt a}
+\]
+is decreasing for \(u\ge1\). Its sum over the integers satisfies
+\begin{equation}\label{eq-heat-mass}
+ \sum_{n\ge1}e^{-a(\log n)^2/4}n^{-1+K\sqrt a}
+ \le1+\frac1{\sqrt a}\int_0^\infty e^{-v^2/4+Kv}\,dv
+ \le\frac{W_K}{\sqrt a},
+\end{equation}
+where
+\(W_K=1+\int_0^\infty e^{-v^2/4+Kv}\,dv\).
+Choose \(R\) so large that
+\[
+             \int_R^\infty e^{-v^2/4+Kv}\,dv\le\mu/64.
+\]
+Since \(\sqrt a\log N\ge R\), monotonicity gives
+\begin{equation}\label{eq-heat-tail}
+ \sum_{n>N}e^{-a(\log n)^2/4}n^{-1+K\sqrt a}
+                              \le\frac\mu{64\sqrt a}.
+\end{equation}
+
+Choose an integer \(Q\ge2\) such that
+\(2\pi/Q\le\mu/(32W_K)\).
+Apply the pigeonhole principle to the \(Q^{N-1}+1\) points
+\[
+ \left(\left\{\frac{jY\log n}{2\pi}\right\}\right)_{2\le n\le N},
+                 \qquad 0\le j\le Q^{N-1},
+\]
+in the unit cube partitioned into \(Q^{N-1}\) half-open cubes
+of side \(1/Q\). The difference of two points in the same cube
+provides an integer \(1\le k\le Q^{N-1}\) such that
+\[
+       \left\|\frac{kY\log n}{2\pi}\right\|\le\frac1Q
+                   \quad(2\le n\le N).
+\]
+Set \(\tau=kY\). Then
+\(\left|n^{-i\tau}-1\right|\le2\pi/Q\) for \(n\le N\).
+The sum of the absolute differences of the first \(N\) terms is
+at most \(\mu/(32\sqrt a)\) by \eqref{eq-heat-mass}.
+The two remaining tails together have the same upper bound by
+\eqref{eq-heat-tail}. This proves \eqref{eq-heat-recurrence}.
+No qualitative recurrence theorem or unquantified first return
+time is used.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-heat-height}]
+Choose a zero \(w_0\) of \(E\), and a sufficiently small closed
+disk \(D=\{|w-w_0|\le r\}\) containing no other zero and meeting
+no real point. Its boundary has a positive minimum
+\[
+                      \mu=\min_{\partial D}|E|>0.
+\]
+The zero in \(D\) is simple by Lemma~\ref{lem-heat-profile}.
+Fix \(K,R,Q\) as in the two lemmas. All these choices are made
+before \(a\) varies.
+
+For small \(a>0\), set
+\[
+                    Y=e^{250/a},\qquad
+                    N=\lceil e^{R/\sqrt a}\rceil,
+\]
+and choose \(\tau\in[Y,YQ^{N-1}]\) from
+Lemma~\ref{lem-heat-recurrence}.
+For \(w\in D\) write
+\[
+                          s(w)=1+\sqrt a\,w+i\tau.
+\]
+By decreasing a fixed \(a_0>0\), we ensure throughout the disk that
+\[
+ 3/4\le\Re s(w)\le5/4,\qquad
+ \Im s(w)\ge Y/2\ge Y_D.
+\]
+The ratio
+\[
+       B_a(w)=\frac{\Xi_{-a}(J_a(s(w)))}{\gamma_a(s(w))}
+\]
+is holomorphic on a neighborhood of \(D\): the logarithm there
+is analytic, \(\gamma\) has no zero or pole there, and the
+exponential factor in \(\gamma_a\) is nonzero.
+The imported estimate \eqref{eq-heat-Dobner} has error bounded by
+\[
+ C_D (Y/2)^{-1/5}e^{40/a}
+                   \le 2^{1/5}C_De^{-10/a}
+                   \le\frac\mu{16\sqrt a}
+\]
+for all sufficiently small \(a\).
+Combining this with both elementary lemmas gives, on \(\partial D\),
+\begin{align*}
+ \big|B_a(w)-a^{-1/2}E(w)\big|
+ &\le \frac\mu{16\sqrt a}+\frac\mu{16\sqrt a}+7\\
+ &\le\frac\mu{4\sqrt a}
+       <|a^{-1/2}E(w)|,
+\end{align*}
+after additionally requiring \(7\sqrt a\le\mu/8\).
+Rouche's theorem says that \(B_a\) has exactly one zero in \(D\),
+counted with multiplicity. Denote it by \(w_a\).
+
+Put \(s_a=s(w_a)\), \(u_a=J_a(s_a)\), and
+\(z_a=-i(2u_a-1)\). This is a zero of \(H_{-a}\).
+Moreover,
+\[
+       J_a'(s_a)=1+\frac{a}{4s_a}\ne0,
+\]
+and \(s'(w)=\sqrt a\ne0\). Since the denominator defining \(B_a\)
+is nonzero and the zero of \(B_a\) has multiplicity one,
+\(z_a\) is simple.
+For sufficiently small \(a\), \(|s_a|>2\pi\), and hence
+\[
+ \Re u_a=\Re s_a+\frac a4\log\frac{|s_a|}{2\pi}\ge\frac34.
+\]
+It follows that \(\Im z_a=1-2\Re u_a\le-1/2\).
+Also
+\[
+ \Im u_a=\Im s_a+\frac a4\operatorname{Arg}s_a>0,
+ \qquad 0<\Re z_a=2\Im u_a\le3\tau
+\]
+for small \(a\), because \(|\Im s_a-\tau|\le K\sqrt a\)
+and \(0<\operatorname{Arg}s_a<\pi\).
+Thus
+\begin{equation}\label{eq-heat-heightbudget}
+ \log\Re z_a
+    \le\log3+\frac{250}{a}+(N-1)\log Q
+    \le\log3+\frac{250}{a}+2(\log Q)e^{R/\sqrt a}.
+\end{equation}
+There is a fixed \(C>R\) such that the last expression is at
+most \(e^{C/\sqrt a}\) for all sufficiently small \(a\).
+Exponentiating proves the asserted height bound.
+The real kernel defining \(H_{-a}\) gives
+\(H_{-a}(\bar z)=\overline{H_{-a}(z)}\), proving the conjugate-pair
+assertion with both multiplicities equal to one.
+
+Finally assume every zero of \(H_0\) is simple.
+The uniform angular estimate of Theorem~\ref{thm-heat-angular} puts every zero of
+\(H_{-a}\), for small \(a\), inside a fixed cone about the real axis.
+Consequently a bounded positive real part would place such zeros
+in a fixed compact set. Local uniform convergence to \(H_0\),
+and a disjoint Rouche disk around each simple zero in that compact
+set, give a unique zero there, which is real by conjugation.
+The complement of those disks is zero-free for small \(a\).
+Thus no nonreal zero has bounded positive real part, proving
+\(T_{\rm off}(a)\to\infty\).
+\end{proof}
+
+\subsection{The same upper-height scale for each fixed primitive character}
+
+\begin{lemma}[An explicit inhomogeneous prime-phase return]
+\label{lem-heat-inhomogeneous}
+Let \(N\ge2\), let \(p_1,\ldots,p_d\) be distinct primes at most
+\(N\), with \(d\ge1\), and prescribe arbitrary real phases
+\(b_1,\ldots,b_d\). Fix \(0<\delta\le1/4\), and put
+\[
+ L_0=\log(4d/\delta),\qquad
+ M=\left\lceil4\delta^{-2}dL_0\right\rceil,
+ \qquad \mathcal L=8N^{Md}(2M+1)^d.
+\]
+For every real \(Y\), some \(\tau\in[Y,Y+\mathcal L]\) satisfies
+\[
+       \left\|\frac{\tau\log p_j}{2\pi}-b_j\right\|<\delta
+                          \quad(1\le j\le d).
+\]
+Here \(\|\cdot\|\) is distance to the nearest integer. In particular,
+if \(d\le N\) and \(\delta^{-1}=O(\log N)\), with the implicit
+constant fixed, then
+\[
+                       \log\mathcal L=O(N^2(\log N)^4).
+\]
+\end{lemma}
+
+\begin{proof}
+For \(x\in\mathbb R/\mathbb Z\) define
+\(k_M(x)=\cos^{2M}(\pi x)\).
+It is a nonnegative trigonometric polynomial of degree \(M\),
+bounded by one. All of its Fourier coefficients are nonnegative,
+their sum is one, and its constant coefficient is
+\[
+       c_M=4^{-M}\binom{2M}{M}\ge\frac1{2M+1}.
+\]
+The last inequality follows because the middle binomial coefficient
+is the largest of the \(2M+1\) coefficients whose sum is \(4^M\).
+If \(\|x\|\ge\delta\), concavity of sine on \([0,\pi/2]\) gives
+\(\sin(\pi\|x\|)\ge2\|x\|\ge2\delta\), and therefore
+\[
+                    k_M(x)\le e^{-4M\delta^2}.
+\]
+
+Set
+\[
+ P(\tau)=\prod_{j=1}^d
+       k_M\!\left(\frac{\tau\log p_j}{2\pi}-b_j\right).
+\]
+The sum of the absolute values of its Fourier coefficients, before
+evaluation on the line, is one. Unique factorization shows that
+the only frequency vector \(h\in\{-M,\ldots,M\}^d\) with
+\(\sum_jh_j\log p_j=0\) is \(h=0\).
+For every nonzero vector, put
+\[
+ A=\prod_{h_j>0}p_j^{h_j},\qquad
+ B=\prod_{h_j<0}p_j^{-h_j}.
+\]
+The integers \(A,B\) are distinct and at most \(N^{Md}\).
+If \(A>B\), then
+\(\log(A/B)=\int_B^Adu/u\ge1/A\); the opposite ordering is
+identical. Thus every nonzero frequency has absolute value at least
+\(N^{-Md}\). Integration of each exponential over any interval
+of length \(\mathcal L\) gives
+\begin{equation}\label{eq-heat-phaseaverage}
+ \left|\frac1{\mathcal L}\int_Y^{Y+\mathcal L}P(\tau)\,d\tau
+                        -c_M^d\right|
+       \le\frac{2N^{Md}}{\mathcal L}
+       =\frac14(2M+1)^{-d}\le\frac14c_M^d.
+\end{equation}
+
+For completeness the displayed choice of \(M\) also ensures
+\[
+                    e^{-4M\delta^2}
+                              <\frac14(2M+1)^{-d}.
+\]
+Indeed let \(B_0=4d/\delta\ge16\). Since \(L_0=\log B_0\),
+\(M\le5\delta^{-2}dL_0\), so
+\[
+ 2M+1\le11\delta^{-2}dL_0
+          \le44d^2\delta^{-3}<B_0^4.
+\]
+Consequently \(\log(2M+1)\le4L_0\), whereas
+\(4M\delta^2\ge16dL_0>4dL_0+\log4\).
+If the asserted phase box were missed for every \(\tau\) in the
+interval, at least one factor in \(P(\tau)\) would be bounded by
+\(e^{-4M\delta^2}\), and the other factors are at most one.
+This would contradict the lower average
+\(3c_M^d/4\) in \eqref{eq-heat-phaseaverage}.
+
+Finally \(\delta^{-1}=O(\log N)\) and \(d\le N\) give
+\(M=O(N(\log N)^3)\). Taking logarithms in the definition of
+\(\mathcal L\) proves the final bound.
+\end{proof}
+
+\begin{corollary}[fixed-character negative-heat height bound]
+\label{cor-heat-characterheight}
+Fix a primitive nonprincipal Dirichlet character \(\chi\) of conductor
+\(q\). Let \(e_\chi=(1-\chi(-1))/2\) and use the completed function
+\[
+ \Lambda_\chi(s)=
+       (q/\pi)^{(s+e_\chi)/2}\Gamma((s+e_\chi)/2)L(s,\chi).
+\]
+Choose one square root of its root number \(\epsilon_\chi\), and set
+\[
+ h_{\chi,0}(z)=\epsilon_\chi^{-1/2}
+                     \Lambda_\chi((1+iz)/2).
+\]
+Here \(\epsilon_\chi=i^{-e_\chi}\tau(\chi)/\sqrt q\), with
+\(\tau(\chi)=\sum_{r\bmod q}\chi(r)e^{2\pi ir/q}\).
+The functional equation and Gauss-sum convention are
+\citet[equations (25.15.5)--(25.15.6)]{dlmf}.
+Let \(h_{\chi,t}\) be its de Bruijn--Newman heat family, with
+\(\partial_t h_{\chi,t}=-\partial_z^2h_{\chi,t}\).
+There are constants \(C_\chi,a_\chi>0\) such that for every
+\(0<a<a_\chi\), the function \(h_{\chi,-a}\) has a simple conjugate
+nonreal pair, one member \(z_{\chi,a}\) satisfying
+\[
+ 0<\Re z_{\chi,a}\le
+        \exp\!\left(\exp\frac{C_\chi}{\sqrt a}\right),
+          \qquad \Im z_{\chi,a}\le-\frac12.
+\]
+This is unconditional, also for nonreal \(\chi\). The character is
+fixed: no conductor-uniform bound is asserted. The zeta case is
+Theorem~\ref{thm-heat-height}, with its separate pole completion.
+\end{corollary}
+
+\begin{proof}
+The usual functional equation implies
+\[
+ \epsilon_\chi^{-1/2}\Lambda_\chi(s)
+   =\overline{\epsilon_\chi^{-1/2}
+                           \Lambda_\chi(1-\bar s)}.
+\]
+Thus \(h_{\chi,0}\) is real on the real line. Its Fourier kernel
+\(\Phi_\chi\), in Dobner's convention, satisfies
+\(\Phi_\chi(-u)=\overline{\Phi_\chi(u)}\).
+\citet[Section~2]{dobner} proves its super-exponential decay, so
+\[
+       h_{\chi,t}(z)=\int_{\mathbb R}
+                       e^{tu^2}\Phi_\chi(u)e^{izu}\,du
+\]
+is entire jointly in \(t,z\), and remains real on the real axis
+for real \(t\). Neither an even kernel nor an even function is
+assumed for a nonreal character.
+
+In the notation of the imported Theorem~4, take
+\begin{align*}
+ F_{\chi,a}(s)&=\sum_{n\ge1}
+             e^{-a(\log n)^2/4}\chi(n)n^{-s},\\
+ \gamma_\chi(s)&=\epsilon_\chi^{-1/2}
+                 (q/\pi)^{(s+e_\chi)/2}\Gamma((s+e_\chi)/2),\\
+ J_{\chi,a}(s)&=s+\frac a4\operatorname{Log}\frac{qs}{2\pi},
+ &\gamma_{\chi,a}(s)&=\gamma_\chi(s)
+              e^{(s-J_{\chi,a}(s))^2/a}.
+\end{align*}
+Uniformly on \(1/2\le\Re s\le2\), at sufficiently large positive
+height \(y\) and for \(0<a\le1\), it gives
+\begin{equation}\label{eq-heat-character-Dobner}
+ \frac{h_{\chi,-a}(-i(2J_{\chi,a}(s)-1))}
+                       {\gamma_{\chi,a}(s)}
+      =F_{\chi,a}(s)+O_\chi(y^{-1/5}e^{40/a}).
+\end{equation}
+The parity shift is in \(\gamma_\chi\), while the displayed
+\(J_{\chi,a}\) is exactly the one in the source formula.
+
+We first obtain a pole profile for the principal coprime series
+\[
+              F_{q,a}(s)=\sum_{(n,q)=1}
+                              e^{-a(\log n)^2/4}n^{-s}.
+\]
+Put \(r_q=\varphi(q)/q\). Periodicity gives
+\(A_q(u)=\#\{n\le u:(n,q)=1\}=r_qu+R_q(u)\), with
+\(|R_q(u)|\le q\).
+For the function \(f_s\) from Lemma~\ref{lem-heat-profile},
+partial summation gives
+\[
+ F_{q,a}(s)-r_q\int_1^\infty f_s(u)\,du
+             =r_q f_s(1)-\int_1^\infty R_q(u)f_s'(u)\,du.
+\]
+Hence, for \(s=1+\sqrt a\,w\) in a fixed compact \(w\)-disk and
+small \(a\),
+\begin{equation}\label{eq-heat-coprimeprofile}
+          F_{q,a}(1+\sqrt a\,w)
+                 =\frac{r_q}{\sqrt a}E(w)+\mathcal R_{q,a}(w),
+                     \qquad |\mathcal R_{q,a}(w)|\le7q.
+\end{equation}
+The endpoint term and derivative integral are both included.
+
+Take the simple profile-zero disk \(D\), and let
+\(\mu_q=r_q\min_{\partial D}|E|>0\).
+Fix \(K\ge1\) with \(|w|\le K\) in \(D\), and the constant
+\(W_K\) in \eqref{eq-heat-mass}.
+Choose fixed \(R\) such that
+\[
+           \int_R^\infty e^{-v^2/4+Kv}\,dv\le\mu_q/64,
+ \qquad N=\lceil e^{R/\sqrt a}\rceil.
+\]
+Both absolute tails, of \(F_{q,a}\) and \(F_{\chi,a}\), beyond
+\(N\) are at most \(\mu_q/(64\sqrt a)\).
+
+Let \(p_1,\ldots,p_d\) be the primes at most \(N\) not dividing
+\(q\). For all sufficiently small \(a\) this set is nonempty.
+For each such prime choose \(b_j\in\mathbb R/\mathbb Z\) with
+\(e^{-2\pi i b_j}=\overline{\chi(p_j)}\).
+Set
+\[
+ \varepsilon=\min\{1,\mu_q/(32W_K)\},\quad
+ k_N=\lceil\log N/\log2\rceil,\quad
+ \delta=\min\{1/4,\varepsilon/(2\pi k_N)\}.
+\]
+Apply Lemma~\ref{lem-heat-inhomogeneous} with
+\(Y=e^{250/a}\). We obtain a \(\tau\in[Y,Y+\mathcal L]\) for
+which \(|\chi(p)p^{-i\tau}-1|\le2\pi\delta\) at all these primes.
+Every \(n\le N\) coprime to \(q\) has at most \(k_N\) prime
+factors, counted with repetitions. Telescoping a product of unit
+complex numbers therefore gives
+\[
+                  |\chi(n)n^{-i\tau}-1|\le\varepsilon.
+\]
+Terms with \((n,q)>1\) vanish in both series. By
+\eqref{eq-heat-mass} and the two tail bounds, uniformly for \(w\in D\),
+\begin{equation}\label{eq-heat-targetprofile}
+ \big|F_{\chi,a}(1+\sqrt a\,w+i\tau)
+             -F_{q,a}(1+\sqrt a\,w)\big|
+                            \le\frac{\mu_q}{16\sqrt a}.
+\end{equation}
+
+Apply \eqref{eq-heat-character-Dobner} at
+\(s=1+\sqrt a\,w+i\tau\).
+Its error is at most \(\mu_q/(16\sqrt a)\) for all sufficiently
+small \(a\), by the same \(e^{-10/a}\) estimate as in the zeta case.
+Together with \eqref{eq-heat-coprimeprofile} and
+\eqref{eq-heat-targetprofile}, and after requiring
+\(7q\sqrt a\le\mu_q/8\), Rouche's theorem gives exactly one zero
+counting multiplicity in \(D\).
+The gamma factor is nonzero there and
+\(J_{\chi,a}'(s)=1+a/(4s)\ne0\). The corresponding heat zero is
+therefore simple.
+
+Its real-part and imaginary-part estimates are the same as before:
+\(\Re J_{\chi,a}(s)\ge3/4\), since \(q|s|>2\pi\), and its
+positive real heat coordinate is at most \(3\tau\).
+Here \(\delta^{-1}=O_q(\log N)\), so the finite phase lemma gives
+\[
+ \log\mathcal L=O_q(N^2(\log N)^4),\qquad
+ \log\bigl(3(Y+\mathcal L)\bigr)
+           \le\exp(C_\chi/\sqrt a)
+\]
+for a fixed sufficiently large \(C_\chi\) and all sufficiently
+small \(a\). This proves the height bound.
+The Hermitian-kernel identity proved at the start gives
+\(h_{\chi,-a}(\bar z)=\overline{h_{\chi,-a}(z)}\), and hence the
+second simple member of the pair. No exchange of \(\chi\) with
+\(\bar\chi\), and no evenness assertion, is needed for this final
+conjugation statement.
+\end{proof}
+
+\subsection{Positive-coefficient pole profiles and Dedekind heat families}
+
+\begin{lemma}[A smoothed pole without a Tauberian input]
+\label{lem-heat-generalpole}
+Suppose \(F(s)=\sum_{n\ge1}b_nn^{-s}\) converges absolutely for
+\(\Re s>1\). Suppose that
+\[
+                  G(s)=F(s)-\frac\kappa{s-1}
+\]
+is holomorphic on a strip \(1-\delta<\Re s<c+\delta\), for some
+\(c>1\), \(\delta>0\), and has polynomial growth on its closed
+substrips. For \(a>0\) write
+\[
+                  F_a(s)=\sum_{n\ge1}
+                      b_ne^{-a(\log n)^2/4}n^{-s}.
+\]
+Assume this series is entire, as holds if \(b_n=O(n^B)\) for some
+fixed \(B\). Then uniformly for \(z\) in every fixed compact disk,
+\begin{equation}\label{eq-heat-generalpole}
+           F_a(1+\sqrt a\,z)
+                =\frac\kappa{\sqrt a}E(z)+O_{F,z\text{-disk}}(1)
+                           \qquad(a\downarrow0).
+\end{equation}
+If also \(b_n\ge0\) and \(\kappa>0\), then for each fixed \(K>0\)
+there are constants \(W_{F,K},D_{F,K}>0\) such that for all
+sufficiently small \(a>0\),
+\begin{align}
+ \sum_{n\ge1}b_ne^{-a(\log n)^2/4}n^{-1+K\sqrt a}
+                     &\le\frac{W_{F,K}}{\sqrt a},
+                          \label{eq-heat-general-mass}\\
+ \sum_{n>\exp(R/\sqrt a)}b_ne^{-a(\log n)^2/4}n^{-1+K\sqrt a}
+                     &\le\frac{D_{F,K}}{\sqrt a}e^{-R^2/8}
+                    \quad(R>0).\label{eq-heat-general-tail}
+\end{align}
+The smallness threshold for \(a\) in these bounds is independent
+of \(R\).
+\end{lemma}
+
+\begin{proof}
+On a line \(\Re w=c>1\), absolute convergence and Gaussian decay
+justify interchanging the Dirichlet series and integral to obtain
+\begin{equation}\label{eq-heat-vertical-gaussian}
+ F_a(s)=\frac1{i\sqrt{\pi a}}
+                  \int_{c-i\infty}^{c+i\infty}
+                      F(w)e^{(s-w)^2/a}\,dw.
+\end{equation}
+For each individual term this follows by completing the square:
+\[
+ \frac{(s-w)^2}{a}-w\log n
+    =\frac{(w-s-\frac a2\log n)^2}{a}
+                                  -s\log n-\frac a4(\log n)^2.
+\]
+The remaining entire Gaussian integral along a vertical line is
+\(i\sqrt{\pi a}\).
+
+The contribution of the pole in \eqref{eq-heat-vertical-gaussian}
+is exactly
+\[
+ \frac\kappa{i\sqrt{\pi a}}
+     \int_{c-i\infty}^{c+i\infty}
+            \frac{e^{(s-w)^2/a}}{w-1}\,dw
+       =\kappa\int_0^\infty
+               e^{-a u^2/4-(s-1)u}\,du.
+\]
+Indeed insert \((w-1)^{-1}=\int_0^\infty e^{-(w-1)u}\,du\);
+absolute convergence on \(\Re w=c\) justifies Fubini, and the
+same Gaussian evaluation then gives the displayed result.
+At \(s=1+\sqrt a\,z\), it is \(\kappa E(z)/\sqrt a\).
+
+For the \(G\) term shift the vertical contour to \(\Re w=\Re s\).
+For small \(a\) and bounded \(z\), both lines lie in the stated
+holomorphic strip. Polynomial vertical growth and Gaussian decay
+make the horizontal boundary integrals tend to zero, uniformly
+on each compact \(z\)-disk for a fixed \(a>0\).
+Parameterizing the shifted line by \(w=s+i\sqrt a\,v\) gives
+\begin{equation}\label{eq-heat-G-Gaussian}
+ \frac1{i\sqrt{\pi a}}\int_{\Re w=\Re s}
+                  G(w)e^{(s-w)^2/a}\,dw
+         =\frac1{\sqrt\pi}\int_{\mathbb R}
+                             e^{-v^2}G(s+i\sqrt a\,v)\,dv.
+\end{equation}
+For \(0<a\le1\), the polynomial growth bound dominates the
+absolute integrand by
+\(C_{F,K}e^{-v^2}(1+|v|)^{B_{F,K}}\), uniformly for \(|z|\le K\).
+Its integral is finite. This proves \eqref{eq-heat-generalpole}.
+
+When \(b_n\ge0\), the left side of
+\eqref{eq-heat-general-mass} is \(F_a(1-K\sqrt a)\).
+Apply \eqref{eq-heat-generalpole} at \(z=-K\) to obtain its bound.
+For the tail note, term by term when \(\log n>R/\sqrt a\),
+\[
+ e^{-a(\log n)^2/4}
+       \le e^{-R^2/8}e^{-(a/2)(\log n)^2/4}.
+\]
+Hence the tail is at most
+\[
+         e^{-R^2/8}F_{a/2}(1-K\sqrt a)
+            \le \frac{D_{F,K}}{\sqrt a}e^{-R^2/8},
+\]
+where the last inequality is the same pole profile at the fixed
+scaled coordinate \(-K\sqrt2\).
+The bound on \(F_{a/2}\) and its smallness threshold do not depend
+on \(R\), proving the final assertion.
+\end{proof}
+
+\begin{corollary}[unconditional Dedekind heat-zero height]
+\label{cor-heat-dedekindheight}
+Let \(K\) be any fixed number field of degree \(n=r_1+2r_2\),
+with absolute discriminant \(D_K\), and put
+\begin{align*}
+ Q_K&=D_K^{1/2}\pi^{-r_1/2}(2\pi)^{-r_2},\\
+ \xi_K(s)&=s(s-1)Q_K^s\Gamma(s/2)^{r_1}
+                               \Gamma(s)^{r_2}\zeta_K(s),\\
+ h_{K,0}(z)&=\xi_K((1+iz)/2).
+\end{align*}
+An immaterial constant factor in the completion does not change
+the following assertion. Let \(h_{K,t}\) be this completed
+de Bruijn--Newman family with \(\partial_t h_{K,t}=-h_{K,t}''\).
+There are constants \(C_K,a_K>0\) such that for every
+\(0<a<a_K\), it has a simple conjugate nonreal pair, one member
+\(z_{K,a}\) satisfying
+\[
+ 0<\Re z_{K,a}\le\exp\!\left(\exp\frac{C_K}{\sqrt a}\right),
+                  \qquad \Im z_{K,a}\le-\frac12.
+\]
+This is unconditional. It uses neither Artin holomorphy nor any assertion about the simplicity of the zeros of \(\zeta_K\).
+No degree- or discriminant-uniform constants are claimed.
+\end{corollary}
+
+\begin{proof}
+We recall exactly the classical interface needed here.
+The Dedekind series has nonnegative coefficients counting integral
+ideals, is absolutely convergent for \(\Re s>1\), and has a unique
+simple pole at \(s=1\) with positive residue \(\kappa_K\).
+Its indicated completion is entire after multiplication by
+\(s(s-1)\), satisfies \(\xi_K(s)=\xi_K(1-s)\), and has finite
+order. The ideal series, positive residue, completion and functional equation are classical; see \citet[Theorem~26.2.3 and equations (26.8.3)--(26.8.5)]{voight} and \citet[equations (2.5)--(2.8)]{greniemolteni} for the order-one completion. No GRH assumption is involved in these displayed classical
+identities. As explained in \citet[Section~2]{dobner} after the functional
+equation (4), the completed functional equation, absolute Dirichlet
+convergence and finite order give polynomial growth of the
+uncompleted series in fixed vertical strips by
+Phragmen--Lindelof. Consequently
+\(\zeta_K(s)-\kappa_K/(s-1)\) satisfies the local strip hypotheses
+of Lemma~\ref{lem-heat-generalpole}.
+
+Define the smoothed series
+\[
+ F_{K,a}(s)=\sum_{m\ge1}b_K(m)e^{-a(\log m)^2/4}m^{-s},
+ \qquad b_K(m)=\#\{\mathfrak a:N\mathfrak a=m\}.
+\]
+Its coefficients have polynomial growth. For example, each Euler
+factor is coefficientwise dominated by \((1-p^{-s})^{-n}\),
+because there are at most \(n\) prime ideals above \(p\), with
+positive integer residue degrees. Thus \(b_K(m)\le d_n(m)\),
+which is a sufficient polynomial bound. The smoothed series is
+entire, and Lemma~\ref{lem-heat-generalpole} gives
+\[
+             F_{K,a}(1+\sqrt a\,w)
+                   =\frac{\kappa_K}{\sqrt a}E(w)+O_K(1)
+\]
+uniformly on the fixed simple-zero disk \(D\) used in the base
+theorem.
+
+Put \(\mu_K=\kappa_K\min_{\partial D}|E|\), and choose \(K_0\)
+so that \(|w|\le K_0\) on \(D\).
+The positive-coefficient mass and tail bounds of the lemma allow
+fixed choices of \(R_K>0\) and an integer \(Q'_K\ge2\) such that,
+with \(N=\lceil e^{R_K/\sqrt a}\rceil\),
+\[
+ \sum_{m>N}b_K(m)e^{-a(\log m)^2/4}m^{-1+K_0\sqrt a}
+          \le\frac{\mu_K}{64\sqrt a},\qquad
+ \frac{2\pi W_{K,K_0}}{Q'_K}\le\frac{\mu_K}{32}.
+\]
+Apply the direct homogeneous pigeonhole construction in
+Lemma~\ref{lem-heat-recurrence} to the frequencies
+\(\log m/(2\pi)\), for \(2\le m\le N\), starting at
+\(Y=e^{250/a}\). The same proof, with these nonnegative coefficient
+weights, gives
+\[
+ Y\le\tau\le Y(Q'_K)^{N-1},\qquad
+ |F_{K,a}(1+\sqrt a\,w+i\tau)-F_{K,a}(1+\sqrt a\,w)|
+                        \le\frac{\mu_K}{16\sqrt a}.
+\]
+
+\citet[Theorem~4]{dobner} applies with
+\[
+ \gamma_K(s)=s(s-1)Q_K^s\Gamma(s/2)^{r_1}\Gamma(s)^{r_2},
+ \qquad
+ J_{K,a}(s)=s+\frac{an}{4}\operatorname{Log}s+a c_K,
+\]
+where \(c_K=\tfrac12\log Q_K-\tfrac{r_1}{4}\log2\) is real.
+On the shifted disk it gives the approximation to
+\(F_{K,a}\) with error \(O_K(y^{-1/5}e^{40/a})\), divided by
+the same nonzero gamma-exponential factor as in the base theorem.
+The starting height makes this error at most
+\(\mu_K/(16\sqrt a)\) for sufficiently small \(a\).
+The profile error is also at most \(\mu_K/(8\sqrt a)\) eventually.
+Rouche's theorem therefore gives exactly one zero, with
+multiplicity one, in the profile disk.
+
+Here \(J_{K,a}'(s)=1+an/(4s)\ne0\) at the high shifted point.
+The transformed zero is simple. Since \(\Re s\ge3/4\),
+\(\Im s\ge e^{250/a}/2\), and \(K\) is fixed, for small \(a\)
+we have
+\[
+ \frac{an}{4}\log|s|+a c_K\ge0,
+ \qquad \Re J_{K,a}(s)\ge3/4.
+\]
+Also \(\Im J_{K,a}(s)=\Im s+(an/4)\operatorname{Arg}s>0\)
+and the resulting real heat coordinate is at most \(3\tau\).
+The height budget \eqref{eq-heat-heightbudget}, with the fixed
+\(R_K,Q'_K\), proves the asserted double exponential.
+The completed Dedekind function is real under conjugation and
+even about its critical center, so its heat family is real on the
+real axis. Conjugation supplies the other simple zero at the same
+positive height.
+\end{proof}
+
+\subsection{A simple pair in every sufficiently high additive window}
+\label{sec-heat-all-windows}
+\begin{proof}[Proof of Theorem~\ref{thm-heat-general-height}]
+We give the constants and the starting-height quantifier explicitly.
+Fix a closed disk $D$ about one zero of the function $E$ in
+Lemma~\ref{lem-heat-profile}, small enough to contain exactly that zero,
+and put $K_0=\max_{w\in D}|w|$. The zero is nonreal and simple.
+The three positive target coefficient sequences and pole residues are
+\[
+\begin{array}{c|c|c}
+ F&c_F(n)&r_F\\ \hline
+ \zeta&1&1\\
+ L(s,\chi)&\mathbf1_{(n,q)=1}&\varphi(q)/q\\
+ \zeta_K&b_K(n)&\operatorname*{Res}_{s=1}\zeta_K(s).
+\end{array}
+\]
+Here $b_K(n)$ counts integral ideals of norm $n$. Write $b_F(n)$ for
+the original coefficients, respectively $1$, $\chi(n)$ and $b_K(n)$,
+and define
+\[
+ F_{F,a}(s)=\sum_{n\ge1}b_F(n)e^{-a(\log n)^2/4}n^{-s},\qquad
+ G_{F,a}(s)=\sum_{n\ge1}c_F(n)e^{-a(\log n)^2/4}n^{-s}.
+\]
+In every case $|b_F(n)|=c_F(n)$. The pole profile and positive mass
+estimates proved in Lemma~\ref{lem-heat-profile}, the proof of
+Corollary~\ref{cor-heat-characterheight}, and
+Lemma~\ref{lem-heat-generalpole} give, uniformly on $D$,
+\begin{align}
+ G_{F,a}(1+\sqrt a\,w)
+   &=\frac{r_F}{\sqrt a}E(w)+O_F(1),
+       \label{eq-heat-window-profile}\\
+ \sum_{n\ge1}c_F(n)e^{-a(\log n)^2/4}n^{-1+K_0\sqrt a}
+   &\le \frac{W_F}{\sqrt a}.
+       \label{eq-heat-window-mass}
+\end{align}
+All constants here are fixed before $a$ varies. Set
+$\mu_F=r_F\min_{\partial D}|E|>0$.
+Choose a fixed $R_F>0$ so large that, for
+$N=\lceil e^{R_F/\sqrt a}\rceil$, each tail with coefficients
+$|b_F(n)|$ or $c_F(n)$ beyond $N$ is at most
+$\mu_F/(64\sqrt a)$ in the mass norm of
+\eqref{eq-heat-window-mass}. In the zeta and coprime cases the
+sum--integral bounds in their proofs give this choice; in the number-field
+case it is \eqref{eq-heat-general-tail}. Alternatively the coprime
+coefficients are bounded by the zeta coefficients. These choices apply
+for every sufficiently small $a>0$.
+
+Put
+\[
+ k_N=\left\lceil\frac{\log N}{\log2}\right\rceil,\quad
+ \epsilon=\min\{1,\mu_F/(32W_F)\},\quad
+ \delta=\min\{1/4,\epsilon/(2\pi k_N)\}.
+\]
+Use all primes at most $N$ in the positive-coefficient cases, and omit
+primes dividing $q$ in the character case. For small $a$ the number
+$d$ of these primes is positive. Prescribe $b_p=0$ in the
+positive-coefficient cases $F=\zeta,\zeta_K$, and prescribe
+$e^{-2\pi i b_p}=\overline{\chi(p)}$ for the character.
+Lemma~\ref{lem-heat-inhomogeneous}, with
+\begin{equation}\label{eq-heat-window-phase-length}
+ M=\left\lceil4\delta^{-2}d\log(4d/\delta)\right\rceil,
+ \qquad \mathcal L_F(a)=8N^{Md}(2M+1)^d,
+\end{equation}
+provides, for \emph{every} real $Y$, some
+$\tau\in[Y,Y+\mathcal L_F(a)]$ in all the prescribed phase boxes.
+
+For clarity, the coefficient transfer uses the exact telescoping identity
+\[
+ \prod_{j=1}^k u_j-1
+   =\sum_{j=1}^k(u_j-1)\prod_{i<j}u_i,\qquad |u_j|=1.
+\]
+Every $n\le N$ has at most $k_N$ prime factors with multiplicity.
+The phase-box estimate and $|e^{iv}-1|\le|v|$ therefore give
+$|n^{-i\tau}-1|\le\epsilon$ in the positive cases and
+$|\chi(n)n^{-i\tau}-1|\le\epsilon$ for $(n,q)=1$ in the character
+case. The other character coefficients vanish in both series.
+The initial sum contributes at most $\mu_F/(32\sqrt a)$ and the two
+tails at most the same amount. Consequently
+\begin{equation}\label{eq-heat-window-series-transfer}
+ \sup_{w\in D}
+ |F_{F,a}(1+\sqrt a\,w+i\tau)-G_{F,a}(1+\sqrt a\,w)|
+       \le \frac{\mu_F}{16\sqrt a}.
+\end{equation}
+The length in \eqref{eq-heat-window-phase-length} is independent of $Y$.
+Since $d\le N$ and $\delta^{-1}=O_F(\log N)$, the last assertion of
+Lemma~\ref{lem-heat-inhomogeneous} yields
+\begin{equation}\label{eq-heat-window-length-growth}
+              \log\mathcal L_F(a)=O_F(N^2(\log N)^4).
+\end{equation}
+
+We now transfer the single simple profile zero, uniformly in $Y$.
+Write the gamma factor of the completion as $\gamma_F(s)$, including
+its fixed root-number scalar in the character case. The exact maps in
+\citet[Theorem~4, equations (10)--(13)]{dobner}, already specialized in
+the preceding proofs, are
+\begin{align*}
+ J_{F,a}(s)&=s+a\kappa_F\operatorname{Log}s+a c_F,&
+ \gamma_{F,a}(s)&=\gamma_F(s)e^{(s-J_{F,a}(s))^2/a},\\
+ (\kappa_\zeta,c_\zeta)&=(1/4,-\log(2\pi)/4),&
+ (\kappa_\chi,c_\chi)&=(1/4,\log(q/(2\pi))/4),\\
+ (\kappa_K,c_K)&=([K:\mathbb Q]/4,
+                 \tfrac12\log Q_K-\tfrac{r_1}{4}\log2).
+\end{align*}
+All $c_F$ are real, and $\kappa_F>0$.
+Set $Y_0(a)=e^{250/a}$ and let $Y\ge Y_0(a)$ be arbitrary.
+On $s=1+\sqrt a\,w+i\tau$, $w\in D$, we have
+$3/4\le\Re s\le5/4$ and $y=\Im s\ge Y/2$ after decreasing the fixed
+smallness threshold for $a$. The approximation reads
+\[
+ \frac{h_{F,-a}(-i(2J_{F,a}(s)-1))}{\gamma_{F,a}(s)}
+ =F_{F,a}(s)+O_F(y^{-1/5}e^{40/a}).
+\]
+Its error is at most $C_F'2^{1/5}e^{-10/a}$ for all $Y\ge Y_0(a)$;
+thus it is at most $\mu_F/(16\sqrt a)$ for small $a$.
+The fixed profile error in \eqref{eq-heat-window-profile} is at most
+$\mu_F/(8\sqrt a)$ for small $a$ as well. Together with
+\eqref{eq-heat-window-series-transfer}, the total boundary error is at
+most $\mu_F/(4\sqrt a)$ relative to $r_FE(w)/\sqrt a$.
+The factor $\gamma_{F,a}$ is analytic and nonzero on the high disk.
+Rouch\'e's theorem gives exactly one zero counting multiplicity in $D$.
+Moreover
+\[
+ J_{F,a}'(s)=1+a\kappa_F/s\ne0
+\]
+there, so the corresponding heat zero is simple.
+
+The same choice of the smallness threshold ensures
+$a\kappa_F\log|s|+a c_F\ge0$ for every $Y\ge Y_0(a)$.
+For the resulting zero $z=-i(2J_{F,a}(s)-1)$,
+\[
+ \Im z=1-2\Re J_{F,a}(s)\le-\tfrac12.
+\]
+Since $0<\operatorname{Arg}s<\pi$, its real coordinate satisfies
+\begin{equation}\label{eq-heat-window-coordinate}
+ 2Y-2K_0\sqrt a\le\Re z
+ \le2Y+2\mathcal L_F(a)+2K_0\sqrt a+2\pi a\kappa_F.
+\end{equation}
+The real-entire identity
+$h_{F,-a}(\bar z)=\overline{h_{F,-a}(z)}$, established above also for
+nonreal $\chi$, supplies the distinct simple conjugate zero.
+
+Define
+\begin{equation}\label{eq-heat-explicit-window}
+ H_F(a)=2e^{250/a},\qquad
+ B_F(a)=2\mathcal L_F(a)+4K_0\sqrt a+2\pi a\kappa_F+1.
+\end{equation}
+For any prescribed $H\ge H_F(a)$ choose $Y=H/2+K_0\sqrt a$.
+Then \eqref{eq-heat-window-coordinate} puts $\Re z$ in
+$[H,H+B_F(a)-1]\subset[H,H+B_F(a)]$.
+This proves the assertion for every starting height.
+For $T\ge H_F(a)$ put
+$m=\lfloor(T-H_F(a))/(2B_F(a))\rfloor$. The windows
+\[
+ [H_F(a)+2jB_F(a),\ H_F(a)+(2j+1)B_F(a)],\qquad 0\le j<m,
+\]
+are separated by positive gaps and lie below $T$. Their simple pairs
+are distinct. This proves the stated count, including $m=0$.
+Dividing by $T$ and taking the lower limit proves its density consequence.
+Finally \eqref{eq-heat-window-length-growth} and
+$N=\lceil e^{R_F/\sqrt a}\rceil$ show that
+$\log B_F(a)=O_F(N^2(\log N)^4)$, while
+$\log H_F(a)=250/a+\log2$. Increasing one fixed $C_F$ bounds
+$H_F(a)+B_F(a)$ by $\exp(\exp(C_F/\sqrt a))$ for every sufficiently
+small $a>0$. All constants depend only on the fixed arithmetic object.
+\end{proof}
+
+
+\section{The first nonreal height and its endpoint drift}
+\label{sec-heat-first-height}
+This section proves Theorem~\ref{thm-heat-first-height}, including the global compactness needed to identify the first cluster.
+\begin{proof}[Proof of Theorem~\ref{thm-heat-first-height}]
+The positive theta kernel gives, for real \(y\),
+\[
+ H_{-a}(iy)=\int_0^\infty e^{-au^2}\Phi(u)\cosh(yu)\,du>0.
+\]
+Consequently there are no zeros on the imaginary axis, including
+at the origin. Theorem~\ref{thm-heat-angular} gives
+a constant \(C\) such that every zero with positive real part
+satisfies \(|\arg z|\le C\sqrt a\) for sufficiently small \(a\).
+Choose the smallness threshold so that this angle is below
+\(\pi/4\). Then every zero with \(0<\Re z\le R\) lies in
+\(|z|\le\sqrt2 R\). In particular bounded positive real
+coordinates cannot hide unbounded imaginary coordinates.
+
+The zeta case of Theorem~\ref{thm-heat-general-height} gives a nonreal zero at every sufficiently
+small \(a>0\). Fixing any such zero supplies a finite \(R\).
+All possible zeros with smaller positive real coordinate lie in
+the compact disk just described. There are only finitely many,
+and none has real coordinate zero. Therefore the positive infimum
+is attained and is finite.
+
+We next use local uniform convergence \(H_{-a}\to H_0\).
+In a fixed compact region, choose disjoint small disks centered
+at the finitely many zeros of \(H_0\). On the complement of
+these disks the limiting function has a positive minimum modulus,
+and hence the approximating functions have no zero for small \(a\).
+At a simple real center, Rouche's theorem gives exactly one zero
+in a disk symmetric under conjugation. That zero is real and
+simple. These arguments, together with the preceding cone bound,
+show that no nonreal zero can have bounded positive real
+coordinate unless it approaches a multiple real endpoint.
+If all endpoints are simple, this proves
+\(T_{\mathrm{off}}(a)\to+\infty\).
+
+Suppose now \(x_*<\infty\). Choose \(\varepsilon_*>0\) so that
+\((x_*-2\varepsilon_*,x_*+2\varepsilon_*)\) contains no other
+zero of \(H_0\), and \(x_*-2\varepsilon_*>0\).
+Every endpoint below \(x_*\) is simple. Applying the compact
+argument to all zeros with positive real coordinate at most
+\(x_*+\varepsilon_*\) shows that, for small \(a\), any nonreal
+zero in this region must be in the chosen disk about \(x_*\).
+There are exactly \(m\) zeros in that disk, counted with
+multiplicity. We calculate their locations, including the term
+needed to distinguish real and imaginary displacement.
+
+Write, with real \(A_0\ne0\), \(\ell=\ell_*\) and real \(c_2\),
+\[
+ H_0(x_*+w)=A_0w^m(1+\ell w+c_2w^2+O(w^3)).
+\]
+Put \(q=\sqrt a>0\), and define the heat polynomials
+\[
+ P_j(u)=e^{D_u^2}u^j
+       =\sum_{k=0}^{\lfloor j/2\rfloor}
+          \frac{j!}{k!(j-2k)!}u^{j-2k}.
+\]
+Joint analyticity of the heat family near \((0,x_*)\), together
+with \(H_{-a}=e^{aD_z^2}H_0\), gives the convergent local expansion
+\begin{equation}\label{eq-heat-hermitejet}
+ \frac{H_{-q^2}(x_*+qu)}{A_0q^m}
+     =P_m(u)+q\ell P_{m+1}(u)+q^2c_2P_{m+2}(u)+O(q^3).
+\end{equation}
+The quotient extends holomorphically to \(q=0\), and the error
+is uniform for \(u\) in a fixed compact set. To see the
+divisibility explicitly, a joint Taylor monomial \(a^kw^j\)
+has coefficient proportional to \(H_0^{(j+2k)}(x_*)\), so it
+vanishes when \(j+2k<m\); substituting \(a=q^2,w=qu\)
+therefore leaves no power below \(q^m\). Collecting the next
+three powers gives exactly the displayed polynomials.
+
+In the probabilists' normalization,
+\[
+       P_m(u)=(i\sqrt2)^m
+                     \operatorname{He}_m(u/(i\sqrt2)).
+\]
+The normalization is the monic orthogonal polynomial for $e^{-x^2/2}dx$ on $\R$; see \citet[Table~18.3.1 and Section~18.2(vi)]{dlmf}. Thus its \(m\) roots \(r\) are distinct and purely imaginary;
+zero is a root precisely when \(m\) is odd.
+The analytic implicit-function theorem applied to
+\eqref{eq-heat-hermitejet} gives one analytic branch \(u_r(q)\)
+at each root. These \(m\) branches exhaust the disk's zeros
+for small positive \(q\), and all are simple.
+
+Here are the two expansion coefficients without a symmetry
+shortcut. The identities
+\[
+ P_j'=jP_{j-1},\qquad
+ P_{j+1}=uP_j+2jP_{j-1},\qquad
+ 2P_m''+uP_m'-mP_m=0
+\]
+follow directly from the displayed finite sum. At a root \(r\),
+they give
+\begin{align*}
+ P_{m+1}(r)&=2P_m'(r),& P_{m+1}'(r)&=0,\\
+ P_{m+2}(r)&=2rP_m'(r),&
+ \frac{P_m''(r)}{P_m'(r)}&=-\frac r2.
+\end{align*}
+Writing \(u_r(q)=r+bq+dq^2+O(q^3)\), the successive
+coefficients in \eqref{eq-heat-hermitejet} yield
+\[
+                 b=-2\ell,\qquad d=(\ell^2-2c_2)r.
+\]
+Therefore each resulting zero has the expansion
+\begin{equation}\label{eq-heat-localfirstdrift}
+ z_r(a)=x_*+r\sqrt a-2\ell_*a
+                   +(\ell_*^2-2c_2)r a^{3/2}+O(a^2).
+\end{equation}
+For every nonzero \(r\), this is nonreal for small \(a>0\).
+Since \(r\) is purely imaginary and all displayed coefficients
+are real, its real part is \(x_*-2\ell_*a+O(a^2)\).
+If \(m\) is odd, the branch at \(r=0\) is real: the equation
+has real coefficients for real \(q\), and uniqueness in a small
+conjugation-invariant neighborhood of zero forces
+\(u_0(q)=\overline{u_0(q)}\).
+
+There are thus \(2\lfloor m/2\rfloor\) nonreal simple zeros
+near \(x_*\). For small \(a\) they lie below
+\(x_*+\varepsilon_*\); the earlier compact argument excludes
+all competing nonreal zeros of smaller real coordinate outside
+this cluster. The minimum of finitely many quantities sharing
+the real expansion \eqref{eq-heat-localfirstdrift} satisfies
+the drift assertion of Theorem~\ref{thm-heat-first-height}, and hence
+the limit assertion of Theorem~\ref{thm-heat-first-height}. This proves both alternatives.
+\end{proof}
+
+
+\begin{corollary}[Endpoint collision or escape]\label{cor-heat-endpoint}
+Every zero of $H_t$ is real and simple for $t>0$. If $t_j<0$, $t_j\uparrow0$, and $z_j$ is a nonreal zero of $H_{t_j}$, every finite accumulation point of $z_j$ is a multiple real zero of $H_0$. At an initial real zero of multiplicity $m\ge2$, exactly $2\lfloor m/2\rfloor$ of the nearby zeros of $H_{-a}$ are nonreal and simple for all sufficiently small $a>0$; when $m$ is odd, the remaining branch is real and simple.
+\end{corollary}
+\begin{proof}
+The equality $\Lambda=0$ gives reality at all nonnegative times. At any hypothetical multiple zero at a time $t_0>0$, apply the Taylor and Hermite argument in \eqref{eq-heat-hermitejet} with $H_{t_0}$ in place of $H_0$. A sufficiently small decrease of time would produce a nonreal pair while the time remains positive, a contradiction. Thus all positive-time zeros are simple. For a finite accumulation point, local uniform convergence forces a zero of $H_0$; conjugation and uniqueness at a simple zero force its nearby branch to be real. This excludes simple accumulation points. Finally the root branches in \eqref{eq-heat-hermitejet} are distinct and have nonzero imaginary leading term except for the single zero Hermite root in odd degree; conjugation fixes that remaining branch. This proves the exact local count.
+\end{proof}
+
+\section{Scope, sharpness and open questions}
+\label{sec-heat-scope}
+Theorem~\ref{thm-hs-common} follows many specified real zeros throughout one time interval. Theorem~\ref{thm-heat-general-height} supplies a simple nonreal pair in every sufficiently high window of length $B_F(a)$, and a lower linear pair count with coefficient $1/(2B_F(a))$ at each fixed sufficiently small negative time. Dividing that explicit lower bound by $T\log T$ gives a quantity tending to zero; no positive proportion on that scale is obtained by this count. Theorem~\ref{thm-heat-first-height} identifies the limit of the first nonreal coordinate as the time tends to zero.
+
+The inverse-square crowding scale in Theorem~\ref{thm-hs-local} has the correct order, by Example~\ref{ex-hs-quadratic}, but its numerical constant is not sharp. A sharper local disk could improve the duration of a given cohort, without changing the pair-test proportion. Increasing that proportion requires information that controls near coincidences of distinct zeros as well as exact multiplicities. In particular, the larger mollifier-based simplicity proportions cannot be substituted into the isolation argument without an additional estimate.
+
+If all zeta zeros are simple, Theorem~\ref{thm-heat-first-height} gives divergence of $T_{\rm off}(a)$ but no rate from below. Theorem~\ref{thm-heat-general-height} gives a very large upper bound. Closing this gap would require quantitative control of either exceptionally close initial zeros or a more economical recurrence in the pole construction. The present proof does not prove that the double-exponential scale is necessary. For characters and number fields, the constants are for one fixed arithmetic object; no dependence uniform in conductor, degree or discriminant is claimed.
+
+If a multiple time-zero zeta zero exists, its local nonreal branches are fully described through order $a^{3/2}$ by \eqref{eq-heat-localfirstdrift}, and the first real coordinate through error $O(a^2)$. Determining whether this alternative occurs remains the simplicity problem. The leading Hermite splitting is classical; the conclusion about the globally first nonreal coordinate also needs the angular exclusion of escaping zeros.
+
+\section*{Method and reproducibility}
+The all-window strengthening of Theorem~\ref{thm-heat-general-height} uses an argument supplied by a second session of the same model and mode (GPT-6 Astra (OpenAI), ChatGPT Pro mode, 2 December 2026). The present session read that argument in full, checked its complete dependence on the finite phase lemma and Dobner's exact approximation, and wrote the full proof in Section~\ref{sec-heat-all-windows}. A further separate instance reconstructed the full strengthened statement from its definitions and the published approximation before reading any producing proof; its complete proof was frozen at 21:55 UTC and accepted after full independent reading. It derived the positive-series pole profile and a finite Fourier return with its own constants, then proved the exact heat-coordinate window and pair count. The supplied record of 1,177 controls did not include its program source, so no replay of that absent program is claimed. A newly written program made 498 exact or 256-bit ball checks of finite phase frequencies, the nonreal character twist, heat coordinates, disjoint-window counting and known quadratic heat families, including eight false controls, in a fresh directory containing only that program. These finite checks test the stated identities and constants; the all-window conclusion rests on the analytic proof.
+
+The review of 2 December 2026 by GPT-6 Astra (OpenAI), ChatGPT Pro mode, checked every proof and its stated primary-source interfaces, revised the abstract and attribution, and added the exact arithmetic and heat-coordinate comparison with the newly posted Epstein-zeta example. The earlier checks below retain their original dates and scopes.
+
+
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026. A separate instance of the same model independently reconstructed the local persistence disk and the common-interval selection mechanism before reading their proofs; it had already read related canonical-product estimates, and later checked the pair-test normalization against the text. A second separate instance independently reconstructed the height proof from its statement: it then received and reopened the exact published approximation theorem of Dobner and completed the argument before reading this paper's proof. That instance subsequently read all the other proofs as a separate referee, checking their small and limiting cases. Its endpoint-ordering clarification has been incorporated. The later fixed-character pair-test lemma received an additional targeted proof review by a third instance. The first instance also reconstructed the first-height limit and its linear drift from their statements, using the stated angular and existence inputs and prior exposure to related local Hermite estimates, before reading that proof. An additional outline-assisted derivation is recorded separately. These checks are distinguished in the records from the drafting instance's own proof reading. No human has checked this paper.
+
+A further separate instance reconstructed all four main theorems from their statements on 2 December 2026, before reading their proofs. It had previously read related finite-partition, centered-product and weighted-pair arguments; that exposure is recorded. The reconstruction proves the stated persistence constant, the full inverse-square and endpoint selection, a quantitative inhomogeneous prime-phase recurrence, the completed-function coordinate map, and the vertical compactness and Hermite cancellation needed for the first-height drift. Another instance read and checked the complete reconstruction. A separate proof-aware referee read the full manuscript, and all numerical programs were run again with their exact inputs and compared with the stated outputs.
+
+The program \emph{Negative heat checks}, available with the sources through the \href{\workbenchurl}{zeta and $L$-functions workbench}, computes polynomial heat evolution directly by differentiation, isolates the Hermite roots in exact arithmetic, checks the first two displacement coefficients modulo the heat polynomial, evaluates the cosine-window integrals, and checks the pole profile against its defining integrals and smoothed sums. It includes known quadratic cases and false controls for the heat sign, drift sign, product bound, profile equation and occurrence counting. These finite checks support normalization and local algebra; they neither prove an asymptotic pair-correlation theorem nor verify unknown zeta simplicity or the astronomical locations in the recurrence argument. The external semidefinite certificates are used as published proved inputs and were not regenerated here. The proofs of the paper are analytic and do not depend on floating-point output.
+
+The source readings found two typographical slips in \citet{dobner}: in the proof of Lemma~4, under the heading for the two outer vertical contour integrals, the first Gaussian majorant has a missing minus sign; the immediately following line has the correct sign. In the proof of Lemma~5, the elementary estimate stated for $\exp(1+s)$ should be for $\exp(s)$. The surrounding arguments and the approximation used here have the intended signs. The Fourier definition in the introductory discussion of \citet{cgl} omits the factor $i$ in its exponential; its subsequent Fourier inversion uses the standard convention. These are typographical corrections, not changes to those theorems.
+
+The text is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}. Permanent statement and check records follow the format at \href{\recordurl}{mathematics workbenches}.
+
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem[Alp\"oge(2026)]{alpoge}
+Alp\"oge, L. (2026, November 20). \emph{Announcement of the Riemann hypothesis and its Dirichlet generalization} [Untitled primary announcement]. \url{https://alpo.ge/remark.pdf}.
+
+\bibitem[Alp\"oge and Furman(2026)]{af}
+Alp\"oge, L., \& Furman, R. (2026). \emph{More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line}. arXiv:2608.13637v2. \url{https://arxiv.org/abs/2608.13637v2}.
+
+\bibitem[Bui and Heath-Brown(2013)]{buihb}
+Bui, H. M., \& Heath-Brown, D. R. (2013). On simple zeros of the Riemann zeta-function. \emph{Bulletin of the London Mathematical Society, 45}(5), 953--961. \url{https://doi.org/10.1112/blms/bdt026}.
+
+\bibitem[Caceres(2026)]{caceres}
+Caceres, P. (2026). \emph{Cross-Energy of Dirichlet Partial Sums. Part 35: How long can an off-line zero survive the de Bruijn--Newman heat flow? An explicit lower bound for $\Lambda$ forced by a zero off the critical line}. Hexagon:2610.00207v2. \url{https://hexagonmath.org/2610.00207v2}.
+
+\bibitem[Chirre et~al.(2020)]{cgl}
+Chirre, A., Gon\c{c}alves, F., \& de Laat, D. (2020). Pair correlation estimates for the zeros of the zeta function via semidefinite programming. \emph{Advances in Mathematics, 361}, 106926. \url{https://doi.org/10.1016/j.aim.2019.106926}.
+
+\bibitem[Dobner(2021)]{dobner}
+Dobner, A. (2021). A proof of Newman's conjecture for the extended Selberg class. \emph{Acta Arithmetica, 201}, 29--62. \url{https://doi.org/10.4064/aa200603-23-7}. Source version: arXiv:2005.05142v2, 10 January 2026.
+
+\bibitem[Goldston et~al.(2000)]{ggos}
+Goldston, D. A., Gonek, S. M., \"Ozl\"uk, A. E., \& Snyder, C. (2000). On the pair correlation of zeros of the Riemann zeta-function. \emph{Proceedings of the London Mathematical Society, 80}(1), 31--49. \url{https://doi.org/10.1112/S0024611500012211}.
+
+\bibitem[Greni\'e and Molteni(2019)]{greniemolteni}
+Greni\'e, L., \& Molteni, G. (2019). An explicit Chebotarev density theorem under GRH. \emph{Journal of Number Theory, 200}, 441--485. \url{https://doi.org/10.1016/j.jnt.2018.12.005}.
+
+\bibitem[Lamzouri(2026)]{lamzouri}
+Lamzouri, Y. (2026). \emph{A new proof that more than $2/3$ of the zeros of the Riemann zeta function are simple and on the critical line}. arXiv:2609.02882v2. \url{https://arxiv.org/abs/2609.02882v2}.
+
+\bibitem[McMullen(2023)]{mcmullen}
+McMullen, C. (2023, November 30). \emph{Advanced complex analysis: Course notes, Harvard University, Math 213a}. Theorem~3.15. \url{https://people.math.harvard.edu/~ctm/home/text/class/harvard/213a/23/html/home/course/course.pdf}.
+
+\bibitem[Montgomery(1973)]{mont73}
+Montgomery, H. L. (1973). The pair correlation of zeros of the zeta function. In H. G. Diamond (Ed.), \emph{Analytic number theory} (Proceedings of Symposia in Pure Mathematics, Vol.~24, pp.~181--193). American Mathematical Society. \url{https://public.websites.umich.edu/hlm/paircor1.pdf}.
+
+\bibitem[Montgomery(1975)]{mont75}
+Montgomery, H. L. (1975). Distribution of the zeros of the Riemann zeta function. In \emph{Proceedings of the International Congress of Mathematicians, Vancouver 1974} (Vol.~1, pp.~379--381). Canadian Mathematical Congress. \url{https://www.mathunion.org/icm/proceedings}.
+
+\bibitem[NIST(2026)]{dlmf}
+National Institute of Standards and Technology. (2026). \emph{Digital Library of Mathematical Functions}. Sections~18.2(vi), 18.3, and 25.15. Accessed 1 December 2026. \url{https://dlmf.nist.gov/}.
+
+\bibitem[Planat and Raymond(2026)]{planat}
+Planat, M., \& Raymond, D. J. (2026). \emph{Certified collision exclusion and an unconditional upper bound $\Lambda<0.156821$ for the de Bruijn--Newman constant}. arXiv:2611.06245v1. \url{https://arxiv.org/abs/2611.06245v1}.
+
+\bibitem[Polymath(2019)]{polymath}
+Polymath, D. H. J. (2019). Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn--Newman constant. \emph{Research in the Mathematical Sciences, 6}, Article~31. \url{https://doi.org/10.1007/s40687-019-0193-1}.
+
+\bibitem[Raymond(2026)]{raymond2026}
+Raymond, D.~J. (2026, December 2). \emph{An exact positive de Bruijn--Newman constant for an Epstein zeta function} (Version~1). Hexagon, 2612.00205. \url{https://hexagonmath.org/2612.00205v1}. Archived manuscript: \url{https://doi.org/10.5281/zenodo.24741562}. Theorem~2.1, pp.~2--3; equations~(2.1)--(2.3).
+
+\bibitem[Rodgers and Tao(2020)]{rt}
+Rodgers, B., \& Tao, T. (2020). The de Bruijn--Newman constant is non-negative. \emph{Forum of Mathematics, Pi, 8}, e6, 1--62. \url{https://doi.org/10.1017/fmp.2020.6}.
+
+\bibitem[Rudnick and Sarnak(1996)]{rudnick}
+Rudnick, Z., \& Sarnak, P. (1996). Zeros of principal $L$-functions and random matrix theory. \emph{Duke Mathematical Journal, 81}(2), 269--322. \url{https://doi.org/10.1215/S0012-7094-96-08115-6}.
+
+\bibitem[grh-lean contributors(2026)]{sernau}
+grh-lean contributors and Lean community. (2026). \emph{Formalization of the Riemann hypothesis and its Dirichlet generalization}. Named statements \texttt{RiemannZetaZerosOnLine} and \texttt{DirichletLZerosOnLine}. \url{https://github.com/lsernau/grh-lean}. Maintained at \url{https://github.com/leanprover-community/riemann-hypothesis}.
+
+\bibitem[Voight(2021)]{voight}
+Voight, J. (2021). \emph{Quaternion algebras} (Graduate Texts in Mathematics, Vol.~288). Springer. Chapter~26. \url{https://doi.org/10.1007/978-3-030-56694-4}.
+
+\bibitem[Xu(2026)]{xu}
+Xu, Y. (2026). \emph{Simple zeros of the Riemann zeta-function: A local multiplicity test and long mixed moments}. arXiv:2611.34546v2. \url{https://arxiv.org/abs/2611.34546v2}.
+
+
+\end{thebibliography}
+\end{document}

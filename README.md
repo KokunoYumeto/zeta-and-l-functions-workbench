@@ -19,6 +19,7 @@ hypothesis, its generalizations and zero-free regions give in arithmetic and in 
 | [WB-0123](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0123.md) | [Connes's cutoff trace formula over the rationals](https://hexagonmath.org/2612.00153) | deposited, version 2 | [`work/WB-0123/v2`](work/WB-0123/v2/README.md) |
 | [WB-0131](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0131.md) | [Connes's cutoff trace formula over number fields](https://hexagonmath.org/2612.00155) | deposited, version 2 | [`work/WB-0131/v2`](work/WB-0131/v2/README.md) |
 | [WB-0126](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0126.md) | [Radical identity testing is in coRP](https://hexagonmath.org/2612.00267) | deposited, version 1 | [`work/WB-0126/v1`](work/WB-0126/v1/README.md) |
+| [WB-0139](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0139.md) | [The zeros at small negative heat time, after Montgomery, Taylor and Dobner](https://hexagonmath.org/2612.00378) | deposited, version 1 | [`work/WB-0139/v1`](work/WB-0139/v1/README.md) |
 
 ## How this repository works
 
