@@ -1,0 +1,19 @@
+degree 1 all partitions and heat-minor orders/coefficient checks PASS
+degree 2 all partitions and heat-minor orders/coefficient checks PASS
+degree 3 all partitions and heat-minor orders/coefficient checks PASS
+degree 4 all partitions and heat-minor orders/coefficient checks PASS
+degree 5 all partitions and heat-minor orders/coefficient checks PASS
+degree 6 all partitions and heat-minor orders/coefficient checks PASS
+degree 7 all partitions and heat-minor orders/coefficient checks PASS
+degree 8 all partitions and heat-minor orders/coefficient checks PASS
+partition (1, 3) determinants (ascending t coefficients):
+  ['4']
+  ['3', '96']
+  ['0', '36', '864', '9216']
+  ['0', '0', '0', '864', '25920', '331776', '1769472']
+partition (2, 2) determinants (ascending t coefficients):
+  ['4']
+  ['4', '96']
+  ['0', '32', '1152', '9216']
+  ['0', '0', '64', '2560', '46080', '442368', '1769472']
+PASS: 66 partitions, 416 principal minors; exact extra-point controls; first negative minor slopes; false leading-coefficient control rejected.

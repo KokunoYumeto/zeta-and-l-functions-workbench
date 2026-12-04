@@ -1,0 +1,11 @@
+p0 = [0.005776248278854742697233452607584753500845 +/- 4.41e-43]  < 1/2
+193 prime-power sum plus integral tail = [0.576866660661213831162726754473 +/- 2.82e-31]  < 0.57687 < 3/5
+explicit Gaussian relative-error bound = [0.0004883706697018284939758444 +/- 6.04e-30]  < 7/16
+finite-height Toeplitz lower comparison = [216.8837735091388067143272 +/- 4.65e-23]
+multiplicity >=4 comparison at 4 = [297.0068671420527887642332 +/- 1.06e-23]
+external-height Toeplitz lower comparison = [1657791177327.318305357508 +/- 1.59e-13]
+Jensen lower constants: 4766.003712 and 4500000000000000000000000
+exact double-root Jensen controls straddle aN=x^2/8 at N=10,100,1000
+translated double-root angle ratio -> 2; unitary threshold factor beta=1/2 verified, unshifted factor rejected
+non-PF2 quadratic central minor = -19/100; square adjacent differences = 43/100, 46561/10000, 43/100
+PASS: all outward scalar inequalities, Jensen/unitary models, sharp block and strict Fejer-threshold controls.

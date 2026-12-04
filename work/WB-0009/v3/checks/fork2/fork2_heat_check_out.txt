@@ -1,0 +1,11 @@
+1. 173 Newton determinants: orders and leading coefficients as stated; the two lists; C(m,a) for m <= 6
+2. r_m for m = 2..7: {2: '3.1415927', 3: '3.6275987', 4: '3.3196984', 5: '3.7005043', 6: '3.5062869', 7: '4.5991278'} ; bounds hold
+3. a j_*/(x_*^2/8) at a = 1/20000: [((1, 1, 2, 3), 1.0004), ((1, 2, 2, 3), 1.0), ((1, 1, 1, 2), 0.974), ((2, 3, 3), 1.0)]
+4. T=20: boundary minimum on a grid 4.5819e-6 > 1.0e-6; sign changes 1
+4. T=45: boundary minimum on a grid 3.9225e-14 > 1.0e-14; sign changes 8
+5. Lemma 9.1 and Corollary 9.2: constants and comparisons hold
+ALL CHECKS PASS
+
+real	1m31.002s
+user	0m0.015s
+sys	0m0.015s

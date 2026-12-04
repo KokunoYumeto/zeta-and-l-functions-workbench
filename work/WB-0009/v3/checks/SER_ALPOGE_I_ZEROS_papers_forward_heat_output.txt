@@ -1,0 +1,11 @@
+Clean directory: /tmp/SER_ALPOGE_finite_forward_clean_hfnv3tj0
+Command: python SER_ALPOGE_I_ZEROS_papers_verify_forward_heat.py
+Forward-heat finite algebraic controls; CC0 1.0
+Python 3.12.14; exact standard-library Fraction arithmetic
+moment ODE: 72 exact checks; 72 false coefficients rejected
+variance correction: 29 exact two-point coefficients; wrong factor 1/2 rejected
+Toeplitz minors: 78 strictly positive exact minors, each independently rescaled
+q_1 limits (n=1..12): 1:1, 2:30, 3:135, 4:364, 5:765, 6:1386, 7:2275, 8:3480, 9:5049, 10:7030, 11:9471, 12:12420
+mass-escape control ||delta||_1/v: J=2:3/8, J=4:15/32, J=8:255/512, J=16:65535/131072
+PASS: all exact controls. No numerical claim about the infinite-time error term.
+Exit status: 0

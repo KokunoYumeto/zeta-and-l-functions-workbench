@@ -10,7 +10,7 @@ hypothesis, its generalizations and zero-free regions give in arithmetic and in 
 
 | Number | Work | State | Records |
 |---|---|---|---|
-| [WB-0009](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0009.md) | [A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki](https://hexagonmath.org/2611.00996) | deposited, version 2 | [`work/WB-0009/v2`](work/WB-0009/v2/README.md) |
+| [WB-0009](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0009.md) | [Finite tests for the simplicity of the Riemann zeros, after Suzuki and Montgomery–Taylor](https://hexagonmath.org/2611.00996) | deposited, version 3 | [`work/WB-0009/v3`](work/WB-0009/v3/README.md) |
 | [WB-0016](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0016.md) | [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](https://hexagonmath.org/2611.01018) | deposited, version 3 | [`work/WB-0016/v2`](work/WB-0016/v2/README.md) |
 | [WB-0018](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0018.md) | Root numbers as signs of Frobenius traces, and Tate–Shafarevich groups, in the twist families of Birch–Swinnerton-Dyer and of Selmer | research note with proofs, version 0.1 of 29 November 2026; paper in preparation | [`work/WB-0018/v0.1`](work/WB-0018/v0.1/NOTE.md) |
 | [WB-0059](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0059.md) | [CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant](https://hexagonmath.org/2612.00029) | deposited, version 2 | [`work/WB-0059/v2`](work/WB-0059/v2/README.md) |

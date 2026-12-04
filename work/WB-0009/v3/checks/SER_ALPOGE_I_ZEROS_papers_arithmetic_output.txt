@@ -1,0 +1,15 @@
+S_1 = [0.046209986230837941578 +/- 1.33e-22]  < 1/16; S_3 = [2.8834786280194655939e-7 +/- 7.64e-28]
+parity inverse residual sum bound [+/- 3.81e-123] < 1e-70
+N=1 dim 2 primes 5 largest 7 k=9: D in [[3.9465301437298e-21 +/- 2.67e-35]], U=3.946530144e-21, H=[14.13407776 +/- 3.66e-9]: OK (0 s)
+parity inverse residual sum bound [+/- 4.82e-112] < 1e-70
+N=2 dim 14 primes 24 largest 53 k=3: D in [[2.5391051100984e-8 +/- 4.07e-23]], U=2.539105111e-8, H=[20.70418880 +/- 2.40e-9]: OK (0 s)
+parity inverse residual sum bound [+/- 5.29e-85] < 1e-70
+N=3 dim 46 primes 98 largest 401 k=3: D in [[5.4196480726618e-9 +/- 3.39e-23]], U=5.419648073e-9, H=[26.78200899 +/- 4.14e-9]: OK (0 s)
+parity inverse residual sum bound [+/- 9.50e-102] < 1e-70
+N=4 dim 126 primes 465 largest 2971 k=2: D in [[7.8803302378006e-7 +/- 3.06e-21]], U=7.880330238e-7, H=[39.91364539 +/- 4.43e-9]: OK (1 s)
+parity inverse residual sum bound [+/- 2.02e-95] < 1e-70
+N=5 dim 318 primes 2532 largest 22013 k=2: D in [[1.3180235740421e-7 +/- 3.77e-22]], U=1.318023575e-7, H=[62.41323657 +/- 3.48e-9]: OK (6 s)
+parity inverse residual sum bound [+/- 2.90e-91] < 1e-70
+N=6 dim 766 primes 15040 largest 162751 k=3: D in [[2.3092709160972e-12 +/- 3.68e-26]], U=2.309270917e-12, H=[97.63207471 +/- 2.58e-10]: OK (34 s)
+sum |G^-1| = [8.8449702e+14 +/- 1.69e+6]  tr M = [15.947917 +/- 3.34e-7]  alpha_6 >= [7.0892398e-17 +/- 7.56e-26]
+ALL CHECKS PASS; false claim D < 0 rejected at every level
