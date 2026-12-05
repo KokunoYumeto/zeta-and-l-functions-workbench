@@ -1,0 +1,9 @@
+change	verdict	reason	proof or evidence
+Harmonic defect of the fixed primitive rational sector	accept	The supplied v2 trace and positivity argument survive the whole-source reread.	Sections 5–10; checks/SER_CONNES_INDEPENDENT_REFEREE.md
+Separate mod-four constraints and strict finite contraction	revise	The two comparison constraints have distinct domains; the compact time cut produces a derivative jump.	Section 8, finite comparison; checks/SER_CONNES_V3_PROOF_REGISTER.md
+Moving conductor and critical ordinates	revise	The partial-sum functional and exterior theta estimate remove the inverse-Gram loss in the stated range.	Section 6, new moving-zero theorem
+Critical absorption line area, width and central coefficient	revise	Different resolutions require the stated order of limits; the polynomial kernel and derivatives give the constants.	Section 8, absorption lines and central expansion
+Two polar coordinates and trace norm	revise	The separate translate profiles determine the leading trace-norm coefficient three with the chosen normalization.	Section 10, polar completion; checks/SER_CONNES_polar_and_lines.py
+Finite numerical theta numerators and ranks	revise	The clipped numerator differs from the full numerator. The fixed-packet exhaustion has only the printed one-sided moving-packet consequence.	Section 13 and checks/SER_CONNES_REPRODUCE.md
+Direct beta value, zero-pair and nonprimitive examples	revise	The bounded-memory direct numerator and Mellin output cross-check the largest aperture. The Euler-string sum has an analytic value.	Section 13, checks/SER_CONNES_replay_beta_time_bounded.txt and checks/SER_CONNES_replay_period6.txt
+Zero-location hypothesis in Weil evaluation	accept	The harmonic-measure limit precedes the evaluation using the supplied critical-line theorem.	Sections 9–11; checks/SER_CONNES_INDEPENDENT_REFEREE.md

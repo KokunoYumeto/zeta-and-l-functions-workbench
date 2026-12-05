@@ -1,0 +1,43 @@
+label	kind	description	source	line	check
+thm:main-dirichlet	theorem	The Dirichlet prolate limit, after Connes's Lemma 3	next_version/paper.tex	172	CP18-153-thm:main-dirichlet
+cor:main-adelic	corollary	The rational trace formula	next_version/paper.tex	226	CP18-153-cor:main-adelic
+thm:intro-band	theorem	Band comparison and the sign correction	next_version/paper.tex	251	CP18-153-thm:intro-band
+thm:intro-periodic	theorem	Periodic sequences	next_version/paper.tex	279	CP18-153-thm:intro-periodic
+thm:intro-absorption	theorem	Absorption	next_version/paper.tex	295	CP18-153-thm:intro-absorption
+prop:summability	proposition	The measure $\mathfrak b=\sum_\rho m_\rho\mu_{a_\rho,\gamma_\rho}$ is locally finite an	next_version/paper.tex	476	CP18-153-prop:summability
+thm:finite-packet	theorem	The finite-packet formula	next_version/paper.tex	503	CP18-153-thm:finite-packet
+rem:nonorthogonal	remark	For two simple upper-endpoint zeros with the same ordinate and positive real parts $a,b	next_version/paper.tex	596	CP18-153-rem:nonorthogonal
+prop:sign	proposition	There is no per-pair sign	next_version/paper.tex	611	CP18-153-prop:sign
+thm:band-bound	theorem	Quantitative band estimate	next_version/paper.tex	641	CP18-153-thm:band-bound
+lem:raw-estimates	lemma	For sufficiently large $\Lambda$, the selected concentration eigenvalues are at least $	next_version/paper.tex	742	CP18-153-lem:raw-estimates
+lem:theta-identities	lemma	When a positive argument $x$ is used, $E_\chi\psi(x)$ denotes the logarithmic function 	next_version/paper.tex	797	CP18-153-lem:theta-identities
+thm:leakage	theorem	Leakage is controlled by weighted mass	next_version/paper.tex	877	CP18-153-thm:leakage
+rem:leakage	remark	Only the two bounds $\nu$ and $1-\nu$ on the two sides of the selection are used, so th	next_version/paper.tex	1004	CP18-153-rem:leakage
+rem:moebius	remark	"The original manuscript used M\""obius inversion and \citet[Lemma~3.9(ii), pp.~46--47]{m"	next_version/paper.tex	1025	CP18-153-rem:moebius
+prop:theta-control	proposition	Theta control	next_version/paper.tex	1039	CP18-153-prop:theta-control
+prop:gram-control	proposition	The arithmetic inverse-Gram estimate	next_version/paper.tex	1081	CP18-153-prop:gram-control
+cor:gram-subpolynomial	corollary	Subpolynomial conditioning of the arithmetic Gram matrix	next_version/paper.tex	1179	CP18-153-cor:gram-subpolynomial
+thm:allzero-lower	theorem	Assume the analytic inputs above, with no hypothesis on zero location. For a nontrivial	next_version/paper.tex	1340	CP18-153-thm:allzero-lower
+prop:movingzero	proposition	A moving critical zero	next_version/paper.tex	1535	CP18-153-prop:movingzero
+thm:endpoint-local-criterion	theorem	Suppose that the following conditions hold. \begin{enumerate} \item There are finite-ra	next_version/paper.tex	1630	CP18-153-thm:endpoint-local-criterion
+lem:critical-window-packet	lemma	The critical window packet	next_version/paper.tex	1754	CP18-153-lem:critical-window-packet
+lem:local-prolate-interior	lemma	Let $p\in C_c^\infty((-1,1))$ be even, equal to one near zero, and $0\leq p\leq1$. Set 	next_version/paper.tex	1885	CP18-153-lem:local-prolate-interior
+lem:local-halfline-closure	lemma	In a nonprincipal sector the closure of theta images of smooth raw profiles supported i	next_version/paper.tex	1957	CP18-153-lem:local-halfline-closure
+thm:rational-local-limit	theorem	For each fixed primitive Dirichlet character, including the constrained principal secto	next_version/paper.tex	2005	CP18-153-thm:rational-local-limit
+thm:operator-form	theorem	The defect as an operator	next_version/paper.tex	2245	CP18-153-thm:operator-form
+cor:absorption	corollary	Absorption	next_version/paper.tex	2285	CP18-153-cor:absorption
+cor:actual-line	corollary	Area and width of an individual absorption line	next_version/paper.tex	2304	CP18-153-cor:actual-line
+cor:linecenter	corollary	The center of a multiple line	next_version/paper.tex	2368	CP18-153-cor:linecenter
+cor:eigenvalues	corollary	The zeros as limits of eigenvalues	next_version/paper.tex	2402	CP18-153-cor:eigenvalues
+lem:rectangle-parametrix	lemma	For sufficiently large $|T|$ there is a real function $a_T\in C_c^\infty((T-2,T+2))$, w	next_version/paper.tex	2498	CP18-153-lem:rectangle-parametrix
+lem:allpole-boundary-bound	lemma	Let $W_{L,T}$ be the orthogonal projection in $S_LL^2(\mathbb R)$ onto functions whose 	next_version/paper.tex	2644	CP18-153-lem:allpole-boundary-bound
+thm:unconditional-frequency-tightness	theorem	For the fixed primitive Dirichlet prolate cutoff, including the two-constraint principa	next_version/paper.tex	2776	CP18-153-thm:unconditional-frequency-tightness
+rem:mass-necessary	remark	The polynomial bound is also necessary. Suppose that $\int\widehat h\,d\mu_\Lambda$ is 	next_version/paper.tex	2866	CP18-153-rem:mass-necessary
+lem:smoothed-tail	lemma	For $g\in\mathcal G$, the normalized theta columns satisfy \[ \|V(g)(1-S_L)Z_\Lambda\|_	next_version/paper.tex	2889	CP18-153-lem:smoothed-tail
+prop:trace-compression	proposition	For every $h\in C_c^\infty(\R)$, \[ \Tr\bigl((Q_\Lambda-S_LQ_\Lambda S_L)V(h)\bigr)\lon	next_version/paper.tex	2972	CP18-153-prop:trace-compression
+prop:polar-trace	proposition	The completion for the norm $\|J\psi\|$ is $\mathcal H^{\rm full}$, and \[ \|P_\Lambda^	next_version/paper.tex	3008	CP18-153-prop:polar-trace
+cor:polar-rate	corollary	A rate for the principal completion	next_version/paper.tex	3061	CP18-153-cor:polar-rate
+cor:polar-coefficient	corollary	The principal endpoint profiles and leading coefficient	next_version/paper.tex	3145	CP18-153-cor:polar-coefficient
+thm:periodic	theorem	Under \eqref{eq:periodic-hypotheses} the assertions of Theorem~\ref{thm:main-dirichlet}	next_version/paper.tex	3317	CP18-153-thm:periodic
+cor:davenport-heilbronn	corollary	Let $\omega$ be as in \eqref{eq:periodic-hypotheses}. The following are equivalent. \be	next_version/paper.tex	3413	CP18-153-cor:davenport-heilbronn
+rem:relaxed	remark	The hypotheses \eqref{eq:periodic-hypotheses} can be relaxed. If $\omega$ is even and $	next_version/paper.tex	3460	CP18-153-rem:relaxed

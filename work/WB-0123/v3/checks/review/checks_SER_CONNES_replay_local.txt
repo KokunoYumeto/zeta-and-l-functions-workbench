@@ -1,0 +1,130 @@
+{
+  "weighted_leakage": [
+    {
+      "c": 4,
+      "parity": 1,
+      "weight": 1,
+      "quotient": 3.1397940417854673
+    },
+    {
+      "c": 4,
+      "parity": 1,
+      "weight": 2,
+      "quotient": 4.6355231340290395
+    },
+    {
+      "c": 4,
+      "parity": 1,
+      "weight": 3.8,
+      "quotient": 9.426309409593134
+    },
+    {
+      "c": 4,
+      "parity": 1,
+      "weight": 6,
+      "quotient": 22.71748307900579
+    },
+    {
+      "c": 4,
+      "parity": -1,
+      "weight": 1,
+      "quotient": 0.6833866620666125
+    },
+    {
+      "c": 4,
+      "parity": -1,
+      "weight": 2,
+      "quotient": 0.9842534921104773
+    },
+    {
+      "c": 4,
+      "parity": -1,
+      "weight": 3.8,
+      "quotient": 1.8766033251694652
+    },
+    {
+      "c": 4,
+      "parity": -1,
+      "weight": 6,
+      "quotient": 4.096135206703947
+    },
+    {
+      "c": 8,
+      "parity": 1,
+      "weight": 1,
+      "quotient": 2.8115524827005656
+    },
+    {
+      "c": 8,
+      "parity": 1,
+      "weight": 2,
+      "quotient": 4.032971698106745
+    },
+    {
+      "c": 8,
+      "parity": 1,
+      "weight": 3.8,
+      "quotient": 7.924817954356035
+    },
+    {
+      "c": 8,
+      "parity": 1,
+      "weight": 6,
+      "quotient": 18.85754358529642
+    },
+    {
+      "c": 8,
+      "parity": -1,
+      "weight": 1,
+      "quotient": 0.7130881383200716
+    },
+    {
+      "c": 8,
+      "parity": -1,
+      "weight": 2,
+      "quotient": 1.0081850765536695
+    },
+    {
+      "c": 8,
+      "parity": -1,
+      "weight": 3.8,
+      "quotient": 1.9043359882728583
+    },
+    {
+      "c": 8,
+      "parity": -1,
+      "weight": 6,
+      "quotient": 4.256298185462695
+    }
+  ],
+  "same_endpoint_packet": {
+    "gaussian_limit": 1.790528603574594,
+    "L": [
+      5,
+      12,
+      24
+    ],
+    "trace": [
+      1.736225763788797,
+      1.7905207452475158,
+      1.790528603574435
+    ]
+  },
+  "confluent_rectangle": [
+    {
+      "a": 0.1,
+      "individual": 4.615581731933179,
+      "cancelled": -0.800853606441614
+    },
+    {
+      "a": 0.001,
+      "individual": 499.6001599573419,
+      "cancelled": -0.8000000853333361
+    },
+    {
+      "a": 1e-06,
+      "individual": 499999.60000016,
+      "cancelled": -0.8000000000000853
+    }
+  ]
+}

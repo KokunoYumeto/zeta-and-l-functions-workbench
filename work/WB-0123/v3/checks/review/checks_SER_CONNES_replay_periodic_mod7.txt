@@ -1,0 +1,7 @@
+Lam 13  c 24.1  T* 151.7  zeros found 200, argument principle 200.00 ; |alpha| from 0.0001 to 0.5333, to the right of 1/2: 68, to the left: 132  (203 s)
+   functions 48, eigenvalues of the Gram matrix 0.489 .. 7.44, smallest defect density 0.1304 of 2L = 5.1299
+   at -30.0: width 0.4 Def 0.6515 packet 0.6505 (+0.0010) on-line 0.6822 (-0.0307) limit 0.5140 | width 1.5 Def 2.3016 packet 2.2972 (+0.0044) on-line 2.3523 (-0.0507) limit 2.2373
+   at -10.0: width 0.4 Def 0.2024 packet 0.2005 (+0.0019) on-line 0.1781 (+0.0243) limit 0.1175 | width 1.5 Def 1.2923 packet 1.2876 (+0.0047) on-line 1.2759 (+0.0164) limit 1.2633
+   at   5.0: width 0.4 Def 0.5051 packet 0.5044 (+0.0008) on-line 0.5907 (-0.0856) limit 0.5203 | width 1.5 Def 1.2697 packet 1.2647 (+0.0050) on-line 1.3186 (-0.0489) limit 1.2529
+   at  20.0: width 0.4 Def 0.5494 packet 0.5487 (+0.0007) on-line 0.5416 (+0.0078) limit 0.6641 | width 1.5 Def 1.6792 packet 1.6751 (+0.0042) on-line 1.6394 (+0.0398) limit 1.7179
+   at  35.0: width 0.4 Def 0.7357 packet 0.7351 (+0.0006) on-line 0.7260 (+0.0097) limit 0.7042 | width 1.5 Def 2.2314 packet 2.2272 (+0.0042) on-line 2.2105 (+0.0209) limit 2.3103

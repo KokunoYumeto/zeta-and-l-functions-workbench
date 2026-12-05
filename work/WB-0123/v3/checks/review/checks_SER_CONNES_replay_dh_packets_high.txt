@@ -1,0 +1,18 @@
+Lam 20  c 80.0  T* 502.7  zeros on the line 758, off the line (beta > 1/2, gamma > 0) 10: [(0.80852+85.69935j), (0.65083+114.16334j), (0.57436+166.47931j), (0.72426+176.70246j), (0.86953+240.40467j), (0.81955+320.87649j), (0.76822+331.05026j), (0.62851+366.64091j), (0.81587+411.79674j), (0.70888+440.48451j)]
+   count with 0 < gamma <= T*: 399, main term 399.44
+   functions 160, eigenvalues of the Gram matrix 0.416 .. 5.99   (305 s)
+   width 0.2  Def 0.4670 | off-line packet 0.4670 (Def - it +0.0000) | double zero on the line 0.4755 (-0.0084) | one zero 0.4346 (+0.0325) | no zero there 0.0278 (+0.4392) | limit 0.8081
+   width 0.4  Def 0.8815 | off-line packet 0.8814 (Def - it +0.0001) | double zero on the line 0.9066 (-0.0251) | one zero 0.7019 (+0.1796) | no zero there 0.0539 (+0.8276) | limit 1.1865
+   width 0.8  Def 1.4838 | off-line packet 1.4833 (Def - it +0.0005) | double zero on the line 1.5296 (-0.0458) | one zero 1.0053 (+0.4785) | no zero there 0.1859 (+1.2979) | limit 1.5648
+   width 1.6  Def 2.6480 | off-line packet 2.6469 (Def - it +0.0011) | double zero on the line 2.6921 (-0.0441) | one zero 1.9310 (+0.7170) | no zero there 1.0251 (+1.6229) | limit 2.6110
+   width 3.2  Def 5.3052 | off-line packet 5.3031 (Def - it +0.0020) | double zero on the line 5.3343 (-0.0291) | one zero 4.4514 (+0.8537) | no zero there 3.5011 (+1.8041) | limit 5.2668
+   smallest value of the defect density in the window: 0.2947 (of 2L = 5.9915)
+Lam 28  c 156.8  T* 985.2  zeros on the line 1664, off the line (beta > 1/2, gamma > 0) 28: [(0.80852+85.69935j), (0.65083+114.16334j), (0.57436+166.47931j), (0.72426+176.70246j), (0.86953+240.40467j), (0.81955+320.87649j), (0.76822+331.05026j), (0.62851+366.64091j), (0.81587+411.79674j), (0.70888+440.48451j), (0.51592+520.9438j), (0.84695+531.27973j), (0.72953+548.90679j), (0.78656+566.50971j), (0.58286+595.02338j), (0.62825+611.7751j), (0.61076+646.98682j), (0.7606+657.10837j), (0.7887+692.89249j), (0.77736+737.767j), (0.853+783.65301j), (0.66855+811.76579j), (0.56195+847.46573j), (0.85611+857.29589j), (0.6809+864.11809j), (0.68843+892.14903j), (0.75936+921.17268j), (0.7625+983.75219j)]
+   count with 0 < gamma <= T*: 888, main term 888.30
+   functions 314, eigenvalues of the Gram matrix 0.344 .. 7.4   (894 s)
+   width 0.2  Def 0.5122 | off-line packet 0.5122 (Def - it +0.0000) | double zero on the line 0.5270 (-0.0148) | one zero 0.4743 (+0.0379) | no zero there 0.0187 (+0.4935) | limit 0.8081
+   width 0.4  Def 0.9413 | off-line packet 0.9412 (Def - it +0.0000) | double zero on the line 0.9807 (-0.0395) | one zero 0.7386 (+0.2026) | no zero there 0.0455 (+0.8957) | limit 1.1865
+   width 0.8  Def 1.5070 | off-line packet 1.5068 (Def - it +0.0002) | double zero on the line 1.5664 (-0.0595) | one zero 1.0126 (+0.4943) | no zero there 0.1678 (+1.3391) | limit 1.5648
+   width 1.6  Def 2.6479 | off-line packet 2.6475 (Def - it +0.0004) | double zero on the line 2.6988 (-0.0509) | one zero 1.9263 (+0.7216) | no zero there 1.0072 (+1.6407) | limit 2.6111
+   width 3.2  Def 5.3076 | off-line packet 5.3069 (Def - it +0.0007) | double zero on the line 5.3407 (-0.0331) | one zero 4.4540 (+0.8536) | no zero there 3.4970 (+1.8106) | limit 5.2669
+   smallest value of the defect density in the window: 0.3305 (of 2L = 6.6644)

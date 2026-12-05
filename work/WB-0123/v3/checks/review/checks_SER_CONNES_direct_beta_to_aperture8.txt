@@ -1,0 +1,7 @@
+chi -4 zero sums [np.float64(0.45767), np.float64(0.649049), np.float64(0.905028), np.float64(1.277517)]
+Lam=4.0  rank=8  lowest selected eigenvalue=0.6799  least Gram eigenvalue=5.862e-01  mass outside window=0.1436  nodes=4450
+   defect: [np.float64(0.552829), np.float64(0.722275), np.float64(0.954877), np.float64(1.30139)]
+Lam=6.0  rank=18  lowest selected eigenvalue=0.6616  least Gram eigenvalue=5.362e-01  mass outside window=0.1395  nodes=10067
+   defect: [np.float64(0.536431), np.float64(0.714266), np.float64(0.954831), np.float64(1.310827)]
+Lam=8.0  rank=32  lowest selected eigenvalue=0.6506  least Gram eigenvalue=5.147e-01  mass outside window=0.1335  nodes=17968
+   defect: [np.float64(0.533309), np.float64(0.710317), np.float64(0.950929), np.float64(1.311177)]

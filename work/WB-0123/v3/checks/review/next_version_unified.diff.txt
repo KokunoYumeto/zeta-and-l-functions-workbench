@@ -1,0 +1,653 @@
+--- 2612.00153v2/paper.tex
++++ 2612.00153v3/paper.tex
+@@ -17,46 +17,16 @@
+ \newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+ \newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+ \newcommand{\Tr}{\operatorname{Tr}}\newcommand{\supp}{\operatorname{supp}}
+-\newcommand{\recordurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
++\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
++\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+ \title{Connes's cutoff trace formula over the rationals\thanks{AI-produced. The original results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+ mode) and by Claude Opus~5.5 (Anthropic) at effort max. This revision is by GPT-6 Astra (OpenAI), ChatGPT Pro mode; the closing note says who did what. No human has checked this text.}}
+ \author{}
+-\date{2 December 2026}
++\date{3 December 2026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-In 1999 Connes computed, for a global field of positive characteristic, the limit
+-of the defect of the simultaneous cutoff in time and frequency on the ad\`ele class
+-space: it is the sum of the harmonic measures of all zeros of the $L$-functions with
+-Gr\"ossencharakter, with their multiplicities and without a hypothesis on their
+-position (Section VIII, Lemma 3). Over $\Q$ he specified the cutoff by prolate
+-functions and stated the analogue. We prove it for every primitive Dirichlet
+-character. The orthogonal projections onto the theta images of the selected prolate
+-functions, formed with the full Gram matrix, have positive Fourier-diagonal defect
+-measures; these converge against every Schwartz test to the sum of the harmonic
+-measures of all nontrivial zeros, with a polynomial bound for the local masses, and
+-the trace formula holds for every smooth compactly supported test, in the principal
+-sector with its two polar coordinates. The harmonic-measure limit requires no
+-hypothesis on the position, multiplicity or separation of the zeros. By
+-Alp\"oge's RH and Dirichlet GRH theorem, its finite-character sum equals Weil's
+-distribution on every Bruhat test of the id\`ele class group of $\Q$. Thus
+-Connes's global trace formula over $\Q$ holds for these projections. The defect converges as an operator too, localized in frequency and in trace norm; for every
+-real $\tau$ the plane wave $e^{-i\tau t}$ on the window is asymptotically in the range of the projection, unless
+-$\frac12+i\tau$ is a zero, and then it is asymptotically orthogonal to it. The proof of the harmonic-measure limit combines a leakage inequality for the selected prolate
+-functions, Hardy model spaces at the two ends of the window, and a contour estimate
+-which is uniform in clusters of zeros. This argument uses no arithmetic beyond the functional
+-equation and absolute convergence far to the right, and holds for Dirichlet series with
+-periodic coefficients, without an Euler product. There the limit is Weil's functional
+-if and only if the series is one Dirichlet $L$-function times a Dirichlet polynomial with
+-its zeros on the line (those that cancel the poles of the completed zeta function excepted); for the function of
+-Davenport and Heilbronn the limit contains the harmonic measures of the zeros off the line. A zero-free half-plane alone gives an explicit bound
+-for the difference from Weil's distribution; this difference has no fixed sign, and an
+-orthogonality statement in Connes's proof of his lemma is corrected. We also give the
+-complete arithmetic proof of $\|G_\Lambda^{-1}\|\ll_{\chi,B}c(\log c)^{-2B}$,
+-where $c=\Lambda^2/q$, using the classical zero-free region. The proved RH and
+-Dirichlet GRH further give $\|G_\Lambda\|+\|G_\Lambda^{-1}\|\ll_{\chi,\varepsilon}c^\varepsilon$
+-and subpolynomial condition numbers for each fixed character. Numerical
+-comparisons, one of them at a zero off the line, illustrate the cutoff theorems.
++Connes identified the rational prolate cutoff in his trace formula for global fields. For every primitive Dirichlet character its defect converges on Schwartz frequency tests to the sum of the harmonic measures of all nontrivial zeros, counted with multiplicity and with no hypothesis on their location. The projection uses the full Gram matrix of the theta images and retains the two principal polar coordinates. By Alp\"oge's theorem its trace equals Weil's distribution on the Bruhat algebra of the rational idele class group. Locally the defect converges in trace norm to zero packets. A critical zero of multiplicity $m$ absorbs a line of area asymptotic to $m\pi/\log\Lambda$. The rescaled line and all its derivatives have uniform limits. Conductor and height estimates quantify absorption for moving critical zeros. A contour estimate uniform in clusters gives the harmonic limit also for periodic coefficients without an Euler product, including the Davenport--Heilbronn function. GPT-6 Astra (OpenAI) in ChatGPT Pro mode and Claude Opus~5.5 (Anthropic) at effort max produced and checked the work in the roles detailed below, with no human verification.
+ \end{abstract}
+ \section{Connes's cutoff and the main statements}
+ \label{sec:introduction}
+@@ -1546,6 +1516,81 @@
+ the defect measures are locally bounded, that they converge, or
+ that no extra positive measure remains.  Those are upper-bound
+ questions.
++
++\begin{proposition}[A moving critical zero]\label{prop:movingzero}
++Write $z=1/2+i\gamma$, $T=2+|\gamma|$, $L=\log\Lambda$.
++For every primitive character of conductor $q$, every zero $z$ of
++multiplicity greater than $j$, and $\Lambda^2\ge4qT$, one has
++\[
++ \left\|Q_{\chi,\Lambda}(t/L)^j e_{\gamma,L}\right\|^2
++ \ll_j \frac{q\log^2(2q)}{\Lambda^2L}.
++\]
++Here the prolate selection is the one in Section~\ref{sec:introduction};
++one may also use any fixed concentration threshold in $(0,1)$, with
++a constant depending on it. The estimate assumes no zero-spacing
++condition or location theorem for other zeros.
++\end{proposition}
++\begin{proof}
++First take $c=\Lambda^2/q$ above the constant in
++Proposition~\ref{prop:theta-control}. For a fixed concentration
++threshold $\eta$, Theorem~\ref{thm:leakage} applies with
++$\nu=\min(\eta,1-\eta)$, giving the same theta control.
++For $x\ge4qT$ define
++\[
++ U_s(x)=L(s,\chi)-\sum_{n\le x}\chi(n)n^{-s}
++               +1_{q=1}x^{1-s}/(1-s).
++\]
++For $0\le k\le j$ we claim
++\[
++ |\partial_s^k U_z(x)|\ll_j
++ \sqrt q\log(2q)\,x^{-1/2}(1+\log x)^k .
++\]
++For $q>1$ the primitive Gauss expansion has at most $q-1$
++nonconstant additive harmonics, each of amplitude at most $q^{-1/2}$.
++In harmonic $h$, $1\le h<q$, the successive increments of
++$hn/q-\gamma\log n/(2\pi)$ are monotone and lie between
++$\lambda_h$ and $1-\lambda_h$, where
++$\lambda_h=\min(h,q-h)/(2q)$. The partial sums of the corresponding
++exponentials are $O(1/\lambda_h)$: telescope consecutive exponentials
++after division by $1-e^{2\pi i\Delta}$, whose reciprocal has constant
++real part and monotone imaginary part of total variation
++$O(1/\lambda_h)$. Partial summation against
++$n^{-1/2}(-\log n)^k$, whose endpoint value and total variation
++are $O_j(x^{-1/2}(1+\log x)^k)$, and summation over $h$ prove the claim.
++For $q=1$, Euler summation after removing the integral gives a boundary
++term of this size and a multiple of
++$s\int_x^\infty B_1(\{v\})v^{-s-1}dv$ with the bounded periodic
++Bernoulli function. In harmonic $h\ne0$ integration by parts in
++$2\pi hv-\gamma\log v$, whose derivative has modulus $\gg|h|$ and
++monotone reciprocal, bounds the integral and its first $k$ differentiated
++versions by $O_j(x^{-3/2}(1+\log x)^k/|h|)$. The Fourier coefficients
++of $B_1$ are $O(1/|h|)$; apply bounded Fej\'er means and dominated
++convergence. Since $|z|\le x$, the claim follows in this case too.
++
++On the exterior raw interval $u>\Lambda$ the functional for the
++window jet has kernel $L^{-j}\partial_s^j[u^{s-1}U_s(\Lambda u)]_{s=z}$
++up to sign, before the plane wave normalization. This is the
++differentiated window-tail identity in Theorem~\ref{thm:allzero-lower},
++using the zero of order greater than $j$. The coordinate $x=\Lambda u$
++gives squared norm at most a constant times
++\[
++ q\log^2(2q)\int_{\Lambda^2}^\infty
++       \left(1+\frac{1+\log x}{L}\right)^{2j}\frac{dx}{x^2}
++       \ll_j q\log^2(2q)\Lambda^{-2}.
++\]
++Indeed $x=\Lambda^2e^v$ leaves an exponentially integrable polynomial.
++The functional annihilates the band extension by theta--Poisson; its
++upper target tail vanishes by time support. In the principal sector
++these steps use $\psi(0)=I\psi=0$. It therefore acts only on
++$(1-P_\Lambda)W\psi$, whose norm is
++$O(\|E_\chi\psi\|)$ uniformly by Proposition~\ref{prop:theta-control}.
++Dividing by $\sqrt{2L}$ and taking the squared dual norm on the
++theta image proves the estimate without a Gram inversion. If
++$8\le c\le c_0$ then $q\asymp\Lambda^2$, so the asserted bound
++also follows, after enlarging the constant, from the unit norm
++bound for the projection and $|t/L|\le1$.
++\end{proof}
++
+ 
+ \section{An endpoint criterion for local equality}
+ 
+@@ -2241,7 +2286,103 @@
+ $O(L^{-1})$ with $e_{\tau,L}$. In the variable $s=t/L$ an orthonormal basis of the jets of $\gamma$ is $(\frac{2j+1}{2L})^{1/2}P_j(s)e^{-i\gamma t}$, $0\leq j<m$, with the Legendre polynomials $P_j$; its inner products with
+ $e_{\tau,L}$ have the absolute values $\frac{(2j+1)^{1/2}}2\bigl|\int_{-1}^1P_j(s)e^{ixs}ds\bigr|=(2j+1)^{1/2}|\mathrm j_j(x)|$.
+ \end{proof}
+-Since $\int_{\R}(2j+1)\,\mathrm j_j(x)^2dx=\pi$, the line of a zero has the area $m\pi/L$; the plane waves $e_{\tau,L}$ have the density $L/\pi$, so this is the part $m$ of the zero in the trace.
++\begin{corollary}[Area and width of an individual absorption line]\label{cor:actual-line}
++Let $1/2+i\gamma$ be a zero of multiplicity $m$. Set
++$p_L(\tau)=1-\|Q_{\chi,\Lambda}e_{\tau,L}\|^2$,
++$F_L(x)=p_L(\gamma+x/L)$ and
++$B_m(x)=\sum_{j<m}(2j+1)\mathrm j_j(x)^2$.
++If $r_L\downarrow0$ and $Lr_L\to\infty$, then
++\[
++ \int_{\gamma-r_L}^{\gamma+r_L}p_L(\tau)\,d\tau
++       =\frac{\pi}{L}(m+o(1)),\qquad
++ \|1_{[-Lr_L,Lr_L]}F_L-B_m\|_{L^1(\R)}\to0 .
++\]
++For $Lr_L\to b<\infty$, the same integral multiplied by $L/\pi$
++tends to $\pi^{-1}\int_{-b}^b B_m(x)\,dx$.
++For every fixed integer $k\ge0$,
++$\sup_{|x|\le Lr_L}|F_L^{(k)}(x)-B_m^{(k)}(x)|\to0$.
++At a simple zero the full width at half the limiting peak height is
++$2b_{1/2}/L+o(L^{-1})$, where $b_{1/2}\in(0,\pi)$ solves
++$(\sin b/b)^2=1/2$. These statements also apply to the periodic
++data of Theorem~\ref{thm:periodic}.
++\end{corollary}
++\begin{proof}
++By \eqref{eq:intro-defect-measure},
++$d\mu_{\chi,\Lambda}=(L/\pi)p_L(\tau)d\tau$.
++The profile limit in Corollary~\ref{cor:absorption} and $0\le F_L\le1$
++give the assertion for finite $b$ by dominated convergence.
++Plancherel applied to $\sqrt{(2j+1)/2}\,P_j1_{[-1,1]}$ gives
++$\int_\R(2j+1)\mathrm j_j(x)^2\,dx=\pi$.
++For $Lr_L\to\infty$, exhaustion by finite $b$ bounds the lower
++limit of the normalized mass by $m$. For the upper limit, enclose
++the shrinking interval in $[\gamma-d,\gamma+d]$ and majorize its
++indicator by compactly supported continuous functions. Vague
++convergence and then $d\downarrow0$ bound the upper limit by the
++atom at $\gamma$, namely $m$. The positive sum of the off-line
++harmonic measures has no atom there. The trimmed $F_L$ thus converge
++pointwise to $B_m$ and their integrals converge to its integral.
++Integrating their minimum with $B_m$ proves the asserted $L^1$ convergence.
++
++Use the inner product linear in its first argument. The entire extension
++\[
++ F_L(z)=\langle D_L e_{\gamma+z/L,L},e_{\gamma+\bar z/L,L}\rangle
++\]
++has $|F_L(z)|\le e^{2|\Im z|}$, by $\|D_L\|\le1$.
++Normal families and the identity theorem upgrade its real pointwise
++limit to uniform convergence on compact complex sets, including
++all derivatives by Cauchy's formula. If $|x_L|\to\infty$ and
++$|x_L|\le Lr_L$, every fixed real interval centered at $x_L$ lies
++inside the window of radius $2Lr_L$ eventually. The $L^1$ assertion
++on that larger window and integrability of $B_m$ imply that the mass
++there tends to zero. Every normal limit of $F_L(x_L+z)$ is nonnegative
++on the real line and has zero integral on each bounded real interval.
++It vanishes identically. Hence all its derivatives tend locally to zero
++as well. The derivatives of $B_m$ tend to zero at real infinity:
++the Fourier integrals for $\mathrm j_j$ and their derivatives have
++integrable compactly supported polynomial densities. Separating bounded
++and escaping sequences proves the uniform derivative assertion
++(the bounded-window case is already local uniform convergence).
++For $m=1$ the sinc square decreases strictly on $(0,\pi)$, crosses
++$1/2$ transversely and is at most $\pi^{-2}$ for $|x|\ge\pi$.
++Uniform convergence and local uniform convergence of first derivatives
++give precisely two half-height crossings in a window with $Lr_L\to\infty$.
++Their scaled coordinates tend to $\pm b_{1/2}$. The periodic case uses
++the same positive measure, fixed line profiles and locally finite limit.
++\end{proof}
++
++\begin{corollary}[The center of a multiple line]\label{cor:linecenter}
++At a fixed critical zero $1/2+i\gamma$ of a primitive character,
++put $\epsilon_L=\Lambda^{-1}/\sqrt L$ and let $m$ be its multiplicity.
++For real $x_L\to0$ with $\epsilon_L=o(|x_L|^m)$,
++\[
++ \|Q_{\chi,\Lambda} e_{\gamma+x_L/L,L}\|^2
++ \sim \frac{2m+1}{((2m+1)!!)^2}\,x_L^{2m}.
++\]
++\end{corollary}
++\begin{proof}
++Write $V_L(x)=Q_{\chi,\Lambda}e_{\gamma+x/L,L}$.
++Its $j$th derivative on the real axis is obtained by inserting
++$(-it/L)^j$ and has norm at most one. At zero these derivatives
++have norm $O_{\gamma,j,\chi}(\epsilon_L)$ through order $m-1$,
++by \eqref{eq:offaxis-tail-normalized} and changing the polynomial
++basis from $(t+L)/(2L)$ to $t/L$. Expand the plane wave in the
++orthonormal Legendre basis on $[-1,1]$. Parseval gives
++$1-B_m(x)=\sum_{j\ge m}(2j+1)\mathrm j_j(x)^2$ on the real axis.
++Its coefficient of degree $2m$ is
++$c_m=(2m+1)/((2m+1)!!)^2$. Indeed the projection of the Taylor
++series of $e^{-ixs}$ perpendicular to the polynomials of degree
++less than $m$ starts in degree $m$, with only its Legendre component
++of degree $m$ at that order, and
++$\mathrm j_m(x)=x^m/(2m+1)!!+O(x^{m+2})$ by the Legendre
++integral and Rodrigues' formula. By Corollary~\ref{cor:actual-line}
++the $2m$th derivative of $\|V_L(x)\|^2$ at zero tends to
++$(2m)!c_m$. In its Leibniz expansion all terms except the middle
++one contain a derivative of order less than $m$ and tend to zero.
++Thus $\|V_L^{(m)}(0)/m!\|^2\to c_m$. Taylor's formula in the
++Hilbert space gives
++$V_L(x)=x^m V_L^{(m)}(0)/m!+O(\epsilon_L+|x|^{m+1})$ in norm for
++$|x|\le1$, which proves the equivalent.
++\end{proof}
+ 
+ \begin{corollary}[The zeros as limits of eigenvalues]\label{cor:eigenvalues}
+ Let $0<a<b$ not be ordinates of zeros of $L(s,\chi)$, and let $C$ be the Fourier multiplier by the function which is $\tau$ on $[a,b]$ and $0$ elsewhere, the generator of the scaling restricted
+@@ -2261,6 +2402,54 @@
+ where $\Pi(\lambda,k)$ is the projection onto the first $k$ prolate vectors, the restrictions of the functions $E_1\psi$ with the two constraints to the window; for $k$ near the largest value the space is, up to this restriction, that of $Q_{1,\Lambda}$.
+ Their low eigenvalues, computed there, stay near the zeros and depend on $k$, except when $L\gamma$ is a multiple of $\pi$, where the boundary condition does not see the plane wave of the zero. The truncated operators of \citet{ccm2025},
+ whose spectra agree numerically with the lowest zeros to a great accuracy, use the ground state of the Weil form. Here no property of a ground state is used, and the approach is slow, since a window of length $2L$ resolves frequencies up to $1/L$.
++
++\paragraph{The finite conditioning spaces.}
++For the construction of \citet[\S5.1]{acl2026} the two finite
++projections can be compared on the same even full prolate modes.
++Let $V$ be their time-supported span at radius $\lambda=\Lambda$;
++write $I_+$ and $I_-$ for the integrals of the components of full
++indices $0$ and $2$ modulo four.  Our principal raw space is
++$X=\ker I\cap\ker\operatorname{ev}_0$ in $V$, $I=I_++I_-$.
++The anchored differences $I(h_j)h_n-I(h_n)h_j$ of their construction
++span $Y=\ker I_+\cap\ker I_-$: within each class these are independent
++and have the required codimension one. Indeed the finite Fourier
++eigenrelation at zero gives $I(h_n)=a_nh_n(0)$, with all $a_n$ nonzero
++and of distinct moduli by strict ordering of the prolate concentration
++eigenvalues (a common normalization factor is immaterial). An even
++prolate eigenfunction and its derivative cannot both vanish at the
++ordinary point zero of its differential equation. Thus each integral is
++nonzero. If both classes occur and one has two modes, the three rows
++$I_+,I_-,\operatorname{ev}_0$ are independent: within that class
++$h_n(0)/I(h_n)=1/a_n$ varies. Consequently $X,Y$ have codimension
++two and $X\cap Y$ has codimension three in $V$.
++
++Let $R$ be restriction to $[\lambda^{-1},\lambda]$ in the multiplicative
++variable and let $E\psi(u)=\sqrt u\sum_{n\ge1}\psi(nu)$ on $\ker I$.
++On $\max(\lambda^{-1},\lambda/2)<u<\lambda$ only $n=1$ contributes,
++so analyticity on the raw interval makes $RE$ injective and preserves
++these intersection dimensions. For $\lambda^2>2$ the term $n=2$
++leaves the sum at $u=\lambda/2$. Its zero extension has a jump in
++some finite derivative: a nonzero finite sum of prolate modes is a
++restriction of an entire function, whose zero at the edge has finite
++order (possibly zero). Every other summand is smooth there. Thus a
++nonzero image cannot be a finite Fourier polynomial in $\log u$.
++Section~5.1 of the cited work additionally projects onto the inversion
++parity and a finite Galerkin space. Its principal-pair conditions on
++tests in \S8.3 are another construction.
++
++For the actual projection $Q$ onto $EX$ write $B=RE|_X$,
++$C=(1-R^*R)E|_X$ and $G=B^*B+C^*C$. These maps have finite-dimensional
++source; the theta columns are square integrable since the zero integral
++and the bounded-variation Riemann-sum estimate give $E\psi(u)=O(\sqrt u)$
++at zero. The compression of the defect is $I-BG^{-1}B^*$ on the window.
++Both $B$ and $C$ are injective. For $C$ use any integer $n>\lambda^2$
++and the derivative jump at $u=\lambda/n$ outside the window; exactly
++one summand crosses the edge there. Hence
++$0<G^{-1/2}B^*BG^{-1/2}<I$ on $X$. The defect has eigenvalue one
++precisely on $(BX)^\perp$, and all eigenvalues on $BX$ are strictly
++between zero and one. The limiting zero-packet theorem does not
++identify the eigenvalues of the two finite conditioning procedures.
++
+ 
+ The same proof gives the numbers $f(\gamma)$, for every bounded real Borel function $f$ of compact support which is continuous at the ordinates, in the place of $\tau1_{[a,b]}(\tau)$. With the tightness theorem of the next section functions without compact support are possible; the Fredholm determinants which one obtains in this way,
+ among them functions of $s$ with all their zeros on the critical line which converge to $s(s-1)\pi^{-s/2}\Gamma(\frac s2)\zeta(s)$, are the subject of \citet[Theorems~1.5 and~1.6]{cutofffields2026}.
+@@ -2862,7 +3051,9 @@
+        =O(\Lambda^{-1/2}).
+ \]
+ Consequently the error in Proposition~\ref{prop:polar-trace} is
+-$O_h(\Lambda^{-1/2})$ for every $h\in C_c^\infty(\R)$.
++$O_h(\Lambda^{-1})$ for every $h\in C_c^\infty(\R)$. The trace norm
++has exact order $\Lambda^{-1/2}$, and the trace error has exact order
++$\Lambda^{-1}$ for a fixed nonnegative test.
+ \end{corollary}
+ \begin{proof}
+ Choose an even $q\in C_c^\infty((-1,1))$ with $q(0)=0$ and
+@@ -2904,10 +3095,98 @@
+ an operator $X_\Lambda:\C^2\to L^2(\R)$ with
+ $\|X_\Lambda\|=O(\Lambda^{-1/2})$. Its graph projection differs
+ from $P_{\C^2}$ in operator norm by $O(\|X_\Lambda\|)$ and has
+-difference rank at most four. The trace-norm estimate follows,
+-and pairing with the bounded operator $R(h)$ proves the last
+-assertion.
++difference rank at most four. The trace-norm estimate follows. For the trace, put $X=X_\Lambda$,
++$B=(1+X^*X)^{-1}$, $M=I-B$, and let $C$ be the compression of
++$V(h)$ to $\operatorname{Ran}(Q_\Lambda)^\perp$. The graph projection
++minus the polar projection has diagonal blocks $X B X^*$ and
++$-M=-X^*XB$. Its off-diagonal blocks have zero trace against the
++given action. With $H_p=\operatorname{diag}(H(-1/2),H(1/2))$,
++the exact trace difference is
++\[
++ \Tr_{\C^2}B(X^*CX-X^*XH_p).
++\]
++It is at most $2(\|C\|+\|H_p\|)\|X\|^2$ in absolute value.
++
++Both orders can be attained. For the mean-coordinate vector $e_I$,
++the selected lift of mean one equals $-e^{-t/2}$ on $t>L$ in its
++theta component. The constrained images subtracted from this lift
++vanish there. Thus $\|Xe_I\|^2\ge\Lambda^{-1}$.
++On each singular plane of $X$ with singular value $s$ the graph
++projection minus the polar projection has eigenvalues
++$\pm s/\sqrt{1+s^2}$, as follows by writing its two-by-two matrix.
++Consequently its trace norm is bounded below by a positive constant
++times $\Lambda^{-1/2}$. Also $M_{II}\ge
++(1+\|X\|^2)^{-1}\Lambda^{-1}$, whereas $\Tr M\le C_0/\Lambda$ for
++a fixed $C_0$. Choose $h\ge0$ smooth, compactly supported, of
++integral one, translated far enough to the right that
++$H(1/2)>2C_0+2$. Then $\|V(h)\|\le1$ and $H(-1/2)>0$.
++The first diagonal contribution has absolute value at most
++$\Tr XBX^*=\Tr M$; the polar terms contribute at most
++$-H(1/2)M_{II}$ to the real part. Thus for this single fixed test
++the real part of the error is at most $-c/\Lambda$ for all large
++$\Lambda$.
+ \end{proof}
++
++\begin{corollary}[The principal endpoint profiles and leading coefficient]
++\label{cor:polar-coefficient}
++Let $X_\Lambda$ be the graph map of the preceding proof in the coordinate
++order $(\operatorname {ev}_0,I)$, and put
++$u_-(t)=-\tfrac12e^{t/2}1_{t<0}$, $u_+(t)=-e^{-t/2}1_{t>0}$.
++Using the zero-location theorem for $\zeta$ one has in $L^2(\R)$
++\[
++ \sqrt\Lambda X_\Lambda e_1=\tau_{-L}u_-+o(1),\qquad
++ \sqrt\Lambda X_\Lambda e_2=\tau_Lu_++o(1).
++\]
++Consequently $\sqrt\Lambda\|P_\Lambda^{\rm full}-Q_\Lambda-P_{\C^2}\|_1
++\to3$. For each fixed $h\in C_c^\infty(\R)$,
++\[
++ \Lambda\Tr\big[(P_\Lambda^{\rm full}-Q_\Lambda-P_{\C^2})R(h)\big]
++ \longrightarrow \frac54\int_\R h(t)e^{-|t|/2}\,dt
++                   -\frac14 H(-1/2)-H(1/2).
++\]
++The limit is strictly negative for every nonzero nonnegative $h$.
++\end{corollary}
++\begin{proof}
++At the right endpoint the translates of $Q_\Lambda$ capture the
++interior half-line strongly by Lemma~\ref{lem:local-halfline-closure}
++and the endpoint approximation in Theorem~\ref{thm:rational-local-limit}.
++Indeed the Blaschke factor is constant since $\zeta$ has no zeros
++strictly to the right of its critical line. The reflected assertion
++holds on the left. On the exterior half-line take $v$ supported in
++$t>0$ at the right or $t<0$ at the left, and translate by the
++corresponding $\ell=L$ or $-L$. Then
++$(1-S_L)\tau_\ell v=\tau_\ell v$.
++Write $Q_\Lambda=Z_\Lambda Z_\Lambda^*$ with isometric columns.
++For a smooth compact convolution approximate identity $g$,
++\[
++ \|Z_\Lambda^*\tau_\ell v\|
++ \le \|v-V(g)^*v\|+
++       \|Z_\Lambda^*(1-S_L)V(g)^*\|\,\|v\|.
++\]
++The last term tends to zero by the adjoint of
++Lemma~\ref{lem:smoothed-tail}. Taking the approximation error to
++zero proves strong convergence on the whole translated space to
++the appropriate interior half-line projection.
++
++The repaired lifts in Corollary~\ref{cor:polar-rate} differ from their
++dilated theta profiles by $O_N(\Lambda^{-N})$ in theta norm for every
++fixed $N$. After multiplication by $\sqrt\Lambda$ the profiles are
++exactly $\tau_L E_1 q$ and $\tau_{-L}E_1 r$. On $t>0$ the raw support
++of $q$ and $Iq=1$ give $E_1q=-e^{-t/2}$.
++On $t<0$ apply Poisson to $r$: its raw Fourier transform has support
++in $(-1,1)$ and $I\widehat r=r(0)/2=1/2$. Thus $E_1r=-e^{t/2}/2$
++there. Taking $1-Q_\Lambda$ proves the vector formulas. The two
++translated profiles have disjoint supports. Hence
++$\Lambda X_\Lambda^*X_\Lambda\to\operatorname{diag}(1/4,1)$.
++The singular-plane formula in the preceding proof gives the trace norm
++limit. In its exact diagonal trace formula replace $B$ by $I$, at
++cost $O_h(\Lambda^{-2})$ before rescaling. The autocorrelation of
++$u_+$ at shift $t$ is $e^{-|t|/2}$, and that of $u_-$ is a quarter
++as large. This proves the trace formula. For $t>0$ its integrated
++coefficient is $e^{-t/2}-e^{t/2}$, and at $t<0$ it is
++$(e^{t/2}-e^{-t/2})/4$, which gives the sign.
++\end{proof}
++
+ 
+ \section{Assembly of the rational trace formula}
+ \label{sec:rational-assembly}
+@@ -3179,11 +3458,11 @@
+ 
+ \section{Numerical illustrations}
+ \label{sec:numerics}
+-The values in this section are reported illustrations from the first
+-version. The numerical source programs were not included in the package
+-supplied for this revision, and these values have not been reproduced in
+-this run. They are retained as illustrations; none is used as a proof or
+-formal certificate.
++We distinguish the Fourier numerator of the whole theta projection from that
++of the positive window defect \eqref{eq:intro-defect-measure}. Both use the
++Gram matrix of the full theta functions. The tables are floating-point
++approximations. The direct calculations and the finite zero lists have
++different truncation errors.
+ 
+ The limit in Theorem~\ref{thm:main-dirichlet} is approached slowly, because a
+ window of length $2\log\Lambda$ separates ordinates only at the scale
+@@ -3192,7 +3471,7 @@
+ $e^{-i\gamma t}$ for the ordinates $\gamma$ of the zeros with
+ $|\gamma|\le2\pi\Lambda^2/q$. Near this height the density
+ $\frac1{2\pi}\log\frac{q|\gamma|}{2\pi}$ of the zeros reaches the density $L/\pi$
+-of the window, where the theta images have no mass left. The theorem says in
++of the window. This density comparison specifies the numerical truncation. The theorem says in
+ particular that the image is asymptotically orthogonal to each fixed part of this
+ packet. The table gives
+ \[
+@@ -3201,8 +3480,28 @@
+  h(t)=e^{-t^2/(2\sigma^2)},
+ \]
+ the first computed from the prolate functions, the theta map and the Gram matrix
+-alone, the second from the zeros alone. The last line of each block is the limit of
+-both, $\sum_\gamma\widehat h(\gamma)$.
++alone, the second from the zeros alone. The last line of each block estimates the limiting theta defect
++$\sum_\gamma m_\gamma\widehat h(\gamma)$. To justify the Gaussian
++time test in the uncompressed trace, factor $h=g*g^*$ with $g$ Gaussian.
++Its Fourier transform decreases rapidly and
++$F(v)=v^{-1/2}g(\log v)$ and $F'$ vanish faster than every power at
++both ends. Thus
++$|F(s)|+\int_s^\infty|F'(v)|dv$ belongs to $L^2(ds)$, and the
++commutator and raw-kernel estimates in Lemma~\ref{lem:smoothed-tail}
++hold unchanged. The omitted smoothed column has Hilbert--Schmidt norm
++$O(\Lambda^{-1})$; its trace cross term is
++$O(\sqrt L/\Lambda)$ by $\|V(g)S_L\|_2=\sqrt{2L}\|g\|_2$.
++The same argument works for a modulated Gaussian.
++
++For a bounded continuous nonnegative multiplier, every fixed finite
++critical packet contributes its partial zero sum by
++Theorem~\ref{thm:finite-packet}. Including its $m_\gamma$ polynomial
++jets counts multiplicity. If a growing packet eventually contains
++every such fixed packet, positivity of the multiplier bounds its
++lower limiting trace by the full zero sum. The displayed finite
++comparison uses bare exponentials, which count each distinct ordinate
++once even if it is repeated. No upper bound for the Fourier leakage
++of its escaping ordinates follows from the fixed-packet theorem.
+ \begin{center}
+ \small
+ \begin{tabular}{llrrrrr}
+@@ -3232,31 +3531,31 @@
+ The computation is in floating point, with the images cut at $-L-4$ (the omitted
+ part carries about one percent of the norm of a transition vector); it is an
+ illustration, not part of the proof. At these cutoffs the distance of both values
+-from the limit is the effect of the window, and the two agree with each other more
+-closely than with the limit, with one exception: for $\Lambda=4$ and $\sigma=0.1$ in
+-the second block the zeros above the height $2\pi\Lambda^2/q=8\pi$, which carry
+-$0.039$ of the limit, are missing from the second value.
++from the displayed zero sum reflects both the finite window and the
++finite list. For example the second block at $\Lambda=4$ uses zeros
++only up to $8\pi$.
+ 
+ \paragraph{Zeros off the line.}
+ For the function \eqref{eq:davenport-heilbronn} of Davenport and Heilbronn the
+ first zeros off the line are $\rho_0=0.808517\ldots+85.699348\ldots i$ and
+ $1-\bar\rho_0$. Write $\gamma_0$ for their ordinate. The table compares
+ \[
+- \mathrm{Def}=\int e^{-(\tau-\gamma_0)^2/(2w^2)}\,d\mu_{\omega,\Lambda}(\tau)
++  \mathrm{Full}=\int e^{-(\tau-\gamma_0)^2/(2w^2)}
++ \left(2L-\sum_j|\widehat z_j(\tau)|^2\right)\frac{d\tau}{2\pi}
+ \]
+ with the integral of the same Gaussian against the Fourier-diagonal density of
+ three projections of $L^2(-L,L)$: onto the span of the functions
+ $e^{\bar zt}$, $z=\rho-\frac12$, for all nontrivial zeros with $|\Im\rho|\leq2\pi\Lambda^2/5$
+-(``packet''); onto the same span with the pair replaced by a double zero at
+-$\frac12+i\gamma_0$ (``on the line''); and without the pair (``none''). The zeros were found by Newton's
++(``packet''); onto the span obtained by replacing that pair by two critical-line
++exponentials at $\gamma_0\pm0.004$ (nearby); and without the pair (``none''). The zeros were found by Newton's
+ method: for $\Lambda=28$ there are $832$ on the line and $28$ pairs off it with $0<\Im\rho\leq985.2$, $888$ in all, in agreement with
+-the main term $888.3$ of their number; this is a consistency check, not a proof that no zero was missed. The last column is the limit, with the
++the main term $888.3$ of their number; this is a consistency check, not a proof that no zero was missed. The last column truncates the limiting measure to the computed zeros, with the
+ harmonic measure of $\rho_0$, of half-width $0.3085$.
+ \begin{center}
+ \small
+ \begin{tabular}{rrrrrrr}
+ \toprule
+-$\Lambda$ & $w$ & Def & packet & on the line & none & limit\\
++$\Lambda$ & $w$ & Full & packet & nearby & none & zero sum\\
+ \midrule
+ 11 & $0.4$ & 0.7395 & 0.7392 & 0.7486 & 0.0616 & 1.1864\\
+  & $0.8$ & 1.3638 & 1.3621 & 1.3846 & 0.2088 & 1.5647\\
+@@ -3273,32 +3572,65 @@
+ \bottomrule
+ \end{tabular}
+ \end{center}
+-The packet with the zeros off the line agrees with Def to $0.006$ at $\Lambda=11$ and
+-to $0.0004$ at $\Lambda=28$; with a double zero on the line the difference is up to $0.06$,
++Here $z_j$ are orthonormal on the entire log line. The numerator used
++for the positive defect replaces $\widehat z_j$ by
++$\widehat{S_Lz_j}$, a sinc convolution. At a critical zero the full
++numerator vanishes by Mellin multiplication; clipping the integral to
++$[-L,L]$ removes that exact identity. For $\Lambda=11$, quadrature
++from the raw theta sum, split at the discontinuities $u=11/n$, gives
++\[
++\begin{array}{c|ccc}
++w&0.4&0.8&1.6\\\hline
++\text{full numerator}&0.73945339&1.36381230&2.59359301\\
++\text{window numerator}&0.73938756&1.36383999&2.59397389
++\end{array}
++\]
++with the same full Gram matrix. Simultaneously increasing the Gram
++height, refining the frequency mesh and increasing the window quadrature
++order changes the second row by less than $9\cdot10^{-7}$.
++A literal double zero contributes $e^{-i\gamma_0t}$ and
++$t e^{-i\gamma_0t}$. The nearby comparison in the table uses two
++distinct columns, a finite divided-difference proxy for these jets.
++The packet with the zeros off the line agrees with Full to $0.006$ at $\Lambda=11$ and
++to $0.0004$ at $\Lambda=28$; with the nearby pair on the line the difference is up to $0.06$,
+ and it does not decrease. The computation is in the frequency
+ variable: the theta images are the products of $L(\frac12+i\tau,\omega)$ with the Mellin transforms of the
+ prolate functions, computed from their Legendre expansions, and the Gram matrix is an
+ integral over $\tau$; for the characters of the first table the same program
+ reproduces the values of $\mathrm{Def}$ there to one unit of the last digit. For the odd sequence modulo
+ $7$ with $\omega(1),\omega(2),\omega(3)=1,\,0.5+0.3i,\,-0.7$, whose zeros have no
+-symmetry, all $200$ zeros with $|\Im\rho|\leq151.7$ are off the line, $68$ to the right and
+-$132$ to the left; at $\Lambda=13$ the packet of these zeros agrees with Def, for
++symmetry, the $200$ computed zeros with $|\Im\rho|\leq151.7$ are off the line, $68$ to the right and
++$132$ to the left; at $\Lambda=13$ the packet of these zeros agrees with the full-numerator trace, for
+ $w=0.4$ and centres $-30,-10,5,20,35$, to within $0.002$, while the same ordinates on the line
+ differ from it by up to $0.09$. For the imprimitive character modulo $6$ induced by the one modulo $3$,
+ $L(s,\omega)=(1+2^{-s})L(s,\chi_{-3})$, the zeros off the line are exactly $i\pi(2k+1)/\log2$. The program of the first table gives at $\Lambda=9$, for the
+-Gaussians of width $w=0.4$, $0.8$, $1.6$ about the first of them, $4.532$, $\mathrm{Def}=0.4427$, $0.6721$, $0.9687$; the packet gives $0.4416$, $0.6698$, $0.9641$,
++Gaussians of width $w=0.4$, $0.8$, $1.6$ about the first positive ordinate, $4.532$, $\mathrm{Full}=0.4427$, $0.6721$, $0.9687$; the packet gives $0.4416$, $0.6698$, $0.9641$,
+ the same ordinates on the line $0.5700$, $0.8010$, $1.0496$, and the limit is $0.4679$, $0.6597$, $0.9104$.
++
++The three limiting values in this example use the entire periodic string
++of Euler zeros. Put $A=2\pi/\log2$ and center at $A/2$. Poisson summation
++for the Gaussian against the periodized kernel $P_{1/2}$ gives their
++contribution at width $w$ as
++\[
++ \frac{w\sqrt{2\pi}}{A}\!
++ \left(1+2\sum_{n\ge1}
++       \exp\{-\tfrac12 w^2 n^2\log^2 2-\tfrac12 n\log2\}\right).
++\]
++The remaining terms are the Gaussian sum at the ordinates of
++$L(s,\chi_{-3})$. Direct time-panel quadrature of the full theta trace
++at two lower log cutoffs, $-L-2.5$ and $-L-3.25$, changes the three
++values labelled Full by less than $2.1\cdot10^{-5}$.
++
+ 
+ \paragraph{Absorption.}
+ For the zeta function, with the even $\psi_n$, $n\leq4\Lambda^2$, and the two constraints, the theta images were summed from their definition
+-and orthonormalized. The table gives $\|Q_{1,\Lambda}e_{\tau,L}\|^2$ at zeros ($\gamma_1=14.135$, $\gamma_5=32.935$, $\gamma_{10}=49.774$) and elsewhere; $17.58$, $31.68$ and $48.89$ are
+-the midpoints of $(\gamma_1,\gamma_2)$, $(\gamma_4,\gamma_5)$ and $(\gamma_9,\gamma_{10})$, whose distances are $6.89$, $2.51$ and $1.77$, while the window resolves
+-$\pi/L$.
++and orthonormalized. A separate full Mellin Gram and clipped plane-wave numerator reproduce the off-zero entries within $6\cdot10^{-4}$ and the small projection values at zeros within $9\cdot10^{-5}$ in absolute value. The table gives $\|Q_{1,\Lambda}e_{\tau,L}\|^2$ at zeros ($\gamma_1=14.135$, $\gamma_5=32.935$, $\gamma_{10}=49.774$) and elsewhere; $17.58$, $31.68$ and $48.89$ are
++the midpoints of $(\gamma_1,\gamma_2)$, $(\gamma_4,\gamma_5)$ and $(\gamma_9,\gamma_{10})$, whose spacings are $6.89$, $2.51$ and $1.77$, while the first null of the limiting simple line is at detuning $\pi/L$. The selected raw dimension precedes imposition of the two constraints.
+ \begin{center}
+ \small\setlength{\tabcolsep}{4pt}
+ \begin{tabular}{rrrrrrrrrrrr}
+ \toprule
+-$\Lambda$ & functions & $\pi/L$ & $\gamma_1$ & $\gamma_5$ & $\gamma_{10}$ & $0$ & $5$ & $10$ & $17.58$ & $31.68$ & $48.89$\\
++$\Lambda$ & raw rank & $\pi/L$ & $\gamma_1$ & $\gamma_5$ & $\gamma_{10}$ & $0$ & $5$ & $10$ & $17.58$ & $31.68$ & $48.89$\\
+ \midrule
+ $3$ & $19$ & $2.86$ & $1.38\cdot10^{-3}$ & $1.88\cdot10^{-3}$ & $3.75\cdot10^{-3}$ & $0.980$ & $0.980$ & $0.938$ & $0.932$ & $0.080$ & $0.008$\\
+ $4$ & $33$ & $2.27$ & $4.26\cdot10^{-4}$ & $4.64\cdot10^{-4}$ & $5.42\cdot10^{-4}$ & $0.989$ & $0.989$ & $0.975$ & $0.891$ & $0.248$ & $0.044$\\
+@@ -3308,7 +3640,8 @@
+ \end{tabular}
+ \end{center}
+ The shape of a line: the next table gives $1-\|Q_{1,\Lambda}e_{\tau,L}\|^2$ for $\Lambda=8$ and $\tau=\gamma+x/L$, with the limit $(\sin x/x)^2$ and with the squared norm of the projection of $e_{\tau,L}$ onto the span of the
+-window plane waves of the first $79$ zeros and their conjugates, which is what Theorem~\ref{thm:operator-form} compares it with before the limit.
++window plane waves of the first $79$ zeros and their conjugates, which is a finite comparator at this aperture. Theorem~\ref{thm:operator-form}
++places its quantifiers on a fixed compact frequency interval.
+ \begin{center}
+ \small\setlength{\tabcolsep}{4pt}
+ \begin{tabular}{rrrrrrrr}
+@@ -3316,9 +3649,9 @@
+  & $x=0.5$ & $1$ & $\pi/2$ & $2$ & $2.5$ & $\pi$ & $-\pi$\\
+ \midrule
+ $\gamma_1$ & $0.9207$ & $0.7130$ & $0.4157$ & $0.2209$ & $0.0740$ & $0.0153$ & $0.0095$\\
+-all zeros & $0.9205$ & $0.7122$ & $0.4141$ & $0.2190$ & $0.0722$ & $0.0141$ & $0.0082$\\
++finite packet & $0.9205$ & $0.7122$ & $0.4142$ & $0.2191$ & $0.0723$ & $0.0141$ & $0.0083$\\
+ $\gamma_4$ & $0.9241$ & $0.7198$ & $0.4197$ & $0.2280$ & $0.1178$ & $0.2074$ & $0.0390$\\
+-all zeros & $0.9240$ & $0.7191$ & $0.4184$ & $0.2262$ & $0.1157$ & $0.2053$ & $0.0376$\\
++finite packet & $0.9240$ & $0.7191$ & $0.4184$ & $0.2263$ & $0.1159$ & $0.2055$ & $0.0377$\\
+ $(\sin x/x)^2$ & $0.9194$ & $0.7081$ & $0.4053$ & $0.2067$ & $0.0573$ & $0$ & $0$\\
+ \bottomrule
+ \end{tabular}
+@@ -3346,11 +3679,18 @@
+ \end{center}
+ 
+ \section{What the theorem does not contain}
+-The characters are fixed. The limit concerns every compactly supported smooth test,
+-but gives no uniform estimate when the conductor, or a set of finite places, grows
+-with the cutoff (only the theta control of Proposition~\ref{prop:theta-control} is
+-uniform in the conductor); such an estimate would be needed to compare the present
+-projections with a growing semilocal construction. Theorem~\ref{thm:operator-form} concerns the defect in a fixed
++The trace theorem fixes the character. Proposition~\ref{prop:movingzero}
++also gives a uniform estimate for a moving critical zero with
++$4q(2+|\gamma|)\le\Lambda^2$. The companion
++\emph{Connes's rational cutoff trace formula for growing sets of places}
++treats (Theorem 4.18) all heights at $q\le\Lambda^{2-\kappa}$ and specified moving
++prime sets, including confluent critical packets (Theorem 4.22). Its signed estimates
++for nonprincipal characters and averaged estimates for general prime
++masks have different scopes; an averaged principal estimate alone
++does not yield an unrestricted principal trace. For arbitrary quadratic prime masks its Theorems 4.23--4.24 reduce the remaining uncompressed trace to one positive measurement; Corollary 4.25 gives the corresponding principal polar estimates. At high frequency the
++individual vector can be absorbed even away from zeros. The
++fixed-frequency converse therefore carries no unrestricted moving
++analogue. Theorem~\ref{thm:operator-form} concerns the defect in a fixed
+ frequency window; the ground state of the localized Weil form, its simplicity and its
+ approximation by prolate functions are questions about a whole form, and nothing here
+ gives a bound for them. Finally the positivity of the harmonic zero
+@@ -3386,7 +3726,7 @@
+ the bound on the coefficients of a polynomial in the proof of Theorem~\ref{thm:leakage}, and the zero count in Section~\ref{sec:numerics})
+ are taken in.
+ 
+-For this revision on 2 December 2026, separate instances of GPT-6 Astra
++For version 2 on 2 December 2026, separate instances of GPT-6 Astra
+ (OpenAI), ChatGPT Pro mode, reopened the
+ original arithmetic Gram proof, its analytic inputs, the replacement leakage
+ and theta-control proofs, and the original rational proof chain. The complete
+@@ -3400,9 +3740,13 @@
+ the original route. The inherited numerical tables were retained and were
+ not recomputed in this revision. These checks are targeted proof checks;
+ no new human review, complete independent re-proof, or formal verification
+-of the cutoff arguments is claimed. Historical records are at
+-\url{\recordurl}; the present statement inventory, check events, reply and
+-source diff accompany the revision package.
++of the cutoff arguments is claimed. Version 3 was written on 3 December 2026 by GPT-6 Astra (OpenAI),
++ChatGPT Pro mode. It proves the area, derivatives and central asymptotic
++of the observed lines, a uniform estimate for moving jets, the
++finite prolate comparison and the two principal endpoint profiles and their sharp polar trace coefficient, and
++identifies the two numerical Fourier numerators. Numerical records
++are in the \href{\workbenchurl}{workbench}, indexed by the
++\href{\recordurl}{permanent records}.
+ To the extent that any rights exist in this text, they are dedicated to the
+ public domain under CC0~1.0.
+ 
