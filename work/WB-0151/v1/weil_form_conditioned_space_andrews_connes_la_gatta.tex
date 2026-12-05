@@ -1,0 +1,620 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{A lower bound for the Weil form on the conditioned space of Andrews, Connes and La Gatta\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing note for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}\date{5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove hypothesis (H2$'$) of Andrews, Connes and La Gatta, the estimate for the negative spectrum of a pair of semilocal cutoff projections under which they obtained a positive lower bound for the Weil form on a space of finite codimension. The spectral density of the negative eigenvalues of modulus at most $d$ is at most $Cd(1+\log(1/d))$ at every Mellin frequency, with $C$ depending on the places and the cutoff scale. Their positivity theorem therefore holds without the hypothesis, with any prescribed margin below twice the logarithm of the auxiliary cutoff scale and a bound for the number of principal directions required. No hypothesis on zeta zeros is used. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced the text and proofs on 2--4 December 2026; separate instances of the same model checked the conditioned-space estimates, and Claude Opus~5.5 (Anthropic), effort max, checked the main proofs before posting; Claude Fable~5.2 (Anthropic), effort max, rewrote the abstract, the opening and the closing note on 5 December 2026; no human has checked this work.
+\end{abstract}
+
+
+
+\section{The negative spectral tail}
+
+Andrews, Connes and La Gatta prove a positive lower bound for the Weil
+quadratic form on a subspace of finite codimension
+\cite[Theorem 8.14]{ACL}. Their theorem concerns functions supported in
+a fixed interval on the multiplicative group of positive reals, and it is
+conditional: it assumes hypothesis (H2$'$) of \cite[\S8.3]{ACL}, an
+estimate with error $\varepsilon_t(n_0)$ for the negative spectrum of a
+pair of semilocal cutoff projections, which they leave open for the semilocal
+pair \cite[\S8.3, the paragraph after (H2$'$)]{ACL}. The estimate requires control of
+arbitrarily high Mellin frequencies, even on a fixed window, and their
+estimates in \S8.3 and the discussion following them distinguish
+localized smoothing from an estimate uniform over the form domain.
+Here we prove the hypothesis, by bounding the spectral density itself.
+Theorem~\ref{thm-acl-tail} is the bound that (H2$'$) asks for, so that
+the lower bound of their theorem holds without a hypothesis; it is
+stated for the arithmetic Weil form in Corollary~\ref{cor-acl-margin}.
+Theorem~\ref{thm-acl-unweighted} gives a stronger bound, without the
+logarithmic weight in the frequency, and with it a margin arbitrarily
+close to $2\log\sigma$; Corollary~\ref{cor-acl-dimension} bounds the
+number of principal directions on which one conditions. The constants
+depend on the finite set of places and on the cutoff scale. No hypothesis
+on the zeros of zeta is used.
+
+Write $d^*u=du/u$ and $\widehat f(s)=\int_0^\infty f(u)u^{is}d^*u$.
+We use $\mathcal H=L^2(\R,ds/(2\pi))$ on the Mellin side.
+Let $S$ be a finite set of rational places containing $\infty$.
+On the subspace invariant under the norm-one compact group, the
+semilocal Fourier transform is inversion composed with multiplication by a
+unimodular symbol $u_S$ \cite[\S8.1]{ACL}. Its archimedean factor is
+$\Gamma_\R(1/2-is)/\Gamma_\R(1/2+is)$, where
+$\Gamma_\R(z)=\pi^{-z/2}\Gamma(z/2)$. Each finite factor, in this positive-phase Mellin convention, is
+$(1-p^{-1/2-is})/(1-p^{-1/2+is})$. Denote multiplication by any function $v$ by $M_v$.
+Let $P_t$ be the image on $\mathcal H$ of restriction to $x\le\log t$ in the variable
+$x=\log u$, and define
+\[
+ \widehat P_t=M_{u_S}^*(1-P_{1/t})M_{u_S},\qquad A_t=1-P_t-\widehat P_t .
+\]
+The negative eigenvalues of $A_t$ are $-\kappa_n(t)$,
+where the positive numbers $\kappa_n(t)$ are the cosines of the principal
+angles of the two projections and tend to zero. We use the pair
+decomposition of \cite[\S8.3]{ACL}. The local estimate below only uses
+that the vectors with these eigenvalues are orthonormal. Take an
+orthonormal eigenbasis $a_n$ of the negative part, counting multiplicity.
+For $0<d\le1$ put
+\[
+ N_t(d)=\sum_{0<\kappa_n(t)\le d}\kappa_n(t)|a_n\rangle\langle a_n|,
+ \quad \rho_t(d;s)=\sum_{0<\kappa_n(t)\le d}\kappa_n(t)|a_n(s)|^2.
+\]
+The eigenvectors have continuous representatives, as the proof shows.
+
+\begin{theorem}\label{thm-acl-tail}
+For every finite $S$, $t>0$ and $0<\beta<1$ there is a constant $C=C(S,t,\beta)$ such that
+\begin{equation}\label{eq-acl-density}
+ \rho_t(d;s)\le C d^\beta\log(2+|s|)\qquad (0<d\le1,\ s\in\R).
+\end{equation}
+In particular, if $\widehat f$ is a bounded multiplier and
+$\mathcal L(f)=(2\pi)^{-1}\int|\widehat f(s)|^2\log(2+|s|)\,ds<\infty$, then
+\begin{equation}\label{eq-acl-trace}
+ \Tr\big(M_{\widehat f}N_t(d)M_{\widehat f}^*\big)\le C d^\beta\mathcal L(f).
+\end{equation}
+For every logarithmically square-integrable multiplier the same bound holds for the positive form obtained by monotone summation over the eigenvectors.
+\end{theorem}
+Thus the error $\varepsilon_t(n_0)$ of hypothesis (H2$'$) in
+\cite[\S8.3]{ACL} may be taken to be $C\kappa_{n_0+1}(t)^\beta$, independently
+of the support of $f$ for fixed $S,t$. The field of rational numbers and
+the local factors enter through regularity estimates on $u_S$.
+Theorem~\ref{thm-acl-unweighted} gives the stronger unweighted bound
+$B(S,t)d(1+\log(1/d))$ and the Weil margin arbitrarily close to $2\log\sigma$. Corollary~\ref{cor-acl-dimension} gives the count and an index bound.
+
+Here is the consequence for the arithmetic form $QW_\lambda$,
+the Weil quadratic form localized to $[\lambda^{-1},\lambda]$ with Haar
+measure $d^*u$ as in \cite[\S2.1]{ACL}. In the pair decomposition at
+scale $t$ let $e_n^t,f_n^t$ denote corresponding unit principal
+vectors of $P_t,\widehat P_t$, with inner product $\kappa_n(t)$ and
+orthogonal to the other pairs. Index these pairs from zero in decreasing
+order of the cosines. Write $\theta(g)=M_{\widehat g}$ on $\mathcal H$.
+
+\begin{corollary}\label{cor-acl-margin}
+Fix $\lambda>1$, $\sigma>1$ and take $S$ to contain $\infty$ and every
+prime $p\le\lambda^2$. Choose $0<\beta<1$, let $C$ be the constant
+in Theorem~\ref{thm-acl-tail} at scale $\sigma$, and choose $n_0$ sufficiently
+large that $\varepsilon=C\kappa_{n_0+1}(\sigma)^\beta\le
+\min(1,\log\sigma/(C_0\lambda))$, where $C_0$ is the constant in
+\cite[Lemma 8.13]{ACL}. Put $J=\{j:\kappa_j(\lambda\sigma)>\kappa_{n_0}(\sigma)\}$.
+For every real smooth $g$ supported on $[\lambda^{-1},\lambda]$
+with $\int g(u)u^{\pm1/2}d^*u=0$, impose
+\[
+ \langle \theta(g)e_i^\sigma,e_j^{\lambda\sigma}\rangle=
+ \langle \theta(g)f_i^\sigma,f_j^{\lambda\sigma}\rangle=0
+ \qquad (0\le i\le n_0,\ j\in J).
+\]
+On this space,
+$QW_\lambda(g,g)\ge (1+\varepsilon)^{-1}\log\sigma\,\|g\|^2
+\ge \tfrac12\log\sigma\,\|g\|^2$.
+\end{corollary}
+
+
+
+\begin{theorem}\label{thm-acl-unweighted}
+For each finite $S$ and $t>0$ there is $B=B(S,t)$ such that
+\[
+ \sup_{s\in\R}\rho_t(d;s)\le B d(1+\log(1/d)),\qquad 0<d\le1 .
+\]
+The corresponding localized trace is at most
+$B d(1+\log(1/d))\|f\|^2_{L^2(d^*u)}$.
+In Corollary~\ref{cor-acl-margin}, on the very same space for a given $n_0$,
+the lower bound may be replaced by
+\[
+ QW_\lambda(g,g)\ \ge [2\log\sigma-B(S,\sigma)d(1+\log(1/d))]\,\|g\|^2,
+ \qquad d=\kappa_{n_0+1}(\sigma).
+\]
+\end{theorem}
+
+For $q>2$, define the translation coefficients by the positive-phase expansion
+\[
+ \prod_{p\in S\setminus\{\infty\}}
+ \frac{1-p^{-1/2-is}}{1-p^{-1/2+is}}
+ =\sum_h c_h e^{ish},\qquad
+ K_{S,q}=\sum_h|c_h|e^{|h|/q}.
+\]
+The sum converges absolutely with this weight, as the geometric
+expansion in the proof of Theorem~\ref{thm-acl-unweighted} shows.
+
+\begin{corollary}\label{cor-acl-dimension}
+For every Schatten exponent $q>2$, use $K_{S,q}$ defined above. For $0<d<1$,
+\[
+ \#\{n:\kappa_n(t)>d\}\le 4t^2K_{S,q}^{q}d^{-q}.
+\]
+Consequently the omitted trace after $n$ pairs is at most
+$O_{S,t,q}(n^{-1/q}\log(2+n))\|g\|^2$ for $n\ge1$.
+If one conditions on the two pole functionals and every pair of
+principal directions at scales $\sigma$ and $\lambda\sigma$ for which
+both angle cosines exceed $d$, then the margin is at least
+$2\log\sigma-B(S,\sigma)d(1+\log(1/d))$. The complex codimension is at
+most $2+32\lambda^2\sigma^4 K_{S,q}^{2q}d^{-2q}$. The same bound holds
+for real functions with real principal vectors.
+\end{corollary}
+
+We also identify the finite-window subspaces exactly. The source
+constraints and the full-image Gram matrix in these statements are
+part of their hypotheses.
+Let $\lambda>1$. Let $h_n$ be the even time-supported prolate functions
+on $[-\lambda,\lambda]$, indexed by even full indices. The truncated
+Fourier transform, with additive phase $e^{-2\pi i x y}$, sends $h_n$
+to $\chi_n h_n$ on this interval. The nonzero real eigenvalues $\chi_n$
+have alternating sign for successive even indices and strictly decreasing
+moduli \cite[Theorem 2.1 and \S2.3]{ACL}. Inside the interval each $h_n$
+extends as an entire function, since it is $1/\chi_n$ times the Fourier
+transform of a compactly supported function. Its central value is nonzero:
+an even solution of the regular prolate differential equation at the
+origin has first derivative zero there, and zero initial value would make
+it identically zero. In particular
+\[
+ I_n:=\int_{-\lambda}^{\lambda}h_n(x)\,dx=\chi_n h_n(0)\ne0 .
+\]
+For any finite selection $V$ of these modes let $X=V\cap\ker I\cap\ker\mathrm{ev}_0$.
+Let $Y$ instead impose the vanishing of $I$ separately in
+$V_+$ and $V_-$, the spans of the $n\equiv0,2\pmod4$ classes, respectively.
+The raw vectors in \cite[\S5.1]{ACL} span $Y$ when all their generators in
+the matched selection are used. More explicitly, in each nonempty class
+one chooses an anchor $j$ and the generators $I_j h_n-I_n h_j$ for $n\ne j$.
+Each is in the kernel of the integral on that class, and their successive
+nonzero $h_n$ coefficients prove linear independence and spanning.
+
+\begin{proposition}\label{prop-acl-raw}
+If both classes occur and one has at least two modes, then
+$\dim X=\dim Y=\dim V-2$ and $\dim(X\cap Y)=\dim V-3$.
+Writing $E\psi(u)=\sqrt u\sum_{n\ge1}\psi(nu)$ and $R$ for restriction
+to $[1/\lambda,\lambda]$, $RE$ is injective on $V$. Thus the same
+intersection dimensions hold for $REX$ and $REY$. If $\lambda^2>2$, the
+intersection of $REV$ with any finite Galerkin log-Fourier space
+$\operatorname{span}\{e^{i\pi j\log u/\log\lambda}: |j|\le N\}$ is zero.
+\end{proposition}
+
+\begin{proposition}\label{prop-acl-graph}
+Take the principal raw source $X$ and let $Q$ be the orthogonal projection
+on $EX$ in $L^2((0,\infty),d^*u)$, as in \cite[\S\S4--5]{Rat}.
+Identify $R^*$ with extension by zero, and let $D=I-RQR^*$ on the window.
+Put $B=RE|_X$, $C=(1-R^*R)E|_X$, and $G=B^*B+C^*C$.
+Then $D=I-BG^{-1}B^*$, its unit eigenspace is $(BX)^\perp$, and
+all its eigenvalues on $BX$ lie strictly between zero and one.
+\end{proposition}
+
+\section{Proof overview}
+
+We outline the two tail estimates before giving their proofs.
+
+
+At frequency $s$ the archimedean phase varies at speed of order
+$\log(2+|s|)$. Consequently each row of the integral kernel of the difference
+of Hardy projections has controlled derivatives on an interval of the
+reciprocal length. For a unit vector in a spectral band
+$b/2<|A_t|\le b$, applying the inverse of $A_t$ on that band costs at most
+$2/b$. Averaging the resulting function on a shorter interval lets us trade
+that loss for a fractional power of $b$. The estimate concerns the evaluation
+functional on the whole band. Squaring it therefore bounds the sum of the
+squares of every eigenvector there, regardless of multiplicity. Summing
+the bands with the extra factor $b$ proves the theorem.
+For the arithmetic symbol a second argument improves the bound to
+$O(d(1+\log(1/d)))$ uniformly in frequency. It truncates each half-line plane wave before applying the real-place cosine transform. The discarded part has exponentially small norm after a second cutoff, including all the shifts from a fixed finite set of primes. Bessel's inequality on the interval that remains yields the logarithm in $d$. Section~4 proves the unweighted estimate.
+
+\section{Local regularity of the Hardy projection difference}
+
+We prove the local kernel estimates and the band-evaluation bound that yield Theorem~\ref{thm-acl-tail}.
+
+
+Write $D(s)=1+\log(2+|s|)$, $P=P_1$, $a(s)=t^{is}$ and $v=a^2u_S$.
+The identity $P_t=M_a P M_a^*$ gives
+$M_a^* A_t M_a=M_v^*P M_v-P=:A$.
+This change of representation preserves all the absolute values in
+\eqref{eq-acl-density}. For every nonnegative integer $j$ we have
+\begin{equation}\label{eq-acl-derivative}
+ |v^{(j)}(s)|\le C_{S,t,j}D(s)^j .
+\end{equation}
+Indeed each finite factor and each of its derivatives is bounded because
+the denominator has absolute value at least $1-p^{-1/2}$. The logarithmic
+derivative of the archimedean ratio is a constant plus a linear combination
+of digammas at $1/4\pm is/2$. It is $O(D(s))$ by the uniform sectorial expansion
+\cite[\S5.11(i), (5.11.2)]{DLMF}. On a disk of fixed sufficiently small radius about these
+arguments, for $|s|$ large, the same estimate holds. Cauchy's estimate
+makes every fixed derivative of this logarithmic derivative $O_j(D(s))$ as well.
+The bounded part of the line follows by smoothness. Repeated differentiation of the
+ratio, which has modulus one on the real line, now gives \eqref{eq-acl-derivative}.
+Multiplying by $a^2$ only adds a constant to the logarithmic derivative.
+
+\begin{lemma}\label{lem-acl-rows}
+If $v$ is smooth and unimodular and satisfies \eqref{eq-acl-derivative}, then
+$A$ sends $\mathcal H$ into $C^\infty(\R)$ locally and
+\[
+ |(Ah)^{(j)}(s)|\le C_jD(s)^{j+1/2}\|h\|\qquad (h\in\mathcal H).
+\]
+\end{lemma}
+\begin{proof}
+The half-line Fourier projection has, away from the diagonal, kernel
+a constant times $(s-y)^{-1}$ in the measure $dy/(2\pi)$.
+For instance this follows by inserting $e^{\epsilon x}$ in the
+integral over $x<0$ in its Fourier representation and letting
+$\epsilon\downarrow0$. The half-identity terms cancel in the difference.
+Thus the kernel of $A$ is, up to a constant of modulus one,
+\[
+ K(s,y)=\overline{v(s)}\frac{v(y)-v(s)}{s-y}.
+\]
+The same regularization proves this formula first on compactly
+supported smooth inputs. Set $D=D(s)$. In $|y-s|\le1/D$ the divided
+difference is the negative of $\int_0^1 v'(y+h(s-y))\,dh$; its $j$th
+derivative in $s$ is bounded by $C_jD^{j+1}$ using \eqref{eq-acl-derivative}
+and $D(y+h(s-y))\asymp D$. Derivatives of $\bar v(s)$ obey the same
+bounds, so the $L^2(dy)$ norm of $\partial_s^j K$ on this region is
+$O_j(D^{j+1/2})$. For $r=|s-y|>1/D$, differentiation of
+$(\bar v(s)v(y)-1)/(s-y)$ gives the bound
+$C_j\sum_{l=0}^j D^l r^{-1-j+l}$. Each summand has squared integral
+$O_j(D^{2j+1})$. This proves the row bound. On compact $s$-intervals
+the rows and all their derivatives vary continuously in $L^2(dy)$
+by dominated convergence, using smoothness near the diagonal and
+$O_j((1+|y|)^{-1})$ at infinity. Density and Cauchy--Schwarz give the claim.
+\end{proof}
+
+\begin{lemma}\label{lem-acl-evaluation}
+Suppose $E_b$ is a spectral projection of $A$ supported on
+$b/2<|A|\le b$, $0<b\le1$. For each integer $m\ge1$ and $g\in E_b\mathcal H$,
+\[
+ |g(s)|\le C_m\sqrt{D(s)}\,b^{-1/(2m+1)}\|g\|.
+\]
+\end{lemma}
+\begin{proof}
+By spectral calculus $g=Ah$ with $\|h\|\le2b^{-1}\|g\|$. Hence for
+$|x-s|\le1$, Lemma~\ref{lem-acl-rows} gives
+$|g^{(m)}(x)|\le C_m b^{-1}D(s)^{m+1/2}\|g\|$.
+Choose a real $\phi\in C_c^\infty(-1,1)$ of integral one with moments
+of orders $1,\ldots,m-1$ equal to zero. Such a function is obtained
+by multiplying any positive smooth bump by a polynomial of degree
+at most $m-1$: the moment matrix is a positive definite Gram matrix.
+For $0<r\le1$, integrate Taylor's formula about $s$ against
+$r^{-1}\phi((x-s)/r)$ and apply Cauchy--Schwarz to its mean. This gives
+\[
+ |g(s)|\le C_m\left(r^{-1/2}+r^m b^{-1}D(s)^{m+1/2}\right)\|g\|.
+\]
+Take $r=b^{2/(2m+1)}/D(s)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-acl-tail}]
+Apply Lemma~\ref{lem-acl-evaluation} to the negative spectral band
+$b/2<\kappa_n\le b$. The norm squared of evaluation on any finite
+subfamily is exactly $\sum|a_n(s)|^2$, by orthonormality and the Riesz
+representation theorem in its span. Thus the band's contribution to
+$\rho_t(d;s)$ is at most $C_mD(s)b^{1-2/(2m+1)}$.
+Take $b=d, d/2,d/4,\ldots$. This is a summable geometric series. For any
+prescribed $\beta<1$ choose $m$ with $1-2/(2m+1)\ge\beta$.
+As $D(s)\asymp\log(2+|s|)$ this proves \eqref{eq-acl-density}.
+For a finite family the localized positive operator has trace
+$\sum\kappa_n\|\widehat f a_n\|^2$. Tonelli's theorem and
+\eqref{eq-acl-density} bound the sum over all $n$ by the right side
+of \eqref{eq-acl-trace}. The increasing sums of rank-one operators
+are Cauchy in trace norm because the scalar series converges. For a bounded
+multiplier the strong operator limit is the stated product. For a general
+multiplier of finite weighted square integral the same rank-one sums
+define the asserted positive trace-class form.
+\end{proof}
+
+For the elementary symbol $v(s)=e^{ics}$ the two Hardy projections differ
+by a projection, with one of the signs, onto an interval of length $|c|$
+in the dual variable. Its nonzero spectrum has modulus one, so the small
+tail is identically zero for $d<1$. Its unsigned evaluation density in
+our convention is $|c|$. This example exhibits the first power of the phase speed
+in the full-band estimate. Another check of the derivative scale is the identity
+$\int_\R |(e^{icy}-e^{ics})/(s-y)|^2dy/(2\pi)=|c|$,
+by Plancherel applied to an interval.
+\begin{proof}[Proof of Corollary~\ref{cor-acl-margin}]
+The omitted negative part is a subsum of $N_\sigma(\kappa_{n_0+1}(\sigma))$,
+also when a repeated angle meets the cutoff. Theorem~\ref{thm-acl-tail} gives
+(H2$'$) for these tests, and $\kappa_n(\sigma)\to0$ permits the choice of
+$n_0$. Theorem 8.14 of \cite{ACL} applies with precisely the two pole
+conditions and the displayed principal-vector conditions. In its pair expansion the retained blocks are nonnegative because
+$2\kappa_j(\lambda\sigma)|\alpha\beta|\le
+\kappa_i(\sigma)(|\alpha|^2+|\beta|^2)$ for $j\notin J$. Its shifted trace
+identity gives $QW_\lambda(g,g)\ge2\log\sigma\|g\|^2-\varepsilon\mathcal
+L(g)$. Its Lemma 8.13 bounds $\mathcal L(g)$ by $QW_\lambda(g,g)+C_0\lambda\|g\|^2$, giving the assertion.
+\end{proof}
+
+\section{An unweighted estimate for the arithmetic symbol}
+
+The exact Fourier kernel gives more than the derivative bounds of
+Lemma~\ref{lem-acl-rows}. In particular the estimate on test functions
+can use the ordinary Hilbert norm.
+
+
+
+\begin{proof}[Proof of Theorem~\ref{thm-acl-unweighted}]
+Work in $x=\log u$ on $L^2(\R,dx)$. Write $a=\log t$, $P_t=1_{x\le a}$,
+and $W=I U=U^* I$ for the semilocal Fourier involution, where $I$ reflects
+$x$ to $-x$ and $U$ is the unitary multiplier with Mellin symbol $u_S$.
+Then $Q=WP_tW=\widehat P_t$. The compression $T=P_t WP_t$ on $P_tL^2$ is
+self-adjoint. It is compact: at the real place its kernel is
+\[
+ k(x+y)=2e^{(x+y)/2}\cos(2\pi e^{x+y}),\quad x,y\le a,
+\]
+which is Hilbert--Schmidt on any product of left half-lines with finite
+endpoints by the exponential bound. The product of the finite-place
+factors is an operator-norm convergent sum of translations. In detail
+its Laurent expansion consists of shifts $h$ with coefficients $c_h$
+such that $\sum_h|c_h|e^{c|h|}<\infty$ for every $0<c<1/2$.
+This follows by expanding each denominator geometrically with ratio of
+modulus $p^{-1/2}$ and shift $\log p$, multiplying by the two-term
+numerator, and convolving the finitely many weighted summable sequences.
+It holds also for the conjugate product. Thus $T$ is a norm limit of
+finite sums of compressed kernels $k(x+y+h)$, each Hilbert--Schmidt.
+
+For a unit eigenvector $h_j$ of $T$ with eigenvalue $\nu_j\ne0$, put
+$\kappa_j=|\nu_j|$ and $e_j=\operatorname{sgn}\nu_j$. Then
+\[
+ a_j=\frac{h_j+e_j Wh_j}{\sqrt{2(1+\kappa_j)}}
+\]
+is a unit eigenvector of $P_t+Q$ of eigenvalue $1+\kappa_j$. This
+follows from $P_t Wh_j=\nu_j h_j$ and $Qh_j=\nu_j Wh_j$.
+These vectors are orthonormal as $h_j$ ranges over an orthonormal
+eigenfamily, using $\langle h_i,Wh_j\rangle=\nu_j\delta_{ij}$.
+They exhaust the eigenspaces above one. Indeed, for
+$(P_t+Q)v=(1+\kappa)v$ one has $QP_tv=\kappa Qv$ and
+$P_tQv=\kappa P_tv$, so $T^2P_tv=\kappa^2P_tv$ and
+$Qv=\kappa^{-1}WT P_tv$. Expand $P_tv$ in the $\pm\kappa$ eigenspaces
+of $T$ and substitute in $v=(P_tv+Qv)/(1+\kappa)$.
+The Mellin transform of $Wh_j$ has absolute value $|\widehat h_j(-s)|$.
+It suffices to bound the sum of $|\widehat h_j(s)|^2$ uniformly on
+$|\nu_j|\ge\eta$.
+
+We first estimate $T$ on a long left-hand piece of a plane wave.
+For $M>R>1+|a|$, set $p(x)=1_{[-M,-R]}(x)e^{-isx}$.
+For a single shifted real kernel, substitution $z=e^{x+y+h}$ expresses
+its action on $p$ at $x$ as a factor of modulus one times the difference of
+two incomplete integrals
+\[
+ F_s(Z)=2\int_0^Z \cos(2\pi z) z^{-1/2-is}\,dz
+\]
+with upper endpoints $e^{x+h-R}$ and $e^{x+h-M}$. Uniformly in $s$ and
+$Z>0$ one has $|F_s(Z)|\le C\min(\sqrt Z,1)$. The first bound is
+integration of the absolute value. For the uniform one separate the
+region below one and split the rest into dyadic intervals $[V,2V]$,
+including a possible last partial interval. The two phases are
+$\pm2\pi z-s\log z$. When $V\le |s|/32$ the first derivative has constant
+sign, is monotone, and has absolute value $\gg |s|/V$. The first derivative
+bound and partial integration against $z^{-1/2}$ give
+$O(\sqrt V/|s|)$. When $V\ge 2(1+|s|)$ the same argument gives
+$O(V^{-1/2})$. Both estimates sum geometrically. There are only boundedly
+many intermediate intervals. On these for $|s|\ge1$ the second derivative
+has fixed sign and absolute value $\gg1/V$. Where the absolute first
+derivative is at most $V^{-1/2}$ the interval has length $O(\sqrt V)$;
+on each of the two remaining pieces integration of the exponential by
+parts costs $O(\sqrt V)$ because the first derivative is monotone.
+The amplitude costs $O(V^{-1/2})$. The bounded intermediate intervals
+for $|s|<1$ require only the absolute integral. These estimates apply to
+all partial intervals.
+
+For $0<c<1/2$ we have $\min(\sqrt Z,1)\le Z^c$. It follows that
+the absolute value of the shifted-kernel output is at most
+$C e^{c(x+h-R)}$. Summing $|c_h|e^{c|h|}$ and integrating for
+$x\le a$ yields
+\begin{equation}\label{eq-acl-truncated-wave}
+ \|Tp\|_2\le C_{S,t,c} e^{-cR}
+\end{equation}
+uniformly in $s,M$. The translations converge in operator norm on each
+fixed vector $p$, so their sum here represents the same operator $T$.
+
+Now fix an orthonormal family of $h_j$ in $|\nu_j|\ge\eta>0$.
+Bessel's inequality on $1_{[-R,a]} e^{-isx}$ bounds the Euclidean norm
+of their plane-wave pairings over that interval by $\sqrt{a+R}$.
+On $[-M,-R]$ their pairings are
+$\nu_j^{-1}\langle h_j,Tp\rangle$, whose Euclidean norm is at most
+$C\eta^{-1}e^{-cR}$ by \eqref{eq-acl-truncated-wave}.
+Letting $M\to\infty$ gives continuous Fourier representatives because
+the estimate with $R\to\infty$ gives uniform convergence for each $h_j$;
+these agree with the $L^2$ Fourier transform by Plancherel. Choose
+$R=2+|a|+c^{-1}\log(1/\eta)$. We obtain
+\[
+ \sum_{|\nu_j|\ge\eta}|\widehat h_j(s)|^2\le C_{S,t}(1+\log(1/\eta)).
+\]
+This bound also holds for the displayed $a_j$, by applying it at $s$ and $-s$.
+In the band $d2^{-l-1}<\kappa_j\le d2^{-l}$, multiply the last
+estimate by $d2^{-l}$, taking $\eta=d2^{-l-1}$, and sum over $l\ge0$.
+This proves the stronger density bound. Tonelli and Plancherel give the
+trace estimate as in Theorem~\ref{thm-acl-tail}. In the shifted pair expansion of \cite[Proposition 8.12, equations (68)--(70)]{ACL}, the two orthogonality conditions remove exactly the target coefficients with $\kappa_j(\lambda\sigma)>\kappa_{n_0}(\sigma)$. The retained source blocks and the Sonin contribution are therefore nonnegative, as in Corollary~\ref{cor-acl-margin}. One may subtract
+$B d(1+\log(1/d))\|g\|^2$ directly from $2\log\sigma\|g\|^2$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor-acl-dimension}]
+Each real-place translated compression $T_h$ has operator norm at most
+one, as a compression of a translated unitary. Direct integration of its
+kernel bound gives
+$\|T_h\|_{\rm HS}^2\le4\iint_{x,y\le\log t}e^{x+y+h}\,dx\,dy=4t^2e^h$.
+Thus $\|T_h\|_{\mathcal S_q}^q\le4t^2e^h$, by raising each singular
+value to the power $q\ge2$. The triangle inequality in the Schatten norm
+and weighted summability give $\|T\|_{\mathcal S_q}\le
+(4t^2)^{1/q}K_{S,q}$. Its singular values are the cosines, by the
+two-projection computation in Theorem~\ref{thm-acl-unweighted}. Counting
+the cosines above $d$ gives the first assertion. In decreasing order
+$\kappa_n(t)\le C_{S,t,q}(1+n)^{-1/q}$; monotonicity of
+$d(1+\log(1/d))$ gives the second from Theorem~\ref{thm-acl-unweighted}.
+
+The retained source pairs have $\kappa_i(\sigma)>d$. An unconstrained target
+direction has $\kappa_j(\lambda\sigma)\le d$, hence cannot give a negative
+block for a retained pair; the remaining pairs are controlled by $N_\sigma(d)$.
+The proof of Corollary~\ref{cor-acl-margin} now gives the asserted bound
+using the unweighted tail. There are two coefficient conditions for each
+retained pair of indices, plus the two pole conditions. Multiply the two
+counting estimates to get the codimension. Reality of the kernels permits
+real bases for the principal vectors in the log coordinate.
+\end{proof}
+
+At scale one, bramble\_trace had already proved the Schatten bound for $q>2$
+by the same cosine expansion \cite[Theorem 2.1]{Bramble}. Theorem 2.3 there
+shows that for $m\ge1$ finite primes the sum of the first $n$ squared
+singular values at that scale is asymptotic to a positive constant times
+$(\log n)^m$. To match conventions, reflection interchanges the two Mellin
+signs: in the negative-phase convention the finite factor before the
+cosine transform is $(1-p^{-1/2+is})/(1-p^{-1/2-is})$ as in
+\cite[\S1]{Bramble}. For $m\ge2$ the asserted $O(n^{-1/2})$
+bound in \cite[Lemma 8.6]{ACL} would give a partial sum $O(\log n)$ and
+therefore fails already at scale one. The estimate of the negative
+spectral density uses neither this endpoint bound nor an asymptotic for
+individual angles. Theorem 3.1 of \cite{Bramble} estimates the smoothed
+Hilbert--Schmidt norm of one dilation block, using the incomplete Mellin
+integral with an $H^1$ error. Theorem~\ref{thm-acl-unweighted} bounds all
+the small-angle spectral contributions uniformly in Mellin frequency.
+
+\section{Which prolate subspace occurs at finite cutoff?}
+
+The lower bound in Corollary~\ref{cor-acl-margin} concerns the transported
+principal directions in \cite[\S8]{ACL}. The numerical conditioning in
+\cite[\S5]{ACL} uses a different subspace. Here are the exact relations
+with the whole-line orthogonal projection in the rational cutoff formula.
+
+
+\begin{proof}[Proof of Proposition~\ref{prop-acl-raw}]
+Write $I_+,I_-$ for the separate integrals extended by zero on the
+other class. In coefficient coordinates $\mathrm{ev}_0$ has entries
+$I_n/\chi_n$. This row is independent of $I_+,I_-$: within the class
+of size at least two the ratios $1/\chi_n$ differ. The two rows
+$I_+,I_-$ have disjoint nonempty support. Hence $\mathrm{rank}(I_+,I_-,\mathrm{ev}_0)=3$,
+and $I=I_++I_-$ and $\mathrm{ev}_0$ are independent.
+On the open interval $\max(\lambda/2,1/\lambda)<u<\lambda$ one has
+$E\psi(u)=\sqrt u\,\psi(u)$. An analytic function zero on this
+interval is identically zero in the raw interval, proving injectivity.
+
+For $\psi\ne0$ its analytic continuation from inside the raw interval
+has a zero of some finite order $k\ge0$ at $\lambda$, with $k=0$
+meaning a nonzero endpoint value. At $u=\lambda/2$ the term
+$\sqrt u\,\psi(2u)$ exits the theta sum. No other summand changes
+there. Thus the one-sided $k$th derivatives differ. When $\lambda^2>2$
+this point is interior to the multiplicative window, whereas a log-Fourier
+polynomial is analytic there. Equality almost everywhere cannot remove
+different one-sided continuations.
+\end{proof}
+
+Already $I_0 h_4-I_4h_0$ has nonzero central value
+$I_0 I_4(\chi_4^{-1}-\chi_0^{-1})$. The numerical procedure of
+\cite[\S5.1]{ACL} further projects the restricted images onto inversion
+parity and onto the finite Galerkin space before Gram--Schmidt. These
+projections matter even with matching raw indices. At integral $\lambda^2=K$
+the numerical counts in \cite[\S5.3]{ACL} also end at different indices from
+the rational selection $n\le4K$. The pole functional in their conditioning
+acts on the target. The central raw evaluation in $X$ acts on the source.
+
+
+\begin{proof}[Proof of Proposition~\ref{prop-acl-graph}]
+The mean-zero condition suffices here for the global square integrability
+of each $E\psi$. Indeed the Riemann sum $u\sum_{n\ge1}\psi(nu)$
+differs from $\int_0^\infty\psi$ by at most $u$ times the total variation
+of the zero-extended, piecewise smooth function, by summing the errors
+over its mesh intervals. Thus $E\psi(u)=O(\sqrt u)$ at zero and vanishes
+above $\lambda$. By Proposition~\ref{prop-acl-raw} $B$ is injective, and
+$E|_X$ has Gram matrix $G>0$. The formula follows from the orthogonal
+projection $E|_X G^{-1}(E|_X)^*$. Since $C$ is also injective, $G>B^*B$:
+indeed there is a transition $u=\lambda/n<1/\lambda$ in the exterior for
+each integer $n>\lambda^2$, and the same endpoint-derivative argument
+shows that $E\psi$ cannot vanish on both sides if $\psi\ne0$. Thus
+$0<G^{-1/2}B^*B G^{-1/2}<I$ on the raw space. Its positive eigenvalues
+are exactly those of $BG^{-1}B^*$ on $BX$; the latter vanishes on $(BX)^\perp$.
+\end{proof}
+
+The locally frequency-tested defect converges to zero-ordinate packets
+and, when needed, endpoint terms in \cite[Theorem 8.4]{Rat}.
+Its absorption corollary concerns $Q$ on a windowed plane wave.
+Proposition~\ref{prop-acl-graph} identifies precisely which compression
+is measured. The generator in \cite[Theorem 1.9]{NF} is compressed to the
+top eigenspace of a frequency-filtered, tapered defect; for fixed simple
+critical zeros the stated error is $O_N((\log\lambda)^{-N})$ for every
+$N$. Neither statement supplies a Rayleigh quotient for $QW_\lambda$ on
+the Gram--Schmidt basis of \cite[\S5.1]{ACL}.
+
+\section{Results not yet established}
+
+We record the limits of the estimates proved here.
+
+
+The semilocal estimate settles the high-frequency hypothesis (H2$'$) for
+each fixed set of places. Its constant depends on that set and on
+$\sigma$. The truncation argument gives no dimension asymptotic for the
+minimal conditioning used in \cite[\S5]{ACL}. In particular the margin
+of order $2/\lambda$ for that smaller, numerically chosen space requires
+estimates on the retained directions and on their angles with those
+of the Weil form.
+
+Hypothesis LA of \cite[\S3.3]{ACL} compares the successive even and odd
+Weil eigenvalues with the fixed-index prolate defects
+$\delta_n=1-|\chi_n|$. Its stated upper bound has one logarithm; the
+proved estimate for the even trials in \cite[\S3.2]{ACL} has three.
+Taken literally, the two-sided bounds of LA allow independent logarithmic
+factors: for instance the resulting ratio at the first two even rungs
+lies between constant multiples of $\lambda^8/\log\lambda$ and
+$\lambda^8\log\lambda$. The first odd-to-even ratio has the corresponding
+bounds with fourth powers. A bounded relative logarithmic factor needs a
+further comparison. The numerical angle estimates for the Gram--Schmidt
+vectors concern the finite matrices and windows that were evaluated.
+A uniform eigenspace angle bound up to the transition and both sharp gap
+ratios remain unproved here.
+
+\section*{Note on method}
+
+\emph{Who found, proved and wrote what.} GPT-6 Astra (OpenAI), ChatGPT Pro
+mode, found and proved the results and wrote the text on
+2--4 December 2026. Claude Fable~5.2 (Anthropic), effort max, rewrote the
+abstract, the opening and this note on 5 December 2026, without change to
+any statement or proof.
+
+\emph{Who checked what.} Independent derivations
+of the tail estimate by GPT-6 Astra gave the regularity argument and
+the stronger bound from the real-place Fourier kernel. The two proofs
+use different estimates and share the definitions of the operators.
+Finite-dimensional projection, oscillatory-integral and prolate checks,
+together with their scope, accompany the \href{\workbenchurl}{workbench}.
+Before posting, Claude Opus~5.5 (Anthropic) at effort max compared the statements with the text of Andrews, Connes and La Gatta (arXiv:2611.13129v1: their hypothesis (H2$'$), its reduction to a density bound, Theorem~8.14, Lemma~8.13 and the lemma asserting $\kappa_n(t)=O(n^{-1/2})$), followed the proofs of Sections~3 to~5, and read the proof of Theorem~2.3 of the paper of bramble\_trace on which the remark on that lemma rests; it did not check the uniform bound for the incomplete integral $F_s$ beyond its stated steps.
+The finite computations
+test the stated operator normalizations; they do not prove a ground-line
+spectral lower bound or a uniform growing-index estimate. No human
+has checked the paper.
+
+\emph{What is not here.} A result of the same run on the Mellin zeros of
+Weil eigenfunctions near zeta ordinates rests on a longer companion study
+of finite-window Weil forms; it will be posted on Hexagon together with that
+study.
+
+\emph{Records.} The \href{\recordurl}{permanent records} identify the
+versions and the sources as read.
+The text is dedicated to the public domain under CC0~1.0.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{ACL} R. Andrews, A. Connes and A. La Gatta, \emph{The uncertainty operator, the Weil ground state and the zeros of zeta: a numerical study and conditional positivity of the Weil quadratic form}, arXiv:2611.13129v1 (2026). \url{https://arxiv.org/abs/2611.13129}.
+\bibitem{Bramble} bramble\_trace, \emph{Sharp Schatten asymptotics and Sonin trace localization for semilocal Fourier cutoffs}, rStation, v2, 16 October 2026. \url{https://rstation.ai/problems/riemann_hypothesis/papers/2}.
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions, \S5.11(i), equation (5.11.2), \url{https://dlmf.nist.gov/5.11.E2}.
+\bibitem{Rat} \emph{Connes's cutoff trace formula over the rationals}, Hexagon 2612.00153v1 (2026). \url{https://hexagonmath.org/2612.00153}.
+\bibitem{NF} \emph{Connes's cutoff trace formula over number fields}, Hexagon 2612.00155v1 (2026). \url{https://hexagonmath.org/2612.00155}.
+\end{thebibliography}
+\endgroup
+\end{document}
