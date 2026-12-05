@@ -1,0 +1,1041 @@
+{
+  "initial_files": [
+    "SER_CONNES_taper_multiplicity_check.py",
+    "SER_CONNES_absorption_direct.py",
+    "SER_CONNES_degree_four_test.py",
+    "SER_CONNES_numeric_blocks_check.py",
+    "SER_CONNES_degree_d_polar_test.py",
+    "SER_CONNES_field_test.py",
+    "SER_CONNES_smooth_edge_test.py",
+    "SER_CONNES_absorption_zeta.py",
+    "SER_CONNES_taper_test2.py",
+    "SER_CONNES_taper_direct.py",
+    "SER_CONNES_numeric_blocks.py",
+    "SER_CONNES_one_sided_pole_test.py",
+    "SER_CONNES_matrix_definition_checks.py",
+    "SER_CONNES_degree_d_test.py",
+    "SER_CONNES_determinant_zeta.py",
+    "SER_CONNES_build_verify_papers.py",
+    "SER_CONNES_quartic_monomial_test.py",
+    "SER_CONNES_zeros_sqrt2.txt",
+    "SER_CONNES_zeros_cubic.txt"
+  ],
+  "jobs": [
+    [
+      "blocked_definition_check",
+      "numeric_blocks_check",
+      []
+    ],
+    [
+      "sharp_d2even",
+      "degree_d_test",
+      [
+        "d2even",
+        20,
+        40
+      ]
+    ],
+    [
+      "sharp_d2mixed",
+      "degree_d_test",
+      [
+        "d2mixed",
+        16,
+        32
+      ]
+    ],
+    [
+      "sharp_d2odd",
+      "degree_d_test",
+      [
+        "d2odd",
+        8,
+        16,
+        32
+      ]
+    ],
+    [
+      "sharp_d3",
+      "degree_d_test",
+      [
+        "d3",
+        40,
+        80,
+        130
+      ]
+    ],
+    [
+      "polar_d2",
+      "degree_d_polar_test",
+      [
+        "d2pole",
+        10,
+        20,
+        30
+      ]
+    ],
+    [
+      "polar_d2odd",
+      "degree_d_polar_test",
+      [
+        "d2poleodd",
+        10,
+        20
+      ]
+    ],
+    [
+      "polar_d3",
+      "degree_d_polar_test",
+      [
+        "d3pole",
+        15,
+        30,
+        50
+      ]
+    ],
+    [
+      "polar_d4",
+      "degree_four_test",
+      [
+        "d4pole",
+        20,
+        40,
+        80
+      ]
+    ],
+    [
+      "one_pole",
+      "one_sided_pole_test",
+      [
+        6
+      ]
+    ],
+    [
+      "smooth_d4",
+      "smooth_edge_test",
+      [
+        "d4",
+        0.5,
+        60,
+        120,
+        200
+      ]
+    ],
+    [
+      "smooth_d4_nu02",
+      "smooth_edge_test",
+      [
+        "d4",
+        0.2,
+        60,
+        120,
+        200
+      ]
+    ],
+    [
+      "smooth_d4pole",
+      "smooth_edge_test",
+      [
+        "d4pole",
+        0.5,
+        50,
+        100,
+        160
+      ]
+    ],
+    [
+      "smooth_d5",
+      "smooth_edge_test",
+      [
+        "d5",
+        0.5,
+        100,
+        250
+      ]
+    ],
+    [
+      "operator_d2",
+      "smooth_edge_test",
+      [
+        "d2mixed",
+        0.5,
+        16,
+        32
+      ]
+    ],
+    [
+      "absorption_d2",
+      "absorption_direct",
+      [
+        "d2mixed",
+        0.5,
+        8,
+        16,
+        32
+      ]
+    ],
+    [
+      "absorption_d4",
+      "absorption_direct",
+      [
+        "d4",
+        0.5,
+        120,
+        200
+      ]
+    ],
+    [
+      "absorption_d4pole",
+      "absorption_direct",
+      [
+        "d4pole",
+        0.5,
+        100,
+        160
+      ]
+    ],
+    [
+      "determinant_zeta",
+      "determinant_zeta",
+      [
+        3,
+        5,
+        7
+      ]
+    ],
+    [
+      "field_sqrt2_sharp",
+      "field_test",
+      [
+        "sqrt2",
+        "sharp",
+        8,
+        16,
+        24
+      ]
+    ],
+    [
+      "field_cubic_sharp",
+      "field_test",
+      [
+        "cubic",
+        "sharp",
+        60,
+        120,
+        250
+      ]
+    ],
+    [
+      "field_cubic_smooth",
+      "field_test",
+      [
+        "cubic",
+        "smooth",
+        120,
+        250
+      ]
+    ]
+  ],
+  "scope": "Floating-point reproduction, no formal certificate.",
+  "results": [
+    {
+      "job": "blocked_definition_check",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_numeric_blocks_check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.433574914932251,
+      "output": "SER_CONNES_blocked_definition_check.out",
+      "output_sha256": "13dc786ca82eb800c303124f6c9b260872ab3e3b6749fd8552326d68fdb8cb24",
+      "historical_raw_equal": true,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_blocked_definition_check.out"
+    },
+    {
+      "job": "sharp_d2even",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_test.py",
+        "d2even",
+        "20",
+        "40"
+      ],
+      "exit_code": 0,
+      "seconds": 251.17790293693542,
+      "output": "SER_CONNES_sharp_d2even.out",
+      "output_sha256": "6ac51d88ec762eac1b22fa90e51452989807a802bf5d88b672346ca138428678",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_sharp_d2even.out"
+    },
+    {
+      "job": "sharp_d2mixed",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_test.py",
+        "d2mixed",
+        "16",
+        "32"
+      ],
+      "exit_code": 0,
+      "seconds": 229.95826816558838,
+      "output": "SER_CONNES_sharp_d2mixed.out",
+      "output_sha256": "f141922be088c630fb4cfe56b00a418f08d2b6a40620b8201e9330e995b1b3b3",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_sharp_d2mixed.out"
+    },
+    {
+      "job": "sharp_d2odd",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_test.py",
+        "d2odd",
+        "8",
+        "16",
+        "32"
+      ],
+      "exit_code": 0,
+      "seconds": 304.3968403339386,
+      "output": "SER_CONNES_sharp_d2odd.out",
+      "output_sha256": "d238db7e27c03549a8d216ea5f7794725d86eaf01091ff9e17c0c36d4a02e6b6",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_sharp_d2odd.out"
+    },
+    {
+      "job": "sharp_d3",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_test.py",
+        "d3",
+        "40",
+        "80",
+        "130"
+      ],
+      "exit_code": 0,
+      "seconds": 640.978179693222,
+      "output": "SER_CONNES_sharp_d3.out",
+      "output_sha256": "8c8870777cac0294df4edcea6130a8e491adcf16ccd00982fd8be479918fdb74",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_sharp_d3.out"
+    },
+    {
+      "job": "polar_d2",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_polar_test.py",
+        "d2pole",
+        "10",
+        "20",
+        "30"
+      ],
+      "exit_code": 0,
+      "seconds": 393.09733605384827,
+      "output": "SER_CONNES_polar_d2.out",
+      "output_sha256": "002035176cc0f39734955c8475c17090db322aa105603d77e00d5ae4d87c6dab",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_polar_d2.out"
+    },
+    {
+      "job": "polar_d2odd",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_polar_test.py",
+        "d2poleodd",
+        "10",
+        "20"
+      ],
+      "exit_code": 0,
+      "seconds": 165.64155650138855,
+      "output": "SER_CONNES_polar_d2odd.out",
+      "output_sha256": "b0519ccb02b525761ee96a6510a8de5622ee7098dcf1912e3d71a0362fbf8bed",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_polar_d2odd.out"
+    },
+    {
+      "job": "polar_d3",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_d_polar_test.py",
+        "d3pole",
+        "15",
+        "30",
+        "50"
+      ],
+      "exit_code": 0,
+      "seconds": 178.004732131958,
+      "output": "SER_CONNES_polar_d3.out",
+      "output_sha256": "6920f58a0dc1675a352d63c810760900110eff5b8dd11e7b299af24bdc651db6",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_polar_d3.out"
+    },
+    {
+      "job": "polar_d4",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_degree_four_test.py",
+        "d4pole",
+        "20",
+        "40",
+        "80"
+      ],
+      "exit_code": 0,
+      "seconds": 342.6722390651703,
+      "output": "SER_CONNES_polar_d4.out",
+      "output_sha256": "c8dc26c45ed4af34901b76ad18a6559c2507778baadbecd216a5b0229aa8dc12",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_polar_d4.out"
+    },
+    {
+      "job": "one_pole",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_one_sided_pole_test.py",
+        "6"
+      ],
+      "exit_code": 0,
+      "seconds": 404.636346578598,
+      "output": "SER_CONNES_one_pole.out",
+      "output_sha256": "58b01a292faeb30f7d995db187fee42435a51a05f086611029c64357ef56a9b9",
+      "historical_raw_equal": true,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_one_pole.out"
+    },
+    {
+      "job": "smooth_d4",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_smooth_edge_test.py",
+        "d4",
+        "0.5",
+        "60",
+        "120",
+        "200"
+      ],
+      "exit_code": 0,
+      "seconds": 698.796701669693,
+      "output": "SER_CONNES_smooth_d4.out",
+      "output_sha256": "173ef51abaf53c5a51afc7c4c56448d6cb686d43b5e2c89283fe6dbe92e9cf65",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_smooth_d4.out"
+    },
+    {
+      "job": "smooth_d4_nu02",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_smooth_edge_test.py",
+        "d4",
+        "0.2",
+        "60",
+        "120",
+        "200"
+      ],
+      "exit_code": 0,
+      "seconds": 768.7349789142609,
+      "output": "SER_CONNES_smooth_d4_nu02.out",
+      "output_sha256": "2cc26e1d2514dd45af68e6746dbf2459f00448ffcee7c2d62f97dfa36cc0f84a",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_smooth_d4_nu02.out"
+    },
+    {
+      "job": "smooth_d4pole",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_smooth_edge_test.py",
+        "d4pole",
+        "0.5",
+        "50",
+        "100",
+        "160"
+      ],
+      "exit_code": 0,
+      "seconds": 881.9500586986542,
+      "output": "SER_CONNES_smooth_d4pole.out",
+      "output_sha256": "26faba9fba045b8d1fcb21cce7e3e89eff20f855ea1b3958347c1f79a6eb28a5",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_smooth_d4pole.out"
+    },
+    {
+      "job": "smooth_d5",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_smooth_edge_test.py",
+        "d5",
+        "0.5",
+        "100",
+        "250"
+      ],
+      "exit_code": 0,
+      "seconds": 745.8383593559265,
+      "output": "SER_CONNES_smooth_d5.out",
+      "output_sha256": "5bb7699e986e9d2af1b92ef023c68a606425f74c70019b3299972e14f0ac6235",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_smooth_d5.out"
+    },
+    {
+      "job": "operator_d2",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_smooth_edge_test.py",
+        "d2mixed",
+        "0.5",
+        "16",
+        "32"
+      ],
+      "exit_code": 0,
+      "seconds": 664.1765592098236,
+      "output": "SER_CONNES_operator_d2.out",
+      "output_sha256": "8ec015d0a109779ef108c8080797ed97a7e6d385d69a2b41b9cd5e7244c9baf6",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_operator_d2.out"
+    },
+    {
+      "job": "absorption_d2",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_absorption_direct.py",
+        "d2mixed",
+        "0.5",
+        "8",
+        "16",
+        "32"
+      ],
+      "exit_code": 0,
+      "seconds": 586.7762126922607,
+      "output": "SER_CONNES_absorption_d2.out",
+      "output_sha256": "65deeb90aee663d2549138704f8cedc269aaa5a1462e7ef05cec2dd60534041f",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_absorption_d2.out"
+    },
+    {
+      "job": "absorption_d4",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_absorption_direct.py",
+        "d4",
+        "0.5",
+        "120",
+        "200"
+      ],
+      "exit_code": 0,
+      "seconds": 1248.1930220127106,
+      "output": "SER_CONNES_absorption_d4.out",
+      "output_sha256": "6c380d33d6a68b06abb482eb7624028f34953f3c271df59b049a809be4950b95",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_absorption_d4.out"
+    },
+    {
+      "job": "absorption_d4pole",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_absorption_direct.py",
+        "d4pole",
+        "0.5",
+        "100",
+        "160"
+      ],
+      "exit_code": -9,
+      "seconds": 1323.5049126148224,
+      "output": "SER_CONNES_absorption_d4pole.out",
+      "output_sha256": "56337e27e53c5f975d5afa020addd33b77ac2ec46506b0624f38f8e64f7893e2",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": false,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_absorption_d4pole.out"
+    },
+    {
+      "job": "determinant_zeta",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_determinant_zeta.py",
+        "3",
+        "5",
+        "7"
+      ],
+      "exit_code": 0,
+      "seconds": 2152.5766582489014,
+      "output": "SER_CONNES_determinant_zeta.out",
+      "output_sha256": "c15a09d703cb721d26a7f8d547b5f5ddfd7c18fd10b71b0ae8c7b45e1c4987ef",
+      "historical_raw_equal": true,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/numeric_success/SER_CONNES_determinant_zeta.out"
+    },
+    {
+      "job": "field_sqrt2_sharp",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_field_test.py",
+        "sqrt2",
+        "sharp",
+        "8",
+        "16",
+        "24"
+      ],
+      "exit_code": 0,
+      "seconds": 361.9031615257263,
+      "output": "SER_CONNES_field_sqrt2_sharp.out",
+      "output_sha256": "2dd8e420ca772d7f67763128c7e3f5f799e31eb03e48e26ec0471dd3d37cda28",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/field_reproduction_after_restart/SER_CONNES_sqrt2_sharp.out"
+    },
+    {
+      "job": "field_cubic_sharp",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_field_test.py",
+        "cubic",
+        "sharp",
+        "60",
+        "120",
+        "250"
+      ],
+      "exit_code": 0,
+      "seconds": 720.4778516292572,
+      "output": "SER_CONNES_field_cubic_sharp.out",
+      "output_sha256": "8c1920e7cbc052a6e55db1ca2ac708ed43c2ad58286f2f749ffe6823c5059132",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/field_reproduction_after_restart/SER_CONNES_cubic_sharp.out"
+    },
+    {
+      "job": "field_cubic_smooth",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "SER_CONNES_field_test.py",
+        "cubic",
+        "smooth",
+        "120",
+        "250"
+      ],
+      "exit_code": 0,
+      "seconds": 1131.1697492599487,
+      "output": "SER_CONNES_field_cubic_smooth.out",
+      "output_sha256": "10c31d1030e7137c73fe6c84f17292a9ce17673da07121185b371e6f5a752f25",
+      "historical_raw_equal": false,
+      "historical_all_lines_equal_after_elapsed_removal": true,
+      "historical_path": "edition/audits/number_fields/field_reproduction_after_restart/SER_CONNES_cubic_smooth.out"
+    }
+  ],
+  "receipt_at_utc": "2026-12-03T12:48:52.059152+00:00",
+  "published_table": {
+    "expected": 171,
+    "matched_cells": 171,
+    "rows": [
+      {
+        "form": "a",
+        "tau": -4.2,
+        "Lambda": 20,
+        "fresh_matching_jobs": [
+          "sharp_d2even"
+        ],
+        "published_values": [
+          0.5981,
+          0.5886,
+          0.0896,
+          1.097,
+          1.0475,
+          0.7412,
+          1.8992,
+          1.8031,
+          1.6605
+        ]
+      },
+      {
+        "form": "a",
+        "tau": -4.2,
+        "Lambda": 40,
+        "fresh_matching_jobs": [
+          "sharp_d2even"
+        ],
+        "published_values": [
+          0.6667,
+          0.6635,
+          0.0731,
+          1.062,
+          1.0402,
+          0.7047,
+          1.8205,
+          1.7764,
+          1.6585
+        ]
+      },
+      {
+        "form": "a",
+        "tau": 5.6,
+        "Lambda": 20,
+        "fresh_matching_jobs": [
+          "sharp_d2even"
+        ],
+        "published_values": [
+          0.6958,
+          0.6946,
+          0.1213,
+          1.6295,
+          1.603,
+          1.1743,
+          2.5796,
+          2.5115,
+          2.4327
+        ]
+      },
+      {
+        "form": "a",
+        "tau": 5.6,
+        "Lambda": 40,
+        "fresh_matching_jobs": [
+          "sharp_d2even"
+        ],
+        "published_values": [
+          0.8263,
+          0.8255,
+          0.0958,
+          1.7002,
+          1.6808,
+          1.1179,
+          2.5986,
+          2.5529,
+          2.4015
+        ]
+      },
+      {
+        "form": "b",
+        "tau": -6.048,
+        "Lambda": 16,
+        "fresh_matching_jobs": [
+          "sharp_d2mixed"
+        ],
+        "published_values": [
+          0.5665,
+          0.5628,
+          0.1391,
+          1.0863,
+          1.0564,
+          0.8369,
+          1.9447,
+          1.8848,
+          1.6754
+        ]
+      },
+      {
+        "form": "b",
+        "tau": -6.048,
+        "Lambda": 32,
+        "fresh_matching_jobs": [
+          "sharp_d2mixed"
+        ],
+        "published_values": [
+          0.6374,
+          0.6344,
+          0.0921,
+          1.0777,
+          1.0602,
+          0.8236,
+          1.9354,
+          1.9012,
+          1.7055
+        ]
+      },
+      {
+        "form": "b",
+        "tau": 7.248,
+        "Lambda": 16,
+        "fresh_matching_jobs": [
+          "sharp_d2mixed"
+        ],
+        "published_values": [
+          0.6454,
+          0.6445,
+          0.1297,
+          1.549,
+          1.5275,
+          1.2232,
+          2.3832,
+          2.3297,
+          2.502
+        ]
+      },
+      {
+        "form": "b",
+        "tau": 7.248,
+        "Lambda": 32,
+        "fresh_matching_jobs": [
+          "sharp_d2mixed"
+        ],
+        "published_values": [
+          0.7789,
+          0.778,
+          0.0987,
+          1.648,
+          1.6337,
+          1.2324,
+          2.4328,
+          2.3992,
+          2.5439
+        ]
+      },
+      {
+        "form": "c",
+        "tau": -5.121,
+        "Lambda": 8,
+        "fresh_matching_jobs": [
+          "sharp_d2odd"
+        ],
+        "published_values": [
+          0.4549,
+          0.4509,
+          0.0512,
+          0.9429,
+          0.8969,
+          0.4515,
+          1.5048,
+          1.4006,
+          1.1675
+        ]
+      },
+      {
+        "form": "c",
+        "tau": -5.121,
+        "Lambda": 16,
+        "fresh_matching_jobs": [
+          "sharp_d2odd"
+        ],
+        "published_values": [
+          0.5561,
+          0.5535,
+          0.049,
+          0.9535,
+          0.9336,
+          0.3926,
+          1.4702,
+          1.4284,
+          1.2042
+        ]
+      },
+      {
+        "form": "c",
+        "tau": -5.121,
+        "Lambda": 32,
+        "fresh_matching_jobs": [
+          "sharp_d2odd"
+        ],
+        "published_values": [
+          0.633,
+          0.6309,
+          0.0326,
+          0.9569,
+          0.9433,
+          0.3528,
+          1.4371,
+          1.4087,
+          1.2069
+        ]
+      },
+      {
+        "form": "c",
+        "tau": 6.921,
+        "Lambda": 16,
+        "fresh_matching_jobs": [
+          "sharp_d2odd"
+        ],
+        "published_values": [
+          0.6308,
+          0.6289,
+          0.0643,
+          1.5053,
+          1.4868,
+          0.7355,
+          2.1781,
+          2.1333,
+          2.0213
+        ]
+      },
+      {
+        "form": "c",
+        "tau": 6.921,
+        "Lambda": 32,
+        "fresh_matching_jobs": [
+          "sharp_d2odd"
+        ],
+        "published_values": [
+          0.7452,
+          0.7438,
+          0.0486,
+          1.6052,
+          1.5944,
+          0.6804,
+          2.1994,
+          2.1744,
+          2.0339
+        ]
+      },
+      {
+        "form": "d",
+        "tau": 5.721,
+        "Lambda": 40,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.6866,
+          0.6799,
+          0.7659,
+          1.5169,
+          1.4683,
+          1.6687,
+          2.6705,
+          2.578,
+          2.6751
+        ]
+      },
+      {
+        "form": "d",
+        "tau": 5.721,
+        "Lambda": 80,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.754,
+          0.7466,
+          0.8457,
+          1.5229,
+          1.4896,
+          1.7256,
+          2.6888,
+          2.6169,
+          2.684
+        ]
+      },
+      {
+        "form": "d",
+        "tau": 5.721,
+        "Lambda": 130,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.7771,
+          0.7698,
+          0.8709,
+          1.5084,
+          1.4806,
+          1.7395,
+          2.6572,
+          2.6054,
+          2.6849
+        ]
+      },
+      {
+        "form": "d",
+        "tau": -5.848,
+        "Lambda": 40,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.8196,
+          0.8167,
+          0.6582,
+          1.765,
+          1.7324,
+          1.5445,
+          2.8427,
+          2.7665,
+          2.6716
+        ]
+      },
+      {
+        "form": "d",
+        "tau": -5.848,
+        "Lambda": 80,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.9304,
+          0.9268,
+          0.7202,
+          1.8231,
+          1.789,
+          1.5705,
+          2.8486,
+          2.7738,
+          2.7133
+        ]
+      },
+      {
+        "form": "d",
+        "tau": -5.848,
+        "Lambda": 130,
+        "fresh_matching_jobs": [
+          "sharp_d3"
+        ],
+        "published_values": [
+          0.9857,
+          0.9814,
+          0.7451,
+          1.8317,
+          1.8085,
+          1.5652,
+          2.8267,
+          2.7784,
+          2.7038
+        ]
+      }
+    ]
+  },
+  "isolated_retry": {
+    "job": "absorption_d4pole",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "SER_CONNES_absorption_direct.py",
+      "d4pole",
+      "0.5",
+      "100",
+      "160"
+    ],
+    "exit_code": 0,
+    "seconds": 609.0561921596527,
+    "output": "SER_CONNES_absorption_d4pole.out",
+    "output_sha256": "ce7b849f9b5648aa3b81154c88241a82b98d70c0159d3d841bc5748267a3f50d",
+    "kind": "Exact isolated retry of sole terminated serial run",
+    "sources": {
+      "SER_CONNES_absorption_direct.py": "3d96737de80389afd9c5bacb26ba0cbe1db35dc05961e89f5451e3f74c835730",
+      "SER_CONNES_absorption_zeta.py": "700b4feabe2207e264a14263d83f639c60e295572ec7dacca5a0eefd27e2fddd",
+      "SER_CONNES_build_verify_papers.py": "5c7dd822d7bf93ab2f45c5176cea6f12af10fa1badf44c62824b85a7d628f3e1",
+      "SER_CONNES_degree_d_polar_test.py": "59e14d8180fcfae7285d1a3000cdf053b24491bb3c206da26c401bcc25c4c72b",
+      "SER_CONNES_degree_d_test.py": "228524539a75a01b0cc49af50a22b16d35c5cd16d742c3f4ccf1928ab1da3100",
+      "SER_CONNES_degree_four_test.py": "888e38ed2c2a382ae07e555bfe8c5a945640ae7692fd2007e43c3574cf0e037b",
+      "SER_CONNES_determinant_zeta.py": "94a963eb43c1ff63ba3b0472577d42186d1d20dbf5e6ce3e956d174d51086c91",
+      "SER_CONNES_field_test.py": "c25bf5576f20a02cd31f276dee795005c50a3ac044aab1ef0f3324899c3f6b40",
+      "SER_CONNES_matrix_definition_checks.py": "2541e0f82d45048917cdda0de35507f9f11b26ba6c544b8a107dba62d6b8831e",
+      "SER_CONNES_numeric_blocks.py": "22dce0f06d4678808acff41d5f1bcf65b9eae08b400db5f8e177f8ae8436fca8",
+      "SER_CONNES_numeric_blocks_check.py": "25476e1a5268dafa910fc0b7b3504374b9ae82f7276a38f82148c9d71a1bcbba",
+      "SER_CONNES_one_sided_pole_test.py": "1f06ff1eb7cd116589b3e98f71d9205956549cd2963d652148028f4cc9f48be6",
+      "SER_CONNES_quartic_monomial_test.py": "2f9e23e15302e76cc39d5bf61a54c93f03817ecf51b30cc1b236ac088c1279d1",
+      "SER_CONNES_run_numeric_suite.py": "6a4821a95b0f20136a1b4980d557420f2efc2dd39d18e75bc944e6356900492d",
+      "SER_CONNES_smooth_edge_test.py": "6f05a9e7f7d3658f8f0e1f704e8ebf5d9ff6f4bbca3040299309cd47c3d142f8",
+      "SER_CONNES_taper_direct.py": "22a2d3511ad0942fee583c6b91798e1302d8b0e21b3169293a335094f6447362",
+      "SER_CONNES_taper_multiplicity_check.py": "9f323319cfc46f8672f77f60c229564779ff91a785db34bf1c143ea844bc975d",
+      "SER_CONNES_taper_test2.py": "525357e47e08457e34759138621145d19b92c76e891b601a23df24ba17bc0bc7"
+    },
+    "archived_output": "SER_CONNES_absorption_d4pole_isolated_retry.out",
+    "historical_all_lines_equal_after_elapsed_removal": true,
+    "historical_control": "edition/audits/number_fields/numeric_success/SER_CONNES_absorption_d4pole.out"
+  },
+  "effective_completed_jobs": 22
+}

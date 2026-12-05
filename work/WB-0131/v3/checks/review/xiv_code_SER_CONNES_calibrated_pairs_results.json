@@ -1,0 +1,50 @@
+{
+  "model": "Direct physical derivative pencil for two different simultaneous clusters",
+  "multiplicities": [
+    2,
+    3
+  ],
+  "fixed_splittings": [
+    -1.4178165962739073,
+    1.4178165962739073,
+    -2.538796364747235,
+    1.3942657551837941e-16,
+    2.5387963647472356
+  ],
+  "results": [
+    {
+      "L": 8,
+      "max_matched_moment_residual": 1.1102230246251565e-16,
+      "coefficient_l1": 0.19837426276382897,
+      "full_two_packet_vs_fixed_block": 0.001552686254281621
+    },
+    {
+      "L": 16,
+      "max_matched_moment_residual": 2.7755575615628914e-17,
+      "coefficient_l1": 0.09935433659906139,
+      "full_two_packet_vs_fixed_block": 1.282180840034286e-05,
+      "two_length_individual_center_error": 0.0015270426374809354
+    },
+    {
+      "L": 32,
+      "max_matched_moment_residual": 2.220446049250313e-16,
+      "coefficient_l1": 0.04971995591567569,
+      "full_two_packet_vs_fixed_block": 1.0059411970075871e-08,
+      "two_length_individual_center_error": 1.2801689576402708e-05
+    },
+    {
+      "L": 64,
+      "max_matched_moment_residual": 2.775557561563658e-17,
+      "coefficient_l1": 0.024870801161887515,
+      "full_two_packet_vs_fixed_block": 5.288214310894546e-12,
+      "two_length_individual_center_error": 1.0052033427854212e-08
+    },
+    {
+      "L": 128,
+      "max_matched_moment_residual": 6.938893903878448e-18,
+      "coefficient_l1": 0.012438122365871133,
+      "full_two_packet_vs_fixed_block": 1.7763568394002505e-15,
+      "two_length_individual_center_error": 5.286437954055145e-12
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+label	kind	description	source	line	check
+def:datum	definition	Completed functional equation with primitive dual data	next_version/paper.tex	50	CP18-155-def:datum
+thm:main	theorem	Scalar smooth-edge harmonic trace	next_version/paper.tex	108	CP18-155-thm:main
+thm:sharp	theorem	Scalar sharp-edge trace	next_version/paper.tex	121	CP18-155-thm:sharp
+thm:equivalence	theorem	When the trace evaluates the complete zero divisor	next_version/paper.tex	128	CP18-155-thm:equivalence
+thm:operator	theorem	Trace-norm local model and rescaled absorption	next_version/paper.tex	131	CP18-155-thm:operator
+thm:determinant	theorem	Convergent normalized determinants and one-sided central factor	next_version/paper.tex	147	CP18-155-thm:determinant
+cor:fields	corollary	Finite sums of number-field sectors, sharp to degree four	next_version/paper.tex	167	CP18-155-cor:fields
+cor:forms	corollary	Automorphic examples	next_version/paper.tex	187	CP18-155-cor:forms
+thm:eigenvalues	theorem	Tapered finite compressed generator	next_version/paper.tex	223	CP18-155-thm:eigenvalues
+lem:kernel0	lemma	Gamma transform and its differential equation	next_version/paper.tex	290	CP18-155-lem:kernel0
+thm:leak	theorem	Exterior leakage of a selected band vector	next_version/paper.tex	312	CP18-155-thm:leak
+lem:raw	lemma	Raw derivative and cutoff bounds	next_version/paper.tex	393	CP18-155-lem:raw
+prop:control	proposition	Theta control	next_version/paper.tex	422	CP18-155-prop:control
+lem:kernel	lemma	Mellin functions annihilating the lower jets	next_version/paper.tex	449	CP18-155-lem:kernel
+thm:lower	theorem	Lower jets and limiting harmonic bound	next_version/paper.tex	462	CP18-155-thm:lower
+lem:capture	lemma	Interior band capture	next_version/paper.tex	481	CP18-155-lem:capture
+lem:closure	lemma	Endpoint invariant subspace	next_version/paper.tex	495	CP18-155-lem:closure
+thm:local	theorem	Local equality of operator limits	next_version/paper.tex	544	CP18-155-thm:local
+prop:linewidth	proposition	Area, finite-width mass, derivatives, FWHM	next_version/paper.tex	596	CP18-155-prop:linewidth
+thm:tight	theorem	Moving-window tightness	next_version/paper.tex	673	CP18-155-thm:tight
+thm:epsilon	theorem	Subpower moving-window mass	next_version/paper.tex	684	CP18-155-thm:epsilon
+lem:tail	lemma	Arithmetic tail estimate	next_version/paper.tex	762	CP18-155-lem:tail
+prop:polarconstant	proposition	Exact scaled polar graph and residue/Blaschke weights	next_version/paper.tex	792	CP18-155-prop:polarconstant
+lem:edge	lemma	Sharp edge and moment condition	next_version/paper.tex	892	CP18-155-lem:edge
+lem:lindelof	lemma	Bound under critical zero location	next_version/paper.tex	929	CP18-155-lem:lindelof
+lem:means	lemma	Low-degree square mean	next_version/paper.tex	936	CP18-155-lem:means
+prop:products	proposition	Product criteria for the usual sharp cutoff	next_version/paper.tex	1002	CP18-155-prop:products
+thm:hecmean	theorem	Dyadic fixed-field Hecke square mean in every degree at least three	next_version/paper.tex	1024	CP18-155-thm:hecmean
+prop:normtwists	proposition	Quartic and higher-degree norm twists	next_version/paper.tex	1181	CP18-155-prop:normtwists
+cor:band	corollary	Finite-order strip discrepancy	next_version/paper.tex	1237	CP18-155-cor:band

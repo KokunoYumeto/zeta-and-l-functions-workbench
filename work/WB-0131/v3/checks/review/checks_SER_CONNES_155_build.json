@@ -1,0 +1,17 @@
+{
+  "base_v2_sha256": "2c15c2766007aabb9c6bbf6165499f96ef84bb95bb2cc05859bf0f63df2f9c25",
+  "paper_tex_sha256": "27288de966ba204567d178cd3c51f60f5eb8737ba9041010450543d4d00f2e0a",
+  "paper_pdf_sha256": "46ad5e7b1c2b8d2d4cf4e109494ffcbd06e2c0d4eb8b7169f3eb80dcad14b367",
+  "diff_sha256": "c8f62cc4c0050fb55ae871cf6bd3006148584461c44d61bd8e39e25c7728cbdb",
+  "engine": "This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.12.3)  3 DEC 2026 09:52",
+  "passes": 3,
+  "number_of_pages": 34,
+  "render": "All 34 pages rendered with pdftoppm; five contact sheets reviewed. Equations and the table lie within their page margins.",
+  "unresolved_references_or_citations": false,
+  "overfull": 0,
+  "underfull": 4,
+  "underfull_scope": "Four underfull bibliography lines from a single long web citation, no clipping.",
+  "reapplied_diff_matches": true,
+  "full_numerical_reproduction": "Nineteen computational jobs and 171 printed values have receipts under audits/number_fields/numeric_success and SER_CONNES_02_table_comparison.json. A new run is recorded separately.",
+  "new_controls": "SER_CONNES_155_v3_controls.json and SER_CONNES_referee_profile_control.json"
+}

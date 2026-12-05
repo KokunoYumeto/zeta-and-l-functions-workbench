@@ -1,0 +1,224 @@
+{
+  "taper": [
+    -0.97,
+    -0.17,
+    0.29,
+    0.84
+  ],
+  "measurement_noise": 1e-08,
+  "isolated_doubled_length_error_from_rounded_output": 1.000000082740371e-10,
+  "cases": [
+    {
+      "centers": [
+        -0.78,
+        0.63
+      ],
+      "orders": [
+        2,
+        3
+      ],
+      "length": 8,
+      "observed_eigenvalues": [
+        -1.0291504543,
+        -0.5961052466,
+        0.1882952381,
+        0.6579751767,
+        1.1089852861
+      ],
+      "mean_error": 0.03262785046078154,
+      "recovered_error": 1.5210055437364645e-14,
+      "perturbed_recovery_error": 9.092016584055784e-09,
+      "iterations": 22,
+      "correction_jacobian_norm": 0.33224261461461957,
+      "gram_condition": 136.78991255237932,
+      "hermitian_defect_when_edge_is_omitted": 0.12596276140550297
+    },
+    {
+      "centers": [
+        -0.78,
+        0.63
+      ],
+      "orders": [
+        2,
+        3
+      ],
+      "length": 12,
+      "observed_eigenvalues": [
+        -0.9212750455,
+        -0.6468270351,
+        0.3300950547,
+        0.6334351653,
+        0.9345718606
+      ],
+      "mean_error": 0.004051040304590803,
+      "recovered_error": 9.992007221626409e-16,
+      "perturbed_recovery_error": 7.119730582871853e-09,
+      "iterations": 10,
+      "correction_jacobian_norm": 0.05964816557346708,
+      "gram_condition": 119.65611192962275,
+      "hermitian_defect_when_edge_is_omitted": 0.08397517427033531
+    },
+    {
+      "centers": [
+        -0.78,
+        0.63
+      ],
+      "orders": [
+        2,
+        3
+      ],
+      "length": 19,
+      "observed_eigenvalues": [
+        -0.8662007921,
+        -0.69388198,
+        0.4391550179,
+        0.6300290004,
+        0.8208987538
+      ],
+      "mean_error": 4.1386047576530416e-05,
+      "recovered_error": 4.440892098500626e-16,
+      "perturbed_recovery_error": 6.85335210803828e-09,
+      "iterations": 4,
+      "correction_jacobian_norm": 0.0011180453507453336,
+      "gram_condition": 114.45132639001999,
+      "hermitian_defect_when_edge_is_omitted": 0.05303695217073809
+    },
+    {
+      "centers": [
+        -1.21,
+        -0.16,
+        1.09
+      ],
+      "orders": [
+        3,
+        2,
+        4
+      ],
+      "length": 12,
+      "observed_eigenvalues": [
+        -1.5187701139,
+        -1.2173987049,
+        -0.9186580184,
+        -0.2946582408,
+        -0.0280654558,
+        0.650035045,
+        0.9161829572,
+        1.2723040251,
+        1.5490285064
+      ],
+      "mean_error": 0.00827561237812069,
+      "recovered_error": 3.941291737419306e-15,
+      "perturbed_recovery_error": 7.43809530634465e-09,
+      "iterations": 11,
+      "correction_jacobian_norm": 0.10077335464708792,
+      "gram_condition": 1104.7292338889763,
+      "hermitian_defect_when_edge_is_omitted": 0.0839751742703353
+    },
+    {
+      "centers": [
+        -1.21,
+        -0.16,
+        1.09
+      ],
+      "orders": [
+        3,
+        2,
+        4
+      ],
+      "length": 16,
+      "observed_eigenvalues": [
+        -1.4386608908,
+        -1.2128597997,
+        -0.9852912295,
+        -0.2613620592,
+        -0.0557799905,
+        0.7501431157,
+        0.9566436997,
+        1.2247171097,
+        1.4324500446
+      ],
+      "mean_error": 0.0022706399986498482,
+      "recovered_error": 1.8596235662471372e-15,
+      "perturbed_recovery_error": 7.3378851050964755e-09,
+      "iterations": 10,
+      "correction_jacobian_norm": 0.0804270422413711,
+      "gram_condition": 1045.785569978839,
+      "hermitian_defect_when_edge_is_omitted": 0.06298138070275149
+    },
+    {
+      "centers": [
+        -1.21,
+        -0.16,
+        1.09
+      ],
+      "orders": [
+        3,
+        2,
+        4
+      ],
+      "length": 23,
+      "observed_eigenvalues": [
+        -1.367710519,
+        -1.2100902843,
+        -1.0524893942,
+        -0.2310333104,
+        -0.0887666113,
+        0.8522441352,
+        0.9965647003,
+        1.183452005,
+        1.3278292787
+      ],
+      "mean_error": 0.0001000391370535314,
+      "recovered_error": 2.220446049250313e-16,
+      "perturbed_recovery_error": 6.956395653956449e-09,
+      "iterations": 5,
+      "correction_jacobian_norm": 0.003096349746045668,
+      "gram_condition": 1012.6809428468904,
+      "hermitian_defect_when_edge_is_omitted": 0.04381313440191408
+    },
+    {
+      "centers": [
+        0.35
+      ],
+      "orders": [
+        4
+      ],
+      "length": 8,
+      "observed_eigenvalues": [
+        -0.333660619,
+        0.0813409885,
+        0.6186590115,
+        1.033660619
+      ],
+      "mean_error": 2.220446049250313e-16,
+      "recovered_error": 1.6653345369377348e-16,
+      "perturbed_recovery_error": 1.0773012482090394e-09,
+      "iterations": 1,
+      "correction_jacobian_norm": 2.7755575615628914e-11,
+      "gram_condition": 1005.6829385991106,
+      "hermitian_defect_when_edge_is_omitted": 0.12596276140550297
+    },
+    {
+      "centers": [
+        0.35
+      ],
+      "orders": [
+        4
+      ],
+      "length": 16,
+      "observed_eigenvalues": [
+        0.0081696905,
+        0.2156704942,
+        0.4843295058,
+        0.6918303095
+      ],
+      "mean_error": 3.3306690738754696e-16,
+      "recovered_error": 0.0,
+      "perturbed_recovery_error": 1.0773010261644345e-09,
+      "iterations": 1,
+      "correction_jacobian_norm": 0.0,
+      "gram_condition": 1005.6829385991113,
+      "hermitian_defect_when_edge_is_omitted": 0.06298138070275149
+    }
+  ]
+}

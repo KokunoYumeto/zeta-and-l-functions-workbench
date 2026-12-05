@@ -1,0 +1,23 @@
+{
+  "Bessel_matrix_worst_abs_error": 1.6653345369377348e-16,
+  "m8_eigenvalues": [
+    0.000199759706916951,
+    0.005825713449722251,
+    0.06391836022516073,
+    0.30544105719084536,
+    0.6945589428091545,
+    0.9360816397748393,
+    0.9941742865502777,
+    0.9998002402930833
+  ],
+  "m2_eigenvalues": [
+    0.22433555228910398,
+    0.775664447710896
+  ],
+  "sinc_squared_FWHM": 2.78311475650302,
+  "quartic_permutations_checked": 24,
+  "polar_mass": 5.444444444444432,
+  "polar_offline_mass_prediction": 5.444444444444444,
+  "polar_autocorrelation_at_1point4": 2.7036310984198897,
+  "polar_false_control_no_Blaschke": 1.0
+}

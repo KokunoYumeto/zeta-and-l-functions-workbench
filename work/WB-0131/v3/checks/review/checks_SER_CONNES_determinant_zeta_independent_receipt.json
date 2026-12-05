@@ -1,0 +1,35 @@
+{
+  "job": "determinant_zeta",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "SER_CONNES_determinant_zeta.py",
+    "3",
+    "5",
+    "7"
+  ],
+  "exit_code": -9,
+  "seconds": 802.6558179855347,
+  "output": "SER_CONNES_determinant_zeta.out",
+  "output_sha256": "24a87bed384e0c8c3eea94e86755af131174d241ca8a1d59145b5867a4b12fce",
+  "kind": "Independent per-job replay while the unmodified full suite runs sequentially",
+  "sources": {
+    "SER_CONNES_absorption_direct.py": "3d96737de80389afd9c5bacb26ba0cbe1db35dc05961e89f5451e3f74c835730",
+    "SER_CONNES_absorption_zeta.py": "700b4feabe2207e264a14263d83f639c60e295572ec7dacca5a0eefd27e2fddd",
+    "SER_CONNES_build_verify_papers.py": "5c7dd822d7bf93ab2f45c5176cea6f12af10fa1badf44c62824b85a7d628f3e1",
+    "SER_CONNES_degree_d_polar_test.py": "59e14d8180fcfae7285d1a3000cdf053b24491bb3c206da26c401bcc25c4c72b",
+    "SER_CONNES_degree_d_test.py": "228524539a75a01b0cc49af50a22b16d35c5cd16d742c3f4ccf1928ab1da3100",
+    "SER_CONNES_degree_four_test.py": "888e38ed2c2a382ae07e555bfe8c5a945640ae7692fd2007e43c3574cf0e037b",
+    "SER_CONNES_determinant_zeta.py": "94a963eb43c1ff63ba3b0472577d42186d1d20dbf5e6ce3e956d174d51086c91",
+    "SER_CONNES_field_test.py": "c25bf5576f20a02cd31f276dee795005c50a3ac044aab1ef0f3324899c3f6b40",
+    "SER_CONNES_matrix_definition_checks.py": "2541e0f82d45048917cdda0de35507f9f11b26ba6c544b8a107dba62d6b8831e",
+    "SER_CONNES_numeric_blocks.py": "22dce0f06d4678808acff41d5f1bcf65b9eae08b400db5f8e177f8ae8436fca8",
+    "SER_CONNES_numeric_blocks_check.py": "25476e1a5268dafa910fc0b7b3504374b9ae82f7276a38f82148c9d71a1bcbba",
+    "SER_CONNES_one_sided_pole_test.py": "1f06ff1eb7cd116589b3e98f71d9205956549cd2963d652148028f4cc9f48be6",
+    "SER_CONNES_quartic_monomial_test.py": "2f9e23e15302e76cc39d5bf61a54c93f03817ecf51b30cc1b236ac088c1279d1",
+    "SER_CONNES_run_numeric_suite.py": "6a4821a95b0f20136a1b4980d557420f2efc2dd39d18e75bc944e6356900492d",
+    "SER_CONNES_smooth_edge_test.py": "6f05a9e7f7d3658f8f0e1f704e8ebf5d9ff6f4bbca3040299309cd47c3d142f8",
+    "SER_CONNES_taper_direct.py": "22a2d3511ad0942fee583c6b91798e1302d8b0e21b3169293a335094f6447362",
+    "SER_CONNES_taper_multiplicity_check.py": "9f323319cfc46f8672f77f60c229564779ff91a785db34bf1c143ea844bc975d",
+    "SER_CONNES_taper_test2.py": "525357e47e08457e34759138621145d19b92c76e891b601a23df24ba17bc0bc7"
+  }
+}

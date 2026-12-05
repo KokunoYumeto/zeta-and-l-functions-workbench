@@ -1,0 +1,20 @@
+{
+  "method": "Composite Simpson over positive-frequency unitary Fourier Legendre columns, 60000 subintervals; exact double-root comparison by j1=-j0-prime.",
+  "finite_frequency_radius": 3000.0,
+  "normalized_absorption_areas_m1_to_m4": [
+    0.9998939042736782,
+    1.999575571700451,
+    2.9990450928500243,
+    3.9983023170815555
+  ],
+  "double_zero_halfspace_eigenvalues_integral": [
+    0.2242294313631119,
+    0.7755583544871136
+  ],
+  "double_zero_halfspace_eigenvalues_exact": [
+    0.22433555228910396,
+    0.775664447710896
+  ],
+  "double_zero_central_factor_at_one_half": 0.17400911226824667,
+  "simple_line_scaled_full_width": 2.78311475650302
+}
