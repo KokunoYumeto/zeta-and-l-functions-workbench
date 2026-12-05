@@ -1,4 +1,4 @@
-# Provenance and checks: WB-0151, hexagon:2612.00483
+# Provenance and checks: WB-0151, hexagon:2612.00505
 
 This paper is AI-produced. No human has proved, written or checked any part of it.
 

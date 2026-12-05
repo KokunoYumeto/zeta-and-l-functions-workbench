@@ -1,3 +1,5 @@
-Deposited as hexagon:2612.00483, version 1, on 5 December 2026. This folder is not edited any more: a correction is a new version.
+Deposited as hexagon:2612.00505, version 1, on 5 December 2026. This folder is not edited any more: a correction is a new version.
 
 One addition, on 5 December 2026 at 02:15 UTC, within hours of the deposit: checks/DEPOSIT.md and checks/REFEREE_X.md, the writing run's files that the records were meant to carry, were added to checks/ unchanged, because an error in the path of the records specification had left them out; MANIFEST.sha256 was recomputed to include them. No other file of this folder changed.
+
+One correction, on 5 December 2026 at 10:24 UTC: the identifier. The first package of this paper (committed 02:00:18 UTC as hexagon:2612.00483) stayed in Hexagon's compilation hold after Hexagon's compile service failed during an outage, and was cancelled at 10:13 UTC; that number was never public. The same file was committed again at 10:23:32 UTC as hexagon:2612.00505v1. The identifier is corrected in README.md, PROVENANCE.md and this file, and MANIFEST.sha256 is recomputed; no file of the paper or of its checks changed.
