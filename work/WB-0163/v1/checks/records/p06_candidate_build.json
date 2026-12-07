@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-07T03:30:02.512289+00:00",
+  "source_sha256": "3e27e6ef01ae58b2497567e104560542e71c6157045817b41c10a929d369217a",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p06_candidate_build",
+    "/workspace/scratch/26bba572f9b0/audit_work/drafts/06_E_SO_OGG/paper.tex"
+  ],
+  "environment_overrides": {
+    "TEXMF": "{/usr/share/texlive/texmf-dist,/usr/share/texmf,/etc/texmf}",
+    "TEXMFVAR": "/workspace/scratch/26bba572f9b0/tmp/tex_local",
+    "TEXFORMATS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:",
+    "TEXFONTMAPS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:"
+  },
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "undefined_or_rerun_warnings": [
+    "(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty",
+    "Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)",
+    "Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2",
+    "Package rerunfilecheck Info: File `paper.out' has not changed.",
+    "(rerunfilecheck)             Checksum: 6EDC9D9181C924848AF29137B686AE20;3804."
+  ],
+  "overfull_widths_pt": [],
+  "pdf_sha256": "a17c4919a94d4bb61562dca1674094fe8257a05acc60e48dc44d8437785a7fc2",
+  "pages": 26
+}

@@ -1,0 +1,422 @@
+{
+  "utc": "2026-12-07T03:29:51.806632+00:00",
+  "reason": "Completed paper01 primary-source reading caches; exact completed source journals and immutable release/checkpoint09 preserved. Free space needed for current paper build and checkpoint. No delivered certificate, input attachment, or active paper06 source removed.",
+  "files": [
+    {
+      "path": "reference_cache/p01_new_independent/Grothendieck_BrauerIII_print98_pdf106.png",
+      "bytes": 207415,
+      "sha256": "94bdec5bd7c11da317f847fd487ed123b7af10594771f9209bc0f37372c3c7bf"
+    },
+    {
+      "path": "reference_cache/p01_new_independent/Grothendieck_Alltenlectures.pdf",
+      "bytes": 15547202,
+      "sha256": "a8363a9b172fc802cea23b593050f80c6c09dd030f1441c7e8ee409826f9e405"
+    },
+    {
+      "path": "reference_cache/p01_new_independent/Grothendieck_Alltenlectures.txt",
+      "bytes": 879022,
+      "sha256": "66672c16df9133fcd783b4e66655be4db9b841056c5e5f431fed50396b1251eb"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BBhattScholze2017.pdf",
+      "bytes": 655403,
+      "sha256": "774032c0daee98e339b7be165174185c77714b0e729a39a985ee876ccc7e7b64"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_dejong1996.txt",
+      "bytes": 122318,
+      "sha256": "1acc72498c1a4c2ec258dcb97f6ddcfae3000be3d59c3ba70b5467b393e78d3f"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksDegreeCurve.txt",
+      "bytes": 2676,
+      "sha256": "41b511cf35bfa8ce7fb3a72afc9568a515b4443ac0c43d6f3436a84e8d163207"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_dejong1996.pdf",
+      "bytes": 5538966,
+      "sha256": "9e4e7dab2525e9a0fb0820752434c5a168914873b6118f5a967fcccae257ffb7"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_MilneAV.pdf",
+      "bytes": 575091,
+      "sha256": "bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_HuybrechtsMattei2025.html",
+      "bytes": 429687,
+      "sha256": "8b31dfacf038efd178ad7607dfb2c0996a83257310b8930929a75a2f6c239daa"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksPerfectEtale.txt",
+      "bytes": 13219,
+      "sha256": "04423677e3dee45f59df3cd8fa1c1818c297b8cf91912a1088e4302954432e45"
+    },
+    {
+      "path": "reference_cache/p01_brauer/Welters1995_full.txt",
+      "bytes": 160846,
+      "sha256": "633f7fd1f0b4be5e760237020546504f0424e831d569e583a5d4294d3c0aacff"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksSmoothLift.txt",
+      "bytes": 2928,
+      "sha256": "8c66cd33058111707c9d28622a469f00b4cdf0f50e0ccc8b4e0a593b5b36fd53"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksCohomColimits.txt",
+      "bytes": 6884,
+      "sha256": "3c2426947744d0a08f061e3ba2fd1823a16af594a050af124856dafe87fbecbd"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksPushoutMorphisms.txt",
+      "bytes": 3361,
+      "sha256": "71d17621cac2c54fcb611a3fcc91921032b302e4a32efea30c69e1e4d26ecce2"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_riou2014.pdf",
+      "bytes": 4967251,
+      "sha256": "3a113b668efe40ce62e4cea0a23d1e477bdf096e11abdb0ff5711c70104fb94c"
+    },
+    {
+      "path": "reference_cache/p01_brauer/GuptaKrishna_author_index.html",
+      "bytes": 128866,
+      "sha256": "1552c6eeb8c7148a772019ff1d037a40674b7515520f4bb2210132f82d3e2c84"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_deligne1968.txt",
+      "bytes": 51699,
+      "sha256": "32d588995e2b0c4776f59624b1561227c1160d63b5cfd13522d34e259429b79c"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BMorrow2019Variational.txt",
+      "bytes": 112959,
+      "sha256": "478dcc25c8754700dc46e92b23c1e6435dfee29954b6695fcce53e1fa798981d"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BRobert2023AbelianSchemes.txt",
+      "bytes": 517875,
+      "sha256": "b6b83026b3c687bdb9c29cf5503dc88f0eb13952ea3dc5b2eed48c905589fef8"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BQin2021Uniform.txt",
+      "bytes": 46248,
+      "sha256": "e3dd88e1a78ae259679feb402b721891af1ccd0a4be47faa5c1c1b9b956b909e"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksConnectedUnits.html",
+      "bytes": 14115,
+      "sha256": "7ad5b8c63755b1bfe89fcd53cc84675097f98a0bf475e853ca6835a5e9c47b46"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_MoretBailly1985.txt",
+      "bytes": 157370,
+      "sha256": "d609bb53ed95bd1f3fb27c553b49bcd92fa129f6b7cd7d6299ccc140d0c19154"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BTate1966.txt",
+      "bytes": 26452,
+      "sha256": "b39477e8a4077772a99761a2e86dd2ffed4460fe68d8c2e70565501d142ea545"
+    },
+    {
+      "path": "reference_cache/p01_brauer/GeisserSurfaces_arxiv.pdf",
+      "bytes": 221994,
+      "sha256": "546958ee8c799d82a73a75929b137372123f5b1df259c3e76db5156da1b05072"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_deligne1968.pdf",
+      "bytes": 2129434,
+      "sha256": "b154116942342392ef70b6d0ceb5e0abe896545189afb6a9c9ef51338aab1bbf"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DeligneWeilI1974.pdf",
+      "bytes": 3582172,
+      "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BConrad2006.pdf",
+      "bytes": 480258,
+      "sha256": "f73508a447bd0110aa5c2646f2cde9a70f96055b6a5f6846112b88c8d15611ec"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKahn2023Divisors.txt",
+      "bytes": 34445,
+      "sha256": "60ccec141d4a650ffa353c9c8acdf6b57e650a882745ea13b0719930c77e1704"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_GeisserTS.txt",
+      "bytes": 79905,
+      "sha256": "7fe84c31ac99ed1f66d11be4d36a683cdda51d5d08aa3b8617a73bae08c31a5d"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Welters1995.html",
+      "bytes": 1158,
+      "sha256": "14e1f7b2f433085a16993c7311f7fa4a844657cfb39ae55e00f23205e752bdf8"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_OpenAICMHodge2026.html",
+      "bytes": 446353,
+      "sha256": "3d12a46a2aff128f42671cf5a37262acc0be1450b535158e5f5b3055fd83e38d"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksClosedPushout.html",
+      "bytes": 14636,
+      "sha256": "b2958ca3c14383f06f039ac67af88238acad0bf6feeb19e5d2a9b70629d8b041"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DeligneFinitude.txt",
+      "bytes": 931661,
+      "sha256": "4589d9b002d51432df1339452329cf43d4cc25d6b42ee8a838db880f695b4952"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_MilneAV.txt",
+      "bytes": 153840,
+      "sha256": "6e4edf92934e7152d3045dfda606374c3a7561aafd632da04de1042f21df7e40"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKeller2016.pdf",
+      "bytes": 770573,
+      "sha256": "6dfb6fa4e2792823efa0a72dd27e211c5bf7851f2114288140165d6536b60808"
+    },
+    {
+      "path": "reference_cache/p01_brauer/Gillibert2019.txt",
+      "bytes": 29732,
+      "sha256": "d9419a94e9686632f2096f70e422a6c35ca6c31bb678260d350976ae9a74a33e"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKahn2025.txt",
+      "bytes": 27088,
+      "sha256": "55790ae4beb7874ec4d219f29ec30d6d0e49e9d1946a3afbfb081f4936cb33bb"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BQin2021Uniform.pdf",
+      "bytes": 202973,
+      "sha256": "a9cb93477abb7504e5056423c4e13a0c477120160832bb00c5e0e83c79417bb0"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DCTSkorobogatov2019.txt",
+      "bytes": 954417,
+      "sha256": "eb40edb15d2859500f42a7764b979e958c64ebe161448b54029a8b28dbf96a03"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_MoretBailly1985.pdf",
+      "bytes": 4807280,
+      "sha256": "bd6b4038246276faec43b3226f95e12043d097c2a023ec2df8a00bf13ec7f704"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKahn2025.pdf",
+      "bytes": 262303,
+      "sha256": "8465b48fd7017596461812dffa65037fdfc9be4e3e683a0083a0931d81d97ec6"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BConrad2006.txt",
+      "bytes": 200398,
+      "sha256": "9f001ddfe0aa66d29fd058286d4e842b64c4e05c94cddbb756e13e52c5af9fad"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksSmoothLift.html",
+      "bytes": 14273,
+      "sha256": "c1a7efdfe06bb5be77b5cdaa7f9017dd6362bed9023a2720e2d076f3e16dfbeb"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksDegreeConstant.html",
+      "bytes": 14371,
+      "sha256": "0512d3482fd5c91dc3e31ffd10f27e1ba1c8f5583875149bee94669a2684a516"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Lan2021.txt",
+      "bytes": 2753328,
+      "sha256": "34fdc88d8ba0c4f54016a72b5480680a9c9cdbbe4f32132568cc1abecda11bba"
+    },
+    {
+      "path": "reference_cache/p01_brauer/Welters1995_full.pdf",
+      "bytes": 1293941,
+      "sha256": "5c91fa61c212c6be9e4cb5acd8649f66a217504a4446eca9309b001c40b6d709"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BErtlKellerQin2025.txt",
+      "bytes": 238424,
+      "sha256": "f1d4d4ee05b2fc95d5f4db105fe87c5930e14875f0eea9ac9834e04d4dd68c39"
+    },
+    {
+      "path": "reference_cache/p01_brauer/Grothendieck_cote12.pdf",
+      "bytes": 68858893,
+      "sha256": "0c0c508557a9e571457b16b2706382871e7066f9b21fe720f392f0459fd808b9"
+    },
+    {
+      "path": "reference_cache/p01_brauer/GeisserSurfaces_arxiv.txt",
+      "bytes": 63549,
+      "sha256": "35d2458ac18f565be9108fcc10a190937fa211488bdd5da80b78fd19dae50541"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKeller2016.txt",
+      "bytes": 121732,
+      "sha256": "ae343c1cca00fa6ea45158d7ee878906b5d02257ab799cee617e55890c341e54"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksRegularUFD.html",
+      "bytes": 15949,
+      "sha256": "785af7cb4e040abda98bcbe4414785a4c2367059925a01b6d5524c44455008b7"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksDegreeCurve.html",
+      "bytes": 13968,
+      "sha256": "f2745d027a1946731bdf1f0ff0a8b387c3f7370889b6cc8e9528b68d8557e763"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Yuan2020.txt",
+      "bytes": 39196,
+      "sha256": "0511c6a827a2bf2536649a1316fccddb146b9972623d009aaa2b0905092409de"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksPerfectEtale.html",
+      "bytes": 26897,
+      "sha256": "798cab152ab030bf2744a988d73fffb5ea09164e0dfdac8e88150e2a7fd6bd65"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BJaffe1994.txt",
+      "bytes": 155340,
+      "sha256": "d0ee694a28d016e97d1f34dbb3696e6e5d1c3f36360b1dbeb61be85ce74ba704"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DCTSkorobogatov2019.pdf",
+      "bytes": 4707604,
+      "sha256": "44dea6f46bddad8505cd99686d59f8b09eb5b0274e562239b7dd106cd9ef6ff2"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BJaffe1994.pdf",
+      "bytes": 479222,
+      "sha256": "1abe1eab37adb322bc0d28276279ee6cea62d15c8338cd9b774247573cfc17c3"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BGrothendieckBrauerII1966.txt",
+      "bytes": 47805,
+      "sha256": "2249cecd1f6cd52894be46b26adf4f52ba19449d6fbf6015a428b143ac7d8fd4"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_c_riou2014.txt",
+      "bytes": 177066,
+      "sha256": "78be12727a00b724fcee862a38c455fb24e592f6a2930e997a3022dcdcf76668"
+    },
+    {
+      "path": "reference_cache/p01_brauer/groth_archive_index.html",
+      "bytes": 244048,
+      "sha256": "2c0f1a5ceecb43a7956c670c568207fc46d495de7728600119bd278639e9300b"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BErtlKellerQin2025.pdf",
+      "bytes": 1032316,
+      "sha256": "d5d6de17e68929718fb79587402bbba2d215aec6cb3bd427fc92eb5fe54f2065"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BMorrow2019Variational.pdf",
+      "bytes": 438962,
+      "sha256": "0c20722e0fabbceb26b27af98aeebae5abd4df69f48060728876ad8dbcdfe6c1"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BMoonenDuality2011.pdf",
+      "bytes": 291127,
+      "sha256": "a26d1676594cce053f2573ea7c4dc6195664e2f7bc99d3f0fcdf3f1c846e7163"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BBhattScholze2017.txt",
+      "bytes": 255756,
+      "sha256": "eba4c4b65fd0cd3e1610b61e8af2fc1a39a1e1956b333a98f976f523649dadb6"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Yuan2020.pdf",
+      "bytes": 182317,
+      "sha256": "21ea03e3e9fc77f98210a3ee0468a71774a7c98ee9823ce8fa5a23a36101394d"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BKahn2023Divisors.pdf",
+      "bytes": 3193135,
+      "sha256": "d1bf59175e470774f832346ec455cfc31c4642dc206e1aa64db9d00e4d6fb8df"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksCohomColimits.html",
+      "bytes": 19194,
+      "sha256": "7f7a41c78193582a67bd5ca88f455a301e239e577f094e3b1376e2673b7b9228"
+    },
+    {
+      "path": "reference_cache/p01_brauer/Gillibert2019.pdf",
+      "bytes": 1176058,
+      "sha256": "6c77439eee57b271f46df9442b4a3b80b9b7491b8fb35d768e36050578f7146d"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BMoonenDuality2011.txt",
+      "bytes": 56325,
+      "sha256": "7b590c6fa5cd0f69e2af1de9e309e2baf631e0c9c6a028127b66065048a35f6a"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Milne2026HodgeTate.txt",
+      "bytes": 36689,
+      "sha256": "c79e2cbcd2e7eacbbfc611bbf42158f270d1874857c4972956376d506776de64"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DeligneFinitude.pdf",
+      "bytes": 11128362,
+      "sha256": "fb2939521f4c0ea0cdd55a90bec2e618e32fb433c78b194e705c6d989f4e42a6"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BGrothendieckBrauerII1966.pdf",
+      "bytes": 1579307,
+      "sha256": "90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Lan2021.pdf",
+      "bytes": 4204332,
+      "sha256": "b1a83e5d1ce1b37bebf2b43736996cece099f1d686353635c860f41b850fade5"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_GeisserTS.pdf",
+      "bytes": 305875,
+      "sha256": "597a38c338ca8b2f4361f9fc1dd3b4f077e75c7675d970ffb895582af24369b7"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BRobert2023AbelianSchemes.pdf",
+      "bytes": 1019844,
+      "sha256": "b93bb7372e13ac32dd3c724e29466a1b7f6070d77a71f3708419515d89c8732b"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksPushoutMorphisms.html",
+      "bytes": 14870,
+      "sha256": "a24612a71524c0aa844fabb201a34adf0c8ac3d4a67111d560a0e81d975a2580"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BTate1966.pdf",
+      "bytes": 1534799,
+      "sha256": "47f284526522fb48840e1a1383b9bfc0bfc3f6aded39db6119a34a6e02214b87"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_DeligneWeilI1974.txt",
+      "bytes": 89484,
+      "sha256": "04bf939add795da5d8e208ea747f8475aa5a2e6648677140818998653149a0fc"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksConnectedUnits.txt",
+      "bytes": 2677,
+      "sha256": "7c96d5f660e442c14c15ed2e4eb75c2e26c08b5b157eb7dbf77a78370e66db3a"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksDegreeConstant.txt",
+      "bytes": 2916,
+      "sha256": "8260eb18d7dc0eb0e47c9e7d423f2e4a943f48d3aa51b105dca7e42f1bd6c4b9"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_StacksRegularUFD.txt",
+      "bytes": 4210,
+      "sha256": "dcb14be9a2f08cbf4f9119d6bf07f326dc6ee2bef279c4383742d24c9ed9138e"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_Milne2026HodgeTate.pdf",
+      "bytes": 732549,
+      "sha256": "cfe1747c1f922089688db6d6409987d4e3fd443f9bad92e74e2948a010b31b81"
+    },
+    {
+      "path": "reference_cache/p01_brauer/brauer_BStacksClosedPushout.txt",
+      "bytes": 3109,
+      "sha256": "86ca2d2c855dec890c8c6e14ab5736e682dcff94e63dde816b9eb2b7a8abfe97"
+    }
+  ],
+  "bytes": 152068292
+}

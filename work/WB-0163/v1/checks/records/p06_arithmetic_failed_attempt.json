@@ -1,0 +1,36 @@
+{
+  "status": "FAILED_EXTERNAL_SIGKILL",
+  "wrapper_exit_code": 1,
+  "killed_stage": "higher_derivatives",
+  "last_logged_progress": "HIGHER 59 101 / 166 counts {1: 2593, 2: 43} elapsed 42.7",
+  "run_start": {
+    "utc": "2026-12-07T02:49:01.972278+00:00",
+    "cwd": "/workspace/scratch/26bba572f9b0/tmp/p06_arithmetic_isolated_final",
+    "inputs": [
+      "input_data.json",
+      "exact_arithmetic.py",
+      "modular_symbols.gp",
+      "fourier_coefficients.gp",
+      "finite_crosschecks.gp",
+      "rigorous_derivatives.py",
+      "check_results.py",
+      "reproduce.py"
+    ],
+    "output_initially_absent": true
+  },
+  "input_hashes": {
+    "input_data.json": "aa3a7fda237c3cf0f84fd16a1cacc5210d8dfe8d7b8c00ce520344965a0466c3",
+    "exact_arithmetic.py": "31d799c641a4a9d661335e03954604c040e0ecb91162be7b28abae1a12d3c2e5",
+    "modular_symbols.gp": "4aeeb3fef7429fa9f5917d2c2203fff079dfd48b3308f89b9fd862b5187aa181",
+    "fourier_coefficients.gp": "c730707a4b3fc5a7f6f26991c1cbc5812b5d4c33c2f0ab54ae4bccc557aaa0aa",
+    "finite_crosschecks.gp": "6afae0df20c0952d45504701b12c174865e219f3fd279602f34ff0940b08a11a",
+    "rigorous_derivatives.py": "b6d45e9f50fca4788a1030792932b8cf626441d8318ac3a500419336c252e501",
+    "check_results.py": "aed4edb04bff891681a6b6d4fb7a47dfbe905f2bf1f893a0ee176f5c142df759",
+    "reproduce.py": "f3df782a58e3c59a0acfb66ceedf108a95ac6f1eb581b5a745fbbd2a60a4d3cd"
+  },
+  "preserved_logs": {
+    "p06_arithmetic_failed_wrapper.log": "c6d6652969058ab1895824de3b0df5f69d6be7f976f6ab1ca4f0767470f626fb",
+    "p06_arithmetic_failed_higher.log": "5dbc6f35d0ca7c1d82dc8c4f3611d53b8e768250b51b53d8a507993c71e401b0"
+  },
+  "cause": "Undetermined; no arithmetic assertion failed. Shared resource pressure was suspected. Parent reported no GP task and completion of checkpoint compression before restart."
+}

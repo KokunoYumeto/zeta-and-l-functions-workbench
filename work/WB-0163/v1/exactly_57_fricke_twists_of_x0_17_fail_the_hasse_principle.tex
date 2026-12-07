@@ -1,0 +1,1404 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,microtype}
+\usepackage[a4paper,left=28mm,right=28mm,top=25mm,bottom=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\providecommand{\texorpdfstring}[2]{#1}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}\newcommand{\A}{\mathbb A}\newcommand{\F}{\mathbf F}
+\newcommand{\J}{\operatorname{Jac}}\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Sha}{\operatorname{Sha}}\newcommand{\Sh}{\Sha}\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Gal}{\operatorname{Gal}}\newcommand{\Pic}{\operatorname{Pic}}
+\title{Exactly 57 Fricke twists of $X_0(17)$ with $|D|\le2000$ fail the Hasse principle\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The present mathematical check, independent main-theorem reconstructions and nonediting referee review used separate instances of that model. Earlier bounded checks by Claude Opus~5.5 and editorial work by Claude Fable~5.2 (Anthropic), both at effort max, are described in the Method note. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Ogg classified the fifteen prime levels with genus-zero Fricke quotient, and Clark exhibited the level-seventeen quartic and a local obstruction to its twists. We decide rational solubility for all 1,218 nontrivial fundamental-discriminant twists of that quartic with absolute discriminant at most 2,000. Exactly 122 have infinitely many rational points, 1,039 have a local obstruction, and 57 are everywhere locally soluble but empty. The last curves represent nonzero classes of order two in finite Tate--Shafarevich groups; five have rank-one Jacobians. For all fifteen levels we also determine the 121 rational CM coordinates and their lifting squareclasses, extending the complete lists of Huber, Schultz and Ye at levels eleven and seventeen. Kim's products, Schofer's CM average and Kudla--Yang's local coefficients give all 505 same-level CM differences, including a finite conductor term when divisors cancel. Exact elimination, modular symbols and rigorous derivative bounds certify the finite classifications; no conjectural formula for a Tate--Shafarevich group order is assumed. Produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, the paper was checked and its main theorems independently reconstructed by separate instances of that model; no human has checked it.
+\end{abstract}
+\tableofcontents
+
+\section{Rationality on a Fricke quotient}
+Ogg classified the prime-level modular curves whose Fricke quotient has genus zero \cite[Theorem~2, p.~451]{Ogg}. A rational point on such a quotient represents an unordered isogeny, but its lift to a chosen quadratic twist need not be rational. We determine this lifting obstruction at every rational CM coordinate and decide rational solubility for all fundamental-discriminant twists of $X_0(17)$ with $|D|\le2000$. The exact answer includes 57 failures of the Hasse principle. The equations and the modular CM product mechanism are established results; the statements below distinguish these inputs from the explicit squareclasses, conductor specializations and finite twist classifications.
+
+The fifteen primes in Ogg's classification are
+\[
+ \mathcal P=\{2,3,5,7,11,13,17,19,23,29,31,41,47,59,71\}.
+\]
+For $p\in\mathcal P$ put $C_p=X_0(p)$, write $J_0(p)=\Jac C_p$, and let $w_p$ be the Fricke involution. The quotient $C_p^+=C_p/\langle w_p\rangle$ is a projective line over $\Q$: its cusp is rational. We use the unique coordinate
+\[
+ t=T_{pA}=q^{-1}+O(q),\qquad q=e^{2\pi i\tau},
+\]
+with no constant term. The identification with the Monster class $pA$ is the one in Conway--Norton \cite[Table~2]{CN}; Ogg's theorem, including the seven positive-genus hyperelliptic cases, is \cite[Theorem~2, p.~451]{Ogg}.
+A quotient point represents an unordered cyclic isogeny. Reversing an isogeny can fix its quotient coordinate while exchanging its two elliptic curves. This simple observation accounts both for rational CM values attached to nonrational singular moduli and for genus-one twists that have local points everywhere but no rational origin. The first arithmetic question is which quotient coordinates are rational; the second asks when a rational orbit lifts on a chosen twist.
+\begin{theorem}[The fifteen covers]\label{thm-ogg-covers}
+The smooth projective curve $C_p$ has a model $y^2=F_p(t)$ with $w_p(t,y)=(t,-y)$, where all fifteen polynomials $F_p$ are given in Section~\ref{sec-ogg-equations}. Their degrees are $2g_p+2$, where $g_p$ is the genus of $C_p$ and
+\[
+(g_2,g_3,g_5,g_7,g_{11},g_{13},g_{17},g_{19},g_{23},g_{29},g_{31},g_{41},g_{47},g_{59},g_{71})
+=(0,0,0,0,1,0,1,1,2,2,2,3,4,5,6).
+\]
+Both cusps lie above $t=\infty$ and are unramified. For every $t_0\in\Q$ with $F_p(t_0)\ne0$, the squareclass of $F_p(t_0)$ is the unique class $d\in\Q^\times/\Q^{\times2}$ such that the Fricke twist $d y^2=F_p(t)$ has a rational point above $t_0$.
+\end{theorem}
+
+\begin{theorem}[All rational CM values]\label{thm-ogg-cm}
+The complete list of finite rational values of $T_{pA}$ at CM points is Table~\ref{tab-ogg-cm}. There are respectively
+\[
+16,14,10,10,9,8,8,6,7,6,6,6,6,4,5
+\]
+values in the order of the primes above, for a total of $121$. Every value is an integer. The table gives the discriminants of the two elliptic curves connected by the cyclic $p$-isogeny and the squareclass $d$ of $F_p(t_0)$. If the entry is a branch value, it is marked $\mathrm{br}$ and has a rational point on every twist.
+\end{theorem}
+
+Galbraith's Theorem~1 and Proposition~8 classify rational Heegner points on the quotient using the ideal defining the cyclic isogeny \cite[pp.~210--212]{Galbraith}. Cox--McKay--Stevenhagen determine the class fields generated at Fricke fixed points \cite[Theorem~1.1 and Corollary~1.2]{CMS}. Huber--Schultz--Ye already give complete rational and quadratic CM-value lists at levels $11$ and $17$, and their endpoint-degree and resultant argument supplies the classification method \cite[Theorem~3.10, Tables~6--7]{HSY}. All seventeen rational entries at those two levels agree with Table~\ref{tab-ogg-cm}. Here that method is applied uniformly to all fifteen levels, with exact elimination certificates and the Fricke lifting squareclass at every entry.
+
+The classification includes isogenies between different orders. At level $2$, for example, $t=-248$ joins discriminants $-3$ and $-12$. At a nonbranch value the squareclass specifies a point on one Fricke twist; the existence of a rational identity on the genus-one curve is a separate issue. The equations are also known: Galbraith's differential construction and Tsukazaki's positive-genus tables give the models up to translation \cite[Ch.~4]{GalbraithEquations}\cite[Ch.~5 and App.~A]{Tsukazaki}. Section~\ref{sec-ogg-equations} fixes every translation.
+
+\begin{theorem}[The rational level-seventeen quartics]\label{thm-ogg-17-all}
+Let $D$ be a nontrivial fundamental discriminant with $0<|D|\le2000$. The smooth projective curve
+\[
+ C_D:\quad Dy^2=t^4+2t^3-39t^2-176t-212
+\]
+has infinitely many rational points on the 122 twists of Table~\ref{tab-ogg-17-points}. All other twists are empty. Exactly 1,039 have a local obstruction. The other 57 represent nonzero elements of order two in finite Tate--Shafarevich groups, 52 on rank-zero Jacobians and five on rank-one Jacobians. The untwisted curve has precisely $(-9/2,\pm17/4)$ and the two points over infinity. For $|D|\le500$ the thirteen everywhere locally soluble empty twists are
+\[
+ -323,-136,-68,53,149,152,172,188,236,268,281,332,376.
+\]
+\end{theorem}
+Clark already writes this level-seventeen quartic and proves its obstruction over $\Q_{17}$ for nonsquare unit twists \cite[Proposition~5, preprint p.~3]{Clark}; he credits the equation to Gonz\'alez. Tsukazaki lists the four untwisted rational points \cite[Appendix~A, Table~A.12]{Tsukazaki}. Ozman's Example~6.4 gives an earlier higher-genus Hasse failure at level $23$ \cite[pp.~344--345]{Ozman}. Theorem~\ref{thm-ogg-17-all} supplies the complete bounded decision at level seventeen. Its proof uses the quartic's degree-four map to the Jacobian, exact central modular symbols, rigorous derivative enclosures and finite tests on the doubling cosets. Finiteness of the full Tate--Shafarevich group follows from the rank-zero and rank-one theorems; no conjectural formula for its order is used.
+
+
+\subsection{The complete CM difference formula}\label{subsec-ogg-difference-data}
+The following finite formula uses the coordinates and order discriminants
+in Table~\ref{tab-ogg-cm}. A row is \emph{horizontal} when its two
+endpoint orders have the same discriminant. For a fixed level $p$,
+let $F_d$ be formal symbols indexed by positive integers $d$ for which
+$-d$ is a quadratic-order discriminant and $-d$ is a square modulo $4p$.
+The later Borcherds construction realizes these symbols as vector forms.
+Choose $\beta_d$ to be the smallest nonnegative integer satisfying
+\[
+  \beta_d^2\equiv-d\pmod{4p}.
+\]
+It lies in $0\le\beta_d<2p$; the two signs give the same Fricke product.
+For a horizontal row $s$ with order discriminant $-d=-D_s f_s^2$,
+where $-D_s$ is fundamental, define
+\[
+ I_s=\frac{\bar w_d}{h(-d)}
+       \sum_{j\mid f_s}\mu_{\mathrm{Mob}}(j)F_{d/j^2},
+ \qquad
+ \bar w_d=\frac{|\mathcal O_{-d}^{\times}|}{2}.                 \tag{$\dagger$}
+ \label{eq-ogg-main-input}
+\]
+Here $h(-d)$ is the order class number and $\mu_{\mathrm{Mob}}$ is the
+M\"obius function. The four vertical rows have inputs
+\[
+\begin{array}{c|r|l}
+p&s&I_s\\\hline
+2&-248&\tfrac12F_{12}\\
+2&544&\tfrac12(F_{16}-F_4)\\
+2&-4073&\tfrac12F_{28}-F_7\\
+3&-234&\tfrac12(F_{27}-F_3).
+\end{array}
+\]
+
+For a fundamental discriminant $-D$, set
+\[
+ h_D=h(-D),\qquad w_D=|\mathcal O_{-D}^{\times}|,
+ \qquad
+ \mu=\min\{u\ge0:u^2\equiv-D\pmod{4p}\}.
+\]
+Only discriminants for which this set is nonempty will be used. For $m>0$ put
+\[
+ \operatorname{Diff}_D(m)=
+       \{q\text{ prime}:(-mp,-D)_q=-1\},
+ \qquad
+ o_D(m)=\#\{q\mid D:v_q(mD)>0\}.
+\]
+The symbol $(\, ,\,)_q$ denotes the quadratic Hilbert symbol over $\Q_q$.
+Let $\rho_D(n)=0$ unless $n$ is a positive integer, and otherwise put
+\[
+ \rho_D(n)=\sum_{a\mid n}\left(\frac{-D}{a}\right).
+\]
+Thus $\rho_D(n)$ counts integral ideals of norm $n$ in
+$\Q(\sqrt{-D})$; the parentheses denote the Kronecker symbol. Define
+\[
+ B_{D,q}(m)=
+ \begin{cases}
+ (v_q(m)+1)\rho_D(mD/q),&q\text{ inert in }\Q(\sqrt{-D}),\\
+ v_q(mD)\rho_D(mD),&q\mid D,\\
+ 0,&q\text{ split in }\Q(\sqrt{-D}),
+ \end{cases}
+\]
+and, with $m_r=(Dd-r^2)/(4pD)$, set
+\[
+ S_q(D,d)=
+ \sum_{\substack{r\in\Z,\ r^2<Dd\\
+                 r\equiv\mu\beta_d\ (2p)\\
+                 \operatorname{Diff}_D(m_r)=\{q\}}}
+       2^{o_D(m_r)}B_{D,q}(m_r).
+\]
+
+The zero-index count $z_D(d)$ is zero unless $d=Df_d^2$ for a
+positive integer $f_d$. In that case put
+\[
+ g=\gcd(\mu,2p),\qquad m_0=-\frac{D+\mu^2}{4p}.
+\]
+For each $r\in\{-Df_d,Df_d\}$ satisfying
+$r\equiv\mu\beta_d\pmod{2p}$, let $y_r$ be the representative in
+$0\le y_r<D/g$ of
+\[
+ y_r\equiv\frac{\mu\beta_d-r}{2p}\pmod{D/g}.
+\]
+Count this $r$ if both coordinates of
+\[
+ \eta(r)=
+ \left(\frac{-2m_0\beta_d-\mu y_r}{D},
+       \frac{\mu\beta_d-2py_r}{D}\right)
+\]
+are integers. The resulting count $z_D(d)$ belongs to $\{0,1,2\}$.
+
+For a prime $\ell\ne p$ define the linear operator
+\[
+ \mathcal H_\ell F_d=
+ F_{\ell^2d}+\left(\frac{-d}{\ell}\right)F_d
+                  +\ell F_{d/\ell^2},                       \tag{H}
+ \label{eq-ogg-main-hecke}
+\]
+where the last symbol is zero unless $d/\ell^2$ is a positive
+integer and $-d/\ell^2$ is a quadratic-order discriminant. For the chosen fundamental $-D$ put
+\[
+ a=\ell-\left(\frac{-D}{\ell}\right),\qquad
+ b=1+\left(\frac{-D}{\ell}\right),
+\]
+and define
+\[
+ \begin{gathered}
+ P_0(X)=1,\qquad P_1(X)=X-b,\qquad P_2(X)=X^2-bX-a,\\
+ P_j(X)=XP_{j-1}(X)-\ell P_{j-2}(X)\qquad(j\ge3).
+ \end{gathered}
+\]
+The dependence of $P_j$ on $D,\ell$ is understood.
+
+\begin{theorem}[All CM differences]\label{thm-ogg-cm-differences-main}
+There are 505 unordered pairs of distinct rational CM values at a
+common level in Table~\ref{tab-ogg-cm}. For each of the 502 pairs with
+a horizontal endpoint, choose such an endpoint $t$, and write its
+order discriminant as $-Df^2$ with $-D$ fundamental. If $f=1$, put
+\[
+ G=I_s,\qquad n=1,
+\]
+where $s$ is the other endpoint. If $f>1$, then $f=\ell^k$ for a
+prime $\ell\ne p$ and $k\ge1$. Every lower-conductor image needed
+in the reduction is rational and occurs in the table. Put
+\[
+ G=P_k(\mathcal H_\ell)I_s,\qquad n=a\ell^{k-1}.
+\]
+Write $G=\sum_d c_dF_d$. Then for every prime $q$,
+\[
+ \boxed{\quad
+ v_q(|t-s|)=
+ \frac1n\left(
+       \frac{w_D}{4h_D}\sum_d c_d S_q(D,d)
+       +\sum_{d=Df_d^2}c_d z_D(d)v_q(f_d)
+       \right).
+ \quad}                                                     \tag{$\ddagger_{\mathrm{CM}}$}
+ \label{eq-ogg-main-all-differences}
+\]
+All sums are finite, and the resulting exponents are nonnegative
+integers. The inputs have integral vector principal parts when
+realized as Borcherds forms, including the displayed half-integral
+scalar combinations. They satisfy $\sum_d c_dz_D(d)=0$.
+
+The value is independent of the permissible endpoint orientation.
+There are 952 such orientations. Choosing the endpoint of least
+conductor $f$, and then the smaller coordinate in case of a tie,
+gives a nonzero second sum for exactly 34 pairs. The remaining
+three pairs are the vertical pairs at level two:
+\[
+\begin{aligned}
+ |544-(-248)|&=792=2^3\,3^2\,11,\\
+ |-248-(-4073)|&=3825=3^2\,5^2\,17,\\
+ |544-(-4073)|&=4617=3^5\,19.
+\end{aligned}
+\]
+Identical numerical differences from different pairs are counted
+separately.
+\end{theorem}
+
+
+The CM factorization mechanism also has precise predecessors. Gross--Kohnen--Zagier treat coprime fundamental horizontal cycles \cite[Ch.~III, Proposition~2, p.~531]{GKZ}; Ye explains the genus-zero Fricke specialization \cite[Lemma~2.2, p.~30]{YeFricke}. Ye's earlier small-CM formula treats fundamental discriminants without coprimality \cite[Theorem~1.1]{Ye}. We give its normalized form with Kim's product and Kudla--Yang's local coefficients. Ye's later conductor-$p$ ring-class cycles differ from these horizontal cycles \cite[Theorem~1.3 and Remark~1.5]{YeFricke}. At level one, Lauter--Viray already include nonmaximal orders and a zero-index conductor term \cite[Theorems~1.1 and~1.5]{LauterViray}. The conductor calculation below specifies the finite term for the present Fricke input combinations, including cancellation at the evaluation divisor.
+
+\paragraph{Scope.} The four main statements include complete numerical tables and proofs. The appendices also give the central-value and first-two-derivative classification for the higher-genus twists, the associated rank-zero rational-point exclusions, and the complete local classification in the smaller range $|D|\le500$. Their proofs are included. Analytic order two is recorded as analytic information; no algebraic-rank or Tate--Shafarevich finiteness assertion is inferred from it.
+\section{Proof overview}
+The quotient forgets the direction of an isogeny, so its natural arithmetic coordinates are the symmetric functions of the two endpoint $j$-invariants. Over a rational quotient coordinate, both endpoints have degree at most two. The class-number-one and class-number-two lists therefore turn CM completeness into 120 exact elimination problems per level, as in Huber--Schultz--Ye's resultant method. The modular differential constructions of Galbraith and Tsukazaki supply the normalized equations and hence the lifting squareclasses.
+
+For differences, Kim's weighted class products identify the required Borcherds inputs. Schofer's CM average and Kudla--Yang's local coefficients then give their valuations. The subtle point is an evaluation at which individual divisors meet but cancel in their sum. The raw regularized lift stays finite there; comparing it with the nearby logarithm retains a conductor term. Hecke equivariance transports this calculation from a maximal order to the nonmaximal orders in the table. The three pairs with two vertical endpoints reduce to level-one norm identities.
+
+On the level-seventeen curve, Fricke is a translation followed by negation after an origin is chosen. Its divisor difference gives a degree-four map to the elliptic Jacobian, and rational points map onto one coset modulo doubling. Exact central values and rigorously nonzero derivatives determine the ranks needed here. Tests over small finite fields then exclude the relevant fibers even when the original curve has points over every completion. The same central-value and local methods give the secondary classifications in the appendices.
+
+\section{Double covers, twists, and the Jacobian}
+This section identifies the precise object parametrized by a quotient point.
+
+\begin{proposition}\label{prop-ogg-twists}
+Let $k$ have characteristic zero and let $C/k$ be a smooth projective geometrically connected curve with an involution $\iota$ whose quotient is $\mathbf P^1_k$. Write $k(C)=k(t)(\sqrt{F(t)})$. For $d\in k^\times/k^{\times2}$ the twist by the cocycle that sends the nontrivial automorphism of $k(\sqrt d)/k$ to $\iota$ is the smooth completion of $d y^2=F(t)$. At a rational quotient point write $F=u^m h$ with $u$ a uniformizer and $h$ a unit. For even $m$ the point lifts exactly for $d=[h(t_0)]$. For odd $m$ the unique ramification point lifts on every twist. The even-order rule specializes to $d=[F(t_0)]$ at finite nonzero values of $F$. The involution on $J=\Jac C$ is $[-1]$, and the Jacobian of the Fricke twist is $J^{(d)}$.
+\end{proposition}
+\begin{proof}
+Locally for $m=2a$ divide the square-root coordinate by $u^a$. Its residue solves $d z^2=h(t_0)$. For $m=2a+1$ the normalized double cover is ramified with residue field $k$. Changing $u$ multiplies the leading unit at even order by a square. Over $k(\sqrt d)$, the map $(t,y)\mapsto(t,\sqrt d\,y)$ identifies the two covers; conjugation changes the sign of its second coordinate. This is exactly the twisting cocycle. 
+For points $P,Q$ over an algebraic closure, the divisors $P+\iota P$ and $Q+\iota Q$ are fibers of the degree-two map and are linearly equivalent. Hence
+\[
+ [\iota P-\iota Q]=-[P-Q].
+\]
+Classes of differences generate $J$, so $\iota_*=[-1]$. Formation of the Jacobian is compatible with descent. Applying this functor to the twisting cocycle gives the standard quadratic cocycle on $J$, proving the last assertion.
+\end{proof}
+
+\begin{proposition}\label{prop-ogg-affine}
+Suppose $C$ has genus one and choose $O\in C(k)$ as its origin. Put $T=\iota(O)$. Then $\iota(P)=T-P$. There exists a rational change of origin making $\iota$ negation if and only if $T\in2C(k)$, equivalently if and only if $\iota$ has a rational fixed point.
+\end{proposition}
+\begin{proof}
+The endomorphism induced on the Jacobian is minus one. Subtracting $T$ from $\iota$ gives an automorphism fixing the origin with that endomorphism, so it is negation. If $R$ is the new origin, the new translation part is $T-2R$. It vanishes exactly when $2R=T$, which is also the fixed-point equation.
+\end{proof}
+
+An elliptic curve's quadratic twist always has its identity. A genus-one Fricke twist may have no point even over a completion. This distinction affects both point tables and the application of a Selmer exact sequence to the curve itself. It does not affect the quadratic-twist description of its Jacobian.
+
+\section{Equations over the Monster coordinate}\label{sec-ogg-equations}
+Gonz\'alez constructs these equations from modular functions and eta quotients \cite[Sections~3--4.3, pp.~787--791]{Gonzalez}; we use the differential construction of Galbraith and Tsukazaki to normalize the known models. The cusp divisors determine the global identities, so a finite exact Fourier calculation suffices to obtain every coefficient.
+
+For $p\in\{2,3,5,7,13\}$ set
+\[
+ e_p=\frac{24}{p-1},\qquad c_p=p^{12/(p-1)},\qquad
+ u=\left(\frac{\eta(\tau)}{\eta(p\tau)}\right)^{e_p}.
+\]
+The eta transformation formula gives $u(w_p\tau)=c_p/u(\tau)$; its cusp divisor is $(0)-(\infty)$. Its expansion is $q^{-1}-e_p+O(q)$, whence
+\[
+ t=u+e_p+c_p/u,\quad y=u-c_p/u,\quad
+ F_p(t)=(t-e_p)^2-4c_p.
+\]
+These formulas also give a rational parametrization of every untwisted conic. The eta quotient has no interior zero or pole; the cusp order and the transformation formula establish the function-field assertion, not merely a formal expansion.
+
+For $g_p\ge2$, choose the rational basis $f_1,\ldots,f_g$ of $S_2(\Gamma_0(p))$ normalized by
+\[
+ f_i=q^i+O(q^{g+1}),\qquad 1\le i\le g.
+\]
+Such a basis exists because the cusps are not branch points of the hyperelliptic map. More explicitly, an ordinary point on a genus-$g$ hyperelliptic curve has differential vanishing orders $0,1,\ldots,g-1$. Both cusps have this property since Fricke exchanges them. As $w_p$ acts by $-1$ on differentials, $\omega_g=f_g\,dq/q$ vanishes to order $g-1$ at both cusps; these two zeros already have total degree $2g-2$. Thus $\omega_g$ has no other zero.
+Put
+\[
+ t=\frac{f_{g-1}}{f_g}-\left[\frac{f_{g-1}}{f_g}\right]_{q^0},
+ \qquad y=\frac{q\,dt/dq}{f_g}.
+\]
+The ratio defining $t$ is invariant under Fricke and has a simple pole at each cusp, so it has degree two on $C_p$ and degree one on the quotient. Its first term is $q^{-1}$ and its constant term is zero. The differential $dt$ is invariant while $\omega_g$ is anti-invariant, so $y$ is anti-invariant and has a pole of order $g+1$ at each cusp. Consequently $y^2$ is a polynomial in $t$ of degree $2g+2$ with leading coefficient one.
+
+For $g_p=1$, let $f=q+O(q^2)$ be the normalized cusp form and put
+\[
+ U=\frac{E_2(\tau)-pE_2(p\tau)}{(1-p)f(\tau)},\qquad
+ t=U-[U]_{q^0},\qquad y=\frac{q\,dt/dq}{f}.
+\]
+The nonmodular terms in the transformation of $E_2$ cancel. Numerator and denominator are both anti-invariant weight-two forms. The differential $f\,dq/q$ has no zero on a genus-one curve, so the same divisor argument gives a monic quartic $y^2=F_p(t)$.
+
+\begin{equation*}\begin{split}
+F_{2}(t)&=t^{2} - 48 t - 15808
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{3}(t)&=t^{2} - 24 t - 2772
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{5}(t)&=t^{2} - 12 t - 464
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{7}(t)&=t^{2} - 8 t - 180
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{11}(t)&=t^{4} + 4 t^{3} - 88 t^{2} - 668 t - 1272
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{13}(t)&=t^{2} - 4 t - 48
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{17}(t)&=t^{4} + 2 t^{3} - 39 t^{2} - 176 t - 212
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{19}(t)&=t^{4} - 32 t^{2} - 76 t - 48
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{23}(t)&=t^{6} + 4 t^{5} - 18 t^{4} - 142 t^{3} - 351 t^{2}\\
+&- 394 t - 175
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{29}(t)&=t^{6} + 2 t^{5} - 17 t^{4} - 66 t^{3} - 83 t^{2}\\
+&- 32 t - 4
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{31}(t)&=t^{6} + 4 t^{5} - 14 t^{4} - 94 t^{3} - 159 t^{2}\\
+&- 98 t - 27
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{41}(t)&=t^{8} + 4 t^{7} - 8 t^{6} - 66 t^{5} - 120 t^{4}\\
+&- 56 t^{3} + 53 t^{2} + 36 t - 16
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{47}(t)&=t^{10} + 4 t^{9} + 2 t^{8} - 32 t^{7} - 135 t^{6}\\
+&- 294 t^{5} - 424 t^{4} - 410 t^{3} - 268 t^{2} - 100 t\\
+&-19
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{59}(t)&=t^{12} + 4 t^{11} - 28 t^{9} - 84 t^{8} - 152 t^{7}\\
+&- 202 t^{6} - 212 t^{5} - 176 t^{4} - 120 t^{3} - 68 t^{2}\\
+&- 24 t - 11
+\end{split}\end{equation*}
+\begin{equation*}\begin{split}
+F_{71}(t)&=t^{14} + 4 t^{13} - 2 t^{12} - 38 t^{11} - 77 t^{10}\\
+&- 26 t^{9} + 111 t^{8} + 148 t^{7} + t^{6} - 122 t^{5}\\
+&- 70 t^{4} + 30 t^{3} + 40 t^{2} + 4 t - 11
+\end{split}\end{equation*}
+
+
+\begin{lemma}[A finite identity certificate]\label{lem-ogg-principal}
+In the constructions above, a polynomial $F\in\Q[t]$ of degree at most $2g+2$ equals $y^2$ if its expansion agrees with $y^2$ from $q^{-2g-2}$ through $q^0$. Similarly, the invariant functions
+\[
+ A_p(t)=j(\tau)+j(p\tau),\qquad B_p(t)=j(\tau)j(p\tau)
+\]
+are monic polynomials of degrees $p$ and $p+1$, determined by their principal parts and constant terms.
+\end{lemma}
+\begin{proof}
+The difference in the first assertion has no pole outside the cusps. Matching the principal part removes the pole at infinity, and Fricke invariance removes the pole at the other cusp. It is therefore constant on a complete connected curve. Its constant coefficient is zero. The two symmetric $j$-functions are invariant and have poles only at the cusps, with orders $p$ and $p+1$. A function on the quotient with its only pole at infinity is a polynomial. Their leading coefficients follow from $j=q^{-1}+744+O(q)$ and $j(p\tau)=q^{-p}+744+O(q^p)$. The same argument proves the final assertion.
+\end{proof}
+
+Galbraith constructs hyperelliptic modular curves by ratios and derivatives of a triangular basis of cusp forms \cite[Ch.~4, Sections~4.1--4.4, Tables~3--4]{GalbraithEquations}.
+In Tsukazaki's coordinates $u,v$, his equations $v^2=D_p(u)$ are precisely
+$D_p(t+c)=F_p(t)$ with the following translations \cite[Ch.~5, (5.1)--(5.2) and Appendix~A, Tables~A.1--A.10]{Tsukazaki}.
+\[
+\begin{array}{c|rrrrrrrrrr}p&11&17&19&23&29&31&41&47&59&71\\
+c&5&3&2&2&1&2&1&1&1&1\end{array}
+\]
+For instance $D_{17}(u)=u^4-10u^3-3u^2+4u-8$.
+Expanding $D_{17}(t+3)$ gives the quartic above. In all ten rows the translation gives equality coefficient by coefficient. Tsukazaki also decomposes $j=\alpha+v\beta$; our symmetric functions are $2\alpha$ and $\alpha^2-D_p\beta^2$ after translation. These are previously known models. The chosen normalization identifies their values with the specified McKay--Thompson series.
+To reconstruct the coefficients, compute a rational row-echelon basis of the weight-two cusp space, divide the two series as displayed above, and subtract successive multiples of the descending powers of $t$ from the Laurent series of $y^2,j+j',jj'$, stopping after the constant term. The dimension bounds in Lemma~\ref{lem-ogg-principal} prove equality globally. In each case
+\[
+ A_p(t)^2-4B_p(t)=F_p(t)H_p(t)^2
+\]
+for a polynomial $H_p\in\Q[t]$, as also checked exactly. Thus the branch field and the field obtained from the two $j$-values coincide generically.
+
+The coefficient of $t^5$ in $F_{31}$ is $+4$. The level-$31$ row in Gonz\'alez's printed table has $-4$ \cite[p.~794]{Gonzalez}. His eta construction verifies the positive sign directly: for
+\[
+ G=(\eta(\tau)/\eta(31\tau))^4,\qquad
+ P(t)=t^5-4t^4-13t^3+41t^2+40t-46,
+\]
+the principal parts and constant term give $G+31^2/G=P(t)$, and exact polynomial division gives
+\[
+ P(t)^2-4\cdot31^2=(t^2-6t+8)^2F_{31}(t).
+\]
+The same pole argument as Lemma~\ref{lem-ogg-principal} proves the modular identity globally. A translation cannot account for the printed sign: comparison of the fifth-degree coefficients forces a shift $4/3$, after which the cubic coefficients differ by $-2656/27$.
+
+The branch points have CM discriminant $-4p$ and, when $p\equiv3\pmod4$, $-p$. The respective multiplicities are the class numbers. There is one small-prime correction: at $p=2$ there is also the point of discriminant $-4$. Ogg's fixed-point calculation is \cite[p.~454]{Ogg}. At $p=2$, the explicit equation has branch values $152$ and $-104$, with $j$-values $8000$ and $1728$, so the correction is also visible directly. The primitive reduced binary quadratic forms provide the following check.
+\begin{center}\begin{tabular}{rrrrr}\toprule
+$p$ & $g_p$ & $h(-4p)$ & $h(-p)$ if applicable & branch points\\\midrule
+2 & 0 & 1 & - & 2\\
+3 & 0 & 1 & 1 & 2\\
+5 & 0 & 2 & - & 2\\
+7 & 0 & 1 & 1 & 2\\
+11 & 1 & 3 & 1 & 4\\
+13 & 0 & 2 & - & 2\\
+17 & 1 & 4 & - & 4\\
+19 & 1 & 3 & 1 & 4\\
+23 & 2 & 3 & 3 & 6\\
+29 & 2 & 6 & - & 6\\
+31 & 2 & 3 & 3 & 6\\
+41 & 3 & 8 & - & 8\\
+47 & 4 & 5 & 5 & 10\\
+59 & 5 & 9 & 3 & 12\\
+71 & 6 & 7 & 7 & 14\\
+\bottomrule\end{tabular}\end{center}
+
+
+
+\begin{proposition}[The genus-zero twists]\label{prop-ogg-conics}
+For $p=2,3,5,7,13$, a Fricke twist is the projective conic
+\[
+ X^2-dY^2=4c_pZ^2,\qquad t=e_p+X/Z.
+\]
+For $p=2,3,7$ every twist has a rational point. Writing $a=\sqrt{c_p}\in\Q$, a parametrization is
+\[
+ t=e_p+\frac{2a(d+u^2)}{d-u^2},\qquad
+ y=\frac{4au}{d-u^2},\qquad u\in\mathbf P^1(\Q).
+\]
+For the $307$ fundamental discriminants $d$ with $0<|d|\le500$, including $d=1$ for the trivial character, the numbers of soluble twists at levels $2,3,5,7,13$ are $307,307,77,307,83$. Every soluble conic has an explicit rational parametrization; each of the other $454$ conics has a prime $\ell$ with Hilbert symbol $(d,c_p)_\ell=-1$.
+\end{proposition}
+\begin{proof}
+The equation follows from the displayed formula for $F_p$. If $c_p=a^2$, the point $(X,Y,Z)=(2a,0,1)$ is rational on every twist, and intersecting the line $X=2aZ+uY$ with the conic gives the formula. More generally a rational point on a nonsingular conic gives an isomorphism from $\mathbf P^1$ by the same line construction. In the finite list, exact quadratic-form solving gives a point and parametrization matrix in $1081$ cases; substitution verifies its equation and the matrix has rank three. In the other $454$ cases the recorded Hilbert symbol is $-1$. The norm equation $x^2-dy^2=c_p$ has no solution over $\Q_\ell$ when that symbol is $-1$, so the conic has no rational point. These alternatives cover all $1535$ cases. No analytic computation enters this certificate.
+\end{proof}
+For the finite conic calculation it also suffices to loop over squarefree $m\ne0$ with $D=m$ when $m\equiv1\pmod4$ and $D=4m$ otherwise.
+Test the Hilbert symbols at $2$ and at the odd divisors of $m c_p$. At an odd prime write
+$m=\ell^i a,c_p=\ell^jb$ with $a,b$ units. The symbol is
+$(-1)^{ij(\ell-1)/2}(a/\ell)^j(b/\ell)^i$. At $2$ its exponent of $-1$ is
+$(a-1)(b-1)/4+i(b^2-1)/8+j(a^2-1)/8$. The real symbol is positive.
+The norm criterion and the Hasse--Minkowski theorem then give exactly the indicated counts.
+\section{A complete elimination of rational CM points}
+This section proves the completeness of Table~\ref{tab-ogg-cm}, including points arising from different CM orders.
+Let $H_D(X)$ denote the Hilbert class polynomial for the imaginary quadratic order of discriminant $D$. Its roots are the distinct singular moduli of that order. The complete lists of orders of class number one and two, with their polynomials, are given in Bilu--Luca--Pizarro-Madariaga \cite[Tables~1 and 2]{BLP}. There are thirteen and twenty-nine, respectively.
+
+\begin{lemma}\label{lem-ogg-cm-reduction}
+A finite rational $t_0\in C_p^+(\Q)$ is CM if and only if it is a rational common zero of one of the following $120$ pairs of polynomials:
+\begin{align*}
+ A_p(t)-(j_D+j_E),\quad B_p(t)-j_Dj_E
+ &\qquad (h(D)=h(E)=1,\ D\le E),\\
+ A_p(t)+b_D,\quad B_p(t)-c_D
+ &\qquad (H_D(X)=X^2+b_DX+c_D,\ h(D)=2).
+\end{align*}
+The first family has $91$ pairs and the second has $29$.
+\end{lemma}
+\paragraph{Proof idea.} The quotient remembers the unordered pair of endpoints. Its degree-two fiber bounds their fields of definition, which makes the CM search finite.
+\begin{proof}
+The fiber over $t_0$ has degree two. On either lift the two $j$-values are roots of
+\[
+ X^2-A_p(t_0)X+B_p(t_0).
+\]
+If the lift is CM, each value is a singular modulus of degree at most two. If the roots are rational, they occur in the class-number-one list. If not, they are the two conjugates of one quadratic singular modulus, so their minimal polynomial is one of the $29$ Hilbert class polynomials in the second line. This proves necessity, including the possibility that the roots coincide.
+Conversely, a common zero makes the two $j$-values exactly the indicated singular moduli. A lift exists over an algebraic closure because the quotient map is finite and surjective. It represents a cyclic $p$-isogeny and has these $j$-values by the polynomial identities. An elliptic curve whose $j$-invariant is a singular modulus has complex multiplication, proving sufficiency. Branch fibers and extra automorphisms do not change this argument, since it takes place on the smooth modular curve and its functions, rather than on the possibly singular plane modular equation.
+\end{proof}
+
+\paragraph{Proof idea.} Following the endpoint and resultant method of Huber--Schultz--Ye \cite[Theorem~3.10]{HSY}, we reduce completeness to exact polynomial elimination. Certified coefficient intervals turn the analytic construction of the class polynomials into integer input.
+\begin{proof}[Proof of Theorem~\ref{thm-ogg-cm}]
+For each of the $15\cdot120=1800$ pairs in Lemma~\ref{lem-ogg-cm-reduction}, take its monic greatest common divisor in $\Q[t]$ and factor it. Its linear factors give precisely the rational common zeros. The resulting values are Table~\ref{tab-ogg-cm}. Each gcd, its complete rational factorization, and each extracted root are recorded with the exact input integers. This is a finite rational-arithmetic certificate; no numerical recognition of CM values enters it.
+
+For an integer-only reconstruction after rounding, enumerate reduced primitive forms
+$[a,b,c]$ with $|b|\le a\le c$, taking $b\ge0$ at equality, and $4ac=b^2-D$.
+Set $q=\exp(\pi i(-b+\sqrt D)/a)$. For each reduced point $|q|<1/200$.
+Compute
+\[
+ j=q^{-1}\left(1+240\sum_{n\ge1}\sigma_3(n)q^n\right)^3
+       \exp\left(24\sum_{n\ge1}\frac{\sigma_1(n)}nq^n\right).
+\]
+Keeping $n\le90$ gives an error in each inner sum smaller than
+$2\cdot91^4/200^{91}<10^{-195}$, since the divisors of $n$ give
+$\sigma_3(n)\le n^4$. Multiply the intervals for the factors $X-j$.
+For every coefficient of every one of the 42 Hilbert polynomials, the real interval at 110 decimal digits has width below $1/10$ and contains a single integer, and the imaginary interval contains zero. The coefficient is an integer by complex multiplication. This specifies all integer inputs without external numerical tables. For each of the 1,800 monic pairs, a coprime reduction modulo 1009 suffices to rule out a common root. In the other cases ordinary Euclidean division over $\Q$ followed by the rational-root test gives the entries below. The polynomials $A_p$ computed by Lemma~\ref{lem-ogg-principal} have integer coefficients. At a CM point $j+j'$ is an algebraic integer, so the monic equation $A_p(t)=j+j'$ shows that $t$ is integral over the ring of algebraic integers. Therefore $t$ is an algebraic integer, and a rational $t$ is an integer. Substituting each integer into $F_p$ and separating its square factor gives the table's squareclass. If $F_p(t_0)=d r^2$ with $d$ squarefree, the corresponding marked point on $d y^2=F_p(t)$ is $(t_0,r)$; the exact $r$ is recorded with the table's arithmetic data. At a branch value use $(t_0,0)$ on every twist.
+\end{proof}
+
+For example, at level $17$ and $t=-3$ one finds $F_{17}(-3)=-8$. Thus $(-3,2)$ lies on the Fricke twist $-2y^2=F_{17}(t)$. Both $j$-values equal $8000$, the singular modulus of discriminant $-8$. In contrast, at level $2$ and $t=-248$ one finds a square value of $F_2$; the two $j$-values are $0$ and $54000$, so the isogeny changes the order from discriminant $-3$ to $-12$.
+
+\small
+\begin{longtable}{rrlr}
+\caption{All rational CM values. A repeated discriminant is written once; two different discriminants indicate different orders. The final column is the squareclass of $F_p(t)$, with $\mathrm{br}$ for a branch value.}\label{tab-ogg-cm}\\
+\toprule $p$ & $t$ & CM discriminant(s) & $d$\\\midrule\endfirsthead
+\toprule $p$ & $t$ & CM discriminant(s) & $d$\\\midrule\endhead
+\bottomrule\endfoot
+2 & $-248$ & $-3,-12$ & $1$\\
+2 & $-104$ & $-4$ & $\mathrm{br}$\\
+2 & $544$ & $-4,-16$ & $1$\\
+2 & $-23$ & $-7$ & $-7$\\
+2 & $-4073$ & $-7,-28$ & $1$\\
+2 & $152$ & $-8$ & $\mathrm{br}$\\
+2 & $-1128$ & $-20$ & $5$\\
+2 & $2200$ & $-24$ & $2$\\
+2 & $-12392$ & $-36$ & $3$\\
+2 & $20632$ & $-40$ & $5$\\
+2 & $-83048$ & $-52$ & $13$\\
+2 & $614552$ & $-72$ & $6$\\
+2 & $2508952$ & $-88$ & $2$\\
+2 & $-6635624$ & $-100$ & $5$\\
+2 & $-199148648$ & $-148$ & $37$\\
+2 & $24591257752$ & $-232$ & $29$\\
+3 & $-42$ & $-3$ & $\mathrm{br}$\\
+3 & $-234$ & $-3,-27$ & $1$\\
+3 & $-34$ & $-8$ & $-2$\\
+3 & $22$ & $-11$ & $-11$\\
+3 & $66$ & $-12$ & $\mathrm{br}$\\
+3 & $-69$ & $-15$ & $5$\\
+3 & $174$ & $-24$ & $2$\\
+3 & $1416$ & $-48$ & $3$\\
+3 & $-1770$ & $-51$ & $17$\\
+3 & $3333$ & $-60$ & $5$\\
+3 & $-8682$ & $-75$ & $5$\\
+3 & $-110634$ & $-123$ & $41$\\
+3 & $-326634$ & $-147$ & $21$\\
+3 & $-27000042$ & $-267$ & $89$\\
+5 & $-16$ & $-4$ & $-1$\\
+5 & $-12$ & $-11$ & $-11$\\
+5 & $2$ & $-16$ & $-1$\\
+5 & $20$ & $-19$ & $-19$\\
+5 & $-19$ & $-15$ & $5$\\
+5 & $-44$ & $-35$ & $5$\\
+5 & $56$ & $-40$ & $5$\\
+5 & $131$ & $-60$ & $5$\\
+5 & $-844$ & $-115$ & $5$\\
+5 & $-15244$ & $-235$ & $5$\\
+7 & $-9$ & $-3$ & $-3$\\
+7 & $-10$ & $-7$ & $\mathrm{br}$\\
+7 & $-7$ & $-12$ & $-3$\\
+7 & $-1$ & $-19$ & $-19$\\
+7 & $15$ & $-27$ & $-3$\\
+7 & $18$ & $-28$ & $\mathrm{br}$\\
+7 & $-17$ & $-35$ & $5$\\
+7 & $-73$ & $-91$ & $13$\\
+7 & $116$ & $-112$ & $7$\\
+7 & $-10657$ & $-427$ & $61$\\
+11 & $-5$ & $-7$ & $-7$\\
+11 & $-4$ & $-8$ & $-2$\\
+11 & $-6$ & $-11$ & $\mathrm{br}$\\
+11 & $-2$ & $-19$ & $-19$\\
+11 & $1$ & $-28$ & $-7$\\
+11 & $10$ & $-43$ & $-43$\\
+11 & $16$ & $-88$ & $2$\\
+11 & $-18$ & $-99$ & $33$\\
+11 & $-50$ & $-187$ & $17$\\
+13 & $-3$ & $-3$ & $-3$\\
+13 & $-4$ & $-4$ & $-1$\\
+13 & $-5$ & $-12$ & $-3$\\
+13 & $-2$ & $-16$ & $-1$\\
+13 & $0$ & $-27$ & $-3$\\
+13 & $5$ & $-43$ & $-43$\\
+13 & $-11$ & $-91$ & $13$\\
+13 & $-128$ & $-403$ & $13$\\
+17 & $-2$ & $-4$ & $-1$\\
+17 & $-3$ & $-8$ & $-2$\\
+17 & $-4$ & $-16$ & $-1$\\
+17 & $-1$ & $-19$ & $-19$\\
+17 & $2$ & $-43$ & $-43$\\
+17 & $7$ & $-67$ & $-67$\\
+17 & $-5$ & $-51$ & $17$\\
+17 & $-13$ & $-187$ & $17$\\
+19 & $-3$ & $-3$ & $-3$\\
+19 & $-2$ & $-8$ & $-2$\\
+19 & $-1$ & $-12$ & $-3$\\
+19 & $-4$ & $-19$ & $\mathrm{br}$\\
+19 & $0$ & $-27$ & $-3$\\
+19 & $5$ & $-67$ & $-67$\\
+23 & $-2$ & $-7$ & $-7$\\
+23 & $-1$ & $-11$ & $-11$\\
+23 & $-3$ & $-19$ & $-19$\\
+23 & $0$ & $-28$ & $-7$\\
+23 & $1$ & $-43$ & $-43$\\
+23 & $3$ & $-67$ & $-67$\\
+23 & $-5$ & $-115$ & $5$\\
+29 & $-2$ & $-4$ & $-1$\\
+29 & $-1$ & $-7$ & $-7$\\
+29 & $0$ & $-16$ & $-1$\\
+29 & $-3$ & $-28$ & $-7$\\
+29 & $2$ & $-67$ & $-67$\\
+29 & $6$ & $-232$ & $29$\\
+31 & $0$ & $-3$ & $-3$\\
+31 & $-1$ & $-11$ & $-11$\\
+31 & $-2$ & $-12$ & $-3$\\
+31 & $-3$ & $-27$ & $-3$\\
+31 & $1$ & $-43$ & $-43$\\
+31 & $-8$ & $-403$ & $13$\\
+41 & $0$ & $-4$ & $-1$\\
+41 & $-1$ & $-8$ & $-2$\\
+41 & $-2$ & $-16$ & $-1$\\
+41 & $1$ & $-43$ & $-43$\\
+41 & $4$ & $-163$ & $-163$\\
+41 & $-3$ & $-123$ & $41$\\
+47 & $-1$ & $-11$ & $-11$\\
+47 & $0$ & $-19$ & $-19$\\
+47 & $-2$ & $-43$ & $-43$\\
+47 & $1$ & $-67$ & $-67$\\
+47 & $3$ & $-163$ & $-163$\\
+47 & $-3$ & $-235$ & $5$\\
+59 & $-1$ & $-8$ & $-2$\\
+59 & $0$ & $-11$ & $-11$\\
+59 & $-2$ & $-43$ & $-43$\\
+59 & $1$ & $-67$ & $-67$\\
+71 & $-1$ & $-7$ & $-7$\\
+71 & $0$ & $-11$ & $-11$\\
+71 & $1$ & $-28$ & $-7$\\
+71 & $-2$ & $-67$ & $-67$\\
+71 & $2$ & $-163$ & $-163$\\
+\end{longtable}\normalsize
+
+\begin{proposition}[A repeated Fricke class invariant]\label{prop-ogg-repeated-class}
+At level two the horizontal CM cycle of discriminant $-20$ has
+class product $(X+1128)^2$ and minimal polynomial $X+1128$.
+\end{proposition}
+\paragraph{Proof idea.} The ramified ideal can reverse the isogeny while acting nontrivially on its endpoints. This is the index-two class-invariant phenomenon of Enge--Schertz and Enge--Sutherland in its smallest example.
+\begin{proof}
+The Hilbert class group of $\Q(\sqrt{-5})$ has order two. The ramified
+prime ideal over two is nonprincipal since $a^2+5b^2=2$ has no integral solution.
+Its action permutes the two ideal classes and reverses the horizontal two-isogeny.
+The unordered isogeny therefore gives one quotient point, with multiplicity two
+in the class product. Table~\ref{tab-ogg-cm} gives $t=-1128$.
+Equivalently, the ideal class of the horizontal edge acts trivially on its unordered pair.
+This is the index-two subfield phenomenon of Enge--Schertz and Enge--Sutherland
+\cite[Theorem~9]{EngeSchertz}\cite[Sections~3--4.1]{EngeSutherland}.
+Ye's description following Remark~1.3 in \cite{Ye} identifies the class product
+with a minimal polynomial. The displayed cycle gives an exception in the ramified case.
+\end{proof}
+\section{A prime factorization formula for Fricke CM differences}
+\label{sec-ogg-cm-factorization}
+The finite CM table includes exact factorizations of all its values and
+all 505 nonzero differences at a common level. We first prove the
+formula for two distinct fundamental discriminants, then extend it
+to every difference in the table by explicit Borcherds inputs and
+Hecke reduction.
+The Fricke quotient, rather than the genus of $X_0(p)$, is the relevant
+hypothesis. Kim's Borcherds product and Schofer's CM value theorem apply
+at every one of the fifteen levels.
+
+Let $-D,-d<-4$ be distinct fundamental discriminants, and choose
+$\mu,\beta\in\Z/2p\Z$ satisfying
+\[
+ \mu^2\equiv-D\pmod{4p},\qquad
+ \beta^2\equiv-d\pmod{4p}.
+\]
+Write $\mathcal H_{D,p,\mu}$ for the $\Gamma_0(p)$-classes of
+primitive positive definite forms $[a,b,c]$ with discriminant $-D$,
+$p\mid a$ and $b\equiv\mu\pmod{2p}$. It has $h(-D)$ elements.
+For such a form put $\tau_Q=(-b+\sqrt{-D})/(2a)$. Define
+\[
+ \mathcal N_p(D,d)=
+ \prod_{Q\in\mathcal H_{D,p,\mu}}
+ \prod_{R\in\mathcal H_{d,p,\beta}}
+       |T_{pA}(\tau_Q)-T_{pA}(\tau_R)|.
+\]
+This cycle product counts each class, even when several classes have
+the same Fricke image. Distinct fundamental discriminants give disjoint
+CM points, so every factor is nonzero.
+
+Use $\operatorname{Diff}_D$, $o_D$, $\rho_D$ and $B_{D,q}$ from Section~\ref{subsec-ogg-difference-data}. Choosing the other sign of a residue changes $r$ to $-r$ and leaves the sums unchanged.
+
+\begin{theorem}\label{thm-ogg-fricke-factorization}
+For every Ogg prime $p$ and the preceding data,
+\[
+ \mathcal N_p(D,d)=\prod_q q^{e_q},
+ \qquad
+ e_q=\frac12
+ \sum_{\substack{r\in\Z,\ r^2<dD\\r\equiv\mu\beta\ (2p)\\
+              \operatorname{Diff}_D(m_r)=\{q\}}}
+       2^{o_D(m_r)}B_{D,q}(m_r),
+ \qquad m_r=\frac{dD-r^2}{4pD}.
+\]
+In particular the displayed formula gives the prime factorization
+of the cycle product. If the two CM cycles have rational constant
+Fricke images $t_D,t_d$, then it gives
+\[
+ v_q(|t_D-t_d|)=\frac{e_q}{h(-D)h(-d)}.
+\]
+No coprimality assumption on $D,d$ is required.
+\end{theorem}
+\paragraph{Proof idea.} Kim identifies the divisor product, while Schofer computes its CM average. The lattice projection converts that average into Kudla--Yang local coefficients; keeping the two orientations and the product normalization explicit determines the exponent.
+\begin{proof}
+Use the lattice of trace-zero matrices
+\[
+ L=\left\{\begin{pmatrix}b&-a/p\\c&-b\end{pmatrix}:a,b,c\in\Z\right\},
+ \qquad Q(X)=p\det X.
+\]
+Its discriminant group is $\Z/2p\Z$. Kim's scalar-to-vector map
+multiplies the coefficient in the $\beta$ component by
+$2^{s(\beta,p)-1}$, where $s=1$ for $\beta=0,p$ and $s=0$ otherwise.
+Consequently the scalar form $2f_{d,p}$ has vector principal part
+$q^{-d/(4p)}(e_\beta+e_{-\beta})$, including the case
+$\beta=-\beta$. Its constant term is zero. Kim's product identity
+\cite[Section 3, Theorem 3.3 and equation (15)]{KimProducts} gives
+\[
+ \Psi_{2f_{d,p}}(z)=
+ \prod_{R\in\mathcal H_{d,p,\beta}}
+       (T_{pA}(z)-T_{pA}(\tau_R)).
+\]
+There is no extra square in this identity: the stabilizers in
+$\operatorname{PSL}_2(\Z)$ are trivial for fundamental discriminants
+below $-4$. The leading coefficient at the cusp fixes the multiplicative
+constant. Replacing a Hauptmodul by its normalized translate changes
+neither side's differences.
+
+Put $m_0=-(D+\mu^2)/(4p)$ and
+\[
+ x=\begin{pmatrix}\mu/(2p)&1/p\\m_0&-\mu/(2p)\end{pmatrix},
+ \qquad g=\gcd(\mu,2p).
+\]
+Then $Q(x)=D/(4p)$, $L_+=L\cap\Q x=\Z(2p/g)x$, and
+$L_-=L\cap x^\perp$ has basis
+\[
+ e_1=\begin{pmatrix}1&0\\-\mu&-1\end{pmatrix},\qquad
+ e_2=\begin{pmatrix}0&1/p\\-m_0&0\end{pmatrix}.
+\]
+The map $e_1\mapsto-p$, $e_2\mapsto(\mu+\sqrt{-D})/2$
+identifies $L_-$ with the ideal
+$[p,(\mu+\sqrt{-D})/2]$, with quadratic form $-\operatorname{Norm}/p$.
+The quotient $L/(L_++L_-)$ has representatives indexed by
+$0\le y<D/g$, whose positive projections are $(2py/D)x$.
+The positive projection of the $\beta$ class is $-(\mu\beta/D)x$.
+Thus the positive norms in the theta contraction are
+\[
+ \frac{(g\mu\beta-2npD-2gpy)^2}{4g^2pD},\qquad n\in\Z.
+\]
+These identities follow by projection along $x$; they are also the
+lattice calculation in \cite[Section 4.2, equations (4.3)--(4.6)]{Ye}.
+Since $nD/g+y$ runs through every integer exactly once, the remaining
+negative-lattice indices are exactly $m_r$ with
+$r\equiv\mu\beta\pmod{2p}$.
+There is no zero index because $dD$ is not a square.
+
+Write $K_\beta$ for this contracted sum of incoherent Eisenstein
+coefficients. The CM torus has class group of size $h(-D)$, while
+its CM cycle contains both orientations. Schofer's theorem
+\cite[Corollary 3.5(i)]{Schofer} therefore gives
+\[
+ 4\log\mathcal N_p(D,d)
+       =-h(-D)(K_\beta+K_{-\beta}).
+\]
+The two sums agree under $r\mapsto-r$.
+Kudla--Yang's formula \cite[Theorem 7.2, p. 2305]{KudlaYang}
+vanishes unless the difference set is a singleton; in that case
+\[
+ \kappa_D(m)=-\frac{2^{o_D(m)}}{h(-D)}B_{D,q}(m)\log q.
+\]
+Here their completed Dirichlet value at zero is
+$2h(-D)/w_D=h(-D)$, since $w_D=2$. Their theorem includes even
+fundamental discriminants. Substitution gives the asserted formula.
+The class polynomials have rational coefficients by CM reciprocity:
+the class group fixes their coefficients over the quadratic field,
+and conjugation changes the root label to its negative, which the
+Fricke involution identifies. Hence the cycle product is rational;
+the formula indeed specifies its prime exponents.
+\end{proof}
+
+\begin{example}\label{ex-ogg-fricke-seven-nineteen}
+At $p=7$, the discriminants $-7,-19$ have images $-10,-1$.
+Take $\mu=7$, $\beta=3$. The congruence $r\equiv21\pmod{14}$
+and $r^2<133$ leave $r=7,-7$, each giving $m_r=3/7$.
+For each, $\operatorname{Diff}_7(m_r)=\{3\}$,
+$o_7(m_r)=0$ and $B_{7,3}(m_r)=2\rho_7(1)=2$.
+The formula gives $e_3=2$, hence $|-10-(-1)|=3^2$.
+\end{example}
+
+The power four in the proof fixes a normalization issue in
+\cite[Theorem 2.5 and Proposition 4.3]{Ye}, whose arXiv version
+puts an extra square in Kim's product and consequently displays
+power eight. Kim's original equation (15) and the preceding example
+both determine the power four. At a ramified prime the local term
+is $v_q(mD)$, as in Kudla--Yang's theorem, rather than $v_q(m)$.
+The formula matches all 184 pairs in our rational CM table to which
+its hypotheses apply. Every term is determined by the displayed ideal counts and exact Hilbert-symbol evaluations; the accompanying certificates record these finite calculations.
+It also gives formulas for unshifted values when one of the two
+CM images is zero, for example at levels 47, 59 and 71.
+The next subsections supply the nonmaximal-order and exceptional-unit
+specializations, including the finite correction when singular
+summands cancel at the evaluation point.
+\subsection{Explicit inputs for every rational CM divisor}
+The formal symbols of Section~\ref{subsec-ogg-difference-data} are now realized as modular forms. For a permissible positive discriminant $d$, let $F_d$ denote the
+weight $1/2$ vector form with zero constant term and principal part
+\[
+ q^{-d/(4p)}(e_{\beta_d}+e_{-\beta_d}),\qquad
+ \beta_d^2\equiv-d\pmod{4p}.
+\]
+The two choices of sign give the same Fricke product. Throughout this
+subsection the choice of level in $F_d$ is understood. Kim's identity,
+including imprimitive positive forms, reads
+\[
+ \Psi_{F_d}(z)=\prod_{[Q]\in\mathcal Q_{d,p,\beta_d}/\Gamma_0(p)}
+       (T_{pA}(z)-T_{pA}(\tau_Q))^{1/|\overline\Gamma_Q|}.
+\tag{\(*\)}\label{eq-ogg-kim-all-orders}
+\]
+Here $\overline\Gamma_Q$ is the image in $\operatorname{PSL}_2(\Z)$
+of the stabilizer of $Q$ in $\Gamma_0(p)$. Equivalently, it consists
+of the CM units modulo $\{\pm1\}$ that preserve the chosen cyclic
+subgroup of order $p$. In the horizontal cases with conductor prime
+to $p$, every CM unit preserves the subgroup. In a vertical case the
+stabilizer can be smaller: for $p=2$ and $Q=[2,0,2]$, the primitive
+discriminant is $-4$, but the extra automorphism
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$ does not
+belong to $\Gamma_0(2)$, so the level stabilizer is trivial.
+Fractional powers in this intermediate identity are interpreted by
+their monic expansion at the cusp.
+
+\begin{proposition}\label{prop-ogg-cm-borcherds-inputs}
+For each of the 121 rational CM values $t$, the row input $I_t$ of
+Section~\ref{subsec-ogg-difference-data}, with its formal symbols realized
+as vector forms, has integral principal part, zero constant term, and
+\[
+                         \Psi_{I_t}=T_{pA}-t.
+\]
+\end{proposition}
+\paragraph{Proof idea.} Content decomposition mixes primitive orders in the weighted class product. M\"obius inversion separates them horizontally, while the four vertical cases require the action of CM units on the cyclic level subgroups.
+\begin{proof}
+All horizontal rows have $p\nmid f$ and class number one or two.
+For class number one, the two split horizontal isogenies are dual and
+therefore have one Fricke image; a ramified isogeny is unique. In every
+class-number-two row, $p$ ramifies in the maximal quadratic order.
+The unique horizontal $p$-isogeny exchanges the two distinct CM
+$j$-values displayed in the table. Hence its two ideal classes also
+have one Fricke image. These observations apply to every smaller
+conductor dividing $f$.
+
+Decomposing the forms in \eqref{eq-ogg-kim-all-orders} by their content
+gives, for the image $t_a$ of conductor $a$,
+\[
+ \operatorname{div}_{\mathrm{fin}}(\Psi_{F_{Df^2}})
+   =\sum_{k\mid f}\frac{h(-D(f/k)^2)}{\bar w_{D(f/k)^2}}
+                         [t_{f/k}].
+\]
+M\"obius inversion gives $(\dagger)$. Equality of the functions follows
+from their finite divisors and monic cusp expansions on the genus-zero
+Fricke quotient.
+
+For the vertical cases, the numbers of descending subgroups at
+$(p,D)=(2,3),(2,4),(2,7),(3,3)$ are respectively $3,2,1,3$.
+The extra units act transitively in the first, second and fourth
+cases. Applying the stabilizer weights in $(*)$ gives
+\[
+\begin{aligned}
+ \Psi_{F_{12}}&=(T_{2A}+248)^2,\\
+ \Psi_{F_{16}}&=(T_{2A}-544)^2(T_{2A}+104)^{1/2},
+ &\Psi_{F_4}&=(T_{2A}+104)^{1/2},\\
+ \Psi_{F_{28}}&=(T_{2A}+4073)^2(T_{2A}+23)^2,
+ &\Psi_{F_7}&=T_{2A}+23,\\
+ \Psi_{F_{27}}&=(T_{3A}+234)^2(T_{3A}+42)^{1/3},
+ &\Psi_{F_3}&=(T_{3A}+42)^{1/3}.
+\end{aligned}
+\]
+These are exactly the four stated combinations. Finally, all scalar
+denominators are at most two. A denominator two occurs only at a
+self-opposite discriminant-group component, where
+$e_\beta+e_{-\beta}=2e_\beta$. The vector principal parts are integral.
+The finite verification can also be made without ideal notation:
+enumerate reduced forms $[a,b,c]$, apply the $p+1$ matrices with first
+columns in $\mathbb P^1(\mathbb F_p)$, and retain the conditions
+$p\mid a$, $b\equiv\beta\pmod{2p}$. This reproduces every divisor
+above with its exact stabilizer weight.
+\end{proof}
+
+\subsection{The conductor term at cancelled CM divisors}
+The local expression in Theorem~\ref{thm-ogg-fricke-factorization} extends
+to a fundamental evaluation discriminant and an arbitrary input
+combination. A correction is necessary when individual input divisors
+meet the evaluation cycle but cancel in the resulting function.
+
+Fix a fundamental $-D$, now allowing $D=3,4$, with rational constant
+Fricke image $t_D$. Put $h_D=h(-D)$ and
+$w_D=|\mathcal O_{-D}^{\times}|$. Use the finite sums $S_q(D,d)$ and the zero-index counts $z_D(d)$ defined in Section~\ref{subsec-ogg-difference-data}.
+
+\begin{lemma}\label{lem-ogg-cm-conductor-correction}
+Let $F=\sum_d c_dF_d$ be a finite sum with $c_d\in\Q$, zero constant
+term and integral principal part, and suppose $\Psi_F(t_D)$ is finite
+and nonzero. Then $\sum_d c_dz_D(d)=0$, and its absolute value is the
+finite prime product with exponents
+\[
+ \boxed{\quad
+ v_q(|\Psi_F(t_D)|)=\frac{w_D}{4h_D}\sum_d c_d S_q(D,d)
+             +\sum_{d=Df_d^2}c_d z_D(d)v_q(f_d).
+ \quad}                                                     \tag{$\ddagger$}
+\]
+Here the notation specifies the exponent of $q$ in the positive
+rational prime product; in every application below the value is a
+nonzero rational number.
+\end{lemma}
+\paragraph{Proof idea.} Borcherds' divisor formula forces zero-index cancellation. The raw lift and its nearby logarithm nevertheless differ by a finite conductor term, which can be isolated in the parallel-vector tail integral.
+\begin{proof}
+The zero-index test has a geometric meaning. Its two integral
+coordinates say that the negative projection of the corresponding
+lattice vector is zero. The $\beta_d$ component contributes
+$z_D(d)$ parallel vectors, and the $-\beta_d$ component contributes
+the same number by negation. When these components coincide, the
+coefficient is doubled. Borcherds' divisor formula
+\cite[Theorem~13.3(2)]{BorcherdsSingularities} counts positive
+multiples on one ray, so the order of $\Psi_F$ on the upper half
+plane at this CM lift is $\sum_d c_dz_D(d)$. It is zero because
+the value is finite and nonzero. Thus the cancellation used below
+follows from the geometric hypothesis; it is not an additional
+restriction on the input.
+
+Apply Schofer's raw regularized-lift theorem
+\cite[Theorem 3.4]{Schofer} before replacing the lift by a logarithm.
+The positive-index terms are as in the preceding lattice calculation.
+The class-number formula is now $\Lambda(0,\chi_{-D})=2h_D/w_D$,
+so Kudla--Yang gives the coefficient $w_D/(4h_D)$ in $(\ddagger)$.
+The zero-index coefficient is a fixed constant times the value at
+zero of the negative-lattice characteristic function. The displayed
+coordinates test exactly whether that function contains zero.
+Consequently all these constant terms cancel by the equality just proved.
+
+It remains to pass from the pointwise regularization to the value of
+the meromorphic function. We give this step explicitly, since taking
+that passage term by term would lose the conductor factors. Borcherds' singularity theorem \cite[Section~6, Theorem~6.2]{BorcherdsSingularities} gives the local integral; Andreatta--Goren--Howard--Madapusi Pera state its pointwise regularization and continuous finite part explicitly \cite[Proposition~5.5.1, equations~(5.14)--(5.17)]{AGHMP}. This local calculation isolates a finite
+set of parallel vectors $v=fv_0$ at the CM point. Their cusp-tail
+integrals are
+\[
+ E_1(f^2x)=\int_1^\infty e^{-f^2xu}\frac{du}{u},\qquad x\longrightarrow0^+.
+\]
+At $x=0$, the constant-term regularization of $\int_1^\infty du/u$
+is zero. Near zero,
+\[
+ E_1(f^2x)=-\gamma-\log x-2\log f+o(1).
+\]
+The coefficients of $\log x$ cancel, whereas the finite term is
+$-2\sum_v c(v)\log f$. The remaining theta integrals are continuous:
+after the finitely many parallel terms are removed, their cusp tails
+decay uniformly in a sufficiently small neighborhood. Since
+$\Phi=-4\log|\Psi|$ away from the individual divisors, the continuous
+function value receives $\frac12\sum_v c(v)\log f$. The pair
+$e_\beta+e_{-\beta}$ contributes twice the count $z_D(d)$, giving
+exactly the second sum in $(\ddagger)$.
+This argument uses the raw lift at the cancelled support and its
+explicit limit; it does not apply Schofer's off-divisor logarithm
+identity to each singular summand.
+\end{proof}
+
+For example, at level two take $D=4$, $t_D=-104$ and
+$F=(F_{16}-F_4)/2$, whose product is $T_{2A}-544$.
+The two zero counts are both two. The positive-index expression gives
+$2^2 3^4$, while the conductor term supplies one further factor two.
+Thus $|-104-544|=2^3 3^4=648$.
+
+\subsection{Hecke reduction of nonmaximal evaluation orders}
+For a prime $\ell\nmid p$ let $\mathcal H_\ell$ be the normalized
+Hecke operator $\ell T_{1/2}(\ell^2)$. Its action on the relevant principal parts is equation~\eqref{eq-ogg-main-hecke}. Full Hecke equivariance identifies its product with
+the multiplicative Hecke norm
+\[
+ \Psi_{\mathcal H_\ell F}(z)
+ =\varepsilon\,\Psi_F(\ell z)
+            \prod_{a=0}^{\ell-1}\Psi_F((z+a)/\ell),
+\]
+where $\varepsilon$ fixes the leading coefficient at the cusp to one.
+For weight zero it has absolute value one. This is the untwisted
+specialization of \cite[Section 3, equation (3.1) and Theorem 3.1]{JKKHecke}.
+Its hypothesis is $\ell\nmid p$; it includes $\ell=2$ at odd level.
+Equivalently, $(H)$ follows by counting the cyclic $\ell$-subgroups
+of a CM elliptic curve with the stabilizer weights in $(*)$.
+There are $\ell+1$ such subgroups also at $\ell=2$.
+
+Suppose the orders of conductors $1,\ell,\ldots,\ell^k$ have constant
+Fricke images $t_0,\ldots,t_k$. Use $a,b$ and the polynomials $P_j$ of Section~\ref{subsec-ogg-difference-data} for this $D$ and $\ell$.
+
+\begin{lemma}\label{lem-ogg-cm-hecke-reduction}
+If $k\ge1$ and $t_k\ne t$, then
+\[
+ \left|\Psi_{P_k(\mathcal H_\ell)I_t}(t_0)\right|
+                         =|t_k-t|^{a\ell^{k-1}}.
+\]
+Thus $(\ddagger)$ computes every such difference from a fundamental
+evaluation discriminant, including the cases where intermediate
+zeros and poles cancel.
+\end{lemma}
+\paragraph{Proof idea.} Hecke equivariance turns a conductor change into a norm on the CM isogeny graph. A polynomial in its adjacency operator isolates the desired conductor; hyperbolic distance controls the limit when intermediate factors cancel.
+\begin{proof}
+At conductor one the $\ell$-isogeny graph has $b$ horizontal and $a$
+descending edges. At positive conductor it has one ascending and
+$\ell$ descending edges. The level-$p$ subgroup transports uniquely
+because $\ell\nmid p$. Write $e_j$ for evaluation at the constant
+image of conductor $\ell^j$. The adjacency relations are
+\[
+ \mathcal H_\ell e_0=be_0+ae_1,\qquad
+ \mathcal H_\ell e_j=e_{j-1}+\ell e_{j+1}\quad(j\ge1).
+\]
+Induction gives $P_k(\mathcal H_\ell)e_0=a\ell^{k-1}e_k$.
+Applying this equality to the logarithm of the multiplicative norm
+gives the result whenever no intermediate factor vanishes. For a cancelled zero use the hyperbolic distance $s$ from the source CM lift.
+Each Hecke branch is a fractional linear isometry of the upper half plane. After
+identifying two equivalent target lifts by a deck transformation, all branches
+ending at the same point have distance $s$ from that target. In the disk
+coordinate $w=(z-z_0)/(z-\bar z_0)$ centered at this lift, $|w|=\tanh(s/2)$.
+Thus a meromorphic modular function of local order $b$ has absolute value
+$|c||w|^b(1+o(1))$ along every such branch, with the same $|c|$; the local
+order includes elliptic ramification. In the signed divisor identity just proved,
+the total multiplicity at every intermediate point is zero. Both the power of
+$|w|$ and its leading constant cancel at each intermediate zero or pole.
+Taking the limit leaves exactly the claimed absolute value. The cusp normalization introduces no absolute-value factor.
+\end{proof}
+
+\subsection{Completion of the CM difference formula}\label{thm-ogg-all-cm-differences}
+We prove Theorem~\ref{thm-ogg-cm-differences-main}, including the three pairs without a horizontal endpoint.
+\paragraph{Proof idea.} The preceding formulas cover every pair with a horizontal endpoint. The remaining three pairs lie at level two, where the endpoint norm expresses them through explicit level-one CM products.
+\begin{proof}
+Every horizontal nonmaximal conductor in this CM table is a prime
+power $\ell^k$ with $\ell\ne p$, and all lower conductor images
+needed in the reduction occur in the table. Proposition
+\ref{prop-ogg-cm-borcherds-inputs} supplies the input for the other point.
+For each of the 502 resulting pairs, the finite zero-index sum in
+Lemma~\ref{lem-ogg-cm-conductor-correction} is zero. Exactly 34 pairs have
+a nonzero conductor correction. The prescribed finite sums give
+nonnegative integral prime exponents and the stated differences.
+To reproduce the finite computation, enumerate the distinct unordered pairs in Table~\ref{tab-ogg-cm}.
+Choose either horizontal row as evaluation row if both are horizontal. Decompose
+its discriminant as $-D f^2$, lift the input of the other row by $P_k$ if $f>1$,
+and choose the smallest nonnegative solutions $\mu,\beta$ to the two congruences.
+For each principal-part index iterate over $-\lfloor\sqrt{Dd}\rfloor\le r\le\lfloor\sqrt{Dd}\rfloor$.
+Only $q\mid2D\operatorname{num}(mp)\operatorname{den}(mp)$ require a Hilbert test.
+Compute $\rho$ by the divisor sum above. Add the zero-index contributions;
+divide by $a\ell^{k-1}$ when a Hecke lift was used. This gives 952 admissible
+orientations of the 502 pairs; multiplying the prime powers gives $|t-s|$
+in every one. Choosing the least conductor first and then the least evaluation
+coordinate gives the 34 nonzero conductor corrections just counted.
+
+The three remaining pairs join $-248,544,-4073$ at level two. Put
+\[
+ u=(\eta(z)/\eta(2z))^{24},\quad
+ T_{2A}=u+24+4096/u,\quad j=(u+256)^3/u^2.
+\]
+If $j_1,j_2$ are the two $j$-endpoints of one of these three values
+$t$, direct elimination gives
+\[
+ \operatorname{Norm}_{\Q(X_0(2))/\Q(j)}(T_{2A}-t)
+                            =-(j-j_1)(j-j_2).
+\]
+The endpoint pairs are $(0,54000)$, $(1728,287496)$ and
+$(-3375,16581375)$, respectively. Above $j=0$ all three factors have
+$T_{2A}=-248$; above $j=1728$ one has $T_{2A}=-104$ and two have
+$T_{2A}=544$. The norm identities therefore reduce the three
+differences to level-one CM products and the already covered
+difference $|-104-(-4073)|=3969$.
+
+The level-one normalization differs from $(*)$. In
+$\Z/2\Z$ each component is self-opposite, so the prescribed vector
+principal part has coefficient two. Moreover $w_1$ already belongs
+to $\operatorname{PSL}_2(\Z)$ and introduces no further quotient.
+Borcherds' divisor formula therefore gives
+\[
+ \Psi_{F_d}=\prod_{[Q]}(j-j(\tau_Q))^{2/|\overline\Gamma_Q|},
+\]
+where the product includes imprimitive forms of discriminant $-d$
+and the stabilizer is now in $\operatorname{PSL}_2(\Z)$.
+The monic cusp normalization fixes the constant. In particular,
+\[
+\begin{aligned}
+ \Psi_{F_4}&=j-1728,\\
+ \Psi_{F_{16}}&=(j-287496)^2(j-1728),\\
+ \Psi_{F_{28}}&=(j+3375)^2(j-16581375)^2.
+\end{aligned}
+\]
+Thus the level-one inputs for the first two norm evaluations at $j=0$
+are $(F_{16}+F_4)/2$ and $F_{28}/2$. At $j=1728$ the input for the
+third norm is $F_{28}/2$. Formula $(\ddagger)$ applies also to the
+level-one lattice, with the doubled class-product weights just specified. Its nonzero
+raw coefficients are
+\[
+\begin{array}{c|c|l}
+ D&d&S_q(D,d)\\\hline
+ 3&4&S_2=4,\ S_3=2\\
+ 3&16&S_2=8,\ S_3=6,\ S_{11}=4\\
+ 3&28&S_3=8,\ S_5=8,\ S_{17}=4\\
+ 4&28&S_3=28,\ S_7=4,\ S_{19}=4.
+\end{array}
+\]
+Here $w_D/(4h_D)$ is $3/2$ for $D=3$ and $1$ for $D=4$.
+Dividing by the indicated fiber multiplicities, and in the last case
+removing the known factor $3969=3^4 7^2$, gives
+\[
+\begin{aligned}
+ |-248-544|&=2^3 3^2\cdot11=792,\\
+ |-248-(-4073)|&=3^2 5^2\cdot17=3825,\\
+ |544-(-4073)|&=3^5\cdot19=4617.
+\end{aligned}
+\]
+This proves the three remaining factorizations by the same local
+CM coefficient formula.
+\end{proof}
+
+At levels $13,19,23,29,31,41,47,59,71$, zero itself is one of the
+classified CM values. Theorem~\ref{thm-ogg-cm-differences-main} therefore
+also gives the unshifted nonzero CM values at those levels by setting
+one endpoint equal to zero. At the other six levels, the exact
+factorizations of the tabulated values remain elementary arithmetic
+data; the divisor of the unshifted Hauptmodul is not asserted to be
+a CM divisor.
+\section{Rational points on the level-seventeen quartics}\label{sec-ogg-17}
+The quartic $F=t^4+2t^3-39t^2-176t-212$ has no rational root: modulo three its values are $1,2,2$. A Fricke twist at this level may be a nontrivial principal homogeneous space. This section proves Theorem~\ref{thm-ogg-17-all}.
+
+\begin{lemma}\label{lem-ogg-17-local}
+Let $d$ be the squarefree representative of a fundamental discriminant $D$.
+The quartic $C_D$ is everywhere locally soluble precisely when the following tests pass.
+At two an even $d$ satisfies $d/2\equiv3\pmod4$.
+The unit part of $d$ at seventeen is a square modulo seventeen.
+At each odd $q\mid d$ other than seventeen, $F$ has a root modulo $q$.
+\end{lemma}
+\paragraph{Proof idea.} Only the primes dividing $2\cdot17d$ can obstruct this genus-one cover. Two affine charts and a short valuation analysis decide those places, while good reduction and the finite-field point bound handle the rest.
+\begin{proof}
+Use the integral chart $t$ and the reciprocal chart $u=1/t$ with ordinate $y/t^2$.
+These charts suffice because the valuation of $d$ is zero or one.
+At two the four odd unit squareclasses occur at $t=0,2,3,4$.
+The even classes $6,14$ occur at $t=1,9$. For $d=2,10$ the two finite sets
+$\{F(t):0\le t<32\}$ and $\{u^4F(1/u):u=0,2,\ldots,30\}$ modulo 32
+are both disjoint from $\{d y^2:0\le y<32\}$, as direct substitution shows.
+At seventeen, $F\equiv(t-4)^2(t+5)^2$ and the three exceptional expansions are
+\begin{align*}
+F(-5+17z)/17&\equiv4,\\
+F(4+17z)/17^2&\equiv13(z+1)^2,\\
+F(-13+17^2z)/17^3&\equiv4\pmod {17}.
+\end{align*}
+Thus every nonzero represented unit part is square, including the reciprocal chart, and $t=0,-5$ represent the two possible valuation parities. At an odd prime dividing $d$, away from seventeen, reduction forces a root, which lifts since $\operatorname{disc} F=-2^8 17^4$. At every remaining odd prime the good reduction has a smooth point by the genus-one Weil bound. Over $\R$ the values at zero and at large positive $t$ have opposite signs.
+\end{proof}
+
+\begin{lemma}\label{lem-ogg-17-covariant}
+Set $V=3F'^2-4FF''$ and $U=V/(48F)$. On $C_D$ the map
+\[
+ \delta(t,y)=(36D U(t),54D^2 yU'(t))
+\]
+to $E_D:Y^2=X^3-891D^2X-648810D^3$ is the divisor map $[P-wP]$ up to a rational isomorphism of the Jacobian. If $C_D(\Q)$ is nonempty, its image is a single coset of $2E_D(\Q)$.
+\end{lemma}
+\paragraph{Proof idea.} Fisher's quartic invariants identify the Jacobian. The differential covariant then realizes the divisor-difference map, whose multiplication-by-two behavior explains the coset test.
+\begin{proof}
+The binary quartic invariants are $I=33$, $J=24030$; the Jacobian formula is given in \cite[Section~2, (2)]{FisherQuartic}.
+Polynomial division gives $FU'^2/4=4U^3-(33/12)U-24030/432$ and proves the curve identity.
+Over the algebraic closure choose a branch point as origin. There $w$ is negation.
+The function $U$ has a pole of order two at each of the four branch points, while $X$ on $E_D$ has degree two. The extended map consequently has degree four, takes the origin to the identity, and is a homomorphism with the four branch points as its kernel.
+It factors as $[2]$ followed by an isomorphism. The map $P\mapsto[P-wP]$ gives the same factorization with the canonical Jacobian. Both maps are rational and surjective, so the intervening isomorphism descends. If $P_0$ is rational, the points of $C_D$ are parametrized over $\Q$ by $P_0+E_D$. Their divisor classes are $\delta(P_0)+2E_D(\Q)$.
+\end{proof}
+
+\paragraph{Proof idea.} Local solubility leaves a finite set of candidates. Rational witnesses settle the soluble cases; exact analytic rank bounds and the degree-four map reduce the empty cases to torsion and four doubling cosets.
+\begin{proof}[Proof of Theorem~\ref{thm-ogg-17-all}]
+The squarefree rule gives 1,219 discriminants when $D=1$ is included. Lemma~\ref{lem-ogg-17-local} leaves 180. For the 122 nontrivial entries of Table~\ref{tab-ogg-17-points}, direct substitution gives a rational square $F(t)/D>0$.
+The curve $E_D$ has just one rational point of exact order two, $T=(90D,0)$: the other factor of its cubic is $X^2+90DX+7209D^2$ with discriminant $-20736D^2$.
+For each of the 180 locally soluble entries, take the successive primes $5\le q<400$, $q\nmid17D$, and the running gcd of
+\[
+q+1+\sum_{x\bmod q}\left(\frac{x^3-891D^2x-648810D^3}{q}\right).
+\]
+In each row the gcd reaches two or four. Good reduction at an odd prime is injective on rational torsion. The duplication equation for halves of $T$ is
+$(X-243D)^2(X+63D)^2=0$. The two possible ordinate squares are $3672^2D^3$ and $-918^2D^3$. Consequently the locally soluble curves have rational torsion $C_2$, except $D=1,-4$, where it is $C_4$.
+
+For a nontrivial twist the infinity points are conjugate. No finite point maps to the origin, and the equation for $\delta(P)=T$ reduces to $(t^2+9t+16)^2=0$, whose quadratic discriminant is seventeen. For $D=-4$ one has $t=-2$ and $X(\delta(P))=-207$, distinct from the torsion abscissas. All 122 rational witnesses therefore generate an infinite set under the Jacobian action.
+For $D=1$, the rank-zero test of Section~\ref{sec-ogg-symbols} leaves four torsion points. The remaining fiber is $(2t+9)(2t^2+10t+13)=0$, giving exactly $(-9/2,\pm17/4)$ and both infinity points.
+
+Fifty-two locally soluble nontrivial entries have nonzero central modular symbol by the explicit calculation of Section~\ref{sec-ogg-symbols}. Kolyvagin's theorem implies rank zero and finite $\Sha$. The torsion fibers have just been excluded, so these curves are empty. The five remaining entries are shown in Table~\ref{tab-ogg-17-five}. For each, a point $P$ with the displayed $X$-coordinate exists by direct substitution. The two primes in column three show that $P$ and $P+T$ have nonzero image modulo doubling, by enumerating $E_D(\mathbf F_q)$ and doubling each of its points. In particular $P$ and $T$ generate modulo two once the rank is one. The sign and derivative calculation of Section~\ref{sec-ogg-symbols} applies with level seventeen. For an independent check in these five rows the split Mellin sum uses $c=2\pi/\sqrt{17D^2/(17,D)}$, stops at $M=\lceil29/c\rceil$, and bounds $E_1(cn)-E_1(c(n+1))$ by integrating $e^{-cx}/x$ with the composite midpoint and trapezoid rules on four equal subintervals. Their validity follows from convexity. Table~\ref{tab-ogg-17-five} gives the resulting strict bounds, including the geometric Fourier tail. The root sign is negative by the twisted functional equation; Gross--Zagier and Kolyvagin give rank one and finite $\Sha$.
+
+Every coset of $2E_D(\Q)$ now has representative $O,T,P$ or $P+T$. The first two fibers have already been excluded.
+For $X=X(P),X(P+T)$ reduce $4XF-3DV$, with denominators and content removed. At the respective primes in column four it has no projective root, by testing the residues and the leading coefficient. The coset assertion in Lemma~\ref{lem-ogg-17-covariant} therefore excludes rational points on all five torsors.
+Finally the degree-two divisor over infinity kills the class of each torsor in $H^1(\Q,E_D)$ by the degree exact sequence for the Picard group. An empty locally soluble curve has a nonzero class; its exact order is two.
+\end{proof}
+\begin{longtable}{r p{0.36\linewidth} r p{0.36\linewidth}}
+\caption{One rational abscissa on each nontrivial soluble level-seventeen twist. The other coordinate is $\sqrt{F(t)/D}$.}\label{tab-ogg-17-points}\\
+\toprule $D$&$t$&$D$&$t$\\\midrule\endfirsthead
+\toprule $D$&$t$&$D$&$t$\\\midrule\endhead
+$-1987$ & $1717852447444787359610/\allowbreak{}269559850332604934879$ & $-587$ & $-88489177085/\allowbreak{}22146376749$\\
+$-1951$ & $-1643/\allowbreak{}728$ & $-563$ & $-514390/\allowbreak{}252933$\\
+$-1879$ & $-11/\allowbreak{}4$ & $-523$ & $109023965/\allowbreak{}85666363$\\
+$-1871$ & $41/\allowbreak{}6$ & $-491$ & $27/\allowbreak{}5$\\
+$-1844$ & $-842/\allowbreak{}231$ & $-467$ & $-5548621/\allowbreak{}3210837$\\
+$-1823$ & $-4858698/\allowbreak{}3249281$ & $-463$ & $5/\allowbreak{}122$\\
+$-1811$ & $3496458395245658/\allowbreak{}3236339663767263$ & $-443$ & $-91/\allowbreak{}27$\\
+$-1787$ & $10671914/\allowbreak{}5994117$ & $-424$ & $1$\\
+$-1783$ & $-2355910/\allowbreak{}828167$ & $-383$ & $-12275/\allowbreak{}4326$\\
+$-1759$ & $-5119/\allowbreak{}2195$ & $-359$ & $-18/\allowbreak{}5$\\
+$-1751$ & $2/\allowbreak{}3$ & $-331$ & $-266/\allowbreak{}89$\\
+$-1747$ & $-2038201426/\allowbreak{}1273036637$ & $-307$ & $-90722/\allowbreak{}30319$\\
+$-1699$ & $-1024967/\allowbreak{}275071$ & $-271$ & $-106/\allowbreak{}35$\\
+$-1667$ & $-19530/\allowbreak{}9323$ & $-263$ & $-45/\allowbreak{}16$\\
+$-1619$ & $-142401/\allowbreak{}81625$ & $-251$ & $2461/\allowbreak{}339$\\
+$-1607$ & $-89637/\allowbreak{}31664$ & $-239$ & $3$\\
+$-1583$ & $-150/\allowbreak{}61$ & $-223$ & $-425/\allowbreak{}133$\\
+$-1579$ & $109898/\allowbreak{}15205$ & $-212$ & $0$\\
+$-1543$ & $-49978630075/\allowbreak{}14049214879$ & $-191$ & $-7/\allowbreak{}3$\\
+$-1531$ & $-13708424023114/\allowbreak{}5336513912779$ & $-179$ & $-11/\allowbreak{}3$\\
+$-1511$ & $-3102/\allowbreak{}1673$ & $-151$ & $-7/\allowbreak{}2$\\
+$-1487$ & $45/\allowbreak{}7$ & $-127$ & $-5/\allowbreak{}2$\\
+$-1483$ & $-175837141686047893/\allowbreak{}69213378361317941$ & $-103$ & $-29/\allowbreak{}8$\\
+$-1471$ & $-17/\allowbreak{}5$ & $-83$ & $-306/\allowbreak{}77$\\
+$-1447$ & $706645/\allowbreak{}615986$ & $-67$ & $7$\\
+$-1427$ & $-341714707185/\allowbreak{}109345552321$ & $-59$ & $6$\\
+$-1396$ & $-482/\allowbreak{}251$ & $-47$ & $-10/\allowbreak{}3$\\
+$-1327$ & $-12355/\allowbreak{}16124$ & $-43$ & $2$\\
+$-1307$ & $-318979326771535/\allowbreak{}81171181534023$ & $-19$ & $-1$\\
+$-1291$ & $-22/\allowbreak{}7$ & $-8$ & $-3$\\
+$-1283$ & $-4018199/\allowbreak{}1385943$ & $-4$ & $-2$\\
+$-1279$ & $-40531/\allowbreak{}14840$ & $17$ & $-5$\\
+$-1259$ & $240267554/\allowbreak{}126803691$ & $76$ & $-6$\\
+$-1256$ & $-529/\allowbreak{}147$ & $157$ & $-30$\\
+$-1223$ & $-6860585/\allowbreak{}2810472$ & $293$ & $-1226/\allowbreak{}107$\\
+$-1192$ & $5$ & $344$ & $37/\allowbreak{}5$\\
+$-1172$ & $1030/\allowbreak{}357$ & $349$ & $29/\allowbreak{}3$\\
+$-1171$ & $-13/\allowbreak{}5$ & $353$ & $-10$\\
+$-1139$ & $-18/\allowbreak{}7$ & $409$ & $22/\allowbreak{}3$\\
+$-1123$ & $-270559283210/\allowbreak{}84530446153$ & $412$ & $-124/\allowbreak{}3$\\
+$-1103$ & $8715/\allowbreak{}1214$ & $461$ & $38$\\
+$-1087$ & $-995/\allowbreak{}766$ & $472$ & $131/\allowbreak{}3$\\
+$-1063$ & $35894/\allowbreak{}6337$ & $508$ & $-3126/\allowbreak{}347$\\
+$-1039$ & $-1963/\allowbreak{}892$ & $569$ & $-71/\allowbreak{}8$\\
+$-1019$ & $-17682/\allowbreak{}4637$ & $661$ & $-1714/\allowbreak{}327$\\
+$-1007$ & $-61/\allowbreak{}42$ & $664$ & $21$\\
+$-971$ & $-4853278/\allowbreak{}2415969$ & $824$ & $-7$\\
+$-967$ & $-175/\allowbreak{}59$ & $829$ & $-9$\\
+$-919$ & $-2/\allowbreak{}13$ & $937$ & $70/\allowbreak{}9$\\
+$-883$ & $-40213723/\allowbreak{}14308411$ & $1004$ & $8$\\
+$-863$ & $-145/\allowbreak{}48$ & $1052$ & $508/\allowbreak{}59$\\
+$-859$ & $5015158/\allowbreak{}694651$ & $1097$ & $25/\allowbreak{}2$\\
+$-799$ & $-137/\allowbreak{}58$ & $1208$ & $-247/\allowbreak{}49$\\
+$-739$ & $-119/\allowbreak{}31$ & $1273$ & $33/\allowbreak{}4$\\
+$-727$ & $115414/\allowbreak{}59297$ & $1361$ & $-49/\allowbreak{}4$\\
+$-659$ & $6/\allowbreak{}17$ & $1409$ & $62/\allowbreak{}7$\\
+$-647$ & $898945/\allowbreak{}140259$ & $1532$ & $10$\\
+$-631$ & $-274/\allowbreak{}79$ & $1721$ & $-14$\\
+$-628$ & $-230/\allowbreak{}91$ & $1772$ & $-8$\\
+$-599$ & $-3/\allowbreak{}2$ & $1861$ & $-108014/\allowbreak{}579$\\
+$-596$ & $-8/\allowbreak{}3$ & $1964$ & $352/\allowbreak{}47$\\
+\bottomrule\end{longtable}
+\begin{table}[ht]\centering\small
+\caption{Five locally soluble empty quartics with rank-one Jacobian. The last column bounds $1000L'(E_D,1)$.}\label{tab-ogg-17-five}
+\begin{tabular}{r r c c c}\toprule $D$&$X(P)$&Doubling&Fiber&Derivative\\\midrule
+$-1636$ & $-42536$ & $5,5$ & $3,3$ & $(10725,10744)$\\
+$-1412$ & $36675288/289$ & $5,5$ & $5,11$ & $(20069,20088)$\\
+$-1124$ & $-82052$ & $5,5$ & $3,3$ & $(5721,5740)$\\
+$901$ & $2287639/25$ & $7,7$ & $3,3$ & $(3372,3394)$\\
+$1292$ & $3383679579964/9090225$ & $13,5$ & $3,3$ & $(14653,14672)$\\
+\bottomrule\end{tabular}\end{table}
+The other 52 locally soluble empty parameters, whose Jacobians have rank zero, are
+\begin{gather*}
+-1411,-1003,-731,-323,-136,-68,53,149,152,\\
+172,188,236,268,281,332,376,509,536,\\
+593,604,613,716,733,764,797,817,892,\\
+893,956,977,1016,1084,1121,1228,1237,1324,\\
+1381,1432,1436,1453,1528,1577,1597,1709,1733,\\
+1753,1777,1784,1852,1868,1912,1957.\end{gather*}
+\appendix
+\section{Central values, analytic orders, and rank-zero twists}\label{sec-ogg-symbols}
+We determine when each weight-two eigenspace contributes a rational Mordell--Weil rank through the rank-zero and rank-one theorems. We also determine every analytic order in the seven higher genera.
+
+Derickx--Stoll's modular-symbol tests and table of unexpectedly vanishing central values already imply the assertion below: their first exceptional prime is $389$ \cite[Section~8, Propositions~8.1--8.2 and Table~3]{DerickxStoll}. We include the finite winding calculation to fix the sign convention and the exact input used for the twist classifications.
+
+\begin{proposition}\label{prop-ogg-winding}
+At every prime $p\le97$, the vanishing central values of weight-two newforms are exactly those forced by the functional equation. In particular every central value at an Ogg prime is nonzero.
+\end{proposition}
+\paragraph{Proof idea.} Stein's modular-symbol presentation makes central periods exact. The Hecke span of the winding element detects every nonzero newform component, while the Fricke sign accounts for the forced vanishing.
+\begin{proof}
+Use the Manin presentation on $\mathbf P^1(\mathbf F_p)$ in bottom-row coordinates
+$[c,d]$, with relations $[c,d]+[d,-c]=0$ and
+$[c,d]+[d,-c-d]+[-c-d,c]=0$. On the sign-$s$ quotient impose $[-c,d]=s[c,d]$.
+These are the weight-two modular-symbol relations; see \cite[Ch.~8, especially the Heilbronn construction]{Stein}.
+For $q\ne p$ use the sum of right actions of matrices
+$\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ with $ad-bc=q$,
+$a>b\ge0$ and $d>c\ge0$. Equivalently enumerate $1\le a\le q$,
+$0\le b<a$, $0\le c\le\lfloor(q-1)/(a-b)\rfloor$, retaining those with $d=(q+bc)/a$ integral and $d>c$.
+At a positive-genus prime the plus space has one Eisenstein line. Applying $T_2-3$ removes it without killing any cuspidal eigencomponent, since $|a_2|\le2\sqrt2$.
+Starting from $(T_2-3)[0,1]$, repeatedly adjoin its images under $T_2,T_3,T_5,T_7$ at good primes, taking row echelon form at every step until dimension stops growing. The integration pairing identifies a surviving eigenspace with a nonzero central period.
+The complementary dimensions at the ten primes outside Ogg's list are
+\[
+\begin{array}{c|rrrrrrrrrr}p&37&43&53&61&67&73&79&83&89&97\\
+g&2&3&4&4&5&5&6&7&7&7\\
+g-\dim&1&1&1&1&2&2&1&1&1&3\end{array}
+\]
+and all are zero on the fifteen listed levels. The lower bounds provided by the generated subspace suffice: its complementary dimension agrees in every case with the genus of the Fricke quotient, the exact dimension of the forced sign-minus space. This genus is $(2g+2-\nu)/4$ with $\nu$ the fixed point count in Section~\ref{sec-ogg-equations}. At the five genus-zero levels the cusp space is zero.
+\end{proof}
+
+\begin{proposition}\label{prop-ogg-analytic-ranks}
+For $p=23,29,31,41,47,59,71$ and every fundamental $D$, $0<|D|\le500$, the table below gives the numbers of twists on which every newform has analytic order zero or every newform has analytic order one. The other twenty-five twists have order two on exactly 55 real embeddings. At level 71 the complementary cubic factor has analytic order zero in the four exceptional rows. All 7,344 nontrivial embedding--twist pairs are covered.
+\[
+\begin{array}{c|r|rrr}
+p&g&\text{order zero}&\text{order one}&\text{exceptional}\\\hline
+23&2&139&160&8\\29&2&144&158&5\\31&2&139&161&7\\
+41&3&144&162&1\\47&4&146&161&0\\59&5&141&166&0\\71&6&133&170&4
+\end{array}
+\]
+The 986 and 1,138 rows of the first and second columns respectively have Mordell--Weil ranks $0$ and $g$ and finite full Tate--Shafarevich group.
+\end{proposition}
+\paragraph{Proof idea.} Exact character sums decide central vanishing. For the remaining components, the functional equation produces positive-kernel Mellin series whose interval bounds distinguish orders one and two without a numerical zero test.
+\begin{proof}
+To test the central value at $D$ replace $[0,1]$ in Proposition~\ref{prop-ogg-winding} by the character sum of paths
+$\sum_{a\bmod |D|}\chi_D(a)\{\infty,a/|D|\}$, using conjugation sign $\operatorname{sgn}D$. The case $D=1$ uses the ordinary winding path.
+Euclidean continued fractions decompose each path into Manin symbols: consecutive convergents give matrices of determinant $\pm1$; change the sign of the first column when required to obtain determinant one, with the path orientation kept fixed. Gauss summation identifies this symbol with the central value up to the nonzero Gauss sum and period for each newform. On the cuspidal eigenspaces the characteristic polynomial of $T_2$ is squarefree in every row. The dimension of the span of $v,T_2v,\dots,T_2^{g-1}v$ for the projected vector $v$ therefore counts precisely the nonzero components. In the four split cases one can project with either cubic factor of $T_2$; the factors are $X^3-5X+3$ and $X^3+X^2-4X-3$.
+
+For each real newform $f=\sum a_n q^n$ the conductor is $N=pD^2/(p,D)$.
+The sign of the twist equals $\chi_D(-p)$ if $p\nmid D$ and $-\operatorname{sgn}D$ otherwise. Indeed $a_p=1$, so the original local type is Steinberg. At $p\mid D$ a quadratic ramified twist has conductor exponent two, local factor one and sign $\chi_{D,p}(-1)$. At the other ramified places the local signs are $\chi_{D,q}(-1)$. Their product times the archimedean sign gives the assertion.
+
+Set $c=2\pi/\sqrt N$ and $K_0(x)=e^{-x}$, $K_1(x)=\int_x^\infty e^{-u}\,du/u$, $K_{k+1}(x)=\int_x^\infty K_k(u)\,du/u$ for $k\ge1$. Splitting the Mellin integral at the fixed point of the functional equation and integrating by parts gives
+\[
+ L^{(k)}(1)/k!=2\sum_{n\ge1} a_n\chi_D(n)K_k(cn)/n
+\]
+when the sign is $(-1)^k$ and all lower derivatives vanish. For $k=2$ the positive sign and exact central symbol give those lower vanishings. Since $|a_n|\le d(n)\sqrt n\le2n$ and $K_k(x)\le e^{-x}/x^k$, the tail after $M$ is at most
+$4e^{-c(M+1)}/((c(M+1))^k(1-e^{-c}))$.
+Compute the exact newform coefficients in a power basis of the Hecke field and enclose each distinct real root of its polynomial. For $k=1$ start at $M=\lceil24/c\rceil$ and use
+\[
+ K_1(cn)-K_1(c(n+1))=\int_n^{n+1}e^{-cx}\,dx/x.
+\]
+The midpoint and trapezoid rules bound this integral from below and above by convexity. For the first 23 terms direct exponential-integral enclosures improve the bounds; the direct prefix can be extended if necessary. The same recurrence for $K_2$ uses the convex integrand $K_1(cx)/x$. For $n\le50$ use 16 equal subintervals, increasing their number if a sign is uncertain, and for $n>50$ enclose the midpoint $K_1$ itself by the two quadrature rules on a half-interval. Use $M=\lceil30/c\rceil+1$ at order two. All $3,938$ required first-derivative intervals and all $55$ required second-leading-coefficient intervals have positive lower endpoints. The finite coefficients are reproduced with rational arithmetic in the normalized weight-two cusp space, followed by directed interval arithmetic in its real embeddings; $125$ bits suffice for the second-derivative test. The formulas specify both the finite loop and the truncation error.
+For each simple $\Q$-factor, nonvanishing of its newform's central value
+gives rank zero and finite full $\Sha$ by the modular rank-zero theorem
+of Kolyvagin--Logachev \cite{KL}, in the unconditional formulation
+used in \cite[Corollary~6.3 and its proof]{Stoll}.
+For a factor whose newform has analytic order one, choose an auxiliary imaginary
+quadratic field satisfying the Heegner hypotheses and having a
+nonzero complementary central value as in
+\cite[Ch.~V, Corollary~1.3 and its proof]{GZ}; the Gross--Zagier height
+formula \cite[Ch.~I, Theorem~6.3]{GZ} and Nekov\'a\v{r}'s Euler-system
+theorem \cite[Theorem~3.2]{Nekovar} give rank equal to the factor's
+dimension and finite full $\Sha$ over that field, and the rank-zero
+result for the complementary twist together with restriction gives
+the same rank and finiteness over $\Q$ (the non-CM hypothesis holds
+because the local representations at the original level prime are
+quadratic twists of Steinberg representations).
+For absolutely simple modular factors with real multiplication, the same rank and full-$\Sha$ conclusion is also summarized in \cite[Section~1.2, pp.~4--5]{KS}. Applying these conclusions to every simple factor and transferring
+across the isogeny decomposition gives the asserted ranks and
+full-$\Sha$ finiteness for the Jacobians.
+
+\end{proof}
+
+\begin{proposition}\label{prop-ogg-rankzero-points}
+Every one of the 979 nontrivial higher-genus twists of rank zero in Proposition~\ref{prop-ogg-analytic-ranks} has empty rational point set. At $D=1$ there are precisely the two cusps on each of the seven curves.
+\end{proposition}
+\paragraph{Proof idea.} At rank zero, good reduction bounds the entire rational torsion group. A nonbranch point on a hyperelliptic curve cannot give a divisor difference of such small order, so the torsion bound excludes it.
+\begin{proof}
+For odd $q\nmid pD$ the order of the twist Jacobian over $\mathbf F_q$ is
+$\det((q+1)I-\chi_D(q)T_q)$ on the $g$-dimensional cuspidal modular-symbol space.
+This is Eichler--Shimura, or equivalently the weight-two Euler factor at one. At an odd good prime rational torsion injects. In each of the 979 rows, start at $q=3$ and take the running gcd of these orders for successive eligible primes. Stop as soon as $1\le n\le g$.
+In all rows this happens by $q=43$. Thus for a rational point $P$, $n[P-wP]=0$. If $P\ne wP$, a function with divisor $nP-nwP$ would have a pole of order at most $g$ supported just at $wP$. On a hyperelliptic curve the gap sequence at a nonbranch point is $1,\dots,g$: the differentials $t^jdt/y$ for $0\le j<g$, triangularized at the point (using the reciprocal chart at infinity), have vanishing orders $0,\ldots,g-1$. This excludes such a function.
+The seven branch polynomials displayed above have no rational root, as one sees by testing integer divisors of their nonzero constant terms. Infinity is not a branch point. The seven untwisted curves have only the two cusps by Mazur's prime-isogeny theorem \cite[Theorem~1]{Mazur}.\end{proof}
+\section{Local classification for the ten positive-genus covers}\label{sec-ogg-local}
+For local calculations replace the fundamental discriminant $d$ by the squarefree integer $D$ in its squareclass. Thus $dy^2=F_p(t)$ and $DY^2=F_p(t)$ describe isomorphic covers, with the second coordinate rescaled over $\Q$.
+
+\begin{proposition}[Complete local classification]\label{prop-ogg-local}
+Among the $3070$ positive-genus Fricke twists with $0<|d|\le500$, including the trivial character, exactly $1839$ have a local obstruction and the remaining $1231$ have points over every completion of $\Q$. The numbers of obstructed twists are
+\[
+\begin{array}{c|rrrrrrrrrr}
+p&11&17&19&23&29&31&41&47&59&71\\\hline
+\text{local obstruction}&0&254&0&211&260&207&261&225&192&229.
+\end{array}
+\]
+\end{proposition}
+\paragraph{Proof idea.} A smooth reduction bounds the primes that need attention. At the bad primes a finite tree of discs records represented squareclasses, and Hensel's lemma supplies the termination criterion.
+\begin{proof}
+The resultant of $F_p$ with $F_p'$ is supported on $2p$. At $q\mid d$ with $q\nmid2p$, the integral chart forces a simple root of $F_p$ modulo $q$, which also suffices. The reciprocal chart has unit constant term. At $q\nmid2pd$, the reduction is smooth and $q>4g^2$ suffices by Weil; for the smaller primes test all residues and infinity on the special fiber. At the real place the monic even polynomial takes a positive value; a negative value in the nonbranch cases is obtained between real branch points, as checked by its displayed coefficients. For example one may use a rational coordinate with $F_p(t)<0$ at each higher level.
+
+At $q=2,p$ use both integral charts. In a disc $t=a+q^k\mathbf Z_q$ the value modulo $q^k$ equals $F_p(a)$, and the same holds for the reversed polynomial. If the central value is zero or $v(F_p(a))>2v(F_p'(a))$, Hensel's lemma gives a simple root (squarefreeness in characteristic zero suffices). The local inverse function theorem at that root shows that every squareclass occurs. Otherwise a nonzero central value of valuation $u$ represents a fixed squareclass throughout the disc once $k\ge u+1$ at an odd prime, or $k\ge u+3$ at two. Record that class and stop subdividing the disc. Replace an undecided disc by its $q$ children. Start with the $q$ unit-step discs in the integral chart and the residue-zero disc in the reversed chart. The process terminates: any infinite branch accumulates at a root or a point of nonzero norm, both already covered by the stopping conditions. This yields the displayed counts by enumerating $-500\le D\le500$ through the fundamental-discriminant test of Section~\ref{sec-ogg-17}.
+\end{proof}
+
+\section*{Further questions}
+The bounded classifications leave the distribution and rational solubility of twists outside the stated ranges undecided. The analytic-order-two components in Appendix~\ref{sec-ogg-symbols} have certified leading terms, but those terms alone do not prove their algebraic ranks or the finiteness of their Tate--Shafarevich groups. Such conclusions require arithmetic information beyond the rank-zero and rank-one theorems used here. Determining the orders of the finite groups attached to the 57 empty level-seventeen torsors is likewise outside the present classification.
+
+\section*{Method}
+The mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. On 6--7 December 2026, separate instances of that model checked every statement and proof, reconstructed every reported finite computation, and reviewed the paper without editing it. An independent instance received the main statements, their explicit tables and the stated auxiliary formulas, but no manuscript proof or checking program; it froze its proofs and source-exposure record before comparison with this text. Its finite conductor verification covers all 502 reductions in the CM table; the broader conductor lemma was checked separately from its local regularization argument.
+
+The decisive checks reconstructed the fifteen covers, all 121 CM coordinates and squareclasses, all 505 differences, the 1,218 nontrivial level-seventeen twists, and every secondary classification in the appendices. Exact algebraic identities, local disc certificates and directed derivative intervals were reproduced from their inputs. False-value, wrong-normalization and omitted-conductor controls failed as required. The check corrected the level-subgroup stabilizer in the CM products and the level-one multiplicity, derived a redundant cancellation condition from the divisor hypothesis, and made the prior contributions and source versions explicit. These computations establish the stated finite ranges; they do not determine the orders of the Tate--Shafarevich groups or the algebraic ranks of analytic-order-two factors.
+
+An earlier check on 5 December 2026 by Claude Opus~5.5 (Anthropic), at effort max, read the opening and evaluated the 58 CM values at levels $2,3,5,7,13$ from eta products. It did not recheck the other ten levels or the CM-difference and level-seventeen theorems. Claude Fable~5.2 (Anthropic), at effort max, revised introductory prose that day, with those changes checked by Claude Opus~5.5 at effort max. No human has checked the paper. Our text and original programs are dedicated to the public domain under CC0~1.0. The programs \emph{Fricke CM certificates}, \emph{Fricke twist arithmetic} and \emph{Independent Fricke certificates}, with their inputs and outputs, accompany the paper. Their public addresses are the \href{\workbenchurl}{workbench} and the \href{\recordurl}{permanent records}.
+
+\begin{thebibliography}{99}
+\bibitem{AGHMP} F.~Andreatta, E.~Z.~Goren, B.~Howard and K.~Madapusi Pera, \emph{Height pairings on orthogonal Shimura varieties}, Compos. Math. \textbf{153} (2017), 474--534. Proposition~5.5.1 and equations~(5.14)--(5.17). \url{https://doi.org/10.1112/S0010437X1600779X}.
+\bibitem{BLP} Y.~Bilu, F.~Luca and A.~Pizarro-Madariaga, \emph{Rational products of singular moduli}, J. Number Theory \textbf{158} (2016), 397--410; arXiv:1410.1806v2, Tables~1 and 2. \url{https://arxiv.org/abs/1410.1806}.
+\bibitem{BorcherdsSingularities} R.~E.~Borcherds, \emph{Automorphic forms with singularities on Grassmannians}, Invent. Math. \textbf{132} (1998), 491--562. Section~6, Theorem~6.2, and Theorem~13.3. \url{https://math.berkeley.edu/~reb/papers/aut/aut.pdf}.
+\bibitem{Clark} P.~L.~Clark, \emph{Galois groups via Atkin--Lehner twists}, Proc. Amer. Math. Soc. \textbf{135} (2007), 617--624. Proposition~5; exact preprint arXiv:math/0506490v3, p.~3. \url{https://doi.org/10.1090/S0002-9939-06-08493-0}.
+\bibitem{CN} J.~H.~Conway and S.~P.~Norton, \emph{Monstrous moonshine}, Bull. London Math. Soc. \textbf{11} (1979), 308--339, Table~2. \url{https://doi.org/10.1112/blms/11.3.308}.
+\bibitem{CMS} D.~Cox, J.~McKay and P.~Stevenhagen, \emph{Principal moduli and class fields}, Bull. London Math. Soc. \textbf{36} (2004), 3--12, Theorem~1.1 and Corollary~1.2; arXiv:math/0311202. \url{https://doi.org/10.1112/S0024609303002583}.
+\bibitem{DerickxStoll} M.~Derickx and M.~Stoll, \emph{Prime order torsion on elliptic curves over number fields. Part I: Asymptotics}, arXiv:2505.14109v2, submitted 4 November 2026; PDF dated 5 November 2026. Section~8, Propositions~8.1--8.2 and Table~3, pp.~22--24. \url{https://arxiv.org/abs/2505.14109}.
+\bibitem{EngeSchertz} A. Enge and R. Schertz, Singular values of multiple eta-quotients for ramified primes, \emph{LMS J. Comput. Math.} 16 (2013), 407--418, Section~4, Theorem~9.
+\bibitem{EngeSutherland} A. Enge and A. V. Sutherland, Class invariants by the CRT method, \emph{Algorithmic Number Theory}, ANTS IX, LNCS 6197 (2010), 142--156, Sections~3--4.1.
+\bibitem{FisherQuartic} T.~Fisher, \emph{On binary quartics and the Cassels--Tate pairing}, Res. Number Theory \textbf{8} (2022), article~74. Section~2, equation~(2) and Lemma~2.1; author version dated 1 August 2022, pp.~2--3. \url{https://doi.org/10.1007/s40993-022-00376-z}.
+\bibitem{GalbraithEquations} S. D. Galbraith, \emph{Equations for Modular Curves}, D.Phil. thesis, University of Oxford (1996), Ch.~4, especially Sections~4.1--4.4 and Tables~3--4.
+\bibitem{Galbraith} S.~D.~Galbraith, \emph{Rational points on $X_0^+(N)$ and quadratic $\Q$-curves}, J. Th\'eor. Nombres Bordeaux \textbf{14} (2002), 205--219, Theorem~1, p.~210; Proposition~8, p.~212. \url{https://doi.org/10.5802/jtnb.354}.
+\bibitem{Gonzalez} J.~Gonz\'alez Rovira, \emph{Equations of hyperelliptic modular curves}, Ann. Inst. Fourier \textbf{41} (1991), 779--795. Sections~3--4.3 and the table on p.~794. \url{https://doi.org/10.5802/aif.1273}.
+\bibitem{GKZ} B.~H.~Gross, W.~Kohnen and D.~Zagier, \emph{Heegner points and derivatives of $L$-series.~II}, Math. Ann. \textbf{278} (1987), 497--562. Chapter~III, Proposition~2, p.~531. \url{https://doi.org/10.1007/BF01458081}.
+\bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, \emph{Heegner points and derivatives of $L$-series}, Invent. Math. \textbf{84} (1986), 225--320, Theorem~I.6.3. \url{https://doi.org/10.1007/BF01388809}.
+\bibitem{HSY} T.~Huber, D.~Schultz and D.~Ye, \emph{Ramanujan--Sato series for $1/\pi$}, Acta Arith. \textbf{207} (2023), 121--160. Theorem~3.10, Tables~6--7. \url{https://doi.org/10.4064/aa220621-19-12}.
+\bibitem{JKKHecke} D.~Jeon, S.-Y.~Kang and C.~H.~Kim, \emph{Hecke equivariance of generalized Borcherds products of type $O(2,1)$}, J. Math. Anal. Appl. \textbf{527} (2023), article~127386. Section~3, equation~(3.1) and Theorem~3.1 of arXiv:2208.03924v2. \url{https://doi.org/10.1016/j.jmaa.2023.127386}.
+\bibitem{KS} T.~Keller and M.~Stoll, \emph{Complete verification of strong BSD for many modular abelian surfaces over $\Q$}, Forum Math. Sigma \textbf{13} (2025), e20, 1--82. Section~1.2, pp.~4--5. \url{https://doi.org/10.1017/fms.2024.133}.
+\bibitem{KimProducts} C.~H.~Kim, \emph{Traces of singular values and Borcherds products}, Bull. London Math. Soc. \textbf{38} (2006), 730--740. Section~3, Theorem~3.3 and equation~(15) of the cited preprint version. \url{https://arxiv.org/abs/math/0305183v2}.
+\bibitem{KL} V. A. Kolyvagin and D. Yu. Logachev,
+\emph{Finiteness of the Shafarevich--Tate group and the group of
+rational points for some modular abelian varieties},
+Leningrad Math. J. \textbf{1} (1990), 1229--1253;
+Russian original, Algebra i Analiz \textbf{1} (1989), 171--196.
+\url{https://www.mathnet.ru/eng/aa47}.
+\bibitem{KudlaYang} S.~S.~Kudla and T.~Yang, \emph{Eisenstein series for $SL(2)$}, Sci. China Math. \textbf{53} (2010), 2275--2316, Theorem~7.2, p.~2305. \href{https://doi.org/10.1007/s11425-010-4097-1}{doi:10.1007/s11425-010-4097-1}.
+\bibitem{LauterViray} K.~Lauter and B.~Viray, \emph{On singular moduli for arbitrary discriminants}, Int. Math. Res. Not. IMRN \textbf{2015} (2015), 9206--9250. Theorems~1.1 and~1.5; Lemma~3.1. \url{https://doi.org/10.1093/imrn/rnu223}.
+\bibitem{Mazur} B.~Mazur, with an appendix by D.~Goldfeld, \emph{Rational isogenies of prime degree}, Invent. Math. \textbf{44} (1978), 129--162. Theorem~1, pp.~129--130; Specialization Lemma, Section~1(c), p.~135. \url{https://doi.org/10.1007/BF01390348}.
+\bibitem{Nekovar} J.~Nekov\'a\v{r}, \emph{The Euler system method for CM points on Shimura curves}, in D.~Burns, K.~Buzzard and J.~Nekov\'a\v{r} (eds.), \emph{L-functions and Galois representations}, London Math. Soc. Lecture Note Ser.~320, Cambridge University Press (2007), 471--547. Theorem~3.2 and Section~7 of the author version. \url{https://doi.org/10.1017/CBO9780511721267.014}.
+\bibitem{Ogg} A.~P.~Ogg, \emph{Hyperelliptic modular curves}, Bull. Soc. Math. France \textbf{102} (1974), 449--462. Theorem~2, p.~451; Riemann--Hurwitz, p.~452; fixed points, p.~454. \url{https://www.numdam.org/item/BSMF_1974__102__449_0/}.
+\bibitem{Ozman} E.~Ozman, \emph{Points on quadratic twists of $X_0(N)$}, Acta Arith. \textbf{152} (2012), 323--348. Theorem~1.1, pp.~324--325; Example~6.4, pp.~344--345; earlier machine-readable version arXiv:0911.4537v2. \url{https://doi.org/10.4064/aa152-4-1}.
+\bibitem{Schofer} J.~Schofer, \emph{Borcherds forms and generalizations of singular moduli}, J. reine angew. Math. \textbf{629} (2009), 1--36. Corollary~3.5(i) of the cited preprint version. \url{https://arxiv.org/abs/math/0603714v1}.
+\bibitem{Stein} W. Stein, \emph{Modular Forms, a Computational Approach}, Graduate Studies in Mathematics 79, AMS (2007), Ch.~8.
+\bibitem{Stoll} M.~Stoll, \emph{Finite descent obstructions and rational points on curves}, Algebra Number Theory \textbf{1} (2007), 349--391. Corollaries~6.2--6.3, Theorem~6.4, Corollary~6.6, and Theorem~8.6. \url{https://doi.org/10.2140/ant.2007.1.349}. Errata, Sections~1--3. \url{https://msp.org/ant/2007/1-4/ant-v1-n4-x01-Errata-FiniteDescent.pdf}.
+\bibitem{Tsukazaki} K. Tsukazaki, \emph{Explicit isogenies of elliptic curves}, Ph.D. thesis, University of Warwick (2013), Ch.~5, (5.1)--(5.2), Appendix~A, Tables~A.1--A.10 and~A.12. \url{https://wrap.warwick.ac.uk/id/eprint/57568/}.
+\bibitem{Ye} D.~Ye, \emph{Gross--Zagier type CM value formulas on $X_0^*(p)$}, J. Number Theory \textbf{196} (2019), 14--34. Exact version read: arXiv:1707.09712v2, Theorems~1.1 and 3.2, Proposition~4.3. \url{https://arxiv.org/abs/1707.09712}.
+\bibitem{YeFricke} D.~Ye, with an appendix by C.~Qin, \emph{On a conjecture of Chen and Yui: Fricke groups}, J. Number Theory \textbf{253} (2023), 17--68. Theorem~1.3, Remark~1.5 and Lemma~2.2. \url{https://doi.org/10.1016/j.jnt.2023.06.008}.
+\end{thebibliography}
+\end{document}

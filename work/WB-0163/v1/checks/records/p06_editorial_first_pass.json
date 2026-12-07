@@ -1,0 +1,13 @@
+{
+  "outlines_added": 15,
+  "formal_statements_unchanged": true,
+  "proofs_preserved": true,
+  "new_references": [
+    "Clark",
+    "GKZ",
+    "HSY",
+    "LauterViray",
+    "YeFricke"
+  ],
+  "abstract_and_method_pending_final_gates": true
+}

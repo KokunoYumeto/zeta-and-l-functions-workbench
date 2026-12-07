@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-07T03:24:16.476520+00:00",
+  "status": "ACCEPTED_MAIN_THEOREM_RECONSTRUCTION_FOR_COMPARISON",
+  "main_theorems": 6,
+  "proof_sha256": "7e4d505cbbecd2ebf29bfe57577d32208bbbd9c257f87bb51154dbdbccedb75d",
+  "root_read_scope": "Full narrative proof sections 1\u20139 (lines1\u2013598), all seven executable certificate bodies in AnnexH, full portable GP generator and serial runner; all75 exposure events, with repeated search metadata compacted to identity and scope. Finite annex rows validated through the independently reviewed exact programs, clean-rerun receipt, and separate root/arithmetic reconstruction; no claim of manual reading of every printed numeric row.",
+  "boundary": "Unrestricted auxiliary conductor lemma outside the finite502 reductions and unrestricted Hecke hypotheses are not independently re-proved by this worker; all six main theorem claims are. Infinite fundamental-discriminant theorem has a general proof, not finite controls alone.",
+  "exposures": "Literal statement/auxiliary-formula input plus public primary sources and logged incidental search snippets; no target manuscript, sibling proofs or programs before freeze. User-owned course snippet event42 disclosed, not opened and not target manuscript.",
+  "manifests": [
+    {
+      "manifest": "p06_fresh_proof_manifest.json",
+      "files": 32,
+      "failures": []
+    },
+    {
+      "manifest": "p06_fresh_portable_manifest.json",
+      "files": 6,
+      "failures": []
+    },
+    {
+      "manifest": "p06_arithmetic_delivery_hashes.json",
+      "files": 57,
+      "failures": []
+    }
+  ],
+  "portable_clean_run": "All9 programs executed once from a newly empty package; exact regenerated arrays and seven outputs match (timestamps excluded only).",
+  "comparison_input": "/workspace/scratch/26bba572f9b0/audit_work/records/p06_comparison_manuscript.tex",
+  "comparison_sha256": "6b0763086263d362c7363da849885e10b9d4d17490f18fd6b1046d14f3a0d577"
+}

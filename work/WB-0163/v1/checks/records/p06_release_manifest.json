@@ -1,0 +1,88 @@
+{
+  "released_utc": "2026-12-07T03:55:01.658105+00:00",
+  "paper": "06_E_SO_OGG",
+  "state": "posting-ready",
+  "all_mathematical_and_production_gates_closed": true,
+  "pages": 26,
+  "formal_statements": 21,
+  "proofs": 19,
+  "display_blocks": 92,
+  "tagged_displays": 5,
+  "numbered_tables": 3,
+  "main_intro_theorems": 4,
+  "frozen_statement_packet_targets": 6,
+  "abstract_words": 186,
+  "citation_keys": 32,
+  "citation_commands": 46,
+  "paper_events": 133,
+  "global_events": 1056,
+  "findings": {
+    "mathematics": 11,
+    "credit_and_citation": 7,
+    "presentation": 6
+  },
+  "completed_active_papers": 5,
+  "total_active_papers": 19,
+  "next_paper": "18_2611.01426v3",
+  "next_checkpoint_utc": "2026-12-07T04:25:00+00:00",
+  "next_progress_review_utc": "2026-12-07T04:10:00+00:00",
+  "files": [
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/posting_ready/AUDIT_WAITING_PAPERS_20261206_E_SO_OGG.tex",
+      "bytes": 100770,
+      "sha256": "4b470e73d965bba9ec65e81ebdfc6b4c4965f1ef4e323c11da2460c0a50d25ea"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/posting_ready/AUDIT_WAITING_PAPERS_20261206_E_SO_OGG.pdf",
+      "bytes": 588200,
+      "sha256": "b4aa814e2e48676dcbef0b1c32b6e0c2294c6a51ecce05f3da2a806b84e3e358"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/posting_ready/BUILD.md",
+      "bytes": 4282,
+      "sha256": "8923fec90c30a59cc6f555f0c4ece68c8515367b916b4a2af73ab90ff13369b5"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/REVIEW.md",
+      "bytes": 31381,
+      "sha256": "bdd85f58e8304cc6460d598fb8d2f50b14d12998626360243d9427e9a174ea84"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/CHECK_EVENTS.tsv",
+      "bytes": 113527,
+      "sha256": "0fae23feb1ee86d517bc62bd5fcbbf9c957a0f788d626933133633de8cda0203"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/CHANGES.md",
+      "bytes": 11625,
+      "sha256": "f38aadfeb318b20216bdfb8774ff4e150712a3a5caea350b911ae6978e06823b"
+    },
+    {
+      "path": "WAITING/papers/06_E_SO_OGG/DEPOSIT.md",
+      "bytes": 5346,
+      "sha256": "61e90cfe6e03e1f2f4d52abd992f3c9c7c58490dfc77f39f2b1da35b4abe7084"
+    },
+    {
+      "path": "records/p06_root_comparison_acceptance.json",
+      "bytes": 3921,
+      "sha256": "88a988b310246fac2ed8f0a8590723f96ca6adcda4bb1fcc611fac687458cd11"
+    },
+    {
+      "path": "records/p06_final_visual_acceptance.json",
+      "bytes": 1046,
+      "sha256": "6e1f85967d8c3a07edd0d19c6313795ff6a9dabe7e5a85a4d58764d59d94a069"
+    },
+    {
+      "path": "records/p06_citation_handoff_receipt.json",
+      "bytes": 5050,
+      "sha256": "37015d90f40052a5c9e08ad964fbaedb0cf43fd3666b3911ba262bbe32642c28"
+    },
+    {
+      "path": "records/REFEREE_E_SO_OGG_FINAL_DELTA_REVIEW.json",
+      "bytes": 4557,
+      "sha256": "1eb4ad0163fde29c367c28c17877110ee42c1bd726911dbfca5f899a19257e1d"
+    }
+  ],
+  "publication_performed": false,
+  "later_paper_started_before_release": false
+}

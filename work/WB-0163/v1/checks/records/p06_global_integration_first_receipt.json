@@ -1,0 +1,44 @@
+{
+  "completed_utc": "2026-12-07T03:45:21.748705+00:00",
+  "added_literature_rows": 32,
+  "added_bibliography_entries": 32,
+  "global_literature_rows": 198,
+  "global_unique_bibliography_keys": 199,
+  "paper06_literature_rows": 32,
+  "paper06_bibliography_keys": 32,
+  "literature_section_added": true,
+  "deposit_roster_changed": true,
+  "deposit_scope": "Only the credit-name roster after its existing heading was replaced; all earlier bytes and the original authorship/correspondence disclaimer are retained. Names use verified bibliography initials. C. Qin appendix credit is explicitly identified.",
+  "append_only_prefix_preservation": {
+    "tsv": true,
+    "bib": true,
+    "md": true
+  },
+  "files": {
+    "LITERATURE.tsv": {
+      "before_bytes": 104960,
+      "before_sha256": "d012d2ef18b300a0356a49d027af7e89a1905d06c377f8afdae701dbd60390ae",
+      "after_bytes": 127978,
+      "after_sha256": "667b9f93b199d4f470f38ead97d78e3f91c67f652d80f220d65f0ee5401f053c"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "before_bytes": 149880,
+      "before_sha256": "8b7ed4d7efe3f7797cd907342171970567e0e7be1f2c01bc4b6c711de5d16d63",
+      "after_bytes": 197037,
+      "after_sha256": "808820dc27980fbe82ae2d557a556b1e41822aaa605f697ddbdd3d2feccd2ab3"
+    },
+    "LITERATURE.md": {
+      "before_bytes": 34347,
+      "before_sha256": "a8f8f177b6096c22df331d31725f3ef40c99b422a35df43870c9ffbeb1be6508",
+      "after_bytes": 44111,
+      "after_sha256": "3f4bb71f58a8d659ed6615ca9b3a53d7481602fa120fe1f594417990f85d2cd3"
+    },
+    "WAITING/papers/06_E_SO_OGG/DEPOSIT.md": {
+      "before_bytes": 5413,
+      "before_sha256": "d873261c622bf193334292a8bb9fd61ada9eaddb1bfef4b008da94eaaaf15a04",
+      "after_bytes": 5337,
+      "after_sha256": "f917af2c8cfde8ce242b66dc8169775c4afc3d8ba7603d6b7b448ede50de5288"
+    }
+  },
+  "no_other_persistent_files_changed_by_this_script": true
+}

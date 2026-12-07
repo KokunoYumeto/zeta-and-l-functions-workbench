@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-07T03:26:39.619737+00:00",
+  "before_sha256": "6b0763086263d362c7363da849885e10b9d4d17490f18fd6b1046d14f3a0d577",
+  "after_sha256": "fd4fb984254b303d9f661df7bc3242fd6c12e5b5e833153cb34e834e202a0310",
+  "abstract_words": 186,
+  "new_proof_written": false,
+  "mathematical_formula_check": "Root compared each term in referee proposal with the already checked conductor/Hecke formulas and exact952-orientation certificate before insertion. Formula and four vertical inputs unchanged; finite orientation normalization made explicit.",
+  "relocations": [
+    "Complete finite main difference statement and definitions moved to Section1",
+    "Repeated definitions removed; all proofs preserved",
+    "Redundant finite theorem converted to proof subsection",
+    "Row input I_t distinguished from discriminant input F_d"
+  ],
+  "provenance": "Current exact model/effort availability and historical bounded checks; no undisclosed full-proof claim"
+}

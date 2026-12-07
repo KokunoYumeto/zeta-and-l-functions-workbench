@@ -1,0 +1,34 @@
+{
+  "start_utc": "2026-12-07T03:34:51.033968+00:00",
+  "newly_empty_folder": "/workspace/scratch/26bba572f9b0/audit_work/tmp/p06_fresh_comparison_clean",
+  "initial_delivered_files": [
+    "code/p06_fresh_arithmetic.py",
+    "code/p06_fresh_comparison_controls.py",
+    "records/p06_fresh_literal_comparison_inputs.json",
+    "records/p06_statement_only_input.tex"
+  ],
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "code/p06_fresh_comparison_controls.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.0281214799979352,
+      "stdout": "{\n  \"cm_table_rows\": 121,\n  \"orientations\": 952,\n  \"canonical_pairs\": 502,\n  \"nonzero_correction\": 34,\n  \"level_one_rows\": 4,\n  \"covariant_identity\": true,\n  \"local_congruences\": true,\n  \"five_covariant_rows\": 5,\n  \"all_assertions_passed\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "code/p06_fresh_arithmetic.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.5803195619955659,
+      "stdout": "{\n  \"counts\": {\n    \"cm\": 121,\n    \"pairs\": 505,\n    \"points\": 122,\n    \"fundamental_nontrivial_twists\": 1218\n  },\n  \"defect_count\": 0,\n  \"defects_first20\": [],\n  \"report\": \"/workspace/scratch/26bba572f9b0/audit_work/tmp/p06_fresh_comparison_clean/records/p06_fresh_arithmetic.json\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "end_utc": "2026-12-07T03:34:52.642845+00:00",
+  "all_success": true
+}

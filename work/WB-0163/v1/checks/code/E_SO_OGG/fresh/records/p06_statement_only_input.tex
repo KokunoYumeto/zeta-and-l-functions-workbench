@@ -1,0 +1,497 @@
+% Statement-only input. Main statements, precise formulas defining their claims, and theorem table data only. No target proof/overview/program/note/bibliography.
+
+
+The fifteen primes in Ogg's classification are
+\[
+ \mathcal P=\{2,3,5,7,11,13,17,19,23,29,31,41,47,59,71\}.
+\]
+For $p\in\mathcal P$ put $C_p=X_0(p)$, write $J_0(p)=\Jac C_p$, and let $w_p$ be the Fricke involution. The quotient $C_p^+=C_p/\langle w_p\rangle$ is a projective line over $\Q$: its cusp is rational. We use the unique coordinate
+\[
+ t=T_{pA}=q^{-1}+O(q),\qquad q=e^{2\pi i\tau},
+\]
+with no constant term. The identification with the Monster class $pA$ is the one in Conway--Norton \cite[Table~2]{CN}; Ogg's theorem, including the seven positive-genus hyperelliptic cases, is \cite[Theorem~2, p.~451]{Ogg}.
+A quotient point represents an unordered cyclic isogeny. Reversing an isogeny can fix its quotient coordinate while exchanging its two elliptic curves. This simple observation accounts both for rational CM values attached to nonrational singular moduli and for genus-one twists that have local points everywhere but no rational origin. The first arithmetic question is which quotient coordinates are rational; the second asks when a rational orbit lifts on a chosen twist.
+
+
+\begin{theorem}[The fifteen covers]\label{thm-ogg-covers}
+The smooth projective curve $C_p$ has a model $y^2=F_p(t)$ with $w_p(t,y)=(t,-y)$, where all fifteen polynomials $F_p$ are given in Section~\ref{sec-ogg-equations}. Their degrees are $2g_p+2$, where $g_p$ is the genus of $C_p$ and
+\[
+(g_2,g_3,g_5,g_7,g_{11},g_{13},g_{17},g_{19},g_{23},g_{29},g_{31},g_{41},g_{47},g_{59},g_{71})
+=(0,0,0,0,1,0,1,1,2,2,2,3,4,5,6).
+\]
+Both cusps lie above $t=\infty$ and are unramified. For every $t_0\in\Q$ with $F_p(t_0)\ne0$, the squareclass of $F_p(t_0)$ is the unique class $d\in\Q^\times/\Q^{\times2}$ such that the Fricke twist $d y^2=F_p(t)$ has a rational point above $t_0$.
+\end{theorem}
+
+\begin{theorem}[All rational CM values]\label{thm-ogg-cm}
+The complete list of finite rational values of $T_{pA}$ at CM points is Table~\ref{tab-ogg-cm}. There are respectively
+\[
+16,14,10,10,9,8,8,6,7,6,6,6,6,4,5
+\]
+values in the order of the primes above, for a total of $121$. Every value is an integer. The table gives the discriminants of the two elliptic curves connected by the cyclic $p$-isogeny and the squareclass $d$ of $F_p(t_0)$. If the entry is a branch value, it is marked $\mathrm{br}$ and has a rational point on every twist.
+\end{theorem}
+
+\begin{theorem}[CM differences]\label{thm-ogg-cm-differences-main}
+For the 121 rational CM values of Theorem~\ref{thm-ogg-cm}, the prime exponents of every one of the 505 distinct unordered pairs at a common prime level are given by Theorem~\ref{thm-ogg-fricke-factorization} and its conductor extension, Theorem~\ref{thm-ogg-all-cm-differences}. The exponents include a correction at cancelled divisors of nonmaximal conductor. Identical numerical differences from different pairs are counted separately.
+\end{theorem}
+
+\begin{theorem}[The rational level-seventeen quartics]\label{thm-ogg-17-all}
+Let $D$ be a nontrivial fundamental discriminant with $0<|D|\le2000$. The smooth projective curve
+\[
+ C_D:\quad Dy^2=t^4+2t^3-39t^2-176t-212
+\]
+has infinitely many rational points on the 122 twists of Table~\ref{tab-ogg-17-points}. All other twists are empty. Exactly 1,039 have a local obstruction. The other 57 represent nonzero elements of order two in finite Tate--Shafarevich groups, 52 on rank-zero Jacobians and five on rank-one Jacobians. The untwisted curve has precisely $(-9/2,\pm17/4)$ and the two points over infinity. For $|D|\le500$ the thirteen everywhere locally soluble empty twists are
+\[
+ -323,-136,-68,53,149,152,172,188,236,268,281,332,376.
+\]
+\end{theorem}
+
+\begin{theorem}\label{thm-ogg-fricke-factorization}
+For every Ogg prime $p$ and the preceding data,
+\[
+ \mathcal N_p(D,d)=\prod_q q^{e_q},
+ \qquad
+ e_q=\frac12
+ \sum_{\substack{r\in\Z,\ r^2<dD\\r\equiv\mu\beta\ (2p)\\
+              \operatorname{Diff}_D(m_r)=\{q\}}}
+       2^{o_D(m_r)}B_{D,q}(m_r),
+ \qquad m_r=\frac{dD-r^2}{4pD}.
+\]
+In particular the displayed formula gives the prime factorization
+of the cycle product. If the two CM cycles have rational constant
+Fricke images $t_D,t_d$, then it gives
+\[
+ v_q(|t_D-t_d|)=\frac{e_q}{h(-D)h(-d)}.
+\]
+No coprimality assumption on $D,d$ is required.
+\end{theorem}
+
+\begin{theorem}\label{thm-ogg-all-cm-differences}
+The formulas $(\dagger)$, $(\ddagger)$ and $(H)$ determine the prime
+factorizations of all 505 nonzero differences between the 121 rational
+CM values at a common Ogg level. Of these, 502 reduce to a fundamental
+evaluation order by Lemma~\ref{lem-ogg-cm-hecke-reduction}; the remaining
+three are the vertical level-two pairs described below. Every input
+in this finite theorem is integral after passage to the vector
+principal part. No conjecture about moonshine representations or
+the Riemann hypothesis enters the factorization.
+\end{theorem}
+
+% Explicit cover polynomials:
+
+\begin{equation*}\begin{split}
+F_{2}(t)&=t^{2} - 48 t - 15808
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{3}(t)&=t^{2} - 24 t - 2772
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{5}(t)&=t^{2} - 12 t - 464
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{7}(t)&=t^{2} - 8 t - 180
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{11}(t)&=t^{4} + 4 t^{3} - 88 t^{2} - 668 t - 1272
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{13}(t)&=t^{2} - 4 t - 48
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{17}(t)&=t^{4} + 2 t^{3} - 39 t^{2} - 176 t - 212
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{19}(t)&=t^{4} - 32 t^{2} - 76 t - 48
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{23}(t)&=t^{6} + 4 t^{5} - 18 t^{4} - 142 t^{3} - 351 t^{2}\\
+&- 394 t - 175
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{29}(t)&=t^{6} + 2 t^{5} - 17 t^{4} - 66 t^{3} - 83 t^{2}\\
+&- 32 t - 4
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{31}(t)&=t^{6} + 4 t^{5} - 14 t^{4} - 94 t^{3} - 159 t^{2}\\
+&- 98 t - 27
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{41}(t)&=t^{8} + 4 t^{7} - 8 t^{6} - 66 t^{5} - 120 t^{4}\\
+&- 56 t^{3} + 53 t^{2} + 36 t - 16
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{47}(t)&=t^{10} + 4 t^{9} + 2 t^{8} - 32 t^{7} - 135 t^{6}\\
+&- 294 t^{5} - 424 t^{4} - 410 t^{3} - 268 t^{2} - 100 t\\
+&-19
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{59}(t)&=t^{12} + 4 t^{11} - 28 t^{9} - 84 t^{8} - 152 t^{7}\\
+&- 202 t^{6} - 212 t^{5} - 176 t^{4} - 120 t^{3} - 68 t^{2}\\
+&- 24 t - 11
+\end{split}\end{equation*}
+
+\begin{equation*}\begin{split}
+F_{71}(t)&=t^{14} + 4 t^{13} - 2 t^{12} - 38 t^{11} - 77 t^{10}\\
+&- 26 t^{9} + 111 t^{8} + 148 t^{7} + t^{6} - 122 t^{5}\\
+&- 70 t^{4} + 30 t^{3} + 40 t^{2} + 4 t - 11
+\end{split}\end{equation*}
+
+% Data tables attached to the main statements:
+
+\begin{longtable}{rrlr}
+\caption{All rational CM values. A repeated discriminant is written once; two different discriminants indicate different orders. The final column is the squareclass of $F_p(t)$, with $\mathrm{br}$ for a branch value.}\label{tab-ogg-cm}\\
+\toprule $p$ & $t$ & CM discriminant(s) & $d$\\\midrule\endfirsthead
+\toprule $p$ & $t$ & CM discriminant(s) & $d$\\\midrule\endhead
+\bottomrule\endfoot
+2 & $-248$ & $-3,-12$ & $1$\\
+2 & $-104$ & $-4$ & $\mathrm{br}$\\
+2 & $544$ & $-4,-16$ & $1$\\
+2 & $-23$ & $-7$ & $-7$\\
+2 & $-4073$ & $-7,-28$ & $1$\\
+2 & $152$ & $-8$ & $\mathrm{br}$\\
+2 & $-1128$ & $-20$ & $5$\\
+2 & $2200$ & $-24$ & $2$\\
+2 & $-12392$ & $-36$ & $3$\\
+2 & $20632$ & $-40$ & $5$\\
+2 & $-83048$ & $-52$ & $13$\\
+2 & $614552$ & $-72$ & $6$\\
+2 & $2508952$ & $-88$ & $2$\\
+2 & $-6635624$ & $-100$ & $5$\\
+2 & $-199148648$ & $-148$ & $37$\\
+2 & $24591257752$ & $-232$ & $29$\\
+3 & $-42$ & $-3$ & $\mathrm{br}$\\
+3 & $-234$ & $-3,-27$ & $1$\\
+3 & $-34$ & $-8$ & $-2$\\
+3 & $22$ & $-11$ & $-11$\\
+3 & $66$ & $-12$ & $\mathrm{br}$\\
+3 & $-69$ & $-15$ & $5$\\
+3 & $174$ & $-24$ & $2$\\
+3 & $1416$ & $-48$ & $3$\\
+3 & $-1770$ & $-51$ & $17$\\
+3 & $3333$ & $-60$ & $5$\\
+3 & $-8682$ & $-75$ & $5$\\
+3 & $-110634$ & $-123$ & $41$\\
+3 & $-326634$ & $-147$ & $21$\\
+3 & $-27000042$ & $-267$ & $89$\\
+5 & $-16$ & $-4$ & $-1$\\
+5 & $-12$ & $-11$ & $-11$\\
+5 & $2$ & $-16$ & $-1$\\
+5 & $20$ & $-19$ & $-19$\\
+5 & $-19$ & $-15$ & $5$\\
+5 & $-44$ & $-35$ & $5$\\
+5 & $56$ & $-40$ & $5$\\
+5 & $131$ & $-60$ & $5$\\
+5 & $-844$ & $-115$ & $5$\\
+5 & $-15244$ & $-235$ & $5$\\
+7 & $-9$ & $-3$ & $-3$\\
+7 & $-10$ & $-7$ & $\mathrm{br}$\\
+7 & $-7$ & $-12$ & $-3$\\
+7 & $-1$ & $-19$ & $-19$\\
+7 & $15$ & $-27$ & $-3$\\
+7 & $18$ & $-28$ & $\mathrm{br}$\\
+7 & $-17$ & $-35$ & $5$\\
+7 & $-73$ & $-91$ & $13$\\
+7 & $116$ & $-112$ & $7$\\
+7 & $-10657$ & $-427$ & $61$\\
+11 & $-5$ & $-7$ & $-7$\\
+11 & $-4$ & $-8$ & $-2$\\
+11 & $-6$ & $-11$ & $\mathrm{br}$\\
+11 & $-2$ & $-19$ & $-19$\\
+11 & $1$ & $-28$ & $-7$\\
+11 & $10$ & $-43$ & $-43$\\
+11 & $16$ & $-88$ & $2$\\
+11 & $-18$ & $-99$ & $33$\\
+11 & $-50$ & $-187$ & $17$\\
+13 & $-3$ & $-3$ & $-3$\\
+13 & $-4$ & $-4$ & $-1$\\
+13 & $-5$ & $-12$ & $-3$\\
+13 & $-2$ & $-16$ & $-1$\\
+13 & $0$ & $-27$ & $-3$\\
+13 & $5$ & $-43$ & $-43$\\
+13 & $-11$ & $-91$ & $13$\\
+13 & $-128$ & $-403$ & $13$\\
+17 & $-2$ & $-4$ & $-1$\\
+17 & $-3$ & $-8$ & $-2$\\
+17 & $-4$ & $-16$ & $-1$\\
+17 & $-1$ & $-19$ & $-19$\\
+17 & $2$ & $-43$ & $-43$\\
+17 & $7$ & $-67$ & $-67$\\
+17 & $-5$ & $-51$ & $17$\\
+17 & $-13$ & $-187$ & $17$\\
+19 & $-3$ & $-3$ & $-3$\\
+19 & $-2$ & $-8$ & $-2$\\
+19 & $-1$ & $-12$ & $-3$\\
+19 & $-4$ & $-19$ & $\mathrm{br}$\\
+19 & $0$ & $-27$ & $-3$\\
+19 & $5$ & $-67$ & $-67$\\
+23 & $-2$ & $-7$ & $-7$\\
+23 & $-1$ & $-11$ & $-11$\\
+23 & $-3$ & $-19$ & $-19$\\
+23 & $0$ & $-28$ & $-7$\\
+23 & $1$ & $-43$ & $-43$\\
+23 & $3$ & $-67$ & $-67$\\
+23 & $-5$ & $-115$ & $5$\\
+29 & $-2$ & $-4$ & $-1$\\
+29 & $-1$ & $-7$ & $-7$\\
+29 & $0$ & $-16$ & $-1$\\
+29 & $-3$ & $-28$ & $-7$\\
+29 & $2$ & $-67$ & $-67$\\
+29 & $6$ & $-232$ & $29$\\
+31 & $0$ & $-3$ & $-3$\\
+31 & $-1$ & $-11$ & $-11$\\
+31 & $-2$ & $-12$ & $-3$\\
+31 & $-3$ & $-27$ & $-3$\\
+31 & $1$ & $-43$ & $-43$\\
+31 & $-8$ & $-403$ & $13$\\
+41 & $0$ & $-4$ & $-1$\\
+41 & $-1$ & $-8$ & $-2$\\
+41 & $-2$ & $-16$ & $-1$\\
+41 & $1$ & $-43$ & $-43$\\
+41 & $4$ & $-163$ & $-163$\\
+41 & $-3$ & $-123$ & $41$\\
+47 & $-1$ & $-11$ & $-11$\\
+47 & $0$ & $-19$ & $-19$\\
+47 & $-2$ & $-43$ & $-43$\\
+47 & $1$ & $-67$ & $-67$\\
+47 & $3$ & $-163$ & $-163$\\
+47 & $-3$ & $-235$ & $5$\\
+59 & $-1$ & $-8$ & $-2$\\
+59 & $0$ & $-11$ & $-11$\\
+59 & $-2$ & $-43$ & $-43$\\
+59 & $1$ & $-67$ & $-67$\\
+71 & $-1$ & $-7$ & $-7$\\
+71 & $0$ & $-11$ & $-11$\\
+71 & $1$ & $-28$ & $-7$\\
+71 & $-2$ & $-67$ & $-67$\\
+71 & $2$ & $-163$ & $-163$\\
+\end{longtable}
+
+\begin{longtable}{r p{0.36\linewidth} r p{0.36\linewidth}}
+\caption{One rational abscissa on each nontrivial soluble level-seventeen twist. The other coordinate is $\sqrt{F(t)/D}$.}\label{tab-ogg-17-points}\\
+\toprule $D$&$t$&$D$&$t$\\\midrule\endfirsthead
+\toprule $D$&$t$&$D$&$t$\\\midrule\endhead
+$-1987$ & $1717852447444787359610/\allowbreak{}269559850332604934879$ & $-587$ & $-88489177085/\allowbreak{}22146376749$\\
+$-1951$ & $-1643/\allowbreak{}728$ & $-563$ & $-514390/\allowbreak{}252933$\\
+$-1879$ & $-11/\allowbreak{}4$ & $-523$ & $109023965/\allowbreak{}85666363$\\
+$-1871$ & $41/\allowbreak{}6$ & $-491$ & $27/\allowbreak{}5$\\
+$-1844$ & $-842/\allowbreak{}231$ & $-467$ & $-5548621/\allowbreak{}3210837$\\
+$-1823$ & $-4858698/\allowbreak{}3249281$ & $-463$ & $5/\allowbreak{}122$\\
+$-1811$ & $3496458395245658/\allowbreak{}3236339663767263$ & $-443$ & $-91/\allowbreak{}27$\\
+$-1787$ & $10671914/\allowbreak{}5994117$ & $-424$ & $1$\\
+$-1783$ & $-2355910/\allowbreak{}828167$ & $-383$ & $-12275/\allowbreak{}4326$\\
+$-1759$ & $-5119/\allowbreak{}2195$ & $-359$ & $-18/\allowbreak{}5$\\
+$-1751$ & $2/\allowbreak{}3$ & $-331$ & $-266/\allowbreak{}89$\\
+$-1747$ & $-2038201426/\allowbreak{}1273036637$ & $-307$ & $-90722/\allowbreak{}30319$\\
+$-1699$ & $-1024967/\allowbreak{}275071$ & $-271$ & $-106/\allowbreak{}35$\\
+$-1667$ & $-19530/\allowbreak{}9323$ & $-263$ & $-45/\allowbreak{}16$\\
+$-1619$ & $-142401/\allowbreak{}81625$ & $-251$ & $2461/\allowbreak{}339$\\
+$-1607$ & $-89637/\allowbreak{}31664$ & $-239$ & $3$\\
+$-1583$ & $-150/\allowbreak{}61$ & $-223$ & $-425/\allowbreak{}133$\\
+$-1579$ & $109898/\allowbreak{}15205$ & $-212$ & $0$\\
+$-1543$ & $-49978630075/\allowbreak{}14049214879$ & $-191$ & $-7/\allowbreak{}3$\\
+$-1531$ & $-13708424023114/\allowbreak{}5336513912779$ & $-179$ & $-11/\allowbreak{}3$\\
+$-1511$ & $-3102/\allowbreak{}1673$ & $-151$ & $-7/\allowbreak{}2$\\
+$-1487$ & $45/\allowbreak{}7$ & $-127$ & $-5/\allowbreak{}2$\\
+$-1483$ & $-175837141686047893/\allowbreak{}69213378361317941$ & $-103$ & $-29/\allowbreak{}8$\\
+$-1471$ & $-17/\allowbreak{}5$ & $-83$ & $-306/\allowbreak{}77$\\
+$-1447$ & $706645/\allowbreak{}615986$ & $-67$ & $7$\\
+$-1427$ & $-341714707185/\allowbreak{}109345552321$ & $-59$ & $6$\\
+$-1396$ & $-482/\allowbreak{}251$ & $-47$ & $-10/\allowbreak{}3$\\
+$-1327$ & $-12355/\allowbreak{}16124$ & $-43$ & $2$\\
+$-1307$ & $-318979326771535/\allowbreak{}81171181534023$ & $-19$ & $-1$\\
+$-1291$ & $-22/\allowbreak{}7$ & $-8$ & $-3$\\
+$-1283$ & $-4018199/\allowbreak{}1385943$ & $-4$ & $-2$\\
+$-1279$ & $-40531/\allowbreak{}14840$ & $17$ & $-5$\\
+$-1259$ & $240267554/\allowbreak{}126803691$ & $76$ & $-6$\\
+$-1256$ & $-529/\allowbreak{}147$ & $157$ & $-30$\\
+$-1223$ & $-6860585/\allowbreak{}2810472$ & $293$ & $-1226/\allowbreak{}107$\\
+$-1192$ & $5$ & $344$ & $37/\allowbreak{}5$\\
+$-1172$ & $1030/\allowbreak{}357$ & $349$ & $29/\allowbreak{}3$\\
+$-1171$ & $-13/\allowbreak{}5$ & $353$ & $-10$\\
+$-1139$ & $-18/\allowbreak{}7$ & $409$ & $22/\allowbreak{}3$\\
+$-1123$ & $-270559283210/\allowbreak{}84530446153$ & $412$ & $-124/\allowbreak{}3$\\
+$-1103$ & $8715/\allowbreak{}1214$ & $461$ & $38$\\
+$-1087$ & $-995/\allowbreak{}766$ & $472$ & $131/\allowbreak{}3$\\
+$-1063$ & $35894/\allowbreak{}6337$ & $508$ & $-3126/\allowbreak{}347$\\
+$-1039$ & $-1963/\allowbreak{}892$ & $569$ & $-71/\allowbreak{}8$\\
+$-1019$ & $-17682/\allowbreak{}4637$ & $661$ & $-1714/\allowbreak{}327$\\
+$-1007$ & $-61/\allowbreak{}42$ & $664$ & $21$\\
+$-971$ & $-4853278/\allowbreak{}2415969$ & $824$ & $-7$\\
+$-967$ & $-175/\allowbreak{}59$ & $829$ & $-9$\\
+$-919$ & $-2/\allowbreak{}13$ & $937$ & $70/\allowbreak{}9$\\
+$-883$ & $-40213723/\allowbreak{}14308411$ & $1004$ & $8$\\
+$-863$ & $-145/\allowbreak{}48$ & $1052$ & $508/\allowbreak{}59$\\
+$-859$ & $5015158/\allowbreak{}694651$ & $1097$ & $25/\allowbreak{}2$\\
+$-799$ & $-137/\allowbreak{}58$ & $1208$ & $-247/\allowbreak{}49$\\
+$-739$ & $-119/\allowbreak{}31$ & $1273$ & $33/\allowbreak{}4$\\
+$-727$ & $115414/\allowbreak{}59297$ & $1361$ & $-49/\allowbreak{}4$\\
+$-659$ & $6/\allowbreak{}17$ & $1409$ & $62/\allowbreak{}7$\\
+$-647$ & $898945/\allowbreak{}140259$ & $1532$ & $10$\\
+$-631$ & $-274/\allowbreak{}79$ & $1721$ & $-14$\\
+$-628$ & $-230/\allowbreak{}91$ & $1772$ & $-8$\\
+$-599$ & $-3/\allowbreak{}2$ & $1861$ & $-108014/\allowbreak{}579$\\
+$-596$ & $-8/\allowbreak{}3$ & $1964$ & $352/\allowbreak{}47$\\
+\bottomrule\end{longtable}
+
+% Precise definitions needed by the detailed CM-difference theorem:
+
+Let $-D,-d<-4$ be distinct fundamental discriminants, and choose
+$\mu,\beta\in\Z/2p\Z$ satisfying
+\[
+ \mu^2\equiv-D\pmod{4p},\qquad
+ \beta^2\equiv-d\pmod{4p}.
+\]
+Write $\mathcal H_{D,p,\mu}$ for the $\Gamma_0(p)$-classes of
+primitive positive definite forms $[a,b,c]$ with discriminant $-D$,
+$p\mid a$ and $b\equiv\mu\pmod{2p}$. It has $h(-D)$ elements.
+For such a form put $\tau_Q=(-b+\sqrt{-D})/(2a)$. Define
+\[
+ \mathcal N_p(D,d)=
+ \prod_{Q\in\mathcal H_{D,p,\mu}}
+ \prod_{R\in\mathcal H_{d,p,\beta}}
+       |T_{pA}(\tau_Q)-T_{pA}(\tau_R)|.
+\]
+This cycle product counts each class, even when several classes have
+the same Fricke image. Distinct fundamental discriminants give disjoint
+CM points, so every factor is nonzero.
+
+For $m>0$, define
+\[
+ \operatorname{Diff}_D(m)=\{q\text{ prime}:(-mp,-D)_q=-1\},\qquad
+ o_D(m)=\#\{q\mid D:v_q(mD)>0\},
+\]
+where $(\ ,\ )_q$ is the quadratic Hilbert symbol. Let
+$\rho_D(n)$ count integral ideals of norm $n$ in
+$\Q(\sqrt{-D})$, and set it to zero unless $n$ is a positive integer.
+It is explicitly
+\[
+ \rho_D(n)=\sum_{a\mid n}\left(\frac{-D}{a}\right).
+\]
+For a prime $q$ define
+\[
+ B_{D,q}(m)=
+ \begin{cases}
+ (v_q(m)+1)\rho_D(mD/q),&q\text{ inert in }\Q(\sqrt{-D}),\\
+ v_q(mD)\rho_D(mD),&q\mid D,\\
+ 0,&q\text{ split in }\Q(\sqrt{-D}).
+ \end{cases}
+\]
+All ingredients in the next formula are finite integer or rational
+calculations.
+
+
+
+For a permissible positive discriminant $d$, let $F_d$ denote the
+weight $1/2$ vector form with zero constant term and principal part
+\[
+ q^{-d/(4p)}(e_{\beta_d}+e_{-\beta_d}),\qquad
+ \beta_d^2\equiv-d\pmod{4p}.
+\]
+
+
+\begin{proposition}\label{prop-ogg-cm-borcherds-inputs}
+Every one of the 121 rational CM values $t$ has an explicit vector form
+$F_t$ with integral principal part, zero constant term, and
+\[
+                         \Psi_{F_t}=T_{pA}-t.
+\]
+For the 117 horizontal points, write the order discriminant as
+$-d=-Df^2$, with $-D$ fundamental, and put
+$\bar w_d=|\mathcal O_{-d}^{\times}|/2$. Then
+\[
+ F_t=\frac{\bar w_d}{h(-d)}
+                  \sum_{k\mid f}\mu(k)F_{d/k^2}.             \tag{$\dagger$}
+\]
+The remaining four inputs are
+\[
+\begin{array}{c|r|l}
+ p&t&F_t\\\hline
+ 2&-248&\tfrac12F_{12}\\
+ 2&544&\tfrac12(F_{16}-F_4)\\
+ 2&-4073&\tfrac12F_{28}-F_7\\
+ 3&-234&\tfrac12(F_{27}-F_3).
+\end{array}
+\]
+\end{proposition}
+
+Fix a fundamental $-D$, now allowing $D=3,4$, with rational constant
+Fricke image $t_D$. Put $h_D=h(-D)$ and
+$w_D=|\mathcal O_{-D}^{\times}|$. For every permissible $d$ set
+\[
+ S_q(D,d)=
+ \sum_{\substack{r^2<Dd,\ r\equiv\mu\beta_d\ (2p)\\
+                 \operatorname{Diff}_D(m_r)=\{q\}}}
+       2^{o_D(m_r)}B_{D,q}(m_r).
+\]
+There is also a finite zero-index count $z_D(d)$. It is zero unless
+$d=Df_d^2$. In that case consider $r=\pm Df_d$ satisfying the same
+congruence, put
+\[
+ g=\gcd(\mu,2p),\quad m_0=-\frac{D+\mu^2}{4p},\quad
+ y=\frac{\mu\beta_d-r}{2p}\pmod{D/g},\quad 0\le y<D/g,
+\]
+and count those $r$ for which both coordinates of
+\[
+ \eta(r)=\left(\frac{-2m_0\beta_d-\mu y}{D},
+                    \frac{\mu\beta_d-2py}{D}\right)
+\]
+are integers. Thus $z_D(d)$ is $0,1$ or $2$.
+
+
+
+\begin{lemma}\label{lem-ogg-cm-conductor-correction}
+Let $F=\sum_d c_dF_d$ have zero constant term and integral principal
+part, and suppose $\Psi_F(t_D)$ is finite and nonzero. If
+\[
+                            \sum_d c_d z_D(d)=0,
+\]
+then its absolute value is the finite prime product with exponents
+\[
+ \boxed{\quad
+ v_q(|\Psi_F(t_D)|)=\frac{w_D}{4h_D}\sum_d c_d S_q(D,d)
+             +\sum_{d=Df_d^2}c_d z_D(d)v_q(f_d).
+ \quad}                                                     \tag{$\ddagger$}
+\]
+Here the notation specifies the exponent of $q$ in the positive
+rational prime product; in every application below the value is a
+nonzero rational number.
+\end{lemma}
+
+For a prime $\ell\nmid p$ let $\mathcal H_\ell$ be the normalized
+Hecke operator $\ell T_{1/2}(\ell^2)$. Its action on the relevant
+principal parts is
+\[
+ \mathcal H_\ell F_d
+ =F_{d\ell^2}+\left(\frac{-d}{\ell}\right)F_d
+                       +\ell F_{d/\ell^2},                  \tag{H}
+\]
+where the last term is zero unless its index is a positive quadratic
+discriminant. 
+
+Suppose the orders of conductors $1,\ell,\ldots,\ell^k$ have constant
+Fricke images $t_0,\ldots,t_k$. Put
+\[
+ a=\ell-\left(\frac{-D}{\ell}\right),\qquad
+ b=1+\left(\frac{-D}{\ell}\right),
+\]
+and define
+\[
+ \begin{gathered}
+ P_0(X)=1,\qquad P_1(X)=X-b,\qquad P_2(X)=X^2-bX-a,\\
+ P_j(X)=XP_{j-1}(X)-\ell P_{j-2}(X)\qquad(j\ge3).
+ \end{gathered}
+\]
+
+

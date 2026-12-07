@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-07T02:21:29.183822+00:00",
+  "sources": [
+    {
+      "name": "Kim2006v2",
+      "url": "https://arxiv.org/pdf/math/0305183v2",
+      "served_url": "https://arxiv.org/pdf/math/0305183v2",
+      "bytes": 258804,
+      "sha256": "4d0d324db400c7db4a4d42d7a62515e8615f31ba1d3102bb3c0a3c1340e8a5d3",
+      "status": "downloaded; not yet read"
+    },
+    {
+      "name": "Ye2019v2",
+      "url": "https://arxiv.org/pdf/1707.09712v2",
+      "served_url": "https://arxiv.org/pdf/1707.09712v2",
+      "bytes": 232189,
+      "sha256": "394e7044af92783f4b22b1d6b5a1670640b87c7fdebe17a61c9c1e90f9e6489f",
+      "status": "downloaded; not yet read"
+    },
+    {
+      "name": "Schofer2009v1",
+      "url": "https://arxiv.org/pdf/math/0603714v1",
+      "served_url": "https://arxiv.org/pdf/math/0603714v1",
+      "bytes": 372403,
+      "sha256": "8efda041ca1e96b7737e215c0873b79efccf945d301807d451cccaa17e7da35c",
+      "status": "downloaded; not yet read"
+    },
+    {
+      "name": "Borcherds1998",
+      "url": "https://math.berkeley.edu/~reb/papers/aut/aut.pdf",
+      "served_url": "https://math.berkeley.edu/~reb/papers/aut/aut.pdf",
+      "bytes": 448471,
+      "sha256": "93618b64a0c07f68a085b0b520079b1062a98ff7672159f34f77b1463e0724d2",
+      "status": "downloaded; not yet read"
+    },
+    {
+      "name": "KudlaYang2010",
+      "url": "https://people.math.wisc.edu/~tonghaiyang/EisensteinFinal2010.pdf",
+      "served_url": "https://people.math.wisc.edu/~tonghaiyang/EisensteinFinal2010.pdf",
+      "bytes": 342374,
+      "sha256": "5644756ed67d94ad6059d3d4f864228a8d6ce1f242b7ad373b84b0f29dd60227",
+      "status": "downloaded; not yet read"
+    },
+    {
+      "name": "JeonKangKim2023v2",
+      "url": "https://arxiv.org/pdf/2208.03924v2",
+      "served_url": "https://arxiv.org/pdf/2208.03924v2",
+      "bytes": 208313,
+      "sha256": "99471bb7084023f30c2e829b8557563a23ac529c8bcc30a5b0e56c49a071e272",
+      "status": "downloaded; not yet read"
+    }
+  ]
+}

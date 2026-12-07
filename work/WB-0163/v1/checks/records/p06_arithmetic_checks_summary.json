@@ -1,0 +1,158 @@
+{
+  "fundamental_discriminants_bound_2000_including_trivial": 1219,
+  "nontrivial_bound_2000": 1218,
+  "level17_local": 180,
+  "level17_locally_obstructed": 1039,
+  "level17_nontrivial_rational_witnesses": 122,
+  "level17_empty_rank_zero": 52,
+  "level17_empty_rank_one": 5,
+  "conic_soluble": 1081,
+  "conic_obstructed": 454,
+  "positive_genus_local_soluble": 1231,
+  "positive_genus_local_obstructed": 1839,
+  "winding_primes_checked": 25,
+  "higher_triples": {
+    "23": [
+      139,
+      160,
+      8
+    ],
+    "29": [
+      144,
+      158,
+      5
+    ],
+    "31": [
+      139,
+      161,
+      7
+    ],
+    "41": [
+      144,
+      162,
+      1
+    ],
+    "47": [
+      146,
+      161,
+      0
+    ],
+    "59": [
+      141,
+      166,
+      0
+    ],
+    "71": [
+      133,
+      170,
+      4
+    ]
+  },
+  "higher_exceptional_D": {
+    "23": [
+      -271,
+      -167,
+      177,
+      209,
+      236,
+      265,
+      301,
+      449
+    ],
+    "29": [
+      -404,
+      -391,
+      -287,
+      161,
+      284
+    ],
+    "31": [
+      -227,
+      -159,
+      -143,
+      -131,
+      -47,
+      249,
+      253
+    ],
+    "41": [
+      332
+    ],
+    "47": [],
+    "59": [],
+    "71": [
+      -287,
+      -119,
+      77,
+      357
+    ]
+  },
+  "higher_nontrivial_embedding_twist_pairs": 7344,
+  "higher_order_zero_embedding_pairs": 3351,
+  "higher_first_derivative_intervals": 3938,
+  "higher_second_leading_intervals": 55,
+  "higher_torsion_exclusions": 979,
+  "last_torsion_prime_maximum": 43,
+  "minimum_positive_lower_endpoints": {
+    "1": {
+      "p": 41,
+      "D": -487,
+      "orbit": 1,
+      "embedding": 2,
+      "lower": "0.04039032408006519331889579159501908661383"
+    },
+    "2": {
+      "p": 29,
+      "D": -391,
+      "orbit": 1,
+      "embedding": 0,
+      "lower": "2.0717528921852656470694292198785691791"
+    }
+  },
+  "maximum_E1_direct_prefix": 23,
+  "independent_curve_euler_crosschecks": 60,
+  "adverse_controls": {
+    "rational_witness_t_plus_one": {
+      "result": "REJECT",
+      "D": -1987
+    },
+    "covariant_U_plus_one": {
+      "result": "REJECT",
+      "nonzero_residual_numerator_degree": 8
+    },
+    "doubling_replace_P_by_identity": {
+      "result": "REJECT",
+      "identity_is_a_double": true
+    },
+    "false_local_claim_D8": {
+      "result": "REJECT",
+      "obstruction_prime": 2
+    },
+    "conic_X_plus_one": {
+      "result": "REJECT",
+      "p": 2,
+      "D": -499
+    },
+    "negate_all_Fourier_coefficients": {
+      "result": "REJECT",
+      "reason": "By linearity, every positive level17 enclosure becomes strictly negative."
+    },
+    "delete_one_higher_derivative_receipt": {
+      "result": "REJECT"
+    },
+    "gp_controls": [
+      "wrong_twist_sign|REJECT|11|3|5|3",
+      "zeroed_central_symbol|REJECT|17|53|[64]|[0]"
+    ],
+    "corrupt_first_torsion_order_plus_one": {
+      "result": "REJECT",
+      "p": 23,
+      "D": -499,
+      "q": 3,
+      "correct_order": 11,
+      "false_order": 12,
+      "recorded_gcd": 11
+    }
+  },
+  "status": "PASS"
+}

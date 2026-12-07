@@ -1,0 +1,94 @@
+{
+  "reviewer": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); root",
+  "sources": [
+    {
+      "key": "Kim2006v2",
+      "file": "Kim2006v2.pdf",
+      "url": "https://arxiv.org/pdf/math/0305183v2",
+      "root_personally_read_scope": "Text lines110–600: definitions, complete scalar/vector conversion for odd p and p=2, Theorem3.3 and the full equations(14)–(16) argument, Example3.4.",
+      "use": "The class product is unsquared and uses the level-subgroup stabilizer; self-opposite components carry doubled coefficients.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "Ye2019v2",
+      "file": "Ye2019v2.pdf",
+      "url": "https://arxiv.org/pdf/1707.09712v2",
+      "root_personally_read_scope": "Introduction/class-field assertion and Theorem1.1; §§2–3 used definitions, Theorems2.5/3.2/3.3 and regularization; complete Proposition4.2/4.3 proofs and §4.2 projection/gluing calculation. Truncated §3 output was reread explicitly.",
+      "use": "Exact v2 discrepancies are scoped separately: extra square, ramified valuation, minimal polynomial claim, missing disjointness, principal-part exponent and regulator factor. No unchecked claim about journal typesetting.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "Schofer2009v1",
+      "file": "Schofer2009v1.pdf",
+      "url": "https://arxiv.org/pdf/math/0603714v1",
+      "root_personally_read_scope": "Text470–615 complete Proposition2.6; continuous920–1625 including κ definition, Theorem2.18 and complete proof with2.19–2.21, contraction Proposition3.1, Theorem3.4 and its whole proof, Corollary3.5(i) and proof through(ii)'s start.",
+      "use": "The raw lift is finite on input support; the logarithm identity is used away from individual input divisors. CM mass and class-number factors fix the exponent.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "Borcherds1998",
+      "file": "Borcherds1998.pdf",
+      "url": "https://math.berkeley.edu/~reb/papers/aut/aut.pdf",
+      "root_personally_read_scope": "Text1240–1335: tail of Lemma6.1 and complete Theorem6.2 proof;2610–2750: Theorem13.3 and complete proof.",
+      "use": "Positive-ray divisor count proves automatic cancellation; the parallel-vector integral supplies the finite conductor term. Root does not claim whole Lemma6.1; referee independently read it.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "KudlaYang2010",
+      "file": "KudlaYang2010.pdf",
+      "url": "https://people.math.wisc.edu/~tonghaiyang/EisensteinFinal2010.pdf",
+      "root_personally_read_scope": "Text2200–2380: §7 setup, Proposition7.1 and complete local derivation/Theorem7.2, including the even-discriminant cases.",
+      "use": "Used ramified coefficient v_q(mD), singleton finite difference set, ideal count and special unit/class-number normalization.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "JeonKangKim2023v2",
+      "file": "JeonKangKim2023v2.pdf",
+      "url": "https://arxiv.org/pdf/2208.03924v2",
+      "root_personally_read_scope": "Text250–455: equation(3.1), all operator hypotheses and complete Theorem3.1 product proof.",
+      "use": "Hecke prime condition is l∤N; there is no odd-l restriction. Published JMAA527(2023)127386 metadata independently verified.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "Clark2007v3",
+      "file": "Clark2007.pdf",
+      "url": "https://arxiv.org/pdf/math/0506490v3",
+      "root_personally_read_scope": "Text1–190: complete preprint pp1–3, Theorem3 and Proposition5 proofs, beginning of examples.",
+      "use": "Exact quartic and local17 obstruction are prior. Q_p versus Q_17 typo is checked by explicit p3/p5 counterexample; journal PDF access failed so error claim remains v3-only.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "LauterViray2015",
+      "file": "LauterViray2015.pdf",
+      "url": "https://sites.math.washington.edu/~bviray/papers/LV_SingularModuliArbitraryDiscriminants.pdf",
+      "root_personally_read_scope": "Text1–190: Theorems1.1/1.5 and zero-index terms;630–685 complete Lemma3.1 proof and connection to3.6;1690–1760 Proposition8.1 and substantial opening proof.",
+      "use": "Prior general level-one nonmaximal-order and zero-index conductor phenomenon; no claim that its theorem is the full Fricke specialization.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "Nekovar2007",
+      "file": "Nekovar2007_author.pdf",
+      "url": "https://webusers.imj-prg.fr/~jan.nekovar/pu/euler.pdf",
+      "root_personally_read_scope": "Web PDF introduction and complete §§3.1–3.5, Theorem3.2, setup, nonCM reformulation and p-power support conditions.",
+      "use": "Broader nonCM GL2-type CM-point Euler-system rank/full-Sha implication. The full long Euler-system proof is not re-proved in this audit.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "AGHMP2017",
+      "file": null,
+      "url": "https://www.math.mcgill.ca/goren/PAPERSpublic/GSpin_final.pdf",
+      "root_personally_read_scope": "Web PDF§5.5 setup and complete Proposition5.5.1 proof, equations5.14–5.17, lines3811–3970.",
+      "use": "Direct prior analytic mechanism for raw lift versus finite continuous part. Odd-discriminant global setup is not imported to restrict the locally reproduced parity-independent integral.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    },
+    {
+      "key": "DerickxStoll2025v1",
+      "file": null,
+      "url": "https://www.mathe2.uni-bayreuth.de/stoll/papers/asymptotics.pdf",
+      "root_personally_read_scope": "Cached27pp version: §8 setup, full Proposition8.1, every Table3 row, Proposition8.2 statement/proof from consecutive web openings; currentv2 metadata separately opened.",
+      "use": "Table begins at389, so absence of positive even analytic rank at prime levels≤97 is known tabular information. Currentv2 exact locator is independently checked by referee and still to be root-opened.",
+      "verification": "primary source at stated scope; no whole-paper claim unless explicitly stated"
+    }
+  ],
+  "note": "Initial fetch receipts retain their historical 'not yet read' status. This later verification record states the actual reading performed. External source copies remain outside the deliverable root."
+}

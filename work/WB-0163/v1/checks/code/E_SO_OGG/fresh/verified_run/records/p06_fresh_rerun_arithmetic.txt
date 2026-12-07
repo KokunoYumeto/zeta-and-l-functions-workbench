@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "cm": 121,
+    "pairs": 505,
+    "points": 122,
+    "fundamental_nontrivial_twists": 1218
+  },
+  "defect_count": 0,
+  "defects_first20": [],
+  "report": "/workspace/scratch/26bba572f9b0/audit_work/tmp/p06_fresh_clean_run/records/p06_fresh_arithmetic.json"
+}

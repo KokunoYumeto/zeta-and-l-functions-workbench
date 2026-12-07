@@ -1,0 +1,113 @@
+{
+  "utc": "2026-12-07T03:54:06.602059+00:00",
+  "proposal_sha256": "4eecba9927014d0004a0df306dbb7aae56302d3d5ed12a1e26be99af1b5ffc7d",
+  "source_occurrences_equal_accepted_audit": 46,
+  "existing_paper_rows_remapped": 40,
+  "proposed_rows_added": 79,
+  "root_acceptance_rows_added": 14,
+  "global_rows": 1056,
+  "paper06_rows": 133,
+  "other_paper_events_unchanged": true,
+  "review_formal_rows_retained": 22,
+  "review_tagged_and_table_rows_added": 8,
+  "root_events": [
+    {
+      "statement": "E_SO_OGG:1.1",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. All fifteen cover identities agree; independent eta traces and supplied differential modular identities are valid alternate routes. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-01.]"
+    },
+    {
+      "statement": "E_SO_OGG:1.2",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. All121CM rows and their exhaustive class-number/endpoint classification agree; transcription equality is separate from the independent completeness proof. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-02.]"
+    },
+    {
+      "statement": "E_SO_OGG:1.4",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. The opening finite505 theorem agrees; every principal part, local term and finite case was independently certified before target exposure. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-03.]"
+    },
+    {
+      "statement": "E_SO_OGG:1.3",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. The1218nontrivial twist classification agrees:122rational,1039locally obstructed,57locally soluble empty; independent trace/halving and supplied covariant/coset routes agree. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-04.]"
+    },
+    {
+      "statement": "E_SO_OGG:6.1",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. The general fundamental-cycle theorem agrees at its arbitrary-input scope, including permitted even and noncoprime discriminants; finite450pair/351resultant controls do not replace the general proof. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-05.]"
+    },
+    {
+      "statement": "E_SO_OGG:1.4",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS authorized post-freeze comparison. The former detailed finite505 theorem agrees with the now-complete opening Theorem1.4. The34canonical nonzero corrections and50zero-index cases use different statistics and conventions. Root read the complete267-line comparison and20-event supplement; original332335-byte proof and75-event exposure inventory unchanged. Exact scope and hashes: records/p06_root_comparison_acceptance.json. This event is comparison, not another pre-freeze reconstruction. [Event ID p06-root-comparison-06.]"
+    },
+    {
+      "statement": "E_SO_OGG:6.4",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "targeted proof check",
+      "outcome": "PASS broader auxiliary lemma after freeze: raw regularized lift applies at cancelled support; geometric local order forces cancellation; E1(f²x) retains−2logf; opposite components and Phi=−4log|Psi| give the signed conductor sum. Uniform Gaussian majorants justify the remaining limit. AGHMP local complex calculation does not use its global odd-discriminant arithmetic assumptions. Pre-freeze auxiliary verification remains limited to finite502reductions. [Event ID p06-root-general-conductor-comparison.]"
+    },
+    {
+      "statement": "E_SO_OGG:6.5",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "targeted proof check",
+      "outcome": "PASS broader auxiliary lemma after freeze: JKK restriction ell does not divide NDelta becomes ell does not divide p for Delta1, including2at oddlevel. Kernel multiplicities give the specialP2andlaterrecurrence; hyperbolic isometry cancels intermediate disk moduli and absolute leading constants. No missing derivative factor. This is post-freeze verification of the supplied argument. [Event ID p06-root-general-hecke-comparison.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "computation or formal certificate",
+      "outcome": "PASS nine-program independent mathematical package in an initially empty delivered-files directory; exact GP arrays and all seven mathematical outputs agree, ignoring timestamps only. Root read all code and actual receipt, verified complete immutable manifest. Evidence: p06_fresh_clean_rerun_receipt.json, p06_fresh_portable_manifest.json, p06_root_fresh_acceptance.json. [Event ID p06-root-fresh-portable-rerun.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "computation or formal certificate",
+      "outcome": "PASS four original exploratoryGPscripts, each separately rerun once in an initially empty delivered-files directory; all exit0and reproduce original output ignoring outer whitespace. Root read complete programs/receipt and verified18manifestentries. Exploratory rank bounds, point search and saturation bound3are not substituted for exact rank/halving proofs. Evidence:p06_fresh_exploratory_manifest.json. [Event ID p06-root-fresh-exploratory-rerun.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root accepting /root/p06_fresh_reproof at its recorded scope",
+      "type": "computation or formal certificate",
+      "outcome": "PASS two comparison-package programs, each run once in an initially empty delivered-files directory. All121rows,952orientations,502canonicalchoices,34corrections,4rawleveloneSrows,covariant/local congruences,5doubling/fiber certificates and derivative-interval containment agree. Root read code/receipt and verified12manifestentries. The checker uses literal comparison inputs and never reads the manuscript at runtime. [Event ID p06-root-postfreeze-comparison-controls.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root/p06_referee executing; /root reviewing",
+      "type": "computation or formal certificate",
+      "outcome": "PASS separate referee controls: all10source-coordinate translations and adverse shifts,15fixed-point counts,vertical stabilizer orbits,normalization/norm controls,and the source31eta-trace/forced-translation test. Root read complete programs/inputs and both actual isolated-run receipts; all current program/input/output hashes match. Evidence:records/p06_root_referee_program_acceptance.json. [Event ID p06-root-referee-program-acceptance.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root and /root/p06_arithmetic",
+      "type": "used and rechecked in this run",
+      "outcome": "PASS final46citation uses/32source keys at individually recorded scopes; root read all uses, final-source qualifications and integration receipts. Late26-entry referee source-inventory extension refreshed one metadata hash; all9current source-journal hashes now match. All32literature rows and32verified BibTeX entries integrated; globals198rows/199keys, repeat integration changes zero bytes. No claim to reprove every upstream theorem. [Event ID p06-root-citation-integration.]"
+    },
+    {
+      "statement": "E_SO_OGG:paper",
+      "date": "2026-12-07",
+      "who": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); /root",
+      "type": "used and rechecked in this run",
+      "outcome": "All mathematical and production gates accepted for exact final TeXSHA4b470e73d965bba9ec65e81ebdfc6b4c4965f1ef4e323c11da2460c0a50d25ea and PDFSHAb4aa814e2e48676dcbef0b1c32b6e0c2294c6a51ecce05f3da2a806b84e3e358. All21formalstatements,19proofs,5taggedclaims,3tables,92displays and46citationcommands covered at recorded scopes.26finalpage appearances inspected;3cleanpasses. Exact posting_ready files assembled; no publication performed. [Event ID p06-root-final-release.]"
+    }
+  ]
+}

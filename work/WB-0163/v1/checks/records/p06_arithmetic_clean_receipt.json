@@ -1,0 +1,124 @@
+{
+  "status": "PASS_COMPLETE_ISOLATED_REPRODUCTION",
+  "actual_process_exit": {
+    "start_utc": "2026-12-07T03:09:49.958297+00:00",
+    "end_utc": "2026-12-07T03:18:17.129215+00:00",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "code/reproduce.py",
+      "--out",
+      "results"
+    ],
+    "GP_EXEC": "/workspace/scratch/6215ed17d0f0/tool_builds/pari-2.19.1/gp",
+    "returncode": 0
+  },
+  "run_start": {
+    "utc": "2026-12-07T03:09:49.597781+00:00",
+    "cwd": "/workspace/scratch/26bba572f9b0/tmp/p06_arithmetic_isolated_final",
+    "inputs": [
+      "input_data.json",
+      "exact_arithmetic.py",
+      "modular_symbols.gp",
+      "fourier_coefficients.gp",
+      "finite_crosschecks.gp",
+      "rigorous_derivatives.py",
+      "check_results.py",
+      "reproduce.py"
+    ],
+    "output_initially_absent": true,
+    "serialization": "Host recovered, root only reading/editing, no other large computation.",
+    "observed_disk_free_bytes": 115060736
+  },
+  "runtime_versions": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "pari_gp": "2.19.1"
+  },
+  "eight_delivered_inputs_unchanged": true,
+  "input_sha256": {
+    "input_data.json": "aa3a7fda237c3cf0f84fd16a1cacc5210d8dfe8d7b8c00ce520344965a0466c3",
+    "exact_arithmetic.py": "31d799c641a4a9d661335e03954604c040e0ecb91162be7b28abae1a12d3c2e5",
+    "modular_symbols.gp": "4aeeb3fef7429fa9f5917d2c2203fff079dfd48b3308f89b9fd862b5187aa181",
+    "fourier_coefficients.gp": "c730707a4b3fc5a7f6f26991c1cbc5812b5d4c33c2f0ab54ae4bccc557aaa0aa",
+    "finite_crosschecks.gp": "6afae0df20c0952d45504701b12c174865e219f3fd279602f34ff0940b08a11a",
+    "rigorous_derivatives.py": "b6d45e9f50fca4788a1030792932b8cf626441d8318ac3a500419336c252e501",
+    "check_results.py": "aed4edb04bff891681a6b6d4fb7a47dfbe905f2bf1f893a0ee176f5c142df759",
+    "reproduce.py": "f3df782a58e3c59a0acfb66ceedf108a95ac6f1eb581b5a745fbbd2a60a4d3cd"
+  },
+  "stage_timings": [
+    {
+      "stage": "exact_arithmetic",
+      "seconds": 1.09
+    },
+    {
+      "stage": "modular_symbols",
+      "seconds": 1.58
+    },
+    {
+      "stage": "fourier_coefficients",
+      "seconds": 12.66
+    },
+    {
+      "stage": "finite_crosschecks",
+      "seconds": 0.1
+    },
+    {
+      "stage": "derivatives17",
+      "seconds": 22.39
+    },
+    {
+      "stage": "higher_derivatives",
+      "seconds": 468.23
+    },
+    {
+      "stage": "check_results",
+      "seconds": 0.66
+    }
+  ],
+  "stage_seconds_total": 506.71,
+  "output_file_count": 35,
+  "output_bytes_including_hash_manifest": 5608542,
+  "output_manifest_sha256": "75592cf953ff6d9985b19d5f252c51838f1124db683562945bc7aeb0054b61d6",
+  "all_output_hashes_verified_after_logs_closed": true,
+  "all_scientific_outputs_identical_to_first_completed_isolated_run": true,
+  "scientific_comparison": {
+    "coefficients_59_1.txt": true,
+    "symbol_spaces.txt": true,
+    "conic_parametrizations.tsv": true,
+    "runtime_versions.json": true,
+    "newform_fields.tsv": true,
+    "curve_polynomials.txt": true,
+    "curve_euler_crosschecks.tsv": true,
+    "coefficients_23_1.txt": true,
+    "exact_arithmetic.json": true,
+    "coefficients17.json": true,
+    "coefficients_29_1.txt": true,
+    "coefficients_31_1.txt": true,
+    "coefficients_47_1.txt": true,
+    "coefficients_71_2.txt": true,
+    "discriminants500.txt": true,
+    "higher_torsion.tsv": true,
+    "gp_adverse_controls.tsv": true,
+    "coefficients_41_1.txt": true,
+    "conic_obstructions.tsv": true,
+    "derivatives17.json": true,
+    "real_embedding_isolations.json": true,
+    "coefficients_71_1.txt": true,
+    "central_symbols.tsv": true,
+    "local17.txt": true,
+    "higher_derivatives.json": true,
+    "checks_summary.json": true,
+    "winding.tsv": true
+  },
+  "delivery_expected_path": "audit_work/code/E_SO_OGG/arithmetic/expected",
+  "expected_copy_hashes_verified": true,
+  "checks_summary_sha256": "d2e3bad15782b92e1955c6bcb83d2114a364704a58c975ff637ce797659f4824",
+  "previous_attempt_records": [
+    "p06_arithmetic_first_clean.log",
+    "p06_arithmetic_failed_attempt.json",
+    "p06_arithmetic_interrupted_attempt.json"
+  ],
+  "source_files_or_external_extractions_copied_into_delivery": false,
+  "verification_utc": "2026-12-07T03:18:30.978873+00:00"
+}

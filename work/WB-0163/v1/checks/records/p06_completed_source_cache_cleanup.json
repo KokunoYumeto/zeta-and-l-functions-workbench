@@ -1,0 +1,477 @@
+{
+  "date_utc": "2026-12-07T02:38:09.183346+00:00",
+  "reason": "Recover disk headroom for active paper06. These are reproducible downloaded-source copies and viewed rendered pages for completed papers05/22. No input, deliverable, proof record or checkpoint was removed. Source citations, URLs, hashes and reading receipts remain in the audit records.",
+  "bytes_released": 40453831,
+  "files": [
+    {
+      "path": "tmp/p22_sources/0DZT.txt",
+      "bytes": 6073,
+      "sha256": "91a1f5a6206ae8c8fa181e3c250a94f609e269aa9ff79095b6b1eac3081a9bac"
+    },
+    {
+      "path": "tmp/p22_sources/00UR.txt",
+      "bytes": 1888,
+      "sha256": "d003db6c3fe1f3bf84a75dfe6615270054aa45179d4254611a2c4ae315fbd304"
+    },
+    {
+      "path": "tmp/p22_sources/08K6.txt",
+      "bytes": 4166,
+      "sha256": "17d214fd3e6f5d8925b5988df41a46401addd0557c1a2c634f630aea5483239b"
+    },
+    {
+      "path": "tmp/p22_sources/0BNI.txt",
+      "bytes": 28763,
+      "sha256": "6f6e9a2ad1e88f5f90dee9e0740a7bd20dceca7bff0b43398bd71185655120c9"
+    },
+    {
+      "path": "tmp/p22_sources/0BQB.txt",
+      "bytes": 3083,
+      "sha256": "c2ac31f0115b04e1c65c785b861e5049c038104a68196d3f0312e7b101298703"
+    },
+    {
+      "path": "tmp/p22_sources/Milne_LEC.pdf",
+      "bytes": 1514442,
+      "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077"
+    },
+    {
+      "path": "tmp/p22_sources/03RQ.txt",
+      "bytes": 4176,
+      "sha256": "7cb5224510c8f7903245b6687f1b97e2ec306842ee5fc4864eb228cb41daded3"
+    },
+    {
+      "path": "tmp/p22_sources/KumarParameswaran2015.pdf",
+      "bytes": 243007,
+      "sha256": "068c836fbcf32385e0bbeb058f304ac0492ff6f4374fcde68fa267c3f287a7ea"
+    },
+    {
+      "path": "tmp/p22_sources/0BWB.txt",
+      "bytes": 10270,
+      "sha256": "82dbe74d3af888c9bcc67e715f2e95fa56fd911ae4b246b3faa23e5f7a48f885"
+    },
+    {
+      "path": "tmp/p22_sources/0DZQ.txt",
+      "bytes": 2334,
+      "sha256": "dc10054282c4f8169b073e4142f8f59616d1e84d95ed870e89d75c1b532004df"
+    },
+    {
+      "path": "tmp/p22_sources/02HM.txt",
+      "bytes": 2378,
+      "sha256": "ee4548b5a04f91f83c3fb99b6a54fe4ce09d2b8bea2714e506e123bc506fcfff"
+    },
+    {
+      "path": "tmp/p22_sources/0BP2.txt",
+      "bytes": 6065,
+      "sha256": "c25c6d10f4461a38a59dc1d7139e352da0ba006653f63d6d4809db0582a7be30"
+    },
+    {
+      "path": "tmp/p22_sources/KumarParameswaran2015.p05.png",
+      "bytes": 124610,
+      "sha256": "16402a1eed53d75f8aa9e91ef5fc90667fca5cb8686cd0eaea39edbba5343e83"
+    },
+    {
+      "path": "tmp/p22_sources/0BW0.txt",
+      "bytes": 4477,
+      "sha256": "ffe4ef4f65c9899cf6af75bebf505fb03683c5f6ed85d442ae437de510a6159e"
+    },
+    {
+      "path": "tmp/p22_sources/Milne_LEC.txt",
+      "bytes": 438253,
+      "sha256": "20d80f4da4c710bf50c16c90a39d9ef6fd2d14e98ec17c9fc4e358a645f0f93c"
+    },
+    {
+      "path": "tmp/p22_sources/09ZT.txt",
+      "bytes": 2928,
+      "sha256": "5dba90ea8e4039bcb6feedababfd94b2162e5eb536ced6fcd91f63a1938b7b6c"
+    },
+    {
+      "path": "tmp/p22_sources/02HT.txt",
+      "bytes": 9021,
+      "sha256": "d03e0caf9f8b333cc2c4dbd458b7e4df093d6348c77c3a817aeb4e1ee7c6e7e2"
+    },
+    {
+      "path": "tmp/p22_sources/Saidi2004.pdf",
+      "bytes": 322041,
+      "sha256": "a02d621cb90890c15155c99930d09856c24866c3db659f1b994e3006d2706e8a"
+    },
+    {
+      "path": "tmp/p22_sources/03RR.txt",
+      "bytes": 4562,
+      "sha256": "ae246e62f2ca081a194149efe25913ae106f22a3ad563c3baca669bec81ea5ee"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Katz1986.pdf.txt",
+      "bytes": 69800,
+      "sha256": "f1ea794bf030443143de36f6822d0c50419972d6be2d1cb352417efecc503b90"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Hjelle2506.pdf",
+      "bytes": 1357683,
+      "sha256": "0e21899cd2e74e4b966b162bce915c3b86da0b842f2856760ec107f82b8bbe8a"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/PappasRapoport0811.pdf.txt",
+      "bytes": 120902,
+      "sha256": "45fe85c4feb2f4eda691b34dc445ccacea7c9f6ccf03168462031596d3dc9ec1"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/KumarParameswaran1512v1.pdf",
+      "bytes": 243007,
+      "sha256": "068c836fbcf32385e0bbeb058f304ac0492ff6f4374fcde68fa267c3f287a7ea"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/KP_Theorem220_p5.png",
+      "bytes": 317018,
+      "sha256": "2d81b5f6c47a7da7909ed365f842a940c211d6f56b2a18514809fd9c4e3432e3"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/PappasRapoport0811.pdf",
+      "bytes": 464271,
+      "sha256": "bdbaaedea34c3db9320d0d9940b37f8f7c600128e83f637dde3abccb4165d9ce"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/KumarParameswaran1512v1.pdf.txt",
+      "bytes": 57329,
+      "sha256": "9bfad924109352619410f7c94ca63fb7cccba721dfdf9fb48dbad830787322f6"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/PappasRapoport_prop22.png",
+      "bytes": 117001,
+      "sha256": "be4b7de26526fa79ecf9653cb44f25a396a9f857b11fe5130c5961dc296c1b90"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Hiranouchi1512.pdf",
+      "bytes": 325043,
+      "sha256": "ac37d7e6fc4ee70efea6ccb3fcdea36330d03309e422241276b64cf0efa49d3e"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Hjelle2506.pdf.txt",
+      "bytes": 440061,
+      "sha256": "e89662a666fd9a7b015ef72084ac349abe405b5025c750d8796fe90eac748c41"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Hiranouchi1512.pdf.txt",
+      "bytes": 73712,
+      "sha256": "d9ecdcdc7c54d1d991b1eb51a684156e23668d4651e2da61d2d794bbc7b6560f"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Katz1986.pdf",
+      "bytes": 2317297,
+      "sha256": "dbac7cd174a34660994fec429c39ff8b05c6553016942350b132b21aa7de98f0"
+    },
+    {
+      "path": "tmp/p22_novelty_sources/Katz_theorem214.png",
+      "bytes": 95030,
+      "sha256": "1b4ce4fbbfddf299a38fe45654fb1d346287db5ef87896e79355c5d26bd0caf0"
+    },
+    {
+      "path": "tmp/p22_referee_sources/dejong_katz.pdf",
+      "bytes": 113116,
+      "sha256": "929bc20a2fa93c31d3aa887a0b2fa3c6655f939cf24f7a5122822cddd8cec9ff"
+    },
+    {
+      "path": "tmp/p22_referee_sources/sga1.txt",
+      "bytes": 1057466,
+      "sha256": "2412282277563a4a3672e69a4bbce506c3b5367e522b26694f3385548e8656e8"
+    },
+    {
+      "path": "tmp/p22_referee_sources/crainic.pdf",
+      "bytes": 203151,
+      "sha256": "7999b34428a9193c6cf96137abb2feb58d83a9eaab403ba8f125f0e4972da96b"
+    },
+    {
+      "path": "tmp/p22_referee_sources/mondal.pdf",
+      "bytes": 4206315,
+      "sha256": "6fed5b20d631b83eca120ecf4f17fb03e14b8d8fce03382cd5aedb04c723332d"
+    },
+    {
+      "path": "tmp/p22_referee_sources/KumarParameswaran1512v1.pdf",
+      "bytes": 243007,
+      "sha256": "068c836fbcf32385e0bbeb058f304ac0492ff6f4374fcde68fa267c3f287a7ea"
+    },
+    {
+      "path": "tmp/p22_referee_sources/KumarParameswaran1512v1.txt",
+      "bytes": 57329,
+      "sha256": "9bfad924109352619410f7c94ca63fb7cccba721dfdf9fb48dbad830787322f6"
+    },
+    {
+      "path": "tmp/p22_referee_sources/KumarParameswaran_page5.png",
+      "bytes": 276050,
+      "sha256": "7c00c3304c5220e4b7705aaa820c202a5581715ab0fca2e27304b9ff7e410a96"
+    },
+    {
+      "path": "tmp/p22_referee_sources/luo.pdf.txt",
+      "bytes": 36137,
+      "sha256": "8c6122891e2eee92d5ea880e8fc2c48438e35f24d1cca222f5aeb3fc0ed8c493"
+    },
+    {
+      "path": "tmp/p22_referee_sources/dejong_page5.png",
+      "bytes": 192976,
+      "sha256": "7e7c6e0cff4efa99dae46f346ae6a5c432b7fe446c506e5c4c811350b20ca02a"
+    },
+    {
+      "path": "tmp/p22_referee_sources/luo.pdf",
+      "bytes": 311331,
+      "sha256": "74779c8928dcef992abd4b7f9ae20425c33d241c9eeb8cf8351f3590ece2ce11"
+    },
+    {
+      "path": "tmp/p22_referee_sources/crainic_page4.png",
+      "bytes": 123817,
+      "sha256": "01fc85d98ee78dc5c7b7bfb1ec8821736a49f8ed6c8ea4f6258486ef29827e42"
+    },
+    {
+      "path": "tmp/p22_referee_sources/crainic_page3.png",
+      "bytes": 107755,
+      "sha256": "fe7f891372b1bb5e740afc681cdf127a53325d8ae3e8aeb154d03a5ce2e0d11d"
+    },
+    {
+      "path": "tmp/p22_referee_sources/crainic_page2.png",
+      "bytes": 124537,
+      "sha256": "58ddc7b580596171c74b145dea62f91c85dfaff3d3bd975c5fa1167e29762120"
+    },
+    {
+      "path": "tmp/p22_referee_sources/dejong_katz.txt",
+      "bytes": 36439,
+      "sha256": "487082bfcbbc3e6d5cb8568f07b10b857b2537496dc1b05821ccdcc35a08cd04"
+    },
+    {
+      "path": "tmp/p22_referee_sources/mondal.pdf.txt",
+      "bytes": 1101910,
+      "sha256": "1d4d8ac0c475e72ec5d33adb315cc02c82c53c5b2b9ed7d73675061c6d6da227"
+    },
+    {
+      "path": "tmp/p22_referee_sources/Saidi2004.txt",
+      "bytes": 65712,
+      "sha256": "4396e3d4fe343758e60e232867d1142c747369fbdc85c073eb4795c31b24e8a4"
+    },
+    {
+      "path": "tmp/p22_referee_sources/sga1.pdf",
+      "bytes": 2566756,
+      "sha256": "8e64218d356456c534eebf996940f0f957e43b54f1a080241debe12cbaf60d3c"
+    },
+    {
+      "path": "tmp/p22_referee_sources/dejong_page6.png",
+      "bytes": 188737,
+      "sha256": "d4f659060a25c0de2b14db8eaeb217d95edbb28fa9cf4857f178cd1c97ccf4a7"
+    },
+    {
+      "path": "tmp/p22_referee_sources/crainic.pdf.txt",
+      "bytes": 47756,
+      "sha256": "8f0c90387bd76fe4e6dbc501523bf71f20ef92f8e8bfc73eb75c5f9f1a877397"
+    },
+    {
+      "path": "tmp/p05_sources/ciperiani_stix.txt",
+      "bytes": 62279,
+      "sha256": "3d33ccd055c55c8a7e38987d62f3229aa8e8ec6b7fbfce3818b650aa08e42cf7"
+    },
+    {
+      "path": "tmp/p05_sources/milne_adt.txt",
+      "bytes": 624082,
+      "sha256": "c7239224e27beef63907c84e2d67362417ae6fba25907108c4695c0f324f4239"
+    },
+    {
+      "path": "tmp/p05_sources/stewart_top.txt",
+      "bytes": 90,
+      "sha256": "1f2e57907973d5546d275ee198cb6a678033658d5caae4d4b34111c03fc35f6c"
+    },
+    {
+      "path": "tmp/p05_sources/frei_tinkova_v3.txt",
+      "bytes": 173970,
+      "sha256": "67ab7d8f9c54d3257506eecd41a8b456839c04e792e05f9fb89a971890c2c154"
+    },
+    {
+      "path": "tmp/p05_sources/cohen_pazuki_v3.pdf",
+      "bytes": 382229,
+      "sha256": "133950c3b80f1a591018383369fca75d67a7fb675923742419bdca2788eba12e"
+    },
+    {
+      "path": "tmp/p05_sources/cohen_pazuki_v3.txt",
+      "bytes": 85805,
+      "sha256": "38771d96afdbd2ca70972a6e7e63e798be561f8e731682671a6a1fec56d74295"
+    },
+    {
+      "path": "tmp/p05_sources/koymans_smith_v1_current_html.txt",
+      "bytes": 229956,
+      "sha256": "152020b7c2efe80b0a7de350f117f3d79c13ce7750702215808e3138e03876e3"
+    },
+    {
+      "path": "tmp/p05_sources/stewart_top.pdf",
+      "bytes": 2652819,
+      "sha256": "f02cc070db09e8ee7b172f5a4324e64de2b955546362bc2f1f10d0b2fb01a821"
+    },
+    {
+      "path": "tmp/p05_sources/frei_tinkova_v3.pdf",
+      "bytes": 942019,
+      "sha256": "afde08dfdba4d41bdb0f344a47f01009159cb64a61ccb2777f95b05a3e9e1561"
+    },
+    {
+      "path": "tmp/p05_sources/milne_cft.pdf",
+      "bytes": 2072714,
+      "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5"
+    },
+    {
+      "path": "tmp/p05_sources/milne_adt.pdf",
+      "bytes": 2136045,
+      "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31"
+    },
+    {
+      "path": "tmp/p05_sources/public_o55_lambda30_selmer_out.txt",
+      "bytes": 1821,
+      "sha256": "7f9e5bedc017e7443c877f7a5124ff552409f8518994827ca62f2ed8a7f00ac2"
+    },
+    {
+      "path": "tmp/p05_sources/van_beek_fisher_v1.txt",
+      "bytes": 62847,
+      "sha256": "2f64ea068dd36b90c14ab4899775f4a1f8be0704f1b9ddf0d8d2c5faa876648f"
+    },
+    {
+      "path": "tmp/p05_sources/hexagon_2612_00600.pdf",
+      "bytes": 288921,
+      "sha256": "5521a554b4bb7e8aefaa49e7feba9df2f2a552ae84e0f64a3832af4098b98d7a"
+    },
+    {
+      "path": "tmp/p05_sources/koymans_smith_v1_recheck.pdf",
+      "bytes": 581202,
+      "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0"
+    },
+    {
+      "path": "tmp/p05_sources/wu_zhu_v1.txt",
+      "bytes": 58819,
+      "sha256": "bde8b3b847ea984514368562da34db7661c297cffbc2bafad2e930960d32be84"
+    },
+    {
+      "path": "tmp/p05_sources/elkies_rogers.pdf",
+      "bytes": 137547,
+      "sha256": "7bec1b52e43f0aaed1bee34e777438d663c6835d426b8e0dd155a7233172a57f"
+    },
+    {
+      "path": "tmp/p05_sources/koymans_smith_v1_current_readable.txt",
+      "bytes": 163789,
+      "sha256": "d1749c73f18c13b343e0154ca91c5d4faa79e1d8be15705aa5ed54df9a6677be"
+    },
+    {
+      "path": "tmp/p05_sources/van_beek_fisher_v1.pdf",
+      "bytes": 368029,
+      "sha256": "35b7158dfccb1f01d1955b807325cd793ea650c70dcacfb9cc97b48eaa7ba767"
+    },
+    {
+      "path": "tmp/p05_sources/public_o55_b12_selmer_out.txt",
+      "bytes": 675,
+      "sha256": "88b4706752ac998e1de4e01ce0c04a5a2634ed69d59c109ced5c479447d9c20d"
+    },
+    {
+      "path": "tmp/p05_sources/koymans_smith_v1.txt",
+      "bytes": 118874,
+      "sha256": "c8defbb175652164c6e8df1ecf541e91393fcd07691ac3cf95a989b8023b7ddc"
+    },
+    {
+      "path": "tmp/p05_sources/koymans_smith_v1.pdf",
+      "bytes": 581202,
+      "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0"
+    },
+    {
+      "path": "tmp/p05_sources/elkies_rogers.txt",
+      "bytes": 22861,
+      "sha256": "3e2af947fb5406d546745655e1e63ba23d08699b189cba554dab65fb94e4cf21"
+    },
+    {
+      "path": "tmp/p05_sources/wu_zhu_v1.pdf",
+      "bytes": 229313,
+      "sha256": "56368d94dca587cc37b7cf709a218c8db55b4722928653c8dc8126719a006771"
+    },
+    {
+      "path": "tmp/p05_sources/milne_cft.txt",
+      "bytes": 614451,
+      "sha256": "e7d7fc21926866ed58aee12ece0b8a9ddd122a5deec662b5a56dc36ca7bbea15"
+    },
+    {
+      "path": "tmp/p05_sources/hexagon_2612_00600.txt",
+      "bytes": 32838,
+      "sha256": "a47ad385642afa86a8d63d6cc330f6d0e2e629319aebe1dd73dda03f6a300f16"
+    },
+    {
+      "path": "tmp/p05_sources/ciperiani_stix.pdf",
+      "bytes": 642389,
+      "sha256": "54bd3013a7219f2f4303847dc5990a1ba9b96c9381a8f832e0a16331aa792099"
+    },
+    {
+      "path": "tmp/p05_referee_sources/openai_selmer_converse_20261007.pdf",
+      "bytes": 869458,
+      "sha256": "bdb2f21b345a4f0fc9943a4e39bee27fedae5cf1e6842c40b3a77bd528ddea01"
+    },
+    {
+      "path": "tmp/p05_referee_sources/cohen_pazuki_p8_crop.png",
+      "bytes": 65453,
+      "sha256": "d41498a946cb0547feba05a91659da730f30e5fcf10d193b38640beccd3a8677"
+    },
+    {
+      "path": "tmp/p05_referee_sources/openai_exact_bsd_20261007.pdf",
+      "bytes": 874353,
+      "sha256": "64b46603e174462e5bb32d242852eb7f0afe6e519f26534e42fd3f178a16b885"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-17.png",
+      "bytes": 346168,
+      "sha256": "4667053baeeaef7bba27b540062e0f9d8e398e03ade6c2d00686635f85345e2b"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-21.png",
+      "bytes": 473431,
+      "sha256": "bc8261e6f642e97cce12bcff400f691a692a705e45855f9862f1b42c1adc49af"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-24.png",
+      "bytes": 414110,
+      "sha256": "2137dea4dfd06d37b52bf6e13f7e77072571e6f0df3227d4042ce2fde5dd9dd3"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-25.png",
+      "bytes": 483569,
+      "sha256": "2704f4e47d83f85463b386271b3fe51d1f2c8cc4258f1866f8bebabc4066cb32"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-26.png",
+      "bytes": 427528,
+      "sha256": "53fc969132d1f99606175c050f455fc24e9925c2a8a75f04baf42dcf12b972d1"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-23.png",
+      "bytes": 495752,
+      "sha256": "dcfbf4767a4acf0df918cb38657ffcc81e6d95d01e2b22f767fdc72644bc95e4"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-19.png",
+      "bytes": 385436,
+      "sha256": "73e9fa201ad6d2bd162d91bb231e0c87100324dab0e5997e97bc76bd216abf4d"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-18.png",
+      "bytes": 462808,
+      "sha256": "2d928b5d8af068bc8d407f08cb0be87b1897c407424f7adec37c51baf1875853"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-14.png",
+      "bytes": 410487,
+      "sha256": "da2c3f30c3af6adc1abb8f1d0de60a860ac09eead1b2eae42a705d10208f9733"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-16.png",
+      "bytes": 388145,
+      "sha256": "58590dedf841294d8be1a1d82b4e77241fd7252c3c0a9bc6e741b832697519e4"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-20.png",
+      "bytes": 418524,
+      "sha256": "255019ac1870e18737dfc40f8353b5d89d7336349e4b466f463784a8ed3bdf6e"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-22.png",
+      "bytes": 511741,
+      "sha256": "7b37fef4c460e4e65106570080cd1d6ff6a9cf344a245f6ac42aeebd2f04885b"
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final/page-15.png",
+      "bytes": 368294,
+      "sha256": "76610b0f51b5700692b30fc6445ff9efbfe13212629abbfa0df29ac5b7ae8141"
+    }
+  ]
+}

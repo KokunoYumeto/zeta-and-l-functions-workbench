@@ -1,0 +1,11 @@
+basis 11
+basis 17
+basis 19
+basis 23
+basis 29
+basis 31
+basis 41
+basis 47
+basis 59
+basis 71
+exact input regeneration complete

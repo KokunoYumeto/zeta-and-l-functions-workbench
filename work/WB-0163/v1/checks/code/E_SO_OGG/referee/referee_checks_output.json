@@ -1,0 +1,617 @@
+{
+  "intake_sha256_provenance": "0da0bc62eabb832f208e40a9bc250e24f2e4534a58601cca62674a5763438b71",
+  "literal_input_sha256": "8a9819c9a5aa7a82790751cd326ff9244b3c60e512d9fe578b30ea1eb83527d1",
+  "parsed_models": 15,
+  "tsukazaki_translations": [
+    {
+      "p": 11,
+      "u_equals": "t+5",
+      "printed_page": 94,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 17,
+      "u_equals": "t+3",
+      "printed_page": 95,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 19,
+      "u_equals": "t+2",
+      "printed_page": 96,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 23,
+      "u_equals": "t+2",
+      "printed_page": 97,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 29,
+      "u_equals": "t+1",
+      "printed_page": 97,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 31,
+      "u_equals": "t+2",
+      "printed_page": 98,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 41,
+      "u_equals": "t+1",
+      "printed_page": 99,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 47,
+      "u_equals": "t+1",
+      "printed_page": 101,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 59,
+      "u_equals": "t+1",
+      "printed_page": 102,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    },
+    {
+      "p": 71,
+      "u_equals": "t+1",
+      "printed_page": 104,
+      "coefficient_identity": true,
+      "wrong_translation_plus_one_rejected": true
+    }
+  ],
+  "vertical_stabilizer_orbits": [
+    {
+      "p": 2,
+      "d": 12,
+      "beta": 2,
+      "classes": [
+        {
+          "reduced_form": [
+            1,
+            0,
+            3
+          ],
+          "content": 1,
+          "primitive_discriminant": -12,
+          "representative_level_form": [
+            4,
+            -2,
+            1
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            2,
+            2
+          ],
+          "content": 2,
+          "primitive_discriminant": -3,
+          "representative_level_form": [
+            2,
+            -2,
+            2
+          ],
+          "projective_line_orbit": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 3,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        }
+      ],
+      "total_weight": "2"
+    },
+    {
+      "p": 2,
+      "d": 16,
+      "beta": 0,
+      "classes": [
+        {
+          "reduced_form": [
+            1,
+            0,
+            4
+          ],
+          "content": 1,
+          "primitive_discriminant": -16,
+          "representative_level_form": [
+            4,
+            0,
+            1
+          ],
+          "projective_line_orbit": [
+            [
+              0,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            0,
+            2
+          ],
+          "content": 2,
+          "primitive_discriminant": -4,
+          "representative_level_form": [
+            2,
+            0,
+            2
+          ],
+          "projective_line_orbit": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "PSL2_stabilizer_order": 2,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            0,
+            2
+          ],
+          "content": 2,
+          "primitive_discriminant": -4,
+          "representative_level_form": [
+            4,
+            -4,
+            2
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 2,
+          "Gamma0_stabilizer_order": 2,
+          "weight": "1/2"
+        }
+      ],
+      "total_weight": "5/2"
+    },
+    {
+      "p": 2,
+      "d": 28,
+      "beta": 2,
+      "classes": [
+        {
+          "reduced_form": [
+            1,
+            0,
+            7
+          ],
+          "content": 1,
+          "primitive_discriminant": -28,
+          "representative_level_form": [
+            8,
+            -2,
+            1
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            2,
+            4
+          ],
+          "content": 2,
+          "primitive_discriminant": -7,
+          "representative_level_form": [
+            4,
+            -2,
+            2
+          ],
+          "projective_line_orbit": [
+            [
+              0,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            2,
+            4
+          ],
+          "content": 2,
+          "primitive_discriminant": -7,
+          "representative_level_form": [
+            2,
+            2,
+            4
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              0
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            2,
+            2,
+            4
+          ],
+          "content": 2,
+          "primitive_discriminant": -7,
+          "representative_level_form": [
+            8,
+            -6,
+            2
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        }
+      ],
+      "total_weight": "4"
+    },
+    {
+      "p": 3,
+      "d": 27,
+      "beta": 3,
+      "classes": [
+        {
+          "reduced_form": [
+            1,
+            1,
+            7
+          ],
+          "content": 1,
+          "primitive_discriminant": -27,
+          "representative_level_form": [
+            9,
+            -3,
+            1
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 1,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            3,
+            3,
+            3
+          ],
+          "content": 3,
+          "primitive_discriminant": -3,
+          "representative_level_form": [
+            3,
+            -3,
+            3
+          ],
+          "projective_line_orbit": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 3,
+          "Gamma0_stabilizer_order": 1,
+          "weight": "1"
+        },
+        {
+          "reduced_form": [
+            3,
+            3,
+            3
+          ],
+          "content": 3,
+          "primitive_discriminant": -3,
+          "representative_level_form": [
+            9,
+            -9,
+            3
+          ],
+          "projective_line_orbit": [
+            [
+              1,
+              1
+            ]
+          ],
+          "PSL2_stabilizer_order": 3,
+          "Gamma0_stabilizer_order": 3,
+          "weight": "1/3"
+        }
+      ],
+      "total_weight": "7/3"
+    }
+  ],
+  "ogg_fixed_point_class_numbers": [
+    {
+      "p": 2,
+      "g": 0,
+      "class_numbers": {
+        "-8": 1,
+        "-4": 1
+      },
+      "fixed_points": 2
+    },
+    {
+      "p": 3,
+      "g": 0,
+      "class_numbers": {
+        "-12": 1,
+        "-3": 1
+      },
+      "fixed_points": 2
+    },
+    {
+      "p": 5,
+      "g": 0,
+      "class_numbers": {
+        "-20": 2
+      },
+      "fixed_points": 2
+    },
+    {
+      "p": 7,
+      "g": 0,
+      "class_numbers": {
+        "-28": 1,
+        "-7": 1
+      },
+      "fixed_points": 2
+    },
+    {
+      "p": 11,
+      "g": 1,
+      "class_numbers": {
+        "-44": 3,
+        "-11": 1
+      },
+      "fixed_points": 4
+    },
+    {
+      "p": 13,
+      "g": 0,
+      "class_numbers": {
+        "-52": 2
+      },
+      "fixed_points": 2
+    },
+    {
+      "p": 17,
+      "g": 1,
+      "class_numbers": {
+        "-68": 4
+      },
+      "fixed_points": 4
+    },
+    {
+      "p": 19,
+      "g": 1,
+      "class_numbers": {
+        "-76": 3,
+        "-19": 1
+      },
+      "fixed_points": 4
+    },
+    {
+      "p": 23,
+      "g": 2,
+      "class_numbers": {
+        "-92": 3,
+        "-23": 3
+      },
+      "fixed_points": 6
+    },
+    {
+      "p": 29,
+      "g": 2,
+      "class_numbers": {
+        "-116": 6
+      },
+      "fixed_points": 6
+    },
+    {
+      "p": 31,
+      "g": 2,
+      "class_numbers": {
+        "-124": 3,
+        "-31": 3
+      },
+      "fixed_points": 6
+    },
+    {
+      "p": 41,
+      "g": 3,
+      "class_numbers": {
+        "-164": 8
+      },
+      "fixed_points": 8
+    },
+    {
+      "p": 47,
+      "g": 4,
+      "class_numbers": {
+        "-188": 5,
+        "-47": 5
+      },
+      "fixed_points": 10
+    },
+    {
+      "p": 59,
+      "g": 5,
+      "class_numbers": {
+        "-236": 9,
+        "-59": 3
+      },
+      "fixed_points": 12
+    },
+    {
+      "p": 71,
+      "g": 6,
+      "class_numbers": {
+        "-284": 7,
+        "-71": 7
+      },
+      "fixed_points": 14
+    }
+  ],
+  "extra_square_source_control": {
+    "p": 7,
+    "D": 7,
+    "d": 19,
+    "r": [
+      7,
+      -7
+    ],
+    "m": "3/7",
+    "Diff": [
+      3
+    ],
+    "o": 0,
+    "B": 2,
+    "correct_exponent": 2,
+    "incorrect_extra_square_exponent": 1,
+    "actual_absolute_difference": 9
+  },
+  "ramified_valuation_source_control": {
+    "p": 2,
+    "D": 8,
+    "m": "1/2",
+    "Diff": [
+      2
+    ],
+    "v_q_m": -1,
+    "v_q_mD": 2,
+    "rho_mD": 1
+  },
+  "three_vertical_norm_identities": [
+    {
+      "t": -248,
+      "j_endpoints": [
+        0,
+        54000
+      ],
+      "norm_coefficients": [
+        -1,
+        54000,
+        0
+      ]
+    },
+    {
+      "t": 544,
+      "j_endpoints": [
+        1728,
+        287496
+      ],
+      "norm_coefficients": [
+        -1,
+        289224,
+        -496793088
+      ]
+    },
+    {
+      "t": -4073,
+      "j_endpoints": [
+        -3375,
+        16581375
+      ],
+      "norm_coefficients": [
+        -1,
+        16578000,
+        55962140625
+      ]
+    }
+  ],
+  "level_one_double_weight_products": {
+    "4": "j - 1728",
+    "16": "(j - 287496)**2*(j - 1728)",
+    "28": "(j - 16581375)**2*(j + 3375)**2"
+  },
+  "repeated_class_D_minus20": {
+    "class_number": 2,
+    "norm_two_principal": false,
+    "t": -1128,
+    "endpoint_polynomial": "j**2 - 1264000*j - 681472000"
+  }
+}

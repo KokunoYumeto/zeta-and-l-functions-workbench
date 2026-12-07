@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-07T03:49:12.593589+00:00",
+  "issue": "The two method records had diverged before paper06 closure. A first synchronization would have dropped unique older paragraphs. Detected before release and corrected immediately using checkpoint10 original bytes.",
+  "resolution": "Union of every prior substantive paragraph, adding the missing paper08 section to the fuller records copy and appending the new paper06 closure. Both locations now identical.",
+  "all_previous_substantive_paragraphs_preserved": true,
+  "bytes": 21999,
+  "sha256": "112a870e61c65e61fb70786a32b38d889199e21c3bc505b3a6ea8bf865a2fe37"
+}

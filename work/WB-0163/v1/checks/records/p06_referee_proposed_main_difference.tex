@@ -1,0 +1,162 @@
+% Nonediting referee proposal; root must independently review before insertion.
+% Replaces the reference-only main CM-difference theorem, with its complete data.
+% Formal symbols F_d are realized as Borcherds inputs in the later input proposition.
+% I_s denotes the row input, avoiding collision between a positive CM coordinate s and an index d.
+
+\subsection{The complete CM difference formula}\label{subsec-ogg-difference-data}
+The following finite formula uses the coordinates and order discriminants
+in Table~\ref{tab-ogg-cm}. A row is \emph{horizontal} when its two
+endpoint orders have the same discriminant. For a fixed level $p$,
+let $F_d$ be formal symbols indexed by positive integers $d$ for which
+$-d$ is a quadratic-order discriminant and $-d$ is a square modulo $4p$.
+The later Borcherds construction realizes these symbols as vector forms.
+Choose $\beta_d$ to be the smallest nonnegative integer satisfying
+\[
+  \beta_d^2\equiv-d\pmod{4p}.
+\]
+It lies in $0\le\beta_d<2p$; the two signs give the same Fricke product.
+For a horizontal row $s$ with order discriminant $-d=-D_s f_s^2$,
+where $-D_s$ is fundamental, define
+\[
+ I_s=\frac{\bar w_d}{h(-d)}
+       \sum_{j\mid f_s}\mu_{\mathrm{Mob}}(j)F_{d/j^2},
+ \qquad
+ \bar w_d=\frac{|\mathcal O_{-d}^{\times}|}{2}.                 \tag{$\dagger$}
+ \label{eq-ogg-main-input}
+\]
+Here $h(-d)$ is the order class number and $\mu_{\mathrm{Mob}}$ is the
+M\"obius function. The four vertical rows have inputs
+\[
+\begin{array}{c|r|l}
+p&s&I_s\\\hline
+2&-248&\tfrac12F_{12}\\
+2&544&\tfrac12(F_{16}-F_4)\\
+2&-4073&\tfrac12F_{28}-F_7\\
+3&-234&\tfrac12(F_{27}-F_3).
+\end{array}
+\]
+
+For a fundamental discriminant $-D$, set
+\[
+ h_D=h(-D),\qquad w_D=|\mathcal O_{-D}^{\times}|,
+ \qquad
+ \mu=\min\{u\ge0:u^2\equiv-D\pmod{4p}\}.
+\]
+Only discriminants for which this set is nonempty will be used. For $m>0$ put
+\[
+ \operatorname{Diff}_D(m)=
+       \{q\text{ prime}:(-mp,-D)_q=-1\},
+ \qquad
+ o_D(m)=\#\{q\mid D:v_q(mD)>0\}.
+\]
+The symbol $(\, ,\,)_q$ denotes the quadratic Hilbert symbol over $\Q_q$.
+Let $\rho_D(n)=0$ unless $n$ is a positive integer, and otherwise put
+\[
+ \rho_D(n)=\sum_{a\mid n}\left(\frac{-D}{a}\right).
+\]
+Thus $\rho_D(n)$ counts integral ideals of norm $n$ in
+$\Q(\sqrt{-D})$; the parentheses denote the Kronecker symbol. Define
+\[
+ B_{D,q}(m)=
+ \begin{cases}
+ (v_q(m)+1)\rho_D(mD/q),&q\text{ inert in }\Q(\sqrt{-D}),\\
+ v_q(mD)\rho_D(mD),&q\mid D,\\
+ 0,&q\text{ split in }\Q(\sqrt{-D}),
+ \end{cases}
+\]
+and, with $m_r=(Dd-r^2)/(4pD)$, set
+\[
+ S_q(D,d)=
+ \sum_{\substack{r\in\Z,\ r^2<Dd\\
+                 r\equiv\mu\beta_d\ (2p)\\
+                 \operatorname{Diff}_D(m_r)=\{q\}}}
+       2^{o_D(m_r)}B_{D,q}(m_r).
+\]
+
+The zero-index count $z_D(d)$ is zero unless $d=Df_d^2$ for a
+positive integer $f_d$. In that case put
+\[
+ g=\gcd(\mu,2p),\qquad m_0=-\frac{D+\mu^2}{4p}.
+\]
+For each $r\in\{-Df_d,Df_d\}$ satisfying
+$r\equiv\mu\beta_d\pmod{2p}$, let $y_r$ be the representative in
+$0\le y_r<D/g$ of
+\[
+ y_r\equiv\frac{\mu\beta_d-r}{2p}\pmod{D/g}.
+\]
+Count this $r$ if both coordinates of
+\[
+ \eta(r)=
+ \left(\frac{-2m_0\beta_d-\mu y_r}{D},
+       \frac{\mu\beta_d-2py_r}{D}\right)
+\]
+are integers. The resulting count $z_D(d)$ belongs to $\{0,1,2\}$.
+
+For a prime $\ell\ne p$ define the linear operator
+\[
+ \mathcal H_\ell F_d=
+ F_{\ell^2d}+\left(\frac{-d}{\ell}\right)F_d
+                  +\ell F_{d/\ell^2},                       \tag{H}
+ \label{eq-ogg-main-hecke}
+\]
+where the last symbol is zero unless $d/\ell^2$ is a positive
+integer and $-d/\ell^2$ is a quadratic-order discriminant. For the chosen fundamental $-D$ put
+\[
+ a=\ell-\left(\frac{-D}{\ell}\right),\qquad
+ b=1+\left(\frac{-D}{\ell}\right),
+\]
+and define
+\[
+ \begin{gathered}
+ P_0(X)=1,\qquad P_1(X)=X-b,\qquad P_2(X)=X^2-bX-a,\\
+ P_j(X)=XP_{j-1}(X)-\ell P_{j-2}(X)\qquad(j\ge3).
+ \end{gathered}
+\]
+The dependence of $P_j$ on $D,\ell$ is understood.
+
+\begin{theorem}[All CM differences]\label{thm-ogg-cm-differences-main}
+There are 505 unordered pairs of distinct rational CM values at a
+common level in Table~\ref{tab-ogg-cm}. For each of the 502 pairs with
+a horizontal endpoint, choose such an endpoint $t$, and write its
+order discriminant as $-Df^2$ with $-D$ fundamental. If $f=1$, put
+\[
+ G=I_s,\qquad n=1,
+\]
+where $s$ is the other endpoint. If $f>1$, then $f=\ell^k$ for a
+prime $\ell\ne p$ and $k\ge1$. Every lower-conductor image needed
+in the reduction is rational and occurs in the table. Put
+\[
+ G=P_k(\mathcal H_\ell)I_s,\qquad n=a\ell^{k-1}.
+\]
+Write $G=\sum_d c_dF_d$. Then for every prime $q$,
+\[
+ \boxed{\quad
+ v_q(|t-s|)=
+ \frac1n\left(
+       \frac{w_D}{4h_D}\sum_d c_d S_q(D,d)
+       +\sum_{d=Df_d^2}c_d z_D(d)v_q(f_d)
+       \right).
+ \quad}                                                     \tag{$\ddagger_{\mathrm{CM}}$}
+ \label{eq-ogg-main-all-differences}
+\]
+All sums are finite, and the resulting exponents are nonnegative
+integers. The inputs have integral vector principal parts when
+realized as Borcherds forms, including the displayed half-integral
+scalar combinations. They satisfy $\sum_d c_dz_D(d)=0$.
+
+The value is independent of the permissible endpoint orientation.
+There are 952 such orientations. Choosing the endpoint of least
+conductor $f$, and then the smaller coordinate in case of a tie,
+gives a nonzero second sum for exactly 34 pairs. The remaining
+three pairs are the vertical pairs at level two:
+\[
+\begin{aligned}
+ |544-(-248)|&=792=2^3\,3^2\,11,\\
+ |-248-(-4073)|&=3825=3^2\,5^2\,17,\\
+ |544-(-4073)|&=4617=3^5\,19.
+\end{aligned}
+\]
+Identical numerical differences from different pairs are counted
+separately.
+\end{theorem}
+

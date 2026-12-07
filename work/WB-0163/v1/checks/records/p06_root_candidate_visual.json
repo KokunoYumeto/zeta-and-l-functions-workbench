@@ -1,0 +1,108 @@
+{
+  "utc": "2026-12-07T03:31:55.895564+00:00",
+  "source_sha256": "3e27e6ef01ae58b2497567e104560542e71c6157045817b41c10a929d369217a",
+  "pdf_sha256": "a17c4919a94d4bb61562dca1674094fe8257a05acc60e48dc44d8437785a7fc2",
+  "method": "Actual visual inspection of all13 pages using full-page1.4scale renders, displayed as two-page panels (page13 singly). Text extraction and build logs are separate checks.",
+  "pages": [
+    {
+      "page": 1,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_01.png",
+      "sha256": "1e75d8c1bf53e3da82d4d8256b630048b144a1dc6ada61c4c23e8c6fcde3a503",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 2,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_02.png",
+      "sha256": "308c45f4b72b978205c4ba6f9ca90e1101d4c7019f50e9bb4288eaf62571d33f",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 3,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_03.png",
+      "sha256": "d53434c7233235ab6681cadf1d04cfb892309427a7765b7a9d5ff683bdc682e1",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 4,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_04.png",
+      "sha256": "0b44e7fe355d3184874c5f355dd30ab146105cf513b4b4d05235f7e81718824b",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 5,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_05.png",
+      "sha256": "4b2ee2459e278f38ac496484d8db03f576b26bd8c3252c9848eb9f67ceee82f2",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 6,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_06.png",
+      "sha256": "fb0803bc4fac2eebccc0a70a83154735b39a9c6b574653dab6642ce9f4468415",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 7,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_07.png",
+      "sha256": "455e0958ba4d10ed74e7583d1f4a641eb96b40940d9edf90f34b45c30938180f",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 8,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_08.png",
+      "sha256": "22040bc39161d9f230ccc09d79ca2fa3e700bf9539196cc7757c1df6903776a2",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 9,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_09.png",
+      "sha256": "f609368f06ef5767d65bcd3ce566552fe44019070a7ea26f4dbbd7020503fe77",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 10,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_10.png",
+      "sha256": "c91a373e6ac1a7cb576e174e0ba0ec856097926b5adfd9beee4ffc096f3480ff",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 11,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_11.png",
+      "sha256": "5037a87fbc1b66bf1b61acde16fb728f97a06716e851def441ef6b2a06b52a0c",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 12,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_12.png",
+      "sha256": "5ed58d0d0567b4db760cc3f315c62db51f2e3f9dd032360deec01b5e813e0d18",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    },
+    {
+      "page": 13,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p06_root_visual/page_13.png",
+      "sha256": "82fe17ba1bb7fbd5b3cb33fd5070628df4165ec5d2745bd2fddd2dad877bb21d",
+      "actually_viewed": true,
+      "outcome": "No clipping, overlap, missing glyph, unresolved citation/reference or unreadable formula/table found."
+    }
+  ],
+  "observations": {
+    "1": "Title,186-wordabstract,contentsandprovenancefootnote readable and within margins.",
+    "2-4": "Allfour mainstatements; thelongnew finiteformula, tags, fourverticalinputtable andconductor sum typeset correctly.",
+    "5-8": "Overview,twistpropositions, all15 branchpolynomials, translations, Gonzalez31 identity, classnumbertable andconic statement legible.",
+    "9-12": "Conic proof,CMeliminationformula,121-rowlongtablewithrepeatedheaders, repeatedclassinvariant andgeneralcycle setup complete.",
+    "13": "General factorization andlattice/projection formulas legible; proof continues normally."
+  },
+  "new_source_issue_found": "Rejected suspicion: full-page OCR/first reading seemed to give Gonzalez71 constant+1; a4\u00d7render of original p794 clearly prints\u221211. Root and referee independently confirmed it, agreeing with all15model reconstructions. No level71 source finding was added.",
+  "source_suspicion_resolved_utc": "2026-12-07T03:35:42.503373+00:00"
+}

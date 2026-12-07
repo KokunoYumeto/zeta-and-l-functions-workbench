@@ -1,0 +1,41 @@
+{
+  "recorded_scope": "in-progress evidence, not release approval",
+  "files": {
+    "code/E_SO_OGG/cm/reconstruct_models.gp": {
+      "bytes": 1596,
+      "sha256": "ff77fc39a83dd3ee9787a899048570a1d72288f44ff42f7e0d7b2253a8c50c4e"
+    },
+    "code/E_SO_OGG/cm/cm_difference_products_output.json": {
+      "bytes": 1420501,
+      "sha256": "a2dd7bd92f6454946e5955b2c6a19756ac05b8c52e0acbe83be76742f3c95222"
+    },
+    "code/E_SO_OGG/cm/cm_difference_products.py": {
+      "bytes": 9585,
+      "sha256": "1675ce7d6157d78564411c154b3b3f086c5c53c97434a14031d50de7c6fed31d"
+    },
+    "code/E_SO_OGG/cm/class_polynomials_intervals_output.json": {
+      "bytes": 56906,
+      "sha256": "e6816314e7f372bd689e11ddbd60b34e60f888321daf580f6da4ca4f636bb7b4"
+    },
+    "code/E_SO_OGG/cm/models.jsonl": {
+      "bytes": 12669,
+      "sha256": "d26504fd1223f54982cd81db64bb1ddb95cbc52fb9de45687f8244f61dec3a9c"
+    },
+    "code/E_SO_OGG/cm/cm_elimination.py": {
+      "bytes": 3632,
+      "sha256": "45aee62cd9e1ffe8753338f1b2256822a620f9bdbf8fa3314d69825840c3ea7f"
+    },
+    "code/E_SO_OGG/cm/cm_elimination_output.json": {
+      "bytes": 328876,
+      "sha256": "d4e0300b1d5380061a3b0d6ecd329b7e79099db316fcfbe2148ebfcbf3ed49af"
+    },
+    "code/E_SO_OGG/cm/cm_table_input.json": {
+      "bytes": 15365,
+      "sha256": "ff7d6472210fb58bdb887f374c085621d0254caac3012358b47b15b60f1ffb11"
+    },
+    "code/E_SO_OGG/cm/class_polynomials_intervals.py": {
+      "bytes": 3497,
+      "sha256": "0330e6633ad880358d2d3150b4154691b8167d2627e1b87bd468e26f357d3c7a"
+    }
+  }
+}

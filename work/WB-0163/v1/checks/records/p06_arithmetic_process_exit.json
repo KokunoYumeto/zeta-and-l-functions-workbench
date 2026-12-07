@@ -1,0 +1,12 @@
+{
+  "start_utc": "2026-12-07T03:09:49.958297+00:00",
+  "end_utc": "2026-12-07T03:18:17.129215+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "code/reproduce.py",
+    "--out",
+    "results"
+  ],
+  "GP_EXEC": "/workspace/scratch/6215ed17d0f0/tool_builds/pari-2.19.1/gp",
+  "returncode": 0
+}

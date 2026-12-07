@@ -1,0 +1,517 @@
+{
+  "date_utc": "2026-12-07T02:57:41.124537+00:00",
+  "reason": "Completed01/08 reproducible downloaded-source/viewed-page cache cleanup only. Original attached/extracted inputs, deliverables, proof records and all checkpoints remain unchanged. Exact published-source receipts and locators remain.",
+  "bytes_released": 100223738,
+  "files": [
+    {
+      "path": "tmp/sources/p01_new_root/weil_ii.txt",
+      "bytes": 318074,
+      "sha256": "17176c1fcf7b078a32869f1ae1e359d818526c10a7a4c9045afb2224634027b2"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/milne_adt.txt",
+      "bytes": 838901,
+      "sha256": "766d5e99c425ba1fd6410d677487d70ae85b31c68465856efd2fec2c62bf9e5d"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gt_correction.txt",
+      "bytes": 40903,
+      "sha256": "fdd05079af7a1fa2808743aca0ca5ac681989d8ae0922577d8766a590937c11a"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/openai_cm.pdf",
+      "bytes": 427045,
+      "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/poonen_containing.txt",
+      "bytes": 26005,
+      "sha256": "baf710871fb0b537715c10d0eaed1ac384225307976d6278318efc98d2bff854"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/balkan_schreieder.txt",
+      "bytes": 115684,
+      "sha256": "4830031a9c48ba3c04d967b6704bfd4736c527a6687947dd49c647168c2daf41"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/fu_vial.pdf",
+      "bytes": 429388,
+      "sha256": "7745643fa70365aedda2f3d1b96d52f4e17bf0022653a74724cfba85cb8e6eed"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/scavia_suzuki.pdf",
+      "bytes": 562479,
+      "sha256": "4e88a300cfa97c61eb7484752e42c1964e9e1f4614392860f60bbdeef403a864"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/balkan_schreieder.pdf",
+      "bytes": 448244,
+      "sha256": "2e1eb3ef01e946e2ab4e3b9ad6a9d288518cc2f532b819037d04da0e603548b3"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/melo_viviani.pdf",
+      "bytes": 629626,
+      "sha256": "16855562278a880ece3094e3b2da9265699983ef789cbf06b40342164b169947"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/vhs_cm.txt",
+      "bytes": 78235,
+      "sha256": "32ec5ac206d8aeb5f33910f7236a4d85e659bfed2c4d6eecb1df340b4233375a"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/milne_adt.pdf",
+      "bytes": 2136045,
+      "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/poonen_containing.pdf",
+      "bytes": 148604,
+      "sha256": "bac5b39b376df12329f17cc67f81b9d22af5044b7174c501b7ba0ac0eb7b3d9b"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gt_support.txt",
+      "bytes": 25520,
+      "sha256": "fe0d3f9ad26bde7d4ba0577ef2c6d1b290f04cff3d9b3394264531ca4fcd0176"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/lichtenbaum_curves.pdf",
+      "bytes": 269878,
+      "sha256": "5a307a09d637cf653251307b6bc56fe88d204286c7c161e826929c06cb28e644"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/weil_ii.pdf",
+      "bytes": 13547082,
+      "sha256": "b06eea61bf9cb2b596c162f5befcf85d1be69828910a6107c8aa3a99c4afcc71"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/scavia_suzuki.txt",
+      "bytes": 134721,
+      "sha256": "c117f97d5b46ed8211ab4a78cc044ab41f07c378a8c993480f7b8aeeb7bcd502"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/weibel_kbook_iv.txt",
+      "bytes": 318204,
+      "sha256": "be8669c38822acec41ac2e45e9cb863701fd07b8a56873f37ab7198ebe05d1f5"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/bucur_kedlaya.pdf",
+      "bytes": 778769,
+      "sha256": "243b8695ff95f602b16bb872954220e9d0120b84d0402940165d1ccbb350b4e4"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/vhs_cm.pdf",
+      "bytes": 528565,
+      "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gt_support.pdf",
+      "bytes": 142870,
+      "sha256": "5c207c77d58896b0d870f9f530ce29aa5143265f5ab0a785bce524a8d62acbac"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/ct_kahn.txt",
+      "bytes": 144303,
+      "sha256": "495268ae715caba0dd97102e3209cdb7c571457cd3d68dc74632bd358519b6bc"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/bucur_kedlaya.txt",
+      "bytes": 47098,
+      "sha256": "2ff88b8e7c08e8a5d540084b5d6b8e214994551200702e14e0cb53d148f06853"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/milne_cm.pdf",
+      "bytes": 343582,
+      "sha256": "8a5a670a77cc814667f6268b35451a1c23b726bc43cda379c67bfaf32306c181"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/brion_normal.txt",
+      "bytes": 54345,
+      "sha256": "dcc5736b6bb3b4c0c0ad04113364f06b6a20d96e98237bd6a6c20cc2b2a0bbad"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/kahn_chow.txt",
+      "bytes": 99549,
+      "sha256": "5752aa27621b8986db0f825167842c1f8eb952b1cc733d34dec6a4c47d483ed5"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/geisser_weil.pdf",
+      "bytes": 263509,
+      "sha256": "1e740fd58ea2220c10ab63f45d4a52c208bebdc5e7b86d8d54f1d5ea79aa0276"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/geisser_weil.txt",
+      "bytes": 92166,
+      "sha256": "444aa53e0ef40a7717d46228dfdc10d4164a2abb4a7d0d5ca1931fb5d7ada9fd"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/lichtenbaum_curves.txt",
+      "bytes": 68540,
+      "sha256": "5f9708551fcca3af29587720fffd928bc3f469e382bc4fa9a37ca1e0ce8ddeec"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gt_correction.pdf",
+      "bytes": 192366,
+      "sha256": "4066bb2b575be826530d3ef04c2e319caacec91c1e8ddb1ffd933d8685e29807"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gabber_azumaya.pdf",
+      "bytes": 156063,
+      "sha256": "c10a572d306d167b850f93ac6ae3024b058eac4043eba1b7c6ea4ab136d83023"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/ctss.txt",
+      "bytes": 102135,
+      "sha256": "2244f4b37eb4cacf9df37eb923fca2fe53b8eb83a41c77223295a4500f0897c4"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/ctss.pdf",
+      "bytes": 3415514,
+      "sha256": "a492c4a8b87e90644100ddf86be329a437b9617cde2f18ee0911f7eb96c9f647"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/ct_kahn.pdf",
+      "bytes": 466641,
+      "sha256": "97b57ec099a306209cf82e588746c9ca673bc8bb5741d8e65d17ee9f5e825a39"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/milne_cm.txt",
+      "bytes": 92393,
+      "sha256": "e2cd442b2770d7280cacc66bf1abf884230ac3d572d9cf397ecc1f4ea8acd915"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/openai_cm.txt",
+      "bytes": 198526,
+      "sha256": "95c4363c5aa9da1459d3cabf32c81f378c5f6a33bdf204d12178d64a7be4075e"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/kahn_chow.pdf",
+      "bytes": 280157,
+      "sha256": "76c10d7458106729eae7804f9554adc00e872f1d85ddd66f7f2f9269c201f536"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/poitou_mazur_rubin.txt",
+      "bytes": 83890,
+      "sha256": "07fb96b7957ea0f6672d8b48482cd20a37ba0c8d921693f59a2f6db8ed388e3b"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/gabber_azumaya.txt",
+      "bytes": 27606,
+      "sha256": "9bc3d10ab196f6328139ffc3e13d09c8a2a698ff13740908b7e8d20b6a2b1bcd"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/poitou_mazur_rubin.pdf",
+      "bytes": 375933,
+      "sha256": "3254bed3e6ebfa9f9bd8268ba66526e7b44374ea514d03795fb34e883d9c905a"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/weibel_kbook_iv.pdf",
+      "bytes": 882504,
+      "sha256": "9f1c1b8cccfe19d547c27dd04c61f198fd7a0cddd0018a0b84442b00fa575248"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/mvw.txt",
+      "bytes": 561630,
+      "sha256": "213abc27a726f82d39f4e8d8f12cfd5c2bafa4eee96c7a2edc3b9f33e423cbf0"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/melo_viviani.txt",
+      "bytes": 167879,
+      "sha256": "1c49981e4aaa05ecca766722a405ecf4b3a32e1f60523cdc990432fc8a5ebbe0"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/fu_vial.txt",
+      "bytes": 94930,
+      "sha256": "f3eda0d368dc626f592808d21f8c8df6ad7c0faca9a45d183323c2d5e8d53cc0"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/brion_normal.pdf",
+      "bytes": 245959,
+      "sha256": "331bfbd1a279659c85372af9bad133d255f2eb5e4fd0c2a2856f8e2cb96dbcd8"
+    },
+    {
+      "path": "tmp/sources/p01_new_root/mvw.pdf",
+      "bytes": 1404431,
+      "sha256": "1197e239873e2a7f7f4dcbd1d115af67281a6d0867eff8816cc630b86b67f020"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/katz_modular.pdf",
+      "bytes": 5003549,
+      "sha256": "f9c14dc0c8da65bbe355926d149141b548a03e4016b883c4b800b14150cc2b1a"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/ga_cassels_cup.pdf",
+      "bytes": 211027,
+      "sha256": "f839d6ffb84120141cf1e4fd8ee40b7e7b9e349341e93a664d3fc029f10f9ff6"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/katz_serre_tate.txt",
+      "bytes": 152495,
+      "sha256": "626e0fa67d39fbdbe30aede106a45dd5de5e622447d5d93de66df6eeb71bea3b"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/auel_antieau.txt",
+      "bytes": 116971,
+      "sha256": "8a89ec4384d5b1e5322403cc605d3a202dc31ad4af0b474d5b4d04b1d6918ddb"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/milne_addendum.pdf",
+      "bytes": 347562,
+      "sha256": "2cb68323a500c48a72851fdd60642589433f10073c174975512c5fdc617a4a41"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/illusie_cartier.txt",
+      "bytes": 406994,
+      "sha256": "8c8a8af5f26bcf0d27ae27b016a753c7550b54324ba1859560c5a9885f101519"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/illusie_cartier.pdf",
+      "bytes": 14466070,
+      "sha256": "bf9b783b4f5f255133c68ccb544aec029f25828aa943a744ccb6958d51f218d8"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/ga_cassels_cup.txt",
+      "bytes": 60205,
+      "sha256": "e652c769974557b1e3a24744bdedd15e74e00d08144c0b11c1b3df986fa4ecee"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/gt_correction_published.txt",
+      "bytes": 53831,
+      "sha256": "c8c0b8166023cf6d6d67e618832ebd4dc85f47e4b6767629daac78c523361572"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/katz_serre_tate.pdf",
+      "bytes": 1964429,
+      "sha256": "9c1209a71dbcd8f14da7cc42cf768fcfabaf43d2dc317483a992d5ceaf377938"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/ces_selmer.pdf",
+      "bytes": 372226,
+      "sha256": "40c49772e5163ebbbecddfdbba81b67d40ac193dfeb04efacfbe7c1f76680791"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/milne_addendum.txt",
+      "bytes": 7731,
+      "sha256": "35d00df9767a4c784510ad4aa3c8b92dede893ed18a86ea2779f584ac3a3c422"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/katz_modular.txt",
+      "bytes": 334612,
+      "sha256": "07bbb6dc987121ed36cc2c388a730f0809469ec6ab64949635626f1fbd456b29"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/ces_selmer.txt",
+      "bytes": 78051,
+      "sha256": "af360456bb0a8804361c9eab454240fe12ec9525d11f99571e413806421665e7"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/auel_antieau.pdf",
+      "bytes": 894206,
+      "sha256": "af0c98f606b998ba54f5fa110e1ebed80f8ce8c15612ebe67641772041dc77d1"
+    },
+    {
+      "path": "tmp/sources/p01_new_variable/gt_correction_published.pdf",
+      "bytes": 240762,
+      "sha256": "dafc5aaff6703210ab03d10ee4d23b7ec6cddc8b6c84eb3c29fd5b9afe55e7cd"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/GrecoTraverso.pdf",
+      "bytes": 3282851,
+      "sha256": "7f8bd551bb8e57ab80019bca5a47fb4f15c7a03dff78fad976c49fc5774fbc3b"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/SGA3_17.txt",
+      "bytes": 158431,
+      "sha256": "fe0ede869fcf2a2ee4daaa118379cf87268b1f69c1de6909bcfeb003c993ab79"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/SGA3_17.pdf",
+      "bytes": 528634,
+      "sha256": "687f333c4f86221e7898f44c1706845d8e0b79af50ab31f3ed9a3b0f696ae25b"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/GrecoTraverso.txt",
+      "bytes": 93107,
+      "sha256": "472ef23cd095d9f4b9e3052d168a37d8105d7dd2ac3d18ca49fed80d0f30a96a"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/SchreiederMoving.pdf",
+      "bytes": 667542,
+      "sha256": "28ec27f8ee8ef3fec412088e08f26d9dbed46d7b791bb4637ac2cbcb7f93b0d8"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/GrothBrauerIII.txt",
+      "bytes": 879022,
+      "sha256": "66672c16df9133fcd783b4e66655be4db9b841056c5e5f431fed50396b1251eb"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Traverso1970.txt",
+      "bytes": 26665,
+      "sha256": "36544093b0b3ba9f4aa09ad4a09819d29174ae745bb0000696de3f5dac847dbc"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/MilneJacobian.pdf",
+      "bytes": 3869735,
+      "sha256": "553ee26a78f33be6fd5bcfdd18966dfe93866338afa85bea71e269c2a41e7db4"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/ShinProjective.pdf",
+      "bytes": 458137,
+      "sha256": "d9ab2b4c1c03ce43dbf61b17632e64e00d0689ec721edd16b0e166cb7aabc185"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/WeibelPic.txt",
+      "bytes": 74405,
+      "sha256": "532efe9a798e4c7793d705feff14a81401af1c085009a1f53efefc2e01ade6b7"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/MilneADT.txt",
+      "bytes": 838901,
+      "sha256": "766d5e99c425ba1fd6410d677487d70ae85b31c68465856efd2fec2c62bf9e5d"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/SchreiederMoving.txt",
+      "bytes": 243565,
+      "sha256": "8fb0198fc7a1b25c5ef4ce7d7cdd640287f42daabd9c4a164870edfdd679878d"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Esser.pdf",
+      "bytes": 194333,
+      "sha256": "e00553c48ab76e9cd7365aab712f237a860f06ed3c826808c9209ddd9e9d80eb"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Keller2019.pdf",
+      "bytes": 823776,
+      "sha256": "947d89ab9935267af3b45a535d569e3833655c6764ff6888d421a137425f9a84"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/QinFibrations.txt",
+      "bytes": 59950,
+      "sha256": "85a2a725418c90ec811ac8c87e5bcd07caed7987baf3c226b876c62003247aea"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/MilneADT.pdf",
+      "bytes": 2136045,
+      "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Zarhin2014.pdf",
+      "bytes": 1068490,
+      "sha256": "03a53b0e11282ed6136cd68305dd18524724ccaabad53d61c62528361007bcae"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/GrothBrauerIII.pdf",
+      "bytes": 15547202,
+      "sha256": "a8363a9b172fc802cea23b593050f80c6c09dd030f1441c7e8ee409826f9e405"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Keller2019.txt",
+      "bytes": 222429,
+      "sha256": "e5f18d094c792e1ce0f625d5aeffeba0e293dc5401d8f32d09ab8a266df7c5eb"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Esser.txt",
+      "bytes": 15702,
+      "sha256": "81cf684b8e24b1436c0f4afebfeb01eea64c7af5fdf116bc4c3c08da3f8aa4ff"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/ShinProjective.txt",
+      "bytes": 58335,
+      "sha256": "960a72f6504e43157bb7d64a5530e5636678bddbeeb610f9bac4334a12573161"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Zarhin2014.txt",
+      "bytes": 60963,
+      "sha256": "c19b6068162cb240af5188c603aaaa1eff3399824459118b149fe8cae15d0468"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/BucurKedlaya.txt",
+      "bytes": 35582,
+      "sha256": "749d4ec345ecb9768436892dc363a54913e01d41e8c17f749d39c3498905095b"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/QinFibrations.pdf",
+      "bytes": 254101,
+      "sha256": "279b551c480120530943db4da4741e7121af4fee8d0ab048b2c58fd273c6e43e"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/WeibelPic.pdf",
+      "bytes": 1522674,
+      "sha256": "97881a1022c7a9e2eff3623b1d4a04355fcab9c89f98ddf8f4703cbe0f17862e"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/Traverso1970.pdf",
+      "bytes": 1025357,
+      "sha256": "afe930a6d659184ad9120700d29ca074bb8371444861ecd7e577fea73881265b"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/BucurKedlaya.pdf",
+      "bytes": 774442,
+      "sha256": "d2c2e546c337a357ad2b0ea78ba1f7b4d3b163217ec8ac8dc57cf80cd4c57efe"
+    },
+    {
+      "path": "tmp/sources/p01_new_constant/MilneJacobian.txt",
+      "bytes": 52,
+      "sha256": "6db38bb61bd425392daf3caf6ea43d65df0a201d730459a9fce1a706b3cc6261"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/liedtke_schroer_igusa.pdf",
+      "bytes": 428063,
+      "sha256": "1fb35ee1cc72b2920e1068bc1f563136da714394aca7e7fc881dda9b9e9b5489"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/kulikov1941.pdf",
+      "bytes": 1644731,
+      "sha256": "9ba04656aeba9993fd0da36d90628d7914164f85cd64900312611cb7c5aabc04"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/ctop2002.pdf",
+      "bytes": 285475,
+      "sha256": "36507e2284c7d33bb5069ef9e692cc0ac9e18b12f2f32a71a3e8706502e0ef2f"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/groth_brauer_ii.pdf",
+      "bytes": 1579307,
+      "sha256": "90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/spriano2000_cjm.pdf",
+      "bytes": 478965,
+      "sha256": "7c431b8aa4092c08a70c2c6f23e30f01c0372dda6b43353bd7a4238f02f92732"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/tate_oort1970.pdf",
+      "bytes": 2108333,
+      "sha256": "064cec666ea2082bc23ec5748b7b6db2fe01feb7f83f8afd04736e78bc44fa5a"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/spriano2000_chapter.pdf",
+      "bytes": 126361,
+      "sha256": "a8fa6ff89cfccb017f274ed5453d180ce24639d9906a6548ff0c30166d7b7744"
+    },
+    {
+      "path": "tmp/p01_fresh_sources/beli1711.00980v3.pdf",
+      "bytes": 268990,
+      "sha256": "c809c718bf5fc93cf87867a69c9af8e69534d17499a8eb0e6ad17557320663ff"
+    },
+    {
+      "path": "tmp/p08_sources/xiang_zhao_v1.pdf",
+      "bytes": 551294,
+      "sha256": "bed9f7c176890efae3f4e430e9ef02a32093da7283c91d2856058abfde9e36ba"
+    },
+    {
+      "path": "tmp/p08_sources/mazon_published.pdf",
+      "bytes": 502569,
+      "sha256": "166f2d2e2ee11105ea25571c1e7fb80a81f21c76fde9354ac5cfc4e6326a39d8"
+    },
+    {
+      "path": "tmp/p08_sources/fmp_author.pdf",
+      "bytes": 260716,
+      "sha256": "5a312703aa89a850886ce9bbca66f0404260eaf5363700b9996b4c1d4589f264"
+    },
+    {
+      "path": "tmp/p08_referee_sources/XiangZhao2026.pdf",
+      "bytes": 551294,
+      "sha256": "bed9f7c176890efae3f4e430e9ef02a32093da7283c91d2856058abfde9e36ba"
+    }
+  ]
+}

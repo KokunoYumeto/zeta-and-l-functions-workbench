@@ -1,0 +1,42 @@
+{
+  "completed_utc": "2026-12-07T02:48:40.072945+00:00",
+  "isolated_input_files": {
+    "reconstruct_models.gp": "ff77fc39a83dd3ee9787a899048570a1d72288f44ff42f7e0d7b2253a8c50c4e",
+    "cm_elimination.py": "5bf68b288544ce2cf6db95b8ac91137bcbe9e673189f116c89dcf1be5bee9cbd",
+    "class_polynomials_intervals.py": "0330e6633ad880358d2d3150b4154691b8167d2627e1b87bd468e26f357d3c7a",
+    "cm_difference_products.py": "1675ce7d6157d78564411c154b3b3f086c5c53c97434a14031d50de7c6fed31d",
+    "reproduce.py": "35d6b97ec87fee35d5e5a55ff7bde4c233b2d499fbd6efa068fdfa071e1f9a64",
+    "cm_table_input.json": "ff7d6472210fb58bdb887f374c085621d0254caac3012358b47b15b60f1ffb11",
+    "README.md": "2fa5e6532e3ad01084eef6ef02a7aaa1db3586f8b76bcbfa9d00ff0de11a84dd"
+  },
+  "command": [
+    "python3",
+    "reproduce.py",
+    "--gp",
+    "PARI/GP2.19.1"
+  ],
+  "exit_code": 0,
+  "output_comparisons": {
+    "models.jsonl": {
+      "bytes": 12669,
+      "sha256": "d26504fd1223f54982cd81db64bb1ddb95cbc52fb9de45687f8244f61dec3a9c",
+      "identical_to_previous_run": true
+    },
+    "cm_elimination_output.json": {
+      "bytes": 328876,
+      "sha256": "d4e0300b1d5380061a3b0d6ecd329b7e79099db316fcfbe2148ebfcbf3ed49af",
+      "identical_to_previous_run": true
+    },
+    "class_polynomials_intervals_output.json": {
+      "bytes": 56906,
+      "sha256": "e6816314e7f372bd689e11ddbd60b34e60f888321daf580f6da4ca4f636bb7b4",
+      "identical_to_previous_run": true
+    },
+    "cm_difference_products_output.json": {
+      "bytes": 1420501,
+      "sha256": "a2dd7bd92f6454946e5955b2c6a19756ac05b8c52e0acbe83be76742f3c95222",
+      "identical_to_previous_run": true
+    }
+  },
+  "status": "PASS"
+}

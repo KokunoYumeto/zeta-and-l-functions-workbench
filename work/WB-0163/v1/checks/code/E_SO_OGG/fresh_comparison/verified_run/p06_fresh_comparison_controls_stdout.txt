@@ -1,0 +1,11 @@
+{
+  "cm_table_rows": 121,
+  "orientations": 952,
+  "canonical_pairs": 502,
+  "nonzero_correction": 34,
+  "level_one_rows": 4,
+  "covariant_identity": true,
+  "local_congruences": true,
+  "five_covariant_rows": 5,
+  "all_assertions_passed": true
+}

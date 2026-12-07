@@ -1,0 +1,6 @@
+[
+  {
+    "program": "p06_fresh_polclass.gp",
+    "change": "Absolute output path replaced by package-relative records/p06_fresh_polclass.txt; mathematical code and literal input unchanged."
+  }
+]

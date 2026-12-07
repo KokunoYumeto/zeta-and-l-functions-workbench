@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-07T03:46:54.594380+00:00",
+  "reviewer": "/root; GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "status": "ACCEPTED",
+  "comparison_read": "All267lines of frozen37939-byte report personally read in bounded complete blocks; all20 exposure supplement events personally read, including58source identifiers and37URLs. Truncated earlier outputs were not counted as reading.",
+  "comparison_report_sha256": "64f824dfab32cfe9e40746d297322fa2337788f432ff96521a6179bf3ea06da2",
+  "comparison_inventory_sha256": "836e97bcb980b325cf1c5e373115f5b4972f52c955b6d1c6313b65b2dbf850de",
+  "comparison_manifest_sha256": "17b3613d2dc0d5eed8f84cbff13c12100be83d6275773cb6cdbdabefcf5eb8bb",
+  "frozen_proof_and_original75event_inventory_unchanged": true,
+  "hash_receipt": "records/p06_root_comparison_hash_verification.json",
+  "main_statements": "All six original packet statements agree. They comprise five distinct result families because opening and detailed finite505 statements were combined in the final Theorem1.4. No main-statement mathematical repair arose from comparison.",
+  "broader_auxiliaries": {
+    "conductor": "Accepted after freeze from actual manuscript argument. Pointwise raw lift applies at cancelled support; geometric order sum vanishes. E1(f^2x) retains -2log(f); Phi=-4log|Psi| and opposite components give precisely sum c_d z_D(d)log(f). Finite principal support and uniform Gaussian majorants justify the continuous residual tail. Local AGHMP complex calculation does not use its global odd-discriminant arithmetic assumptions.",
+    "Hecke": "Accepted after freeze from actual manuscript argument. JKK prime restriction ell does not divide NDelta becomes ell does not divide p in untwisted Delta1. Exceptional-unit kernel multiplicities and special P2 term are retained. Isometric hyperbolic disk moduli and absolute leading constants cancel with intermediate signed multiplicities, leaving the finite target norm without a derivative factor."
+  },
+  "finite_comparison_controls": "121literalCMrows;952orientations/502pairs;34canonical nonzero corrections;4rawlevel1Srows;covariant/local congruences;5finitefield doubling/fiber certificates; strict interval containment all pass. Canonical correction count34 and frozen zero-index count50 are explicitly different statistics.",
+  "program_review_scope": "Root read all comparison-checker code and four exploratoryGP files earlier, read all clean receipts and now verified39manifest entries. Delivered code copies byte-identical. Nine mathematical programs, four exploratory scripts and two comparison programs have separately scoped empty-directory executions; exploratory rank/saturation outputs remain exploratory.",
+  "final_editorial_scope": "Fresh comparison input6b076308... precedes final editorial relocation. Root and nonediting referee separately checked every later change. Grammatical fragment around AGHMP was already corrected in the final source; full formula relocation preserved the mathematics.",
+  "referee_acceptance": "Read complete final-delta approval and complete final visual receipt. Exact source4b470e73... and PDFb4aa814e... approved. Referee did not open independent proof records; no independence inflation.",
+  "final_source_sha256": "4b470e73d965bba9ec65e81ebdfc6b4c4965f1ef4e323c11da2460c0a50d25ea",
+  "final_pdf_sha256": "b4aa814e2e48676dcbef0b1c32b6e0c2294c6a51ecce05f3da2a806b84e3e358",
+  "limitations": [
+    "External theorem imports retain exact reading scopes; no claim to reprove all upstream theorems.",
+    "Independent pre-freeze auxiliary verification is finite502, while the general fundamental-cycle theorem has a general proof.",
+    "Broader appendix7344analytic and3070local tables belong to separate arithmetic/root/referee gates, which passed; not attributed to this fresh worker.",
+    "No human peer review or proof-assistant formalization."
+  ]
+}

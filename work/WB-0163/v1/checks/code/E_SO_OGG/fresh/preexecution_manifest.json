@@ -1,0 +1,122 @@
+{
+  "created_utc": "2026-12-07T03:16:08.043003+00:00",
+  "purpose": "Portable exact certificate programs and literal inputs before clean execution",
+  "programs": [
+    "arithmetic",
+    "covers",
+    "cm",
+    "local",
+    "analytic",
+    "final_controls",
+    "general2",
+    "generate_inputs",
+    "run_all"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1621,
+      "sha256": "443d685bc5d7d099e7e6b24000438c9a7bdf566ca3878fc97f7458d5b8ccf2e1"
+    },
+    {
+      "path": "code/p06_fresh_analytic.py",
+      "bytes": 4540,
+      "sha256": "d0048cc2a2791561a00fe440a9ebbc82500349b6fb5fc55d9a0a1eda294fb7bf"
+    },
+    {
+      "path": "code/p06_fresh_arithmetic.py",
+      "bytes": 9374,
+      "sha256": "4fc5577f2301127837d2e4fea64a205624f2b0f87a64b956d5ec56bf76e5648e"
+    },
+    {
+      "path": "code/p06_fresh_cm.py",
+      "bytes": 7752,
+      "sha256": "a0801a3642e7024daf80b5c5063658213fcf966cbb751f87232716ef347a0c1e"
+    },
+    {
+      "path": "code/p06_fresh_covers.py",
+      "bytes": 5023,
+      "sha256": "c9fd437766aff3827afa92f6c51f218b6505daabd81a513cb2c08a83096fafd6"
+    },
+    {
+      "path": "code/p06_fresh_final_controls.py",
+      "bytes": 3553,
+      "sha256": "c8898c5dc77f954e4536c26b8df5f1897b81e10aa0485f1e7340b85ddf43e571"
+    },
+    {
+      "path": "code/p06_fresh_general2.py",
+      "bytes": 2234,
+      "sha256": "a9b4d862113059cb2e70751a2030615e629ee13358d7d1100df55c0a36fc78e0"
+    },
+    {
+      "path": "code/p06_fresh_generate_inputs.gp",
+      "bytes": 581,
+      "sha256": "d904f6dfaf3196077696f5f8c5de46682bed050f5f9a8c19d782b7a646f7d70f"
+    },
+    {
+      "path": "code/p06_fresh_local.py",
+      "bytes": 4023,
+      "sha256": "5588095fb41f9517e698d4444c9157426deeea3700a042d61780ac9c72c32a02"
+    },
+    {
+      "path": "code/p06_fresh_run_all.py",
+      "bytes": 2746,
+      "sha256": "260e47a47de5eb6b1ad5aea114daea9ec1a0266f447839e2b1f7b0e7e16ec6df"
+    },
+    {
+      "path": "expected/p06_fresh_analytic.json",
+      "bytes": 30705,
+      "sha256": "777f4730273f2a16bc1e8deb13a9b32e1c241c18353d722fee4217b197c7807b"
+    },
+    {
+      "path": "expected/p06_fresh_arithmetic.json",
+      "bytes": 248553,
+      "sha256": "1fb1126c401402b47f909124325f63464b32637e79e55438deddabdb4c23a0c6"
+    },
+    {
+      "path": "expected/p06_fresh_cm.json",
+      "bytes": 81451,
+      "sha256": "285e0cd9fcf4fa7d64b85eca27a906f0474fed12227c0b0142638c76b5aef344"
+    },
+    {
+      "path": "expected/p06_fresh_covers.json",
+      "bytes": 11031,
+      "sha256": "30944ee2840e0bd6ebbc2bff57d6cc5734bd6a3cacad38be6c893cce9d44cf6c"
+    },
+    {
+      "path": "expected/p06_fresh_final_controls.json",
+      "bytes": 59622,
+      "sha256": "d13d4c5a539254d56886df06301b77ac3eb2fe84e4f433859fcff4a98c3ed6d0"
+    },
+    {
+      "path": "expected/p06_fresh_general2.json",
+      "bytes": 174642,
+      "sha256": "21c53a8d74df0682b212b3bcf6c00fd9455615ca072628661b2884c1fc639b26"
+    },
+    {
+      "path": "expected/p06_fresh_local.json",
+      "bytes": 562085,
+      "sha256": "f86f55f99b89915135f262591628870dec722e22cc843f4dff19848f2142e765"
+    },
+    {
+      "path": "records/p06_fresh_coefficients.txt",
+      "bytes": 516717,
+      "sha256": "cb12b747a4e31572753d9b7054e797f8377fc88771142460839ac351bf563ad4"
+    },
+    {
+      "path": "records/p06_fresh_modular_basis1500.txt",
+      "bytes": 185620,
+      "sha256": "f37e6567fe501079470c027e26d7cc95a4589cd53dc67a853b6ea89977e9a5d0"
+    },
+    {
+      "path": "records/p06_fresh_polclass.txt",
+      "bytes": 2561,
+      "sha256": "54f0df53071e721cdd5c21a2c239906709ab25485f72b2ab595bac331c2ec5aa"
+    },
+    {
+      "path": "records/p06_statement_only_input.tex",
+      "bytes": 19856,
+      "sha256": "96e73eafd6ca32c6f52ceb81c012da832ed7abab2c91c2d94ae60c43ac25a238"
+    }
+  ]
+}

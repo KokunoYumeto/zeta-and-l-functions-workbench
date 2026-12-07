@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-07T03:50:20.514582+00:00",
+  "root_read": "Complete224-line referee_checks.py, all literal model_input.json, complete source31GP program previously read, and both actual isolated-run receipts.",
+  "program_input_output_hashes": "All current hashes match actual clean-run receipts.",
+  "status": "PASS at recorded mathematical scope; no additional execution required.",
+  "receipt_paths": [
+    "records/REFEREE_E_SO_OGG_CLEAN_RUN.json",
+    "records/REFEREE_E_SO_OGG_GONZALEZ31_RUN.json"
+  ]
+}

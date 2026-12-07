@@ -1,0 +1,120 @@
+{
+  "start_utc": "2026-12-07T03:25:59.702547+00:00",
+  "end_utc": "2026-12-07T03:26:01.536139+00:00",
+  "all_four_executed_once_in_newly_empty_folder": true,
+  "previous_portable9_scope": "Did not separately run these4 original scripts; its GP generator regenerated polclass functionality.",
+  "programs": [
+    {
+      "program": "p06_fresh_polclass.gp",
+      "exit_code": 0,
+      "elapsed_seconds": 0.08945792600570712,
+      "same_text_as_original_ignoring_outer_whitespace": true,
+      "actual_output": "records/p06_fresh_polclass.txt",
+      "original_output": "original_outputs/p06_fresh_polclass.txt"
+    },
+    {
+      "program": "p06_fresh_rank1.gp",
+      "exit_code": 0,
+      "elapsed_seconds": 0.22853752600349253,
+      "same_text_as_original_ignoring_outer_whitespace": true,
+      "actual_output": "records/p06_fresh_rank1_stdout.txt",
+      "original_output": "original_outputs/p06_fresh_rank1_output.txt"
+    },
+    {
+      "program": "p06_fresh_rank1_cover.gp",
+      "exit_code": 0,
+      "elapsed_seconds": 0.2380790059978608,
+      "same_text_as_original_ignoring_outer_whitespace": true,
+      "actual_output": "records/p06_fresh_rank1_cover_stdout.txt",
+      "original_output": "original_outputs/p06_fresh_rank1_cover_output.txt"
+    },
+    {
+      "program": "p06_fresh_rank57.gp",
+      "exit_code": 0,
+      "elapsed_seconds": 1.2763730380029301,
+      "same_text_as_original_ignoring_outer_whitespace": true,
+      "actual_output": "records/p06_fresh_rank57_stdout.txt",
+      "original_output": "original_outputs/p06_fresh_rank57_output.txt"
+    }
+  ],
+  "interpretation": "Exploratory rank bounds/point searches and saturation atbound3 are not proof inputs. The accepted main proof uses independent analytic intervals and finite halving certificates.",
+  "randomness": "No seed was changed. Text equality, where recorded,true includes the actual points and rank bounds; a mismatch is reported rather than silently normalized.",
+  "gp_executable": "/workspace/scratch/6215ed17d0f0/tool_builds/pari-2.19.1/gp",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1124,
+      "sha256": "fc5e2e2949149304cd6df5608c9f064cd6391cb5ae23a903cbd363f9ad9435b7"
+    },
+    {
+      "path": "code/p06_fresh_polclass.gp",
+      "bytes": 210,
+      "sha256": "d95f1b6ff8315bd493d6c0fbea48ce091f0f206c9ab49012f13f1d2b10b199d8"
+    },
+    {
+      "path": "code/p06_fresh_rank1.gp",
+      "bytes": 160,
+      "sha256": "0b0c5b9e36e4f4c66941f58dcd20fd1470faa74afa377109e8de29d9d32ee2c9"
+    },
+    {
+      "path": "code/p06_fresh_rank1_cover.gp",
+      "bytes": 413,
+      "sha256": "ad27a6fc39d3f3bce2ce13ae808716628606c3e5d465acc45f80f8efe2f510a0"
+    },
+    {
+      "path": "code/p06_fresh_rank57.gp",
+      "bytes": 484,
+      "sha256": "11467a92694d3f274c97fc2e4e11987b6757edbbbfb128d7b892a5a9858a067f"
+    },
+    {
+      "path": "original_outputs/p06_fresh_polclass.txt",
+      "bytes": 2561,
+      "sha256": "54f0df53071e721cdd5c21a2c239906709ab25485f72b2ab595bac331c2ec5aa"
+    },
+    {
+      "path": "original_outputs/p06_fresh_rank1_cover_output.txt",
+      "bytes": 2728,
+      "sha256": "a6cdcea6edffd87918fd9569c62109a958a2ea52a16c8c2568a4d1e1e3982a85"
+    },
+    {
+      "path": "original_outputs/p06_fresh_rank1_output.txt",
+      "bytes": 248,
+      "sha256": "098b6121d52bdbcc94a7335d5e247f2781b3dbdaecfad712d889d9e8ed523c61"
+    },
+    {
+      "path": "original_outputs/p06_fresh_rank57_output.txt",
+      "bytes": 1966,
+      "sha256": "79b72739d5f073a46bc692aa1e75cf7b6181aa39cec0db145e85022e4c288a43"
+    },
+    {
+      "path": "portability_changes.json",
+      "bytes": 197,
+      "sha256": "fa5a7c4db31eaed5914357187bdc8d5b99683bd443e868d7e8f572c60cb90298"
+    },
+    {
+      "path": "verified_run/p06_fresh_polclass.txt",
+      "bytes": 2561,
+      "sha256": "54f0df53071e721cdd5c21a2c239906709ab25485f72b2ab595bac331c2ec5aa"
+    },
+    {
+      "path": "verified_run/p06_fresh_polclass_stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verified_run/p06_fresh_rank1_cover_stdout.txt",
+      "bytes": 2728,
+      "sha256": "a6cdcea6edffd87918fd9569c62109a958a2ea52a16c8c2568a4d1e1e3982a85"
+    },
+    {
+      "path": "verified_run/p06_fresh_rank1_stdout.txt",
+      "bytes": 248,
+      "sha256": "098b6121d52bdbcc94a7335d5e247f2781b3dbdaecfad712d889d9e8ed523c61"
+    },
+    {
+      "path": "verified_run/p06_fresh_rank57_stdout.txt",
+      "bytes": 1966,
+      "sha256": "79b72739d5f073a46bc692aa1e75cf7b6181aa39cec0db145e85022e4c288a43"
+    }
+  ]
+}

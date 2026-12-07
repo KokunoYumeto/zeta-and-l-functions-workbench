@@ -1,0 +1,32 @@
+{
+  "p": 31,
+  "raw_ratio_constant": 2,
+  "t_first": [
+    1,
+    0,
+    3,
+    3,
+    6,
+    9,
+    13,
+    18
+  ],
+  "eta_trace_polynomial": [
+    -46,
+    40,
+    41,
+    -13,
+    -4,
+    1
+  ],
+  "good_square_quotient": [
+    64,
+    -96,
+    52,
+    -12,
+    1
+  ],
+  "bad_polynomial_rejected": true,
+  "required_shift": "4/3",
+  "shift_cubic_error": "-2656/27"
+}

@@ -1,0 +1,1772 @@
+{
+  "title": "Paper06 final citation audit",
+  "created_utc": "2026-12-07T03:39:04.240048+00:00",
+  "reviewer": "/root/p06_arithmetic, GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed)",
+  "status": "Complete for the pinned draft: all32 bibliography keys and46 citation occurrences mapped; no uncovered mathematical citation use at the stated reading scopes.",
+  "draft": {
+    "path": "drafts/06_E_SO_OGG/paper.tex",
+    "bytes": 100770,
+    "sha256": "4b470e73d965bba9ec65e81ebdfc6b4c4965f1ef4e323c11da2460c0a50d25ea"
+  },
+  "draft_revision_note": "The earlier settled hash3e27e6ef01ae58b2497567e104560542e71c6157045817b41c10a929d369217a was compared at every citation paragraph and bibliography entry. The sole changed citation paragraph (C40–C45) now says a factor whose newform has analytic order one. That entire paragraph was reread; all46 raw citation keys/locators and all32 bibliography texts are unchanged.",
+  "method": "Current draft bibliography and every citation-bearing paragraph read; source journals and final source-change records read in bounded complete blocks. Team primary-source readings are attributed to their actual reader. This consolidator has not claimed personal primary readings performed by others. No fresh-reconstruction record was opened or its worker contacted.",
+  "counts": {
+    "bibliography_keys": 32,
+    "citation_commands": 46,
+    "citation_key_occurrences": 46,
+    "undefined_citation_keys": 0,
+    "unused_bibliography_keys": 0,
+    "uncovered_mathematical_uses": 0
+  },
+  "sources": {
+    "AGHMP": {
+      "apa_reference": "Andreatta, F., Goren, E. Z., Howard, B., & Madapusi Pera, K. (2017). Height pairings on orthogonal Shimura varieties. Compositio Mathematica,153(3),474–534.",
+      "primary_url": "https://www.math.mcgill.ca/goren/PAPERSpublic/GSpin_final.pdf",
+      "doi": "10.1112/S0010437X1600779X",
+      "pdf_bytes": 669847,
+      "pdf_sha256": "23212d9ac7760a47b9dbe12a2b8e04fc543b1957e5fa1bc08431ccf812951e1f",
+      "bibkey": "AGHMP",
+      "consulted_version": "59-page author final PDF, from Goren’s publication host; published metadata Compositio Mathematica 153(3) (2017), 474–534.",
+      "inspection_class": "complete local cited proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "AGHMP2017",
+          "actual_read_scope": "§3.2 definitions and Remark3.2.1, printedpp26–27; §5.5 setup and complete Proposition5.5.1 proof, printedpp49–50, equations5.13–5.17. Not the whole arithmetic intersection theorem or whole article."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "AGHMP2017",
+          "actual_read_scope": "Web PDF§5.5 setup and complete Proposition5.5.1 proof, equations5.14–5.17, lines3811–3970."
+        }
+      ],
+      "scope_limits": "The complete local proof of Proposition5.5.1 is read. Its global arithmetic setup assumes odd CM discriminant/maximal lattice. Only the local E1 singular-tail mechanism is credited; the draft supplies the parity-independent local computation.",
+      "bibliography_entry": {
+        "line": 1366,
+        "tex": "\\bibitem{AGHMP} F.~Andreatta, E.~Z.~Goren, B.~Howard and K.~Madapusi Pera, \\emph{Height pairings on orthogonal Shimura varieties}, Compos. Math. \\textbf{153} (2017), 474--534. Proposition~5.5.1 and equations~(5.14)--(5.17). \\url{https://doi.org/10.1112/S0010437X1600779X}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C35"
+      ]
+    },
+    "BLP": {
+      "apa_reference": "Bilu, Y., Luca, F., & Pizarro-Madariaga, A. (2016). Rational products of singular moduli. Journal of Number Theory, 158, 397–410.",
+      "primary_url": "https://arxiv.org/pdf/1410.1806v2",
+      "doi": null,
+      "pdf_bytes": 185913,
+      "pdf_sha256": "976e516695aaadcfa0b7f9be4f92a23f035fb3f1b6c58a503021d4680b951363",
+      "bibkey": "BLP",
+      "consulted_version": "arXiv:1410.1806v2, preprint pp.1–3; journal metadata JNT158 (2016),397–410.",
+      "inspection_class": "tables and contextual statements",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "blp2016",
+          "actual_read_scope": "arXiv:1410.1806v2, preprint pp.1–3, entire introductory scope and every entry of Tables1–2 and surrounding explanation."
+        }
+      ],
+      "scope_limits": "Tables and introductory statements were read; no complete proof of class-number classification is claimed. The audit separately reconstructs the needed Hilbert polynomials.",
+      "bibliography_entry": {
+        "line": 1367,
+        "tex": "\\bibitem{BLP} Y.~Bilu, F.~Luca and A.~Pizarro-Madariaga, \\emph{Rational products of singular moduli}, J. Number Theory \\textbf{158} (2016), 397--410; arXiv:1410.1806v2, Tables~1 and 2. \\url{https://arxiv.org/abs/1410.1806}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C22"
+      ]
+    },
+    "BorcherdsSingularities": {
+      "apa_reference": "Borcherds, R. E. (1998). Automorphic forms with singularities on Grassmannians. Inventiones Mathematicae, 132, 491–562.",
+      "primary_url": "https://math.berkeley.edu/~reb/papers/aut/aut.pdf",
+      "doi": null,
+      "pdf_bytes": 448471,
+      "pdf_sha256": "93618b64a0c07f68a085b0b520079b1062a98ff7672159f34f77b1463e0724d2",
+      "bibkey": "BorcherdsSingularities",
+      "consulted_version": "Author-hosted preprint containing a 2018 correction remark; exact bytes pinned below, not silently identified with the 1998 typesetting.",
+      "inspection_class": "complete local cited proofs",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Borcherds1998",
+          "actual_read_scope": "Preprint Theorem13.3 and complete proof, pp.47–50, plus preceding Lemma13.2. Complete §6 setup, Lemma6.1 and Theorem6.2 with both complete proofs, pp.21–24; wall-crossing Corollary6.3 and proof pp.25–26 also read, but not used."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Borcherds1998",
+          "actual_read_scope": "Text1240–1335: tail of Lemma6.1 and complete Theorem6.2 proof;2610–2750: Theorem13.3 and complete proof."
+        }
+      ],
+      "scope_limits": "Referee read complete Lemma6.1/Theorem6.2 and Theorem13.3 proofs; root read complete theorems but only the tail of Lemma6.1. No whole-paper proof claim.",
+      "bibliography_entry": {
+        "line": 1368,
+        "tex": "\\bibitem{BorcherdsSingularities} R.~E.~Borcherds, \\emph{Automorphic forms with singularities on Grassmannians}, Invent. Math. \\textbf{132} (1998), 491--562. Section~6, Theorem~6.2, and Theorem~13.3. \\url{https://math.berkeley.edu/~reb/papers/aut/aut.pdf}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C32",
+        "C34"
+      ]
+    },
+    "Clark": {
+      "apa_reference": "Clark, P. L. (2007). Galois groups via Atkin–Lehner twists. Proceedings of the American Mathematical Society, 135(3), 617–624.",
+      "primary_url": "https://arxiv.org/pdf/math/0506490v3",
+      "doi": "10.1090/S0002-9939-06-08493-0",
+      "pdf_bytes": 155094,
+      "pdf_sha256": "46a1fbdd486cc3baf7c1ee861e03a8f369a90ad97c294a12f5ffbad32b1f69ee",
+      "bibkey": "Clark",
+      "consulted_version": "arXiv:math/0506490v3, preprint pp.1–3. Published metadata verified; publisher PDF inaccessible and not treated as inspected.",
+      "inspection_class": "complete local cited proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Clark2007v3",
+          "actual_read_scope": "Preprint pp.1–3, including complete Theorem3 and Proposition5 proofs. Page3 visually inspected."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Clark2007v3",
+          "actual_read_scope": "Text1–190: complete preprint pp1–3, Theorem3 and Proposition5 proofs, beginning of examples."
+        }
+      ],
+      "scope_limits": "Proposition5 and Theorem3 proofs were read. The Q_p versus Q_17 subscript error is verified only in v3. Prior quartic and local obstruction are credited without attributing the new bounded classification to Clark.",
+      "bibliography_entry": {
+        "line": 1369,
+        "tex": "\\bibitem{Clark} P.~L.~Clark, \\emph{Galois groups via Atkin--Lehner twists}, Proc. Amer. Math. Soc. \\textbf{135} (2007), 617--624. Proposition~5; exact preprint arXiv:math/0506490v3, p.~3. \\url{https://doi.org/10.1090/S0002-9939-06-08493-0}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C09"
+      ]
+    },
+    "CN": {
+      "apa_reference": "Conway, J. H., & Norton, S. P. (1979). Monstrous moonshine. Bulletin of the London Mathematical Society, 11(3), 308–339.",
+      "primary_url": "https://web.archive.org/web/20231201190946if_/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&rep=rep1&type=pdf",
+      "doi": "10.1112/blms/11.3.308",
+      "pdf_bytes": 1887248,
+      "pdf_sha256": "e3cdd1ef96a5c7697759806cd1b3f9454944cbd8a2bdd2a9e27ec3795aca3cc6",
+      "bibkey": "CN",
+      "consulted_version": "Original 32-page scan, reconstructed from public archived CiteSeer bytes; all three Table 2 pages visually inspected.",
+      "inspection_class": "normalization definitions and complete cited table",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "cn1979",
+          "actual_read_scope": "§2 pp.309–310; complete §§3–4 pp.311–312; §5 p.313; §11 table explanation pp.322–323; full Table2 pp.327–329 read as text and all three pages visually inspected; Table2a p.330 also read."
+        }
+      ],
+      "scope_limits": "Normalization and complete table checked. This historical paper formulates moonshine conjectures; the cited use is identification and normalization, not a proof of all moonshine.",
+      "bibliography_entry": {
+        "line": 1370,
+        "tex": "\\bibitem{CN} J.~H.~Conway and S.~P.~Norton, \\emph{Monstrous moonshine}, Bull. London Math. Soc. \\textbf{11} (1979), 308--339, Table~2. \\url{https://doi.org/10.1112/blms/11.3.308}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C02"
+      ]
+    },
+    "CMS": {
+      "apa_reference": "Cox, D., McKay, J., & Stevenhagen, P. (2004). Principal moduli and class fields. Bulletin of the London Mathematical Society, 36(1), 3–12.",
+      "primary_url": "https://arxiv.org/pdf/math/0311202",
+      "doi": "10.1112/S0024609303002583",
+      "pdf_bytes": 186831,
+      "pdf_sha256": "3a42d0ddcbb00c7703537472542150a0b0e9b7b054f545ef97a6dd3ba5d90885",
+      "bibkey": "CMS",
+      "consulted_version": "arXiv:math/0311202v1, preprint pp.1–12; published metadata BLMS36(1)(2004),3–12.",
+      "inspection_class": "complete local cited proofs",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "cms2004",
+          "actual_read_scope": "arXiv:math/0311202v1, pp.1–11: Theorem1.1 and Corollary1.2 statements; all preparatory lemmas; complete theorem proof; complete corollary proof. Initial level71 example on p.12 also read."
+        }
+      ],
+      "scope_limits": "Complete Theorem1.1/Corollary1.2 local proofs read. Class-field generation concerns Fricke fixed cycles; it is not asserted for arbitrary horizontal class products.",
+      "bibliography_entry": {
+        "line": 1371,
+        "tex": "\\bibitem{CMS} D.~Cox, J.~McKay and P.~Stevenhagen, \\emph{Principal moduli and class fields}, Bull. London Math. Soc. \\textbf{36} (2004), 3--12, Theorem~1.1 and Corollary~1.2; arXiv:math/0311202. \\url{https://doi.org/10.1112/S0024609303002583}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C05"
+      ]
+    },
+    "DerickxStoll": {
+      "apa_reference": "Derickx, M., & Stoll, M. (2026). Prime order torsion on elliptic curves over number fields. Part I: Asymptotics (Version2). arXiv. https://doi.org/10.48550/arXiv.2505.14109",
+      "primary_url": "https://arxiv.org/pdf/2505.14109v2",
+      "doi": "10.48550/arXiv.2505.14109",
+      "pdf_bytes": 336893,
+      "pdf_sha256": "a50e22b3a96833850847e7e635df027d617d05e68ed80486312a3a2fe41048a6",
+      "bibkey": "DerickxStoll",
+      "consulted_version": "arXiv:2505.14109v2, submitted 4 November 2026 10:40:38 UTC, PDF dated 5 November 2026, 32 pages. Separate from the 27-page May 2025 author version.",
+      "inspection_class": "complete local cited proofs and table; source computations not rerun",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "DerickxStoll2026v2",
+          "actual_read_scope": "Complete §8 setup and Proposition8.1 proof p.22, all Table3 p.23 and surrounding attribution, and complete Proposition8.2 proof p.24. Table3 visually inspected. Earlier27-page author version: same local scope pp17–20, read separately; pagination not merged."
+        },
+        {
+          "reader": "/root",
+          "record": "Root message to /root/p06_arithmetic received in this citation-audit turn; version bytes in records/p06_source_final_edits.json",
+          "actual_read_scope": "Current v2 §8, Propositions8.1–8.2 and Table3 web reading completed. Earlier cached 27-page author reading is recorded separately in p06_root_source_verification.json and not used for v2 pagination."
+        }
+      ],
+      "scope_limits": "Complete local proofs of Propositions8.1–8.2 and all Table3 read in v2. The table’s 111 prime levels below10000 begin at389; the 200000 range concerns another table. Underlying Brumer computations and all111 cases were not rerun.",
+      "bibliography_entry": {
+        "line": 1372,
+        "tex": "\\bibitem{DerickxStoll} M.~Derickx and M.~Stoll, \\emph{Prime order torsion on elliptic curves over number fields. Part I: Asymptotics}, arXiv:2505.14109v2, submitted 4 November 2026; PDF dated 5 November 2026. Section~8, Propositions~8.1--8.2 and Table~3, pp.~22--24. \\url{https://arxiv.org/abs/2505.14109}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C38"
+      ]
+    },
+    "EngeSchertz": {
+      "apa_reference": "Enge, A., & Schertz, R. (2013). Singular values of multiple eta-quotients for ramified primes. LMS Journal of Computation and Mathematics, 16, 407–418.",
+      "primary_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C229311D3C3708A2CCE18FABE8EC658E/S146115701300020Xa.pdf/singular-values-of-multiple-eta-quotients-for-ramified-primes.pdf",
+      "doi": "10.1112/S146115701300020X",
+      "pdf_bytes": 315492,
+      "pdf_sha256": "82440bbd96b307ee2af90410cb9f9876c35f575afc46e708042d24d01f14f2e2",
+      "bibkey": "EngeSchertz",
+      "consulted_version": "Published LMS JCM16 (2013) PDF, printed pp.416–417.",
+      "inspection_class": "complete local cited proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "enge_schertz2013",
+          "actual_read_scope": "§4, Theorem9 and its complete proof, printed pp.416–417."
+        }
+      ],
+      "scope_limits": "Theorem9 and its complete proof read; application checks a nonprincipal ramified norm-N ideal and the relevant conductor conditions.",
+      "bibliography_entry": {
+        "line": 1373,
+        "tex": "\\bibitem{EngeSchertz} A. Enge and R. Schertz, Singular values of multiple eta-quotients for ramified primes, \\emph{LMS J. Comput. Math.} 16 (2013), 407--418, Section~4, Theorem~9."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C24"
+      ]
+    },
+    "EngeSutherland": {
+      "apa_reference": "Enge, A., & Sutherland, A. V. (2010). Class invariants by the CRT method. In Algorithmic Number Theory (LNCS6197, pp.142–156). Springer.",
+      "primary_url": "https://arxiv.org/pdf/1001.3394v2",
+      "doi": "10.1007/978-3-642-14518-6_14",
+      "pdf_bytes": 230046,
+      "pdf_sha256": "95ab23e1c7faed8191a6cc0868070faa0af9566bbf3c68b5632e1d14f085b3c0",
+      "bibkey": "EngeSutherland",
+      "consulted_version": "arXiv:1001.3394v2, preprint pp.5–8; ANTS IX/LNCS6197 (2010) metadata.",
+      "inspection_class": "complete cited subsection and local proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "enge_sutherland2010",
+          "actual_read_scope": "arXiv:1001.3394v2, complete §§3–4.1, pp.5–8, including Lemma2 and full proof."
+        }
+      ],
+      "scope_limits": "Complete §§3–4.1 including Lemma2 proof read; used for the class-group quotient/repeated-root phenomenon, not as the new example’s sole computation.",
+      "bibliography_entry": {
+        "line": 1374,
+        "tex": "\\bibitem{EngeSutherland} A. Enge and A. V. Sutherland, Class invariants by the CRT method, \\emph{Algorithmic Number Theory}, ANTS IX, LNCS 6197 (2010), 142--156, Sections~3--4.1."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C25"
+      ]
+    },
+    "FisherQuartic": {
+      "apa_reference": "Fisher, T. (2022). On binary quartics and the Cassels–Tate pairing. Research in Number Theory, 8, Article 74.",
+      "primary_url": "https://antsmath.org/ANTSXV/papers/ANTS-XV_fisher.pdf",
+      "doi": "10.1007/s40993-022-00376-z",
+      "pdf_bytes": 336667,
+      "pdf_sha256": "c1cc7f14eff42828765d7e5e0621b3d445198be48f9a589592d0bd9683f76a69",
+      "bibkey": "FisherQuartic",
+      "consulted_version": "15-page author version dated 1 August 2022.",
+      "inspection_class": "formula, definitions and complete adjacent lemma proof",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Introduction; all §2, pp.2–3, including equation (2), invariant definitions, and Lemma 2.1 with complete proof."
+        }
+      ],
+      "scope_limits": "The Jacobian formula and locally soluble quartic interpretation do not calculate a Selmer group or Sha order. The manuscript covariant has a separate exact proof.",
+      "bibliography_entry": {
+        "line": 1375,
+        "tex": "\\bibitem{FisherQuartic} T.~Fisher, \\emph{On binary quartics and the Cassels--Tate pairing}, Res. Number Theory \\textbf{8} (2022), article~74. Section~2, equation~(2) and Lemma~2.1; author version dated 1 August 2022, pp.~2--3. \\url{https://doi.org/10.1007/s40993-022-00376-z}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C37"
+      ]
+    },
+    "GalbraithEquations": {
+      "apa_reference": "Galbraith, S. D. (1996). Equations for modular curves [Doctoral thesis, University of Oxford].",
+      "primary_url": "https://www.math.auckland.ac.nz/~sgal018/thesis.pdf",
+      "doi": null,
+      "pdf_bytes": 571880,
+      "pdf_sha256": "d462ac060bd723c273466412ed51170753b427b31eddaaaec59573520a330743",
+      "bibkey": "GalbraithEquations",
+      "consulted_version": "Original Oxford DPhil thesis (1996), complete Chapter 4, printed pp.38–46.",
+      "inspection_class": "complete chapter with constructions and proofs",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "galbraith1996",
+          "actual_read_scope": "Complete Chapter4, printed pp.38–46 (PDF44–52): §§4.1–4.5, both model tables and all construction/proof text."
+        }
+      ],
+      "scope_limits": "Entire Chapter4 read, including local constructions/proofs and both tables. Previously known models are explicitly credited.",
+      "bibliography_entry": {
+        "line": 1376,
+        "tex": "\\bibitem{GalbraithEquations} S. D. Galbraith, \\emph{Equations for Modular Curves}, D.Phil. thesis, University of Oxford (1996), Ch.~4, especially Sections~4.1--4.4 and Tables~3--4."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C07",
+        "C18"
+      ]
+    },
+    "Galbraith": {
+      "apa_reference": "Galbraith, S. D. (2002). Rational points on X_0^+(N) and quadratic Q-curves. Journal de Théorie des Nombres de Bordeaux, 14(1), 205–219.",
+      "primary_url": "https://jtnb.centre-mersenne.org/article/JTNB_2002__14_1_205_0.pdf",
+      "doi": "10.5802/jtnb.354",
+      "pdf_bytes": 1613455,
+      "pdf_sha256": "c0f93abd6357571a68f4db9dc2ff1f4ca86abaf26d04ce11a08a50892794840d",
+      "bibkey": "Galbraith",
+      "consulted_version": "Published JTNB14(1) (2002), printed pp.208–212.",
+      "inspection_class": "mixed: theorem statement/referenced proof and complete proposition proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "galbraith2002",
+          "actual_read_scope": "Printed pp.208–212, complete §§3–5 through Proposition8, including Theorem1 and its local proof explanation and Proposition8 and complete proof; references also read."
+        }
+      ],
+      "scope_limits": "Theorem1 statement/local explanation and Proposition8 complete proof read; Theorem1 itself refers to earlier work, whose full proof is not newly claimed read. The target supplies its endpoint argument.",
+      "bibliography_entry": {
+        "line": 1377,
+        "tex": "\\bibitem{Galbraith} S.~D.~Galbraith, \\emph{Rational points on $X_0^+(N)$ and quadratic $\\Q$-curves}, J. Th\\'eor. Nombres Bordeaux \\textbf{14} (2002), 205--219, Theorem~1, p.~210; Proposition~8, p.~212. \\url{https://doi.org/10.5802/jtnb.354}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C04"
+      ]
+    },
+    "Gonzalez": {
+      "apa_reference": "González Rovira, J. (1991). Equations of hyperelliptic modular curves. Annales de l’Institut Fourier,41(4),779–795.",
+      "primary_url": "https://www.numdam.org/article/AIF_1991__41_4_779_0.pdf",
+      "doi": "10.5802/aif.1273",
+      "pdf_bytes": 1250504,
+      "pdf_sha256": "40d909d1a8baddbfb8f7aa757fa59746f058506142e5fc6d44c5456a94cad034",
+      "metadata_primary_url": "https://www.numdam.org/item/AIF_1991__41_4_779_0/",
+      "bibkey": "Gonzalez",
+      "consulted_version": "Published Annales de l’Institut Fourier41(4) (1991), printed pp.787–794; DOI independently checked on Numdam.",
+      "inspection_class": "complete local construction proofs, visual table check and independent computation",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "GonzalezRovira1991",
+          "actual_read_scope": "Complete §§3–4.3, printedpp787–791, including Propositions4–8 and their local proofs; all displayed tables printedpp792–794. Visually inspected pp789–791 and794, resolving the exact eta transformation, the N=37 heading misread by OCR, and the printed minus sign in the level31 row. No whole-paper read claimed."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_source_final_edits.json",
+          "actual_read_scope": "Complete §§3–4.3 printed pp.787–791; p.794 visually inspected; complete independent GP program and isolated receipt read."
+        }
+      ],
+      "scope_limits": "Complete §§3–4.3 local proofs and all tables read by referee; root read §§3–4.3 and visually p.794. The minus sign in the level31 row is a verified source-table error; an independent eta trace and an adverse translation control reject it. No change to the correct target polynomial is needed.",
+      "bibliography_entry": {
+        "line": 1378,
+        "tex": "\\bibitem{Gonzalez} J.~Gonz\\'alez Rovira, \\emph{Equations of hyperelliptic modular curves}, Ann. Inst. Fourier \\textbf{41} (1991), 779--795. Sections~3--4.3 and the table on p.~794. \\url{https://doi.org/10.5802/aif.1273}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C17",
+        "C20"
+      ]
+    },
+    "GKZ": {
+      "apa_reference": "Gross, B., Kohnen, W., & Zagier, D. (1987). Heegner points and derivatives of L-series. II. Mathematische Annalen, 278, 497–562.",
+      "primary_url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01458081/fulltext.pdf",
+      "doi": "10.1007/BF01458081",
+      "pdf_bytes": 3079122,
+      "pdf_sha256": "81f70261d4a2d1904bf86a6a960627f06378c0af19340e1c2d5838a329565b48",
+      "bibkey": "GKZ",
+      "consulted_version": "Original journal scan, Mathematische Annalen278 (1987),497–562, author-hosted.",
+      "inspection_class": "complete local cited proposition proof",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "gkz1987",
+          "actual_read_scope": "Printed pp.527–536 (ChapterIII assumptions, construction, Fourier coefficient Propositions1–2 and whole proofs; Proposition2 p.531 visually inspected); pp.537–538 supplementary calculation; ChapterIV §§1–3 pp.542–546, including Green-function Propositions1–2 and whole proofs."
+        }
+      ],
+      "scope_limits": "Complete cited ChapterIII Proposition2 proof and the surrounding local constructions, plus the inspected ChapterIV Green-function proofs. No full66-page read claimed; coprime fundamental horizontal hypotheses remain explicit.",
+      "bibliography_entry": {
+        "line": 1379,
+        "tex": "\\bibitem{GKZ} B.~H.~Gross, W.~Kohnen and D.~Zagier, \\emph{Heegner points and derivatives of $L$-series.~II}, Math. Ann. \\textbf{278} (1987), 497--562. Chapter~III, Proposition~2, p.~531. \\url{https://doi.org/10.1007/BF01458081}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C12"
+      ]
+    },
+    "GZ": {
+      "apa_reference": "Gross, B. H., & Zagier, D. B. (1986). Heegner points and derivatives of L-series. Inventiones Mathematicae, 84, 225–320.",
+      "primary_url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01388809/fulltext.pdf",
+      "doi": "10.1007/BF01388809",
+      "pdf_bytes": 4395679,
+      "pdf_sha256": "8afee839cdc0e2056c6dcbe348e39c0a6aa27344125d8c3b80dd735f2e6d9521",
+      "bibkey": "GZ",
+      "consulted_version": "96-page original journal scan, author-hosted.",
+      "inspection_class": "mixed: height statement/local deduction; complete local corollary proof; long height proof not fully read",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "I.3–I.6, printed pp.227–230, including I.6.3 and all hypotheses; p.230 visually inspected. All V.1, pp.306–309, including the deduction of I.6.3 from I.6.1 and Corollaries V.1.1–V.1.3 with their local proofs."
+        }
+      ],
+      "scope_limits": "The long proof of the height formula I.6.1 is not reread in full. An auxiliary negative odd fundamental Heegner discriminant, coprime to the twist conductor and square modulo 4N, is distinct from the manuscript twist parameter. Nonzero height alone is not a rank upper bound or a full-Sha theorem.",
+      "bibliography_entry": {
+        "line": 1380,
+        "tex": "\\bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, \\emph{Heegner points and derivatives of $L$-series}, Invent. Math. \\textbf{84} (1986), 225--320, Theorem~I.6.3. \\url{https://doi.org/10.1007/BF01388809}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C42",
+        "C43"
+      ]
+    },
+    "HSY": {
+      "apa_reference": "Huber, T., Schultz, D., & Ye, D. (2023). Ramanujan–Sato series for 1/π. Acta Arithmetica, 207(2), 121–160.",
+      "primary_url": "https://web.archive.org/web/20240524043733if_/https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=1365&context=mss_fac",
+      "doi": "10.4064/aa220621-19-12",
+      "pdf_bytes": 741492,
+      "pdf_sha256": "12ab95e5c2cb878588a9d91567fda8b30a18c31bb85914c3ed0899a668a0adf7",
+      "bibkey": "HSY",
+      "consulted_version": "Institutional online-first 40-page PDF; article-relative pp.23–24 and36–38, not journal pp.23–38; published Acta Arith207(2)(2023),121–160 metadata.",
+      "inspection_class": "complete local cited theorem proof and tables; upstream proof inputs partly read",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "hsy2023",
+          "actual_read_scope": "Institutional online-first PDF: complete introduction pp.1–3; Proposition3.3 and adjacent classification statement p.16; Proposition3.4 statement/initial setup p.17; complete Theorem3.10 and proof plus Remark3.11 pp.23–24; beginning of §4 and relevant normalization formulas/Table3 pp.25–26; full Tables6–7 pp.36–38; complete reference list pp.38–40. All three pages of Tables6–7 (printed pp.36–38) visually inspected."
+        }
+      ],
+      "scope_limits": "Complete Theorem3.10 proof and every relevant table entry read. Earlier Proposition3.4 was read only as statement/setup; no full proof of all upstream inputs claimed. The 17 rational level11/17 entries are already prior.",
+      "bibliography_entry": {
+        "line": 1381,
+        "tex": "\\bibitem{HSY} T.~Huber, D.~Schultz and D.~Ye, \\emph{Ramanujan--Sato series for $1/\\pi$}, Acta Arith. \\textbf{207} (2023), 121--160. Theorem~3.10, Tables~6--7. \\url{https://doi.org/10.4064/aa220621-19-12}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C06",
+        "C23"
+      ]
+    },
+    "JKKHecke": {
+      "apa_reference": "Jeon, D., Kang, S.-Y., & Kim, C. H. (2023). Hecke equivariance of generalized Borcherds products of type O(2,1). Journal of Mathematical Analysis and Applications, 527, 127386.",
+      "primary_url": "https://arxiv.org/pdf/2208.03924v2",
+      "doi": "10.1016/j.jmaa.2023.127386",
+      "pdf_bytes": 208313,
+      "pdf_sha256": "99471bb7084023f30c2e829b8557563a23ac529c8bcc30a5b0e56c49a071e272",
+      "bibkey": "JKKHecke",
+      "consulted_version": "Exact argument read in arXiv:2208.03924v2. Publication metadata JMAA527 (2023),127386 separately verified.",
+      "inspection_class": "complete local cited proof",
+      "readings": [
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "JeonKangKim2023v2",
+          "actual_read_scope": "Text250–455: equation(3.1), all operator hypotheses and complete Theorem3.1 product proof."
+        }
+      ],
+      "scope_limits": "Complete Theorem3.1 product proof, equation3.1 and all operator hypotheses read in v2. Its prime condition is l∤N and includes l=2 at odd level.",
+      "bibliography_entry": {
+        "line": 1382,
+        "tex": "\\bibitem{JKKHecke} D.~Jeon, S.-Y.~Kang and C.~H.~Kim, \\emph{Hecke equivariance of generalized Borcherds products of type $O(2,1)$}, J. Math. Anal. Appl. \\textbf{527} (2023), article~127386. Section~3, equation~(3.1) and Theorem~3.1 of arXiv:2208.03924v2. \\url{https://doi.org/10.1016/j.jmaa.2023.127386}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C36"
+      ]
+    },
+    "KS": {
+      "apa_reference": "Keller, T., & Stoll, M. (2025). Complete verification of strong BSD for many modular abelian surfaces over Q. Forum of Mathematics, Sigma, 13, e20, 1–82.",
+      "primary_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8154162660F5F225C45787570719D85D/S2050509424001336a.pdf/complete-verification-of-strong-bsd-for-many-modular-abelian-surfaces-over-dollarmathbf-qdollar.pdf",
+      "doi": "10.1017/fms.2024.133",
+      "pdf_bytes": 1117297,
+      "pdf_sha256": "f690494756fb50d4f1cdd940b6f4ac4abe7773c6507c533d78614947fa150391",
+      "earlier_copy": {
+        "url": "https://www.mathe2.uni-bayreuth.de/stoll/papers/FiniteSupport.pdf",
+        "bytes": 1239524,
+        "sha256": "dc51418f4f3fb3d48f6eeb9ad3e8293ab4871e0afc777550cfea6b6d1810660b"
+      },
+      "bibkey": "KS",
+      "consulted_version": "Published 82-page article, online 30 January 2025; distinct from the 102-page author version of 15 December 2023.",
+      "inspection_class": "complete cited survey subsection; not a new proof of Euler-system theorems",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "All published §1.2, pp.4–5; p.4 visually inspected. Published Theorem 3.14 and complete short proof, p.42. Published Theorem 5.7 statement, p.59, only. The older 2023 version was read in all §1.2 pp.5–6, all §3.7 pp.51–53 including Theorem 3.7.1 proof and Corollary 3.7.2, and Theorem 5.2.3 with complete proof pp.72–73."
+        }
+      ],
+      "scope_limits": "The rank-zero/rank-one summary is for absolutely simple factors with real multiplication. It does not replace the broader GL2-type argument. No strong BSD order computation is imported. The complete proof reading for old Theorem 5.2.3 is not relabelled as a reading of published Theorem 5.7.",
+      "bibliography_entry": {
+        "line": 1383,
+        "tex": "\\bibitem{KS} T.~Keller and M.~Stoll, \\emph{Complete verification of strong BSD for many modular abelian surfaces over $\\Q$}, Forum Math. Sigma \\textbf{13} (2025), e20, 1--82. Section~1.2, pp.~4--5. \\url{https://doi.org/10.1017/fms.2024.133}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C45"
+      ]
+    },
+    "KimProducts": {
+      "apa_reference": "Kim, C. H. (2006). Traces of singular values and Borcherds products. Bulletin of the London Mathematical Society, 38, 730–740.",
+      "primary_url": "https://arxiv.org/pdf/math/0305183v2",
+      "doi": null,
+      "pdf_bytes": 258804,
+      "pdf_sha256": "4d0d324db400c7db4a4d42d7a62515e8615f31ba1d3102bb3c0a3c1340e8a5d3",
+      "bibkey": "KimProducts",
+      "consulted_version": "arXiv:math/0305183v2; cited theorem/equation numbers belong to that preprint.",
+      "inspection_class": "complete local cited proof and product derivation",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Kim2006v2",
+          "actual_read_scope": "arXiv v2: scalar/vector conversion p.7; Theorem3.3 and complete derivation of equations(14)–(16), pp.10–11; Example3.4 p.12."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Kim2006v2",
+          "actual_read_scope": "Text lines110–600: definitions, complete scalar/vector conversion for odd p and p=2, Theorem3.3 and the full equations(14)–(16) argument, Example3.4."
+        }
+      ],
+      "scope_limits": "Theorem3.3 and complete equations14–16 derivation read. Stabilizers belong to Γ0(p); the scalar/vector conversion and self-opposite components are retained. The class product has no additional square.",
+      "bibliography_entry": {
+        "line": 1384,
+        "tex": "\\bibitem{KimProducts} C.~H.~Kim, \\emph{Traces of singular values and Borcherds products}, Bull. London Math. Soc. \\textbf{38} (2006), 730--740. Section~3, Theorem~3.3 and equation~(15) of the cited preprint version. \\url{https://arxiv.org/abs/math/0305183v2}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C27"
+      ]
+    },
+    "KL": {
+      "apa_reference": "Kolyvagin, V. A., & Logachev, D. Yu. (1990). Finiteness of the Shafarevich–Tate group and the group of rational points for some modular abelian varieties. Leningrad Mathematical Journal, 1, 1229–1253. Russian original: Algebra i Analiz, 1(5), 171–196 (1989).",
+      "primary_url": "https://www.mathnet.ru/eng/aa47",
+      "doi": null,
+      "pdf_bytes": null,
+      "pdf_sha256": null,
+      "web_receipt_sha256": "63a5860968e27c64df3257523fb8cdc6d5a76356f94aad8796c20f96e75eb235",
+      "bibkey": "KL",
+      "consulted_version": "Russian original, primary Math-Net PDF viewed through web extraction; English publication metadata separately identified.",
+      "inspection_class": "theorem statements and proof outline; full proof not read",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Russian original §§0–1, pp.171–177, including Theorems 0.3, 1.3.2 and 1.3.3 and the proof outline; relevant §2.1 passage, pp.178–179."
+        }
+      ],
+      "scope_limits": "Full 26-page proof not read. This original supplies the stated rank-zero/nonzero-central-value use, not an unrestricted printed rank-one theorem. No downloaded PDF hash is claimed.",
+      "bibliography_entry": {
+        "line": 1385,
+        "tex": "\\bibitem{KL} V. A. Kolyvagin and D. Yu. Logachev,\n\\emph{Finiteness of the Shafarevich--Tate group and the group of\nrational points for some modular abelian varieties},\nLeningrad Math. J. \\textbf{1} (1990), 1229--1253;\nRussian original, Algebra i Analiz \\textbf{1} (1989), 171--196.\n\\url{https://www.mathnet.ru/eng/aa47}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C40"
+      ]
+    },
+    "KudlaYang": {
+      "apa_reference": "Kudla, S. S., & Yang, T. (2010). Eisenstein series for SL(2). Science China Mathematics, 53, 2275–2316.",
+      "primary_url": "https://people.math.wisc.edu/~tonghaiyang/EisensteinFinal2010.pdf",
+      "doi": "10.1007/s11425-010-4097-1",
+      "pdf_bytes": 342374,
+      "pdf_sha256": "5644756ed67d94ad6059d3d4f864228a8d6ce1f242b7ad373b84b0f29dd60227",
+      "bibkey": "KudlaYang",
+      "consulted_version": "Author final EisensteinFinal2010.pdf; cited published Theorem7.2, p.2305.",
+      "inspection_class": "complete local cited theorem derivation",
+      "readings": [
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "KudlaYang2010",
+          "actual_read_scope": "Text2200–2380: §7 setup, Proposition7.1 and complete local derivation/Theorem7.2, including the even-discriminant cases."
+        }
+      ],
+      "scope_limits": "Complete local Theorem7.2 derivation plus §7 setup/Proposition7.1 read. Even fundamental discriminants and v_q(mD), not v_q(m), are included; the complete paper is not claimed read.",
+      "bibliography_entry": {
+        "line": 1391,
+        "tex": "\\bibitem{KudlaYang} S.~S.~Kudla and T.~Yang, \\emph{Eisenstein series for $SL(2)$}, Sci. China Math. \\textbf{53} (2010), 2275--2316, Theorem~7.2, p.~2305. \\href{https://doi.org/10.1007/s11425-010-4097-1}{doi:10.1007/s11425-010-4097-1}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C30"
+      ]
+    },
+    "LauterViray": {
+      "apa_reference": "Lauter, K., & Viray, B. (2015). On singular moduli for arbitrary discriminants. International Mathematics Research Notices, 2015, 9206–9250.",
+      "primary_url": "https://sites.math.washington.edu/~bviray/papers/LV_SingularModuliArbitraryDiscriminants.pdf",
+      "doi": "10.1093/imrn/rnu223",
+      "pdf_bytes": 522975,
+      "pdf_sha256": "5af77dea819ca01e14210af39affe659032f85ed73762d4c6649789e5837bf1b",
+      "bibkey": "LauterViray",
+      "consulted_version": "Viray-author-hosted PDF of On singular moduli for arbitrary discriminants; publication IMRN2015,9206–9250.",
+      "inspection_class": "theorem statements for contextual comparison; adjacent lemma proof complete",
+      "readings": [
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "LauterViray2015",
+          "actual_read_scope": "Text1–190: Theorems1.1/1.5 and zero-index terms;630–685 complete Lemma3.1 proof and connection to3.6;1690–1760 Proposition8.1 and substantial opening proof."
+        }
+      ],
+      "scope_limits": "Theorems1.1/1.5 statements and zero-index terms read, complete Lemma3.1 proof read; only the opening of Proposition8.1 proof read. This is prior level-one scope, not a source for the full Fricke specialization.",
+      "bibliography_entry": {
+        "line": 1392,
+        "tex": "\\bibitem{LauterViray} K.~Lauter and B.~Viray, \\emph{On singular moduli for arbitrary discriminants}, Int. Math. Res. Not. IMRN \\textbf{2015} (2015), 9206--9250. Theorems~1.1 and~1.5; Lemma~3.1. \\url{https://doi.org/10.1093/imrn/rnu223}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C16"
+      ]
+    },
+    "Mazur": {
+      "apa_reference": "Mazur, B., with an appendix by Goldfeld, D. (1978). Rational isogenies of prime degree. Inventiones Mathematicae, 44, 129–162.",
+      "primary_url": "https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf",
+      "doi": "10.1007/BF01390348",
+      "pdf_bytes": 1789871,
+      "pdf_sha256": "f3da9ef0d3d184225c4799951897be7b90d8b25050c5d508b69aeff70fd2ead3",
+      "bibkey": "Mazur",
+      "consulted_version": "Original journal copy.",
+      "inspection_class": "cited classification statement; full classification proof not read",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Theorem 1 and surrounding statement, printed pp.129–130; specialization lemma and explanation in §1(c), p.135."
+        }
+      ],
+      "scope_limits": "The isogeny classification proof was not reread. The specialization statement includes the good-prime primary torsion when e<q−1; over Q this is used only at odd good q.",
+      "bibliography_entry": {
+        "line": 1393,
+        "tex": "\\bibitem{Mazur} B.~Mazur, with an appendix by D.~Goldfeld, \\emph{Rational isogenies of prime degree}, Invent. Math. \\textbf{44} (1978), 129--162. Theorem~1, pp.~129--130; Specialization Lemma, Section~1(c), p.~135. \\url{https://doi.org/10.1007/BF01390348}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C46"
+      ]
+    },
+    "Nekovar": {
+      "apa_reference": "Nekovář, J. (2007). The Euler system method for CM points on Shimura curves. In D. Burns, K. Buzzard, & J. Nekovář (Eds.), L-functions and Galois representations (pp.471–547). Cambridge University Press.",
+      "primary_url": "https://webusers.imj-prg.fr/~jan.nekovar/pu/euler.pdf",
+      "doi": "10.1017/CBO9780511721267.014",
+      "pdf_bytes": 475343,
+      "pdf_sha256": "05c8debf4783f4604afe71a0b4367554ac62d52a6a462daa5e2e8c2ed6bfd26a",
+      "bibkey": "Nekovar",
+      "consulted_version": "53-page author version of the 2007 Cambridge chapter; author p.19 for Theorem3.2, §§3.1–3.6 pp.18–22, §7 pp.43–51.",
+      "inspection_class": "statement, proof outline and full final Euler-system theorem proof; construction inputs partly read",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Nekovar2007",
+          "actual_read_scope": "Introduction p.1; complete §§3.1–3.6 pp18–22, including Theorem3.2 p.19, full-prime finiteness criterion(3.5.1–2), and proof outline; complete §7 pp43–51, including both cases of the full proof of Theorem7.3 and its implication to Theorem3.2. Supporting Euler-system construction §§4–6 not fully reread; no whole-article read claimed."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Nekovar2007",
+          "actual_read_scope": "Web PDF introduction and complete §§3.1–3.5, Theorem3.2, setup, nonCM reformulation and p-power support conditions."
+        },
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md, §5",
+          "actual_read_scope": "Entire introduction p.1; §§3.1–3.5 author pp.18–20; §§7.3–7.4 p.45; openings of §§3.6/7.5 for context. No claim to have read the full supporting Euler-system proof."
+        }
+      ],
+      "scope_limits": "Theorem3.2 statement, setup, proof outline and full Theorem7.3 proof read by referee; supporting Euler-system construction §§4–6 not fully reread. Non-torsion CM component and condition (?) are essential. Analytic rank is supplied separately by auxiliary nonvanishing and Gross–Zagier, then descent/isogeny gives Q conclusions.",
+      "bibliography_entry": {
+        "line": 1394,
+        "tex": "\\bibitem{Nekovar} J.~Nekov\\'a\\v{r}, \\emph{The Euler system method for CM points on Shimura curves}, in D.~Burns, K.~Buzzard and J.~Nekov\\'a\\v{r} (eds.), \\emph{L-functions and Galois representations}, London Math. Soc. Lecture Note Ser.~320, Cambridge University Press (2007), 471--547. Theorem~3.2 and Section~7 of the author version. \\url{https://doi.org/10.1017/CBO9780511721267.014}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C44"
+      ]
+    },
+    "Ogg": {
+      "apa_reference": "Ogg, A. P. (1974). Hyperelliptic modular curves. Bulletin de la Société Mathématique de France, 102, 449–462.",
+      "primary_url": "https://www.numdam.org/article/BSMF_1974__102__449_0.pdf",
+      "doi": "10.24033/bsmf.1789",
+      "pdf_bytes": 1358295,
+      "pdf_sha256": "65054846e8df80fff503c5c1d7fde22ee35f6fc9899bd2d951249e0ed01ad5f6",
+      "bibkey": "Ogg",
+      "consulted_version": "Original Numdam journal scan, BSMF102 (1974),449–462.",
+      "inspection_class": "whole paper, including cited proofs",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "ogg1974",
+          "actual_read_scope": "Whole paper, printed pp.449–462, including Theorem2 p.451, Riemann–Hurwitz argument pp.452–453, fixed-point formula pp.454–455, and remaining proofs through p.462."
+        }
+      ],
+      "scope_limits": "Whole paper read by referee, including complete Theorem2 and fixed-point calculation. The target p=2 exceptional discriminant is retained.",
+      "bibliography_entry": {
+        "line": 1395,
+        "tex": "\\bibitem{Ogg} A.~P.~Ogg, \\emph{Hyperelliptic modular curves}, Bull. Soc. Math. France \\textbf{102} (1974), 449--462. Theorem~2, p.~451; Riemann--Hurwitz, p.~452; fixed points, p.~454. \\url{https://www.numdam.org/item/BSMF_1974__102__449_0/}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C01",
+        "C03",
+        "C21"
+      ]
+    },
+    "Ozman": {
+      "apa_reference": "Ozman, E. (2012). Points on quadratic twists of X_0(N). Acta Arithmetica, 152(4), 323–348.",
+      "primary_url": "https://www.impan.pl/shop/publication/transaction/download/product/83165",
+      "doi": "10.4064/aa152-4-1",
+      "pdf_bytes": 398074,
+      "pdf_sha256": "6cdb403ba4fadd4b4942dc4457861a27486a0bd47d4a9a4e830f2c4272f6c0c3",
+      "bibkey": "Ozman",
+      "consulted_version": "Published journal PDF; the earlier arXiv:0911.4537v2 was retrieved separately and is not the page-number source.",
+      "inspection_class": "complete cited example; local theorem statement/hypotheses only",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Theorem 1.1 with all surrounding hypotheses, pp.324–325; complete Example 6.4, pp.344–345."
+        }
+      ],
+      "scope_limits": "Theorem 1.1 part (6) in simultaneous ramification is only necessary. The example uses a rank-two Jacobian and a Mordell–Weil sieve and establishes an earlier N=23,d=17 Hasse failure. It does not prove the new finite inventories. The whole proof of Theorem 1.1 and the example software were not rerun here.",
+      "bibliography_entry": {
+        "line": 1396,
+        "tex": "\\bibitem{Ozman} E.~Ozman, \\emph{Points on quadratic twists of $X_0(N)$}, Acta Arith. \\textbf{152} (2012), 323--348. Theorem~1.1, pp.~324--325; Example~6.4, pp.~344--345; earlier machine-readable version arXiv:0911.4537v2. \\url{https://doi.org/10.4064/aa152-4-1}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C11"
+      ]
+    },
+    "Schofer": {
+      "apa_reference": "Schofer, J. (2009). Borcherds forms and generalizations of singular moduli. Journal für die reine und angewandte Mathematik, 629, 1–36.",
+      "primary_url": "https://arxiv.org/pdf/math/0603714v1",
+      "doi": null,
+      "pdf_bytes": 372403,
+      "pdf_sha256": "8efda041ca1e96b7737e215c0873b79efccf945d301807d451cccaa17e7da35c",
+      "bibkey": "Schofer",
+      "consulted_version": "arXiv:math/0603714v1; cited Theorem3.4 and Corollary3.5 use preprint pagination, not journal pagination.",
+      "inspection_class": "complete local cited proofs",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Schofer2009v1",
+          "actual_read_scope": "Preprint equation(11) pp.7–8 and Remark2.3 p.8; complete Theorem3.4 and proof pp.25–26; complete Corollary3.5 and proof pp.27–28."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Schofer2009v1",
+          "actual_read_scope": "Text470–615 complete Proposition2.6; continuous920–1625 including κ definition, Theorem2.18 and complete proof with2.19–2.21, contraction Proposition3.1, Theorem3.4 and its whole proof, Corollary3.5(i) and proof through(ii)'s start."
+        }
+      ],
+      "scope_limits": "Complete cited local proofs read. The raw pointwise regularized lift is finite on input support; the logarithm identity requires avoiding the individual divisors before taking the continuous limit after cancellation.",
+      "bibliography_entry": {
+        "line": 1397,
+        "tex": "\\bibitem{Schofer} J.~Schofer, \\emph{Borcherds forms and generalizations of singular moduli}, J. reine angew. Math. \\textbf{629} (2009), 1--36. Corollary~3.5(i) of the cited preprint version. \\url{https://arxiv.org/abs/math/0603714v1}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C29",
+        "C33"
+      ]
+    },
+    "Stein": {
+      "apa_reference": "Stein, W. (2007). Modular forms, a computational approach. Graduate Studies in Mathematics, 79. American Mathematical Society.",
+      "primary_url": "https://www.wstein.org/books/modform/modform/modular_symbols.html",
+      "doi": null,
+      "pdf_bytes": null,
+      "pdf_sha256": null,
+      "web_receipt_sha256": "63a5860968e27c64df3257523fb8cdc6d5a76356f94aad8796c20f96e75eb235",
+      "bibkey": "Stein",
+      "consulted_version": "Author Sphinx HTML v0.1, copyright 2009, corresponding to the modular-symbol chapter of the 2007 book.",
+      "inspection_class": "complete cited local derivations and pairing proof; nondegeneracy proof references only",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Complete Manin-symbol generation/relations subsection and proof; Heilbronn/condition-C_n Hecke-action subsection; cuspidal-boundary definition. Entire Pairing Modular Symbols and Modular Forms subsection: Proposition 1.38 and weight-two proof, Mellin formula, complete Hecke-compatibility proof of Theorem 1.42, Theorems 1.39/1.44 and displayed proof references, and sign-convention Remark 1.43."
+        }
+      ],
+      "scope_limits": "No whole-chapter read or new proof of nondegeneracy is claimed. Its displayed proof refers to Shokurov/Merel; those underlying papers were not read. HTML theorem numbering and book chapter numbering are not conflated. The exact Manin/star conventions were compared.",
+      "bibliography_entry": {
+        "line": 1398,
+        "tex": "\\bibitem{Stein} W. Stein, \\emph{Modular Forms, a Computational Approach}, Graduate Studies in Mathematics 79, AMS (2007), Ch.~8."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C39"
+      ]
+    },
+    "Stoll": {
+      "apa_reference": "Stoll, M. (2007). Finite descent obstructions and rational points on curves. Algebra & Number Theory, 1(4), 349–391. With errata dated 29 March 2017.",
+      "primary_url": "https://msp.org/ant/2007/1-4/ant-v1-n4-p01-p.pdf",
+      "doi": "10.2140/ant.2007.1.349",
+      "pdf_bytes": 1223952,
+      "pdf_sha256": "e132164ca56e2c1d77500856cd367f7a5b3af2b600c37f6ca0e4a188812b20ea",
+      "errata": {
+        "url": "https://msp.org/ant/2007/1-4/ant-v1-n4-x01-Errata-FiniteDescent.pdf",
+        "bytes": 178263,
+        "sha256": "db2d027212299b0ead7e6412605b95913e05c957e203f1ab988d08dbcae5d94d"
+      },
+      "bibkey": "Stoll",
+      "consulted_version": "Published article plus the complete three-page 2017 errata.",
+      "inspection_class": "complete cited corollary/proof context plus complete errata",
+      "readings": [
+        {
+          "reader": "/root/p06_arithmetic",
+          "record": "records/p06_arithmetic_sources.md",
+          "actual_read_scope": "Printed pp.374–376: Corollaries 6.2–6.3, Theorem 6.4 with proof, Corollary 6.6 with proof. Printed pp.384–385: Proposition 8.5 and Theorem 8.6 with proofs. All errata §§1–3 and typographical corrections."
+        }
+      ],
+      "scope_limits": "Corollary 6.3 uses the rank-zero/full-Sha input; the errata do not retract it. Broader finite-descent machinery is not substituted for the manuscript torsion/gap argument.",
+      "bibliography_entry": {
+        "line": 1399,
+        "tex": "\\bibitem{Stoll} M.~Stoll, \\emph{Finite descent obstructions and rational points on curves}, Algebra Number Theory \\textbf{1} (2007), 349--391. Corollaries~6.2--6.3, Theorem~6.4, Corollary~6.6, and Theorem~8.6. \\url{https://doi.org/10.2140/ant.2007.1.349}. Errata, Sections~1--3. \\url{https://msp.org/ant/2007/1-4/ant-v1-n4-x01-Errata-FiniteDescent.pdf}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C41"
+      ]
+    },
+    "Tsukazaki": {
+      "apa_reference": "Tsukazaki, K. (2013). Explicit isogenies of elliptic curves [Doctoral thesis, University of Warwick].",
+      "primary_url": "https://wrap.warwick.ac.uk/id/eprint/57568/1/WRAP_THESIS_Tsukazaki_2013.pdf",
+      "doi": null,
+      "pdf_bytes": 802874,
+      "pdf_sha256": "27ab8a69ed54ba44ffc226868530fb9a964c50a839d3069c80819532bafcf452",
+      "bibkey": "Tsukazaki",
+      "consulted_version": "Warwick PhD thesis (2013), printed Chapter5 pp.67–75 and AppendixA TablesA.1–A.13 pp.94–110 at the inspected scopes.",
+      "inspection_class": "complete local model construction and all cited tables",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "tsukazaki2013",
+          "actual_read_scope": "Complete §5.1 printed pp.67–70, including equations(5.1)–(5.3) and level11 example; §§5.2–5.3 through p.75; every page of AppendixA TablesA.1–A.10, pp.94–107. Complete Tables A.11–A.13, printed pp.108–110, including every rational point and birational formula."
+        }
+      ],
+      "scope_limits": "The inspected Chapter5 scope is §§5.1–5.3 through p.75, not a claim to have read every chapter section. Every TableA.1–A.13 page was read. Exact translations, including the four untwisted level17 points, were checked.",
+      "bibliography_entry": {
+        "line": 1400,
+        "tex": "\\bibitem{Tsukazaki} K. Tsukazaki, \\emph{Explicit isogenies of elliptic curves}, Ph.D. thesis, University of Warwick (2013), Ch.~5, (5.1)--(5.2), Appendix~A, Tables~A.1--A.10 and~A.12. \\url{https://wrap.warwick.ac.uk/id/eprint/57568/}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C08",
+        "C10",
+        "C19"
+      ]
+    },
+    "Ye": {
+      "apa_reference": "Ye, D. (2019). Gross–Zagier type CM value formulas on X_0^*(p). Journal of Number Theory, 196, 14–34.",
+      "primary_url": "https://arxiv.org/pdf/1707.09712v2",
+      "doi": "10.1016/j.jnt.2018.09.003",
+      "pdf_bytes": 232189,
+      "pdf_sha256": "394e7044af92783f4b22b1d6b5a1670640b87c7fdebe17a61c9c1e90f9e6489f",
+      "bibkey": "Ye",
+      "consulted_version": "arXiv:1707.09712v2. All source-error assertions are confined to this exact version; JNT196 (2019),14–34 is publication metadata.",
+      "inspection_class": "complete local cited derivations; exact-version statements and source errors checked",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "Ye2019v2",
+          "actual_read_scope": "Preprint pp.2–3 Theorem1.1 and minimal-class-polynomial assertion; complete §§2.1–2.2 pp.4–6, including Theorems2.4–2.5; all §3 pp.7–9, including Theorems3.2–3.3 and surrounding hypotheses; full §4.1 and Proposition4.3 proof pp.9–11; full §4.2 lattice calculation pp.11–12."
+        },
+        {
+          "reader": "/root",
+          "record": "records/p06_root_source_verification.json",
+          "record_key": "Ye2019v2",
+          "actual_read_scope": "Introduction/class-field assertion and Theorem1.1; §§2–3 used definitions, Theorems2.5/3.2/3.3 and regularization; complete Proposition4.2/4.3 proofs and §4.2 projection/gluing calculation. Truncated §3 output was reread explicitly."
+        }
+      ],
+      "scope_limits": "Complete cited lattice and Proposition4.3 local proofs read, with theorem statements/regularization in §§2–3. Extra square, ramified valuation, minimal polynomial, and off-divisor issues are pinned to v2. No unchecked error claim about the journal typesetting.",
+      "bibliography_entry": {
+        "line": 1401,
+        "tex": "\\bibitem{Ye} D.~Ye, \\emph{Gross--Zagier type CM value formulas on $X_0^*(p)$}, J. Number Theory \\textbf{196} (2019), 14--34. Exact version read: arXiv:1707.09712v2, Theorems~1.1 and 3.2, Proposition~4.3. \\url{https://arxiv.org/abs/1707.09712}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C14",
+        "C26",
+        "C28",
+        "C31"
+      ]
+    },
+    "YeFricke": {
+      "apa_reference": "Ye, D. (with an appendix by C. Qin). (2023). On a conjecture of Chen and Yui: Fricke groups. Journal of Number Theory, 253, 17–68.",
+      "primary_url": "https://qinchaomath.com/pdf/On%20a%20conjecture%20of%20Chen%20and%20Yui-Fricke%20groups.pdf",
+      "doi": "10.1016/j.jnt.2023.06.008",
+      "pdf_bytes": 632197,
+      "pdf_sha256": "42b1d394262a1fc374854c8aff927551809e31a31fad3de8c5af288e559ac615",
+      "bibkey": "YeFricke",
+      "consulted_version": "Author/publisher-format PDF of JNT253 (2023),17–68, with an appendix by C. Qin; cited page30 is the journal page.",
+      "inspection_class": "complete local cited proofs; supporting sections not fully read",
+      "readings": [
+        {
+          "reader": "/root/p06_referee",
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "record_key": "ye2023",
+          "actual_read_scope": "Printed pp.17–25 (introduction/Theorems1.3,1.9/Remark1.5); complete §2.1 pp.27–30 including Lemmas2.1–2.2 and complete local proof; complete §2.6 proof of Theorem1.3 pp.43–45; Theorem3.11 statement and hypotheses pp.57–58."
+        }
+      ],
+      "scope_limits": "Complete §2.1 local proof and §2.6 proof of Theorem1.3 read; §2.2–2.5 input proofs and Theorem3.11 proof not independently reviewed. Conductor-p ring-class cycles and coprime fundamental base hypotheses differ from the target horizontal cycles.",
+      "bibliography_entry": {
+        "line": 1402,
+        "tex": "\\bibitem{YeFricke} D.~Ye, with an appendix by C.~Qin, \\emph{On a conjecture of Chen and Yui: Fricke groups}, J. Number Theory \\textbf{253} (2023), 17--68. Theorem~1.3, Remark~1.5 and Lemma~2.2. \\url{https://doi.org/10.1016/j.jnt.2023.06.008}."
+      },
+      "verification": "verified at the stated source/version and reading scope; no stronger proof-reading claim",
+      "citation_occurrence_ids": [
+        "C13",
+        "C15"
+      ]
+    }
+  },
+  "citation_occurrences": [
+    {
+      "id": "C01",
+      "line": 32,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Ogg",
+      "locator_tex": "Theorem~2, p.~451",
+      "matched_source_locator": "Theorem2, printed p.451",
+      "use_summary": "Classification of the fifteen prime Fricke genus-zero quotients.",
+      "actual_inspection_level": "complete cited theorem proof (whole source read)",
+      "source_record": "Ogg",
+      "paragraph_sha256": "4533d9a0b1824559f82b6d4f1b095c240e0b29005aaa242cf812b26fae210f19",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C02",
+      "line": 42,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "CN",
+      "locator_tex": "Table~2",
+      "matched_source_locator": "Table2, printed pp.327–329; normalization §§2–4 pp.309–312",
+      "use_summary": "Monster class labels and q^(-1)+0+… normalization.",
+      "actual_inspection_level": "table/definition check, not a general moonshine proof",
+      "source_record": "CN",
+      "paragraph_sha256": "af11f15dc2096c26b307ebac4660cadc55f0c2e1e9ace6112aa21318276854ce",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C03",
+      "line": 42,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Ogg",
+      "locator_tex": "Theorem~2, p.~451",
+      "matched_source_locator": "Theorem2, printed p.451",
+      "use_summary": "Same classification, including the seven positive-genus hyperelliptic cases.",
+      "actual_inspection_level": "complete cited theorem proof",
+      "source_record": "Ogg",
+      "paragraph_sha256": "af11f15dc2096c26b307ebac4660cadc55f0c2e1e9ace6112aa21318276854ce",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C04",
+      "line": 61,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Galbraith",
+      "locator_tex": "pp.~210--212",
+      "matched_source_locator": "Theorem1 p.210; Proposition8 p.212; inspected §§3–5 pp.208–212",
+      "use_summary": "Rational Heegner classification by the ideal defining the cyclic isogeny.",
+      "actual_inspection_level": "Theorem1 statement/local explanation; complete Proposition8 proof",
+      "source_record": "Galbraith",
+      "paragraph_sha256": "e2b14f6b83fe3878997b3d5a6c932ee4713bbf1a3104389d25a62c36582dd2b0",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C05",
+      "line": 61,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "CMS",
+      "locator_tex": "Theorem~1.1 and Corollary~1.2",
+      "matched_source_locator": "Theorem1.1 and Corollary1.2, arXiv v1 pp.1–11",
+      "use_summary": "Class fields at Fricke fixed points.",
+      "actual_inspection_level": "both complete local proofs; fixed-cycle scope",
+      "source_record": "CMS",
+      "paragraph_sha256": "e2b14f6b83fe3878997b3d5a6c932ee4713bbf1a3104389d25a62c36582dd2b0",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C06",
+      "line": 61,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "HSY",
+      "locator_tex": "Theorem~3.10, Tables~6--7",
+      "matched_source_locator": "Theorem3.10/Remark3.11, online-first pp.23–24; Tables6–7 pp.36–38",
+      "use_summary": "Existing rational/quadratic CM lists for11/17 and endpoint/resultant method.",
+      "actual_inspection_level": "complete theorem proof and every relevant table row",
+      "source_record": "HSY",
+      "paragraph_sha256": "e2b14f6b83fe3878997b3d5a6c932ee4713bbf1a3104389d25a62c36582dd2b0",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C07",
+      "line": 63,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "GalbraithEquations",
+      "locator_tex": "Ch.~4",
+      "matched_source_locator": "Chapter4, printed pp.38–46",
+      "use_summary": "Prior differential models up to coordinate translation.",
+      "actual_inspection_level": "entire chapter read",
+      "source_record": "GalbraithEquations",
+      "paragraph_sha256": "1c9c0f7b3af078fc16ea065462bc0d047c9ec9a5040c07b8ee8e068c858ada68",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C08",
+      "line": 63,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Tsukazaki",
+      "locator_tex": "Ch.~5 and App.~A",
+      "matched_source_locator": "§§5.1–5.3 pp.67–75; AppendixA TablesA.1–A.10 pp.94–107",
+      "use_summary": "Known positive-genus models up to translation.",
+      "actual_inspection_level": "relevant construction and tables read, not whole Chapter5",
+      "source_record": "Tsukazaki",
+      "paragraph_sha256": "1c9c0f7b3af078fc16ea065462bc0d047c9ec9a5040c07b8ee8e068c858ada68",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C09",
+      "line": 75,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Clark",
+      "locator_tex": "Proposition~5, preprint p.~3",
+      "matched_source_locator": "Proposition5 and proof, arXiv v3 p.3",
+      "use_summary": "Prior level17 quartic and nonsquare-unit obstruction over Q17.",
+      "actual_inspection_level": "complete local proof; v3 subscript typo separately checked",
+      "source_record": "Clark",
+      "paragraph_sha256": "d30b1ec658cd2d6f28855557d5e02f0ba4235ae4dd9e4cd0856f1612bc5cc426",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C10",
+      "line": 75,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Tsukazaki",
+      "locator_tex": "Appendix~A, Table~A.12",
+      "matched_source_locator": "AppendixA TableA.12, printed p.109",
+      "use_summary": "All four untwisted level17 rational points are prior.",
+      "actual_inspection_level": "entire table and birational formulas read",
+      "source_record": "Tsukazaki",
+      "paragraph_sha256": "d30b1ec658cd2d6f28855557d5e02f0ba4235ae4dd9e4cd0856f1612bc5cc426",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C11",
+      "line": 75,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Ozman",
+      "locator_tex": "pp.~344--345",
+      "matched_source_locator": "Example6.4, published pp.344–345",
+      "use_summary": "Earlier higher-genus Hasse failure N=23,d=17.",
+      "actual_inspection_level": "complete example read; example software not rerun",
+      "source_record": "Ozman",
+      "paragraph_sha256": "d30b1ec658cd2d6f28855557d5e02f0ba4235ae4dd9e4cd0856f1612bc5cc426",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C12",
+      "line": 236,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "GKZ",
+      "locator_tex": "Ch.~III, Proposition~2, p.~531",
+      "matched_source_locator": "ChapterIII Proposition2, printed p.531; full local proof pp.527–536",
+      "use_summary": "Prior coprime-fundamental horizontal CM factorization.",
+      "actual_inspection_level": "complete cited proposition proof and assumptions",
+      "source_record": "GKZ",
+      "paragraph_sha256": "5ed37bb2c839bfd76ab6709e30d24f9975a060139f722bc3d786f57b4387a942",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C13",
+      "line": 236,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "YeFricke",
+      "locator_tex": "Lemma~2.2, p.~30",
+      "matched_source_locator": "Lemma2.2, published p.30; §2.1 pp.27–30",
+      "use_summary": "Genus-zero Fricke specialization of the GKZ mechanism.",
+      "actual_inspection_level": "complete local lemma proof",
+      "source_record": "YeFricke",
+      "paragraph_sha256": "5ed37bb2c839bfd76ab6709e30d24f9975a060139f722bc3d786f57b4387a942",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C14",
+      "line": 236,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "Ye",
+      "locator_tex": "Theorem~1.1",
+      "matched_source_locator": "Theorem1.1, arXiv1707.09712v2 introductory pp.2–3",
+      "use_summary": "Prior small-CM formula without a coprimality restriction; target explicitly corrects its normalization.",
+      "actual_inspection_level": "statement plus relevant complete local derivations elsewhere in v2",
+      "source_record": "Ye",
+      "paragraph_sha256": "5ed37bb2c839bfd76ab6709e30d24f9975a060139f722bc3d786f57b4387a942",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C15",
+      "line": 236,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "YeFricke",
+      "locator_tex": "Theorem~1.3 and Remark~1.5",
+      "matched_source_locator": "Theorem1.3/Remark1.5, published pp.17–25; proof §2.6 pp.43–45",
+      "use_summary": "Conductor-p ring-class cycles differ from horizontal cycles.",
+      "actual_inspection_level": "complete final local proof; §§2.2–2.5 supporting inputs not fully reread",
+      "source_record": "YeFricke",
+      "paragraph_sha256": "5ed37bb2c839bfd76ab6709e30d24f9975a060139f722bc3d786f57b4387a942",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C16",
+      "line": 236,
+      "section": "Rationality on a Fricke quotient",
+      "bibkey": "LauterViray",
+      "locator_tex": "Theorems~1.1 and~1.5",
+      "matched_source_locator": "Theorems1.1 and1.5, author PDF opening; zero-index terms",
+      "use_summary": "Prior level-one nonmaximal-order/conductor phenomenon.",
+      "actual_inspection_level": "contextual theorem statements; not complete main proofs",
+      "source_record": "LauterViray",
+      "paragraph_sha256": "5ed37bb2c839bfd76ab6709e30d24f9975a060139f722bc3d786f57b4387a942",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C17",
+      "line": 271,
+      "section": "Equations over the Monster coordinate",
+      "bibkey": "Gonzalez",
+      "locator_tex": "Sections~3--4.3, pp.~787--791",
+      "matched_source_locator": "Complete §§3–4.3, printed pp.787–791",
+      "use_summary": "Known eta/modular-function model construction and cusp-pole identities.",
+      "actual_inspection_level": "complete local construction/proofs",
+      "source_record": "Gonzalez",
+      "paragraph_sha256": "e394ee226f0e233ecf18e1b98d0868a72eebba2cc0b7df799f139abd12227895",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C18",
+      "line": 372,
+      "section": "Equations over the Monster coordinate",
+      "bibkey": "GalbraithEquations",
+      "locator_tex": "Ch.~4, Sections~4.1--4.4, Tables~3--4",
+      "matched_source_locator": "Chapter4 §§4.1–4.4 and Tables3–4, printed pp.38–46",
+      "use_summary": "Triangular cusp-form ratio and derivative construction.",
+      "actual_inspection_level": "complete chapter proofs and tables",
+      "source_record": "GalbraithEquations",
+      "paragraph_sha256": "e02c455d370b9cc9ddec01d93bbd59aa4d0744ba07935fffbcc3420a330b11fd",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C19",
+      "line": 374,
+      "section": "Equations over the Monster coordinate",
+      "bibkey": "Tsukazaki",
+      "locator_tex": "Ch.~5, (5.1)--(5.2) and Appendix~A, Tables~A.1--A.10",
+      "matched_source_locator": "Chapter5 equations5.1–5.2; AppendixA TablesA.1–A.10 pp.94–107",
+      "use_summary": "Ten model translations; symmetric j-functions after translation.",
+      "actual_inspection_level": "complete relevant construction/tables; exact independent translation checks",
+      "source_record": "Tsukazaki",
+      "paragraph_sha256": "e02c455d370b9cc9ddec01d93bbd59aa4d0744ba07935fffbcc3420a330b11fd",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C20",
+      "line": 387,
+      "section": "Equations over the Monster coordinate",
+      "bibkey": "Gonzalez",
+      "locator_tex": "p.~794",
+      "matched_source_locator": "Printed p.794, level31 row; eta setup §§3–4.3",
+      "use_summary": "Printed −4t^5 is a source-table sign error; target +4 is correct.",
+      "actual_inspection_level": "visual table read; independent eta trace and adverse translation check",
+      "source_record": "Gonzalez",
+      "paragraph_sha256": "304974b91ac6504d1fed2bc90d2950afeea6a167aa7b194c3d553ecb4dc4d0a7",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C21",
+      "line": 398,
+      "section": "Equations over the Monster coordinate",
+      "bibkey": "Ogg",
+      "locator_tex": "p.~454",
+      "matched_source_locator": "Fixed-point calculation, printed pp.454–455",
+      "use_summary": "Branch discriminants and class-number multiplicities, with p=2 exception.",
+      "actual_inspection_level": "complete calculation (whole paper read)",
+      "source_record": "Ogg",
+      "paragraph_sha256": "bb11c3e6a1ce8c3535898aa1c4fc6decfda16eb14d9b7fc8a59a961ffd132e6e",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C22",
+      "line": 443,
+      "section": "A complete elimination of rational CM points",
+      "bibkey": "BLP",
+      "locator_tex": "Tables~1 and 2",
+      "matched_source_locator": "Tables1–2 and surrounding explanation, arXiv1410.1806v2 pp.1–3",
+      "use_summary": "Lists of13 class-number-one and29 class-number-two orders/polynomials.",
+      "actual_inspection_level": "complete tables and context; classification proof not independently rederived",
+      "source_record": "BLP",
+      "paragraph_sha256": "cd2c1290f3fc81575a0944337e2525eac69b1dcd7af4d28577eb118f16c3a48b",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C23",
+      "line": 465,
+      "section": "A complete elimination of rational CM points",
+      "bibkey": "HSY",
+      "locator_tex": "Theorem~3.10",
+      "matched_source_locator": "Theorem3.10 and proof, online-first pp.23–24",
+      "use_summary": "Endpoint/resultant completeness method.",
+      "actual_inspection_level": "complete local theorem proof",
+      "source_record": "HSY",
+      "paragraph_sha256": "d81a49f04994e405c0f0b2d0e995bf767fab42248892ddc7cce8715b469d6353",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C24",
+      "line": 627,
+      "section": "A complete elimination of rational CM points",
+      "bibkey": "EngeSchertz",
+      "locator_tex": "Theorem~9",
+      "matched_source_locator": "§4 Theorem9 and proof, printed pp.416–417",
+      "use_summary": "Nonprincipal ramified norm-N class acts trivially on the Fricke invariant.",
+      "actual_inspection_level": "complete local theorem proof",
+      "source_record": "EngeSchertz",
+      "paragraph_sha256": "cb4e91f8d8819e04ba11f69b8c2da75c7365a82faedc3e23b7fcbbda1805b065",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C25",
+      "line": 627,
+      "section": "A complete elimination of rational CM points",
+      "bibkey": "EngeSutherland",
+      "locator_tex": "Sections~3--4.1",
+      "matched_source_locator": "§§3–4.1, arXiv1001.3394v2 pp.5–8; Lemma2 and proof",
+      "use_summary": "Repeated Fricke roots and class-group quotient by the norm-N ideal.",
+      "actual_inspection_level": "complete cited sections and local proof",
+      "source_record": "EngeSutherland",
+      "paragraph_sha256": "cb4e91f8d8819e04ba11f69b8c2da75c7365a82faedc3e23b7fcbbda1805b065",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C26",
+      "line": 628,
+      "section": "A complete elimination of rational CM points",
+      "bibkey": "Ye",
+      "locator_tex": null,
+      "matched_source_locator": "Description following Remark1.3, arXiv1707.09712v2 p.3",
+      "use_summary": "Claim equating class product with minimal polynomial; the ramified −20 example disproves the unrestricted assertion.",
+      "actual_inspection_level": "actual source assertion read; independent counterexample; v2 only",
+      "source_record": "Ye",
+      "paragraph_sha256": "cb4e91f8d8819e04ba11f69b8c2da75c7365a82faedc3e23b7fcbbda1805b065",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C27",
+      "line": 696,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "KimProducts",
+      "locator_tex": "Section 3, Theorem 3.3 and equation (15)",
+      "matched_source_locator": "§3 Theorem3.3 and equation15; full equations14–16 argument, v2 pp.10–11",
+      "use_summary": "Correct unsquared Borcherds class product and Γ0(p) stabilizers.",
+      "actual_inspection_level": "complete product derivation; scalar/vector map and examples also read",
+      "source_record": "KimProducts",
+      "paragraph_sha256": "8174de6cadd25c9202d7352b2bd14d3b5653391ed900673b17a065e8d95c2d9f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C28",
+      "line": 730,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "Ye",
+      "locator_tex": "Section 4.2, equations (4.3)--(4.6)",
+      "matched_source_locator": "§4.2 equations4.3–4.6, v2 pp.11–12",
+      "use_summary": "Lattice projection/gluing and the r-congruence.",
+      "actual_inspection_level": "complete local calculation read",
+      "source_record": "Ye",
+      "paragraph_sha256": "9e0e36a338f1a79398f73cc057648f2a4daf71e95ce02dd80279b70788dc664f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C29",
+      "line": 739,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "Schofer",
+      "locator_tex": "Corollary 3.5(i)",
+      "matched_source_locator": "Corollary3.5(i) and proof, arXiv v1 pp.27–28",
+      "use_summary": "CM average converted to logarithm away from individual divisors.",
+      "actual_inspection_level": "complete local corollary proof; off-divisor condition retained",
+      "source_record": "Schofer",
+      "paragraph_sha256": "35df20632b79b7ffd16470b2311ad162679d682e34fd471b2c6e2bc1e6a9e5da",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C30",
+      "line": 745,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "KudlaYang",
+      "locator_tex": "Theorem 7.2, p. 2305",
+      "matched_source_locator": "Theorem7.2, published p.2305, with §7 local derivation",
+      "use_summary": "Singleton difference-set coefficients; even fundamental discriminants and ramified v_q(mD).",
+      "actual_inspection_level": "complete local theorem derivation",
+      "source_record": "KudlaYang",
+      "paragraph_sha256": "35df20632b79b7ffd16470b2311ad162679d682e34fd471b2c6e2bc1e6a9e5da",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C31",
+      "line": 770,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "Ye",
+      "locator_tex": "Theorem 2.5 and Proposition 4.3",
+      "matched_source_locator": "Theorem2.5 p.6 and Proposition4.3 proof pp.9–11, arXiv v2",
+      "use_summary": "Extra square/power-eight source normalization corrected using Kim and the explicit control.",
+      "actual_inspection_level": "statements and complete local proof compared; error claim v2 only",
+      "source_record": "Ye",
+      "paragraph_sha256": "74ad4235f4d8f4724231093139f12fcac906042c3104d65f37c9ae6e9d7b6133",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C32",
+      "line": 898,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "BorcherdsSingularities",
+      "locator_tex": "Theorem~13.3(2)",
+      "matched_source_locator": "Theorem13.3(2), author PDF pp.47–50",
+      "use_summary": "Divisor multiplicity forces zero-index cancellation at a finite nonzero value.",
+      "actual_inspection_level": "complete theorem proof and preceding Lemma13.2 read",
+      "source_record": "BorcherdsSingularities",
+      "paragraph_sha256": "7c5beb749071fffa5f19c5db41286e92cc74623044af16bbf1a09a68c36802ad",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C33",
+      "line": 906,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "Schofer",
+      "locator_tex": "Theorem 3.4",
+      "matched_source_locator": "Theorem3.4 and proof, arXiv v1 pp.25–26",
+      "use_summary": "Raw regularized lift on input support before replacing it by a logarithm.",
+      "actual_inspection_level": "complete local theorem proof",
+      "source_record": "Schofer",
+      "paragraph_sha256": "a4d9f930a8e196652a1edafff5c8ba361b0c1455a6c6a9633ddd9c920f089a2f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C34",
+      "line": 917,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "BorcherdsSingularities",
+      "locator_tex": "Section~6, Theorem~6.2",
+      "matched_source_locator": "§6 Lemma6.1 and Theorem6.2, author PDF pp.21–24",
+      "use_summary": "Local cusp-tail singularity integral.",
+      "actual_inspection_level": "complete local proof read by referee; root read complete theorem and lemma tail",
+      "source_record": "BorcherdsSingularities",
+      "paragraph_sha256": "d019db0708b0fa5ac87cf38a29a4edb4a163b0c4610f42cc704c2e413aca83cf",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C35",
+      "line": 917,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "AGHMP",
+      "locator_tex": "Proposition~5.5.1, equations~(5.14)--(5.17)",
+      "matched_source_locator": "§5.5 Proposition5.5.1, equations5.14–5.17, author pp.49–50",
+      "use_summary": "Pointwise regularization versus continuous logarithmic finite part.",
+      "actual_inspection_level": "complete local proof; global odd-discriminant hypothesis not generalized",
+      "source_record": "AGHMP",
+      "paragraph_sha256": "d019db0708b0fa5ac87cf38a29a4edb4a163b0c4610f42cc704c2e413aca83cf",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C36",
+      "line": 958,
+      "section": "A prime factorization formula for Fricke CM differences",
+      "bibkey": "JKKHecke",
+      "locator_tex": "Section 3, equation (3.1) and Theorem 3.1",
+      "matched_source_locator": "§3 equation3.1 and Theorem3.1, arXiv2208.03924v2",
+      "use_summary": "Normalized multiplicative Hecke norm, including prime2 at odd level.",
+      "actual_inspection_level": "complete product proof and operator hypotheses read",
+      "source_record": "JKKHecke",
+      "paragraph_sha256": "61ed3e8b148f1144ed5cf3ed066411bbf31affce490dff31c61a38f407b82c64",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C37",
+      "line": 1134,
+      "section": "Rational points on the level-seventeen quartics",
+      "bibkey": "FisherQuartic",
+      "locator_tex": "Section~2, (2)",
+      "matched_source_locator": "§2 equation2, author version pp.2–3",
+      "use_summary": "Binary-quartic Jacobian and invariant scaling to E_D.",
+      "actual_inspection_level": "formula and all surrounding §2, including Lemma2.1 proof",
+      "source_record": "FisherQuartic",
+      "paragraph_sha256": "5e689efb25bd161fc0748c528b82a0bcc502fc20ef627a6d56ff5ac9126db99d",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C38",
+      "line": 1248,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "DerickxStoll",
+      "locator_tex": "Section~8, Propositions~8.1--8.2 and Table~3",
+      "matched_source_locator": "§8 Propositions8.1–8.2 and Table3, arXiv2505.14109v2 pp.22–24",
+      "use_summary": "Prior positive-even-rank table begins at389, hence p≤97 assertion is known tabular information.",
+      "actual_inspection_level": "complete local proofs and every Table3 row; no rerun of111-prime table",
+      "source_record": "DerickxStoll",
+      "paragraph_sha256": "f5007d3a29b70a2123acc82b1d86c286c47bfc69128f320bbb8efab176f5e819",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C39",
+      "line": 1258,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "Stein",
+      "locator_tex": "Ch.~8, especially the Heilbronn construction",
+      "matched_source_locator": "Chapter8 counterpart: Manin symbols, Heilbronn C_n, boundary and pairing subsections of author HTML",
+      "use_summary": "Exact Manin/Hecke winding computation and central-period interpretation.",
+      "actual_inspection_level": "local relation/pairing proofs read; nondegeneracy input has proof references",
+      "source_record": "Stein",
+      "paragraph_sha256": "6b8405d4f9cf62c43b28b03ce7e31cf3cf543ba8d5e1dcc644637fee2094111d",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C40",
+      "line": 1307,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "KL",
+      "locator_tex": null,
+      "matched_source_locator": "Russian original Theorem0.3 and §§0–1, pp.171–177; relevant §2.1 pp.178–179",
+      "use_summary": "Nonzero central value implies modular factor rank zero and finite full Sha.",
+      "actual_inspection_level": "theorem statements and proof outline; full original proof not read",
+      "source_record": "KL",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C41",
+      "line": 1308,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "Stoll",
+      "locator_tex": "Corollary~6.3 and its proof",
+      "matched_source_locator": "Corollary6.3 and proof context, printed pp.374–375; complete errata",
+      "use_summary": "Unconditional rank-zero/full-Sha input as used by the finite-descent corollary.",
+      "actual_inspection_level": "local corollary/proof context and all errata read",
+      "source_record": "Stoll",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C42",
+      "line": 1312,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "GZ",
+      "locator_tex": "Ch.~V, Corollary~1.3 and its proof",
+      "matched_source_locator": "ChapterV §1, especially Corollary1.3 and proof, printed pp.306–309",
+      "use_summary": "Auxiliary Heegner field and complementary nonzero central value for the analytic-order-one argument.",
+      "actual_inspection_level": "complete local corollary proof/deduction read; underlying cited nonvanishing theorem not separately re-proved",
+      "source_record": "GZ",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C43",
+      "line": 1313,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "GZ",
+      "locator_tex": "Ch.~I, Theorem~6.3",
+      "matched_source_locator": "ChapterI Theorem6.3, printed p.230; ChapterV local deduction",
+      "use_summary": "Nonzero derivative gives a non-torsion Heegner component via height.",
+      "actual_inspection_level": "statement/hypotheses and local deduction read; long I.6.1 proof not fully read",
+      "source_record": "GZ",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C44",
+      "line": 1314,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "Nekovar",
+      "locator_tex": "Theorem~3.2",
+      "matched_source_locator": "Theorem3.2, author p.19; §§3.1–3.6 and §7 pp.43–51",
+      "use_summary": "Euler-system rank bound and full-Sha finiteness for the non-torsion CM component; auxiliary/GZ inputs supplied separately.",
+      "actual_inspection_level": "statement/setup/outline plus complete Theorem7.3 proof; §§4–6 construction not fully reread",
+      "source_record": "Nekovar",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C45",
+      "line": 1320,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "KS",
+      "locator_tex": "Section~1.2, pp.~4--5",
+      "matched_source_locator": "Published §1.2, pp.4–5, Forum Math Sigma13 e20 (2025)",
+      "use_summary": "Same rank/full-Sha summary explicitly restricted to absolutely simple RM factors.",
+      "actual_inspection_level": "entire cited survey subsection read; not a new proof of its cited theorems",
+      "source_record": "KS",
+      "paragraph_sha256": "ef87c18862dbb46327ea94ee130b5bcd00ea675614b41272179c94680f40080f",
+      "coverage": "covered at stated scope"
+    },
+    {
+      "id": "C46",
+      "line": 1335,
+      "section": "Central values, analytic orders, and rank-zero twists",
+      "bibkey": "Mazur",
+      "locator_tex": "Theorem~1",
+      "matched_source_locator": "Theorem1, printed pp.129–130",
+      "use_summary": "No rational noncuspidal points for the seven untwisted higher-genus prime levels.",
+      "actual_inspection_level": "classification statement/context read; full classification proof not read",
+      "source_record": "Mazur",
+      "paragraph_sha256": "751c7d32dec3bb13658bf8e7599799fef9bd01dbf895f5c761427453af50bf35",
+      "coverage": "covered at stated scope"
+    }
+  ],
+  "additional_bibliography_locators": [
+    {
+      "bibkey": "FisherQuartic",
+      "locator": "Lemma2.1, author pp.2–3",
+      "scope": "Complete proof read; locally soluble quartic/2-Selmer interpretation; no Selmer/Sha order calculation."
+    },
+    {
+      "bibkey": "Mazur",
+      "locator": "Specialization Lemma, §1(c), p.135",
+      "scope": "Statement and explanation read; supports full torsion injection at odd good q, including q-primary torsion."
+    },
+    {
+      "bibkey": "Ogg",
+      "locator": "Riemann–Hurwitz p.452",
+      "scope": "Whole paper read; exact fixed-point/genus use covered."
+    },
+    {
+      "bibkey": "Ozman",
+      "locator": "Theorem1.1 pp.324–325",
+      "scope": "Statement and all hypotheses read; complete theorem proof not read. Part(6) remains only necessary in simultaneous ramification."
+    },
+    {
+      "bibkey": "Stoll",
+      "locator": "Corollaries6.2–6.3, Theorem6.4, Corollary6.6, Theorem8.6; errata §§1–3",
+      "scope": "All listed local proofs/contexts and the complete three-page errata read; only Corollary6.3 is used as the body rank-zero citation."
+    },
+    {
+      "bibkey": "LauterViray",
+      "locator": "Lemma3.1",
+      "scope": "Complete local proof read; main Theorems1.1/1.5 are contextual statement checks."
+    },
+    {
+      "bibkey": "Nekovar",
+      "locator": "§7 of author version",
+      "scope": "Referee read all pp.43–51, including full Theorem7.3 proof and both character cases; §§4–6 supporting construction not fully reread."
+    },
+    {
+      "bibkey": "Ye",
+      "locator": "Theorem3.2",
+      "scope": "Read in exact v2 §3 with neighboring theorem hypotheses; complete paper not claimed read."
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "Q1",
+      "keys": [
+        "GZ",
+        "KL",
+        "Nekovar",
+        "KS",
+        "Stoll"
+      ],
+      "status": "resolved in settled draft",
+      "point": "Separate KL/Stoll rank-zero input; GZ auxiliary nonvanishing and height; Nekovar CM-point Euler-system conclusion plus descent; KS restricted to absolutely simple RM. No claim for algebraic rank of analytic-order-two factors or numerical Sha order."
+    },
+    {
+      "id": "Q2",
+      "keys": [
+        "DerickxStoll"
+      ],
+      "status": "resolved",
+      "point": "Current32-page arXiv v2 datedNovember2026 used for §8/Table3 locators; cached27-page2025 version kept distinct. The389 lower endpoint is prior tabular knowledge."
+    },
+    {
+      "id": "Q3",
+      "keys": [
+        "Gonzalez"
+      ],
+      "status": "resolved",
+      "point": "Level31 source table printed p.794 has negative t^5 coefficient; visual inspection and independent eta identity/translation control establish typo. DOI10.5802/aif.1273 verified directly on Numdam."
+    },
+    {
+      "id": "Q4",
+      "keys": [
+        "Ye",
+        "Clark",
+        "BorcherdsSingularities",
+        "Schofer",
+        "JKKHecke",
+        "KimProducts"
+      ],
+      "status": "resolved by exact-version scope",
+      "point": "Source locators and alleged errors attach to the explicitly inspected versions; published metadata does not imply journal proof/typesetting inspection."
+    },
+    {
+      "id": "Q5",
+      "keys": [
+        "AGHMP",
+        "Schofer",
+        "BorcherdsSingularities"
+      ],
+      "status": "resolved by local scope",
+      "point": "Pointwise raw lift and continuous logarithmic finite part distinguished. AGHMP global odd-discriminant assumptions are not generalized; target reproduces local parity-independent tail calculation."
+    },
+    {
+      "id": "Q6",
+      "keys": [],
+      "status": "availability-only qualification remains",
+      "point": "Both provenance repository URLs return HTTP200, but public repository certificate contents/new uploads are unverified. No source-proof dependence remains on Workbench."
+    },
+    {
+      "id": "Q7",
+      "keys": [
+        "KL",
+        "GZ",
+        "Nekovar",
+        "Mazur",
+        "BLP",
+        "LauterViray",
+        "Stein",
+        "Ozman",
+        "KS"
+      ],
+      "status": "explicit reading limits, not hidden coverage gaps",
+      "point": "Theorem statements/local proofs/tables versus full foundational proofs are marked individually. A complete new proof review of every upstream theorem is not claimed."
+    }
+  ],
+  "provenance_link_receipt": {
+    "checked_during": "citation-audit turn after settled arithmetic handoff; UTC 7 December 2026",
+    "web_tool": "Direct opens failed as inaccessible via that tool; no HTTP404 inference.",
+    "executor_check": "Bounded public urllib.request GET, Mozilla/5.0 user-agent, timeout15 seconds, reading at most100000 bytes per URL; session71867 completed exit0.",
+    "results": [
+      {
+        "url": "https://github.com/KokunoYumeto/zeta-and-l-functions-workbench",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes_read": 100000
+      },
+      {
+        "url": "https://github.com/KokunoYumeto/mathematics-workbenches",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes_read": 100000
+      }
+    ],
+    "limit": "Reachability only. Repository certificate contents and the public upload of the new audit artifacts were not inspected. Workbench is absent from the settled bibliography and citation dependency list; historical provenance addresses remain in the Method note."
+  },
+  "source_record_provenance": [
+    {
+      "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+      "bytes": 29011,
+      "sha256": "e712ab2596865ddeb32b5300be24ebc0b628ba7dd882d80593aa9af489223c27"
+    },
+    {
+      "record": "records/REFEREE_E_SO_OGG_NOVELTY.json",
+      "bytes": 6823,
+      "sha256": "025bb073b4b6af2ee2be8422e1dabd0513089336afd373a3131fbf318464a310"
+    },
+    {
+      "record": "records/REFEREE_E_SO_OGG_GONZALEZ31_RUN.json",
+      "bytes": 1687,
+      "sha256": "d6d186f2cdd24c11bc157e9aaaeca422f02f3b03f14141af4297bb64e71b9ba7"
+    },
+    {
+      "record": "records/p06_root_source_verification.json",
+      "bytes": 7016,
+      "sha256": "80972defa281956dbe4f59a9665adb1827293189286ba96a4f1de3f05605b2a5"
+    },
+    {
+      "record": "records/p06_root_source_fetches.json",
+      "bytes": 1980,
+      "sha256": "ec3484bcd9b58222bf623b1a82be89af038cd192fda0888e4407b9ef598a968c"
+    },
+    {
+      "record": "records/p06_additional_source_fetches.json",
+      "bytes": 825,
+      "sha256": "29220b2d9164fff1d6a49eef526a284020d6dd1ff8cbf56dd1d046eb4cd2e02e"
+    },
+    {
+      "record": "records/p06_outage_cloud_source_actions.json",
+      "bytes": 1695,
+      "sha256": "b5a75fa84fb10ddcb41df34004c3b28eea4892e370d7c74813c41227dfc29567"
+    },
+    {
+      "record": "records/p06_source_final_edits.json",
+      "bytes": 1027,
+      "sha256": "0c65df4664f683d694dd64fafd597a79a575087637cc46db746db4c588f6d279"
+    },
+    {
+      "record": "records/p06_arithmetic_sources.md",
+      "bytes": 17009,
+      "sha256": "aa7d0aebed1b7e63ca877e573451ef0c19d08ca52f4dda9f6fecea12a674cc87"
+    }
+  ],
+  "external_content_policy": "Only bibliographic metadata, links, source hashes and the reviewers’ own checking narrative are included. No external PDF, raster, plain extraction or combined web-extraction payload is bundled.",
+  "pending_gates_outside_this_assignment": "Final changed-proof referee acceptance, independent main-proof review, PDF production/visual inspection and global integration are root-owned; this citation ledger does not certify their completion.",
+  "source_journal_metadata_refresh": {
+    "completed_utc": "2026-12-07T03:48:29.290764+00:00",
+    "scope": "Source-journal metadata only; no citation-use, source-claim, manuscript or mathematical-computation changes.",
+    "referee_source_entries": 26,
+    "updated_provenance": [
+      {
+        "before": {
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "bytes": 26426,
+          "sha256": "c7248f918f24ea2d64070c1930856aada8734d3df49bcc3844f5b8bb4aa6da94"
+        },
+        "after": {
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "bytes": 29011,
+          "sha256": "e712ab2596865ddeb32b5300be24ebc0b628ba7dd882d80593aa9af489223c27"
+        }
+      }
+    ],
+    "citation_occurrences_preserved": 46,
+    "citation_occurrences_canonical_sha256": "76d33954f32af9308e9b9f7a507c8d9c4478ed8ffa136f6317e64211e0c01ed3",
+    "other_source_record_provenance_entries_unchanged": 8,
+    "reading_delta_assessment": "Final journal adds or records further Gross–Zagier, Kolyvagin–Logachev, Stoll and errata readings and an additional González level71 crop check. The existing per-use scopes remain supported; no occurrence mapping was changed."
+  }
+}

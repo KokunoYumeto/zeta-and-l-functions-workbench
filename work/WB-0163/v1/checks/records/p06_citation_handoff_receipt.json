@@ -1,0 +1,123 @@
+{
+  "completed_utc": "2026-12-07T03:40:38.771852+00:00",
+  "status": "PASS",
+  "draft_sha256": "4b470e73d965bba9ec65e81ebdfc6b4c4965f1ef4e323c11da2460c0a50d25ea",
+  "citation_occurrences": 46,
+  "bibliography_keys": 32,
+  "checks": [
+    "Every actual citation key, raw locator, line and paragraph digest agrees with the JSON ledger.",
+    "All recorded source-journal hashes agree with current deliverable bytes.",
+    "32 unique literature rows and 32 prefixed BibTeX keys; all have verification={verified}.",
+    "BibTeX0.99d parsed all32 entries through a minimal audit style; mandatory author/title/year and verification values passed; no warnings or stderr."
+  ],
+  "bibtex": {
+    "command": [
+      "bibtex",
+      "check"
+    ],
+    "exit_code": 0,
+    "stdout": "This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)\nThe top-level auxiliary file: check.aux\nThe style file: auditcheck.bst\nDatabase file #1: p06_references_additions.bib\n",
+    "stderr": "",
+    "style_scope": "A minimal original checking style validates parsing and mandatory fields; no formatted bibliography/PDF claim.",
+    "style_sha256": "34ebcfec4a21a0dfdf57bda45c2635a738e73b8a4fb2ce5efd019441f644ca33",
+    "bbl_sha256": "9b21939d40d245483ff40e14b3515ca3148361eaca47b0dd009d24a5cd6eae96"
+  },
+  "earlier_attempts": [
+    {
+      "outcome": "environment style unavailable",
+      "detail": "The initial plain-style parse did not run: plain.bst is not installed. No claim of formatted bibliography output."
+    },
+    {
+      "outcome": "parser success with style-only warnings",
+      "detail": "The first checking style parsed all32 keys but lacked explicit entry-type functions; those were added and the final invocation had no warnings."
+    }
+  ],
+  "outputs": [
+    {
+      "path": "records/p06_final_citation_audit.json",
+      "bytes": 101892,
+      "sha256": "2472e6a61a7eee7ade1f5fb31f99a9d51789014368902351034ea2ef896c0497"
+    },
+    {
+      "path": "records/p06_final_citation_audit.md",
+      "bytes": 56725,
+      "sha256": "bd9283ef76a61c8e86cec674f36b66e1429f4fb5af00c805161d58da26f2030b"
+    },
+    {
+      "path": "records/p06_literature_additions.tsv",
+      "bytes": 23091,
+      "sha256": "31e51b31bcf62f5a6367a132e9763521ff04b8b035a014715df5a8a7d7f8caca"
+    },
+    {
+      "path": "records/p06_references_additions.bib",
+      "bytes": 47388,
+      "sha256": "c87722dea598ec963aad598344f46defb6199b4a304227f1967be6705c65e42b"
+    },
+    {
+      "path": "records/p06_verified_bib_additions.tex",
+      "bytes": 1098,
+      "sha256": "0a6cc65f9061b1be862faa3c2964c0fc1ba87ad5f3c9192f4ff592c9c300ec5b"
+    },
+    {
+      "path": "records/p06_global_integration_first_receipt.json",
+      "bytes": 1902,
+      "sha256": "d3b7d17732e77489e7f10df13954ca6f555e2fe512422e2fe705ef5b4d5884c9"
+    },
+    {
+      "path": "records/p06_global_integration_idempotence_receipt.json",
+      "bytes": 1902,
+      "sha256": "8cc4720cb098291bdc7f75db71f22db8c386b865d2518cf2a0debeacd4c4f27d"
+    }
+  ],
+  "source_journal_metadata_refresh": {
+    "completed_utc": "2026-12-07T03:48:29.290764+00:00",
+    "status": "PASS",
+    "all_current_source_journal_hashes_verified": 9,
+    "verified_records": [
+      "records/REFEREE_E_SO_OGG_SOURCES.json",
+      "records/REFEREE_E_SO_OGG_NOVELTY.json",
+      "records/REFEREE_E_SO_OGG_GONZALEZ31_RUN.json",
+      "records/p06_root_source_verification.json",
+      "records/p06_root_source_fetches.json",
+      "records/p06_additional_source_fetches.json",
+      "records/p06_outage_cloud_source_actions.json",
+      "records/p06_source_final_edits.json",
+      "records/p06_arithmetic_sources.md"
+    ],
+    "citation_occurrences_preserved": 46,
+    "citation_occurrences_canonical_sha256": "76d33954f32af9308e9b9f7a507c8d9c4478ed8ffa136f6317e64211e0c01ed3",
+    "source_use_records_preserved": 32,
+    "metadata_change": [
+      {
+        "before": {
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "bytes": 26426,
+          "sha256": "c7248f918f24ea2d64070c1930856aada8734d3df49bcc3844f5b8bb4aa6da94"
+        },
+        "after": {
+          "record": "records/REFEREE_E_SO_OGG_SOURCES.json",
+          "bytes": 29011,
+          "sha256": "e712ab2596865ddeb32b5300be24ebc0b628ba7dd882d80593aa9af489223c27"
+        }
+      }
+    ],
+    "integration_receipt_copies": [
+      {
+        "path": "records/p06_global_integration_first_receipt.json",
+        "bytes": 1902,
+        "sha256": "d3b7d17732e77489e7f10df13954ca6f555e2fe512422e2fe705ef5b4d5884c9",
+        "copied_from": "tmp/p06_citation_audit/global_integration_first_receipt.json",
+        "copy_is_byte_identical": true
+      },
+      {
+        "path": "records/p06_global_integration_idempotence_receipt.json",
+        "bytes": 1902,
+        "sha256": "8cc4720cb098291bdc7f75db71f22db8c386b865d2518cf2a0debeacd4c4f27d",
+        "copied_from": "tmp/p06_citation_audit/global_integration_idempotence_receipt.json",
+        "copy_is_byte_identical": true
+      }
+    ],
+    "mathematical_reruns": 0,
+    "manuscript_changes": 0
+  }
+}

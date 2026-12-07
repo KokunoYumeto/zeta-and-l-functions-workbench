@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-07T02:17:11.661255+00:00",
+  "paper": "06_E_SO_OGG",
+  "input_source_bytes": 84422,
+  "input_source_sha256": "0da0bc62eabb832f208e40a9bc250e24f2e4534a58601cca62674a5763438b71",
+  "statement_packet_bytes": 19856,
+  "statement_packet_sha256": "96e73eafd6ca32c6f52ceb81c012da832ed7abab2c91c2d94ae60c43ac25a238",
+  "packet_scope": "Six main theorem statements (four opening plus detailed fundamental/all-difference results), fifteen polynomials, two theorem tables, and definitions/explicit input, conductor and Hecke formulas referenced by the detailed difference statement. The two formula-only auxiliary statements are exposed as part of the precise claimed computation; no proof, overview, program, bibliography or audit note.",
+  "previous_paper_completed_utc": "2026-12-07T02:14:11.028660+00:00"
+}

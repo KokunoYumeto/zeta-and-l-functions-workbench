@@ -1,0 +1,49 @@
+{
+  "status": "INTERRUPTED_UNKNOWN_HOST_DISCONNECTION",
+  "session_id": 31554,
+  "exit_code": null,
+  "last_logged_progress": "START exact_arithmetic",
+  "run_start": {
+    "utc": "2026-12-07T02:57:43.503778+00:00",
+    "cwd": "/workspace/scratch/26bba572f9b0/tmp/p06_arithmetic_isolated_final",
+    "inputs": [
+      "input_data.json",
+      "exact_arithmetic.py",
+      "modular_symbols.gp",
+      "fourier_coefficients.gp",
+      "finite_crosschecks.gp",
+      "rigorous_derivatives.py",
+      "check_results.py",
+      "reproduce.py"
+    ],
+    "output_initially_absent": true,
+    "serialization": "Parent checkpoint compression completed; no root GP task running."
+  },
+  "input_hashes": {
+    "input_data.json": "aa3a7fda237c3cf0f84fd16a1cacc5210d8dfe8d7b8c00ce520344965a0466c3",
+    "exact_arithmetic.py": "31d799c641a4a9d661335e03954604c040e0ecb91162be7b28abae1a12d3c2e5",
+    "modular_symbols.gp": "4aeeb3fef7429fa9f5917d2c2203fff079dfd48b3308f89b9fd862b5187aa181",
+    "fourier_coefficients.gp": "c730707a4b3fc5a7f6f26991c1cbc5812b5d4c33c2f0ab54ae4bccc557aaa0aa",
+    "finite_crosschecks.gp": "6afae0df20c0952d45504701b12c174865e219f3fd279602f34ff0940b08a11a",
+    "rigorous_derivatives.py": "b6d45e9f50fca4788a1030792932b8cf626441d8318ac3a500419336c252e501",
+    "check_results.py": "aed4edb04bff891681a6b6d4fb7a47dfbe905f2bf1f893a0ee176f5c142df759",
+    "reproduce.py": "f3df782a58e3c59a0acfb66ceedf108a95ac6f1eb581b5a745fbbd2a60a4d3cd"
+  },
+  "files_present_after_recovery": [
+    "clean_run.log",
+    "code/check_results.py",
+    "code/exact_arithmetic.py",
+    "code/finite_crosschecks.gp",
+    "code/fourier_coefficients.gp",
+    "code/input_data.json",
+    "code/modular_symbols.gp",
+    "code/reproduce.py",
+    "code/rigorous_derivatives.py",
+    "delivered_input_hashes.json",
+    "results/exact_arithmetic.log",
+    "results/runtime_versions.json",
+    "run_start.json"
+  ],
+  "preserved_log_sha256": "ddab93a4c4a46da28d3fc735f392c881c6a6f89fffd77d17dfd69f120afb3613",
+  "interpretation": "No completed exact-arithmetic stage or final summary was present. A process exit code could not be collected because the executor disconnected. No arithmetic failure inferred."
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-07T03:28:43.015052+00:00",
+  "before_sha256": "fd4fb984254b303d9f661df7bc3242fd6c12e5b5e833153cb34e834e202a0310",
+  "after_sha256": "3e27e6ef01ae58b2497567e104560542e71c6157045817b41c10a929d369217a",
+  "bibliography_entries": 32,
+  "full_new_rank_paragraph_separately_proposed_and_checked": "p06_referee_rank_conclusion.tex; root agrees on auxiliary-field/GZ/Nekovar/descent scope; KS explicitly confined to absolutely-simple RM",
+  "Gonzalez_check": "Root read full source \u00a7\u00a73\u20134.3 pp787\u2013791, visually p794; read complete independent GP program/isolated receipt; exact coefficient/shift controls agree with root15-cover reconstruction.",
+  "primary_versions": [
+    {
+      "path": "tmp/p06_referee_sources/GonzalezRovira1991.pdf",
+      "sha256": "40d909d1a8baddbfb8f7aa757fa59746f058506142e5fc6d44c5456a94cad034"
+    },
+    {
+      "path": "tmp/p06_referee_sources/DerickxStoll2026v2.pdf",
+      "sha256": "a50e22b3a96833850847e7e635df027d617d05e68ed80486312a3a2fe41048a6"
+    }
+  ]
+}
