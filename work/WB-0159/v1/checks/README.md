@@ -1,0 +1,3 @@
+# Check records
+
+Records of the audit run AUDIT_WAITING_PAPERS_20261206 (GPT-6 Astra (OpenAI), ChatGPT Pro mode), checkpoint 07 (01:25 UTC on 7 December 2026), for this paper (its paper 05), as filed and under the run's own names: `WAITING/papers/05_E_SO_SELMER/` (the review, change record, deposit sheet and check events, the table renamed `run_CHECK_EVENTS.tsv`), `records/` (the referee reports and the run's `p05_*` files: statement and citation audits, the statement-led reconstructions with their freeze records and comparisons, the final release records) and `code/E_SO_SELMER/` (the six programs with their expected outputs and clean reruns). Patches, build logs and the posting-ready TeX and PDF, which are this paper, are left out.

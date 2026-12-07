@@ -1,0 +1,192 @@
+{
+  "paper": "E_SO_SELMER",
+  "supplement_id": "P05-FINAL-METADATA-SUPPLEMENT-01",
+  "completed_utc": "2026-12-07T00:51:50.896821+00:00",
+  "scope": "Only DEPOSIT.md and code README updated; separate supplement preserves initial final_source_receipt history. No source, PDF, global ledger, report, CHANGES or REVIEW edits.",
+  "initial_receipt_preserved": {
+    "path": "records/p05_final_source_receipt.json",
+    "bytes": 5956,
+    "sha256": "703e6c29b10c9b5fae6b290fb83017b3e2ce1f73d4d10ed35bb6d2981cb4bcc0"
+  },
+  "initial_receipt_after": {
+    "path": "records/p05_final_source_receipt.json",
+    "bytes": 5956,
+    "sha256": "703e6c29b10c9b5fae6b290fb83017b3e2ce1f73d4d10ed35bb6d2981cb4bcc0"
+  },
+  "superseded_metadata": "Five-program count and pending referee-release status in the initial documentation snapshot. Mathematical source/PDF and citation inventory unchanged.",
+  "before_documents": {
+    "WAITING/papers/05_E_SO_SELMER/DEPOSIT.md": {
+      "path": "WAITING/papers/05_E_SO_SELMER/DEPOSIT.md",
+      "bytes": 6764,
+      "sha256": "2768c83cb9eab013f4cd163798687280b86d4107d482cab25d76ae3a9de52893"
+    },
+    "code/E_SO_SELMER/README.md": {
+      "path": "code/E_SO_SELMER/README.md",
+      "bytes": 9104,
+      "sha256": "345e36297328fe45f6819b0ddd5f1539db9e4ce140da2f34e832b974f7a4f21d"
+    }
+  },
+  "after_documents": {
+    "WAITING/papers/05_E_SO_SELMER/DEPOSIT.md": {
+      "path": "WAITING/papers/05_E_SO_SELMER/DEPOSIT.md",
+      "bytes": 7504,
+      "sha256": "c468640755812d0be62803a4bb0b830c477844ac864008711741dec4de85fe94"
+    },
+    "code/E_SO_SELMER/README.md": {
+      "path": "code/E_SO_SELMER/README.md",
+      "bytes": 12016,
+      "sha256": "79b19cefd251c03eb2513a1879e6d00737cf524ae7ec236625cab40a2537fd42"
+    }
+  },
+  "program_count": 6,
+  "program_roles": {
+    "method_programs": [
+      "check_from_definitions.py",
+      "check_height200.py",
+      "rerun_attached_example.py",
+      "referee_cochain_controls.py"
+    ],
+    "frozen_independent_supplement": "independent_statement_checks.py",
+    "postfreeze_comparison": "p05_comparison_checks.py"
+  },
+  "sympy_programs": [
+    "check_from_definitions.py",
+    "independent_statement_checks.py",
+    "p05_comparison_checks.py"
+  ],
+  "clean_run_receipt": {
+    "path": "code/E_SO_SELMER/clean_reruns.json",
+    "bytes": 11212,
+    "sha256": "866130a9f9c0d74a14b08841a4c4c39ed57f0386bb13326f692a385f4c76befe"
+  },
+  "postfreeze_clean_run_receipt": {
+    "path": "records/p05_postfreeze_clean_rerun.json",
+    "bytes": 1258,
+    "sha256": "c68c82c0e47d78c1d4d61ea1097311a89e3c946e249571e612f3b2d3ed15b799"
+  },
+  "six_program_hash_checks": [
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/check_from_definitions.py",
+        "bytes": 8083,
+        "sha256": "d91c3f9d982cf15c58e88ea14f54bbb2f1856d9a26e47c5db7ab530b398d54b0"
+      },
+      "result_kind": "standard output",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/check_from_definitions.expected.txt",
+        "bytes": 894,
+        "sha256": "93b6195f413783a8ff7135aa69a05d2b839700bc188f09051c4158e45c8f26a5"
+      },
+      "clean_run_exit_code": 0
+    },
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/check_height200.py",
+        "bytes": 4905,
+        "sha256": "0a741e17bfa4b26b7923c65daf9660ccb2ec66094e0366882741438aba0f31fa"
+      },
+      "result_kind": "standard output",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/check_height200.expected.txt",
+        "bytes": 438,
+        "sha256": "aed78041ee68c184967b15356f8bc7769beb432c993b4ac0faab1d87a9ac6cdc"
+      },
+      "clean_run_exit_code": 0
+    },
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/referee_cochain_controls.py",
+        "bytes": 3110,
+        "sha256": "8ad651949f4f1f7a6d626d68461ac3711d5e225ce094dc8dbf23bccfec99d135"
+      },
+      "result_kind": "standard output",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/referee_cochain_controls.expected.txt",
+        "bytes": 520,
+        "sha256": "8ac55b7e9d7ea616cd778634ee7ef9389f6d38e0f86092c96052cb860c933b2b"
+      },
+      "clean_run_exit_code": 0
+    },
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/rerun_attached_example.py",
+        "bytes": 4909,
+        "sha256": "a776ff5a477ccd260522e2827e5445de95a073ab6f8cd7df16d9292dc9ba446e"
+      },
+      "result_kind": "standard output",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/rerun_attached_example.expected.txt",
+        "bytes": 254,
+        "sha256": "ec90dada7ba4b8badc46684bef904416d53dc8177b08dae9cb88f6f04d236b60"
+      },
+      "clean_run_exit_code": 0
+    },
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/independent_statement_checks.py",
+        "bytes": 4604,
+        "sha256": "882dda45b532562fc1b63b381fbdbe19bec7851536b94c36b46c7e505868dc87"
+      },
+      "result_kind": "standard output",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/independent_statement_checks.expected.json",
+        "bytes": 6781,
+        "sha256": "e72daf584f3d7c7f9d49e8b3a5c5012a641a604bb9070beee99150619ce47326"
+      },
+      "clean_run_exit_code": 0
+    },
+    {
+      "program": {
+        "path": "code/E_SO_SELMER/p05_comparison_checks.py",
+        "bytes": 3391,
+        "sha256": "4dc2fbb340672636ae030b14eb97597b76ecb13f0f52e7bda338627c4568ae33"
+      },
+      "result_kind": "generated JSON file",
+      "expected_result": {
+        "path": "code/E_SO_SELMER/p05_comparison_checks.expected.json",
+        "bytes": 1482,
+        "sha256": "40e392ed2f4919c68056c736888aed3a1dda258ec56b7c3ca999909abb85a1b7"
+      },
+      "clean_run_exit_code": 0
+    }
+  ],
+  "postfreeze_output_contract": {
+    "generated_file": "p05_comparison_checks.json",
+    "location": "next to the program file",
+    "expected_file": "p05_comparison_checks.expected.json",
+    "generated_json_sha256": "40e392ed2f4919c68056c736888aed3a1dda258ec56b7c3ca999909abb85a1b7",
+    "stdout": "Location-dependent result path followed by All postfreeze comparison checks passed.; not the portable JSON result."
+  },
+  "referee_release": {
+    "record": {
+      "path": "records/p05_referee_final_release.json",
+      "bytes": 5764,
+      "sha256": "efbd233880efe9e9b45ea499411830de60b9b69a1bd44221248148fc46cb11eb"
+    },
+    "release_utc": "2026-12-07T00:48:20.432692+00:00",
+    "verdict": "PASS — exact final source and PDF approved by the nonediting whole-paper referee.",
+    "source": {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+      "sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1",
+      "bytes": 89991
+    },
+    "pdf": {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.pdf",
+      "sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+      "bytes": 518523,
+      "pages": 24
+    },
+    "unresolved_counts": {
+      "mathematics": 0,
+      "credit_and_citation": 0,
+      "presentation": 0,
+      "computational_scope": 0,
+      "referee_release_conditions": 0
+    }
+  },
+  "administrative_status": "Promotion and final archive checks pending, owned by root; no deposit/publication action performed.",
+  "abstract_unchanged": true,
+  "abstract_whitespace_delimited_source_tokens": 184,
+  "publication_author_field": "",
+  "verification_scope": "Read the delivered sixth program, expected JSON and clean/referee receipts; matched all six program/result hashes. No new program execution in this documentation delta."
+}

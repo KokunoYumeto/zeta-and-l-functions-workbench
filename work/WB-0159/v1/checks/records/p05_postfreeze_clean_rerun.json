@@ -1,0 +1,27 @@
+{
+  "program": "p05_comparison_checks.py",
+  "sha256": "4dc2fbb340672636ae030b14eb97597b76ecb13f0f52e7bda338627c4568ae33",
+  "start_utc": "2026-12-07T00:50:24.018329+00:00",
+  "end_utc": "2026-12-07T00:50:24.490405+00:00",
+  "isolated_directory": "/workspace/scratch/26bba572f9b0/tmp/p05_comparison_clean_dlkz5za1",
+  "isolated_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "p05_comparison_checks.py"
+  ],
+  "before": [
+    "p05_comparison_checks.py"
+  ],
+  "after": [
+    "p05_comparison_checks.json",
+    "p05_comparison_checks.py"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "/workspace/scratch/26bba572f9b0/tmp/p05_comparison_clean_dlkz5za1/p05_comparison_checks.json\nAll postfreeze comparison checks passed.\n",
+  "stdout_sha256": "a0b1b7ac082f096a65e204b7a2c3c7807e3ffd4ed48f961fa0106f1c0874793b",
+  "expected_file": "p05_comparison_checks.expected.json",
+  "generated_json_sha256": "40e392ed2f4919c68056c736888aed3a1dda258ec56b7c3ca999909abb85a1b7",
+  "exact_match_with_postfreeze_generated_json": true,
+  "scope": "Postfreeze algebraic reconciliation only. Writes a JSON result next to its program; stdout reports that path followed by All postfreeze comparison checks passed."
+}

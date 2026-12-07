@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-07T00:29:35.416400+00:00",
+  "initial_sha256": "e48669de12b47ce843d0fde97a4987b011ba364b2d64187ff5c0f2843e94f16b",
+  "revised_sha256": "e9f62fdf5dbbd129f83d256934a76e49e6a7545aca8f19705d832394414bb5bb",
+  "proof_environments_identical": 16,
+  "main_theorem_environments_identical": 3,
+  "proof_idea_paragraphs": 16,
+  "code_clean_receipt_read": "code/E_SO_SELMER/clean_reruns.json",
+  "source_typo_control": {
+    "source": "Cohen–Pazuki v3, proof of Theorem3.1,p8",
+    "input": {
+      "a": 0,
+      "b": 2,
+      "u": 4,
+      "X": -1,
+      "Y": 0,
+      "Z": 1
+    },
+    "point": {
+      "x": 0,
+      "y": -2
+    },
+    "correct_y_squared": 4,
+    "printed_unsquared_expression": -1,
+    "scope": "Positive normalized b and nonexceptional cube class u."
+  }
+}

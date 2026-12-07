@@ -1,0 +1,11 @@
+{
+  "paper": "E_SO_SELMER",
+  "started_utc": "2026-12-07T00:07:06.911102+00:00",
+  "source_bytes": 82619,
+  "source_sha256": "e48669de12b47ce843d0fde97a4987b011ba364b2d64187ff5c0f2843e94f16b",
+  "statement_input_bytes": 14080,
+  "statement_input_sha256": "15eefd438bed5f214879bec1b3a52a37bd189a819eb97e3c43e827d527c8fc04",
+  "source_span": "notation lines9\u201345 and definitions/main statements79\u2013383; no overview/proof",
+  "previous_paper": "08 posting-ready before start",
+  "telegram_order": "010"
+}

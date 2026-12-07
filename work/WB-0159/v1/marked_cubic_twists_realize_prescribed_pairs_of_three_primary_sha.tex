@@ -1,0 +1,1967 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable}
+\usepackage[margin=27mm]{geometry}
+\usepackage{microtype,xurl}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Marked cubic twists realize prescribed pairs of three-primary Tate-Shafarevich groups, after Koymans-Smith and Wu-Zhu},pdfsubject={Cubic isogenies, Cassels-Tate pairings and prescribed Tate-Shafarevich groups},pdfkeywords={elliptic curves, cubic twists, isogeny descent, Cassels-Tate pairing, Tate-Shafarevich groups}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Cor}{\operatorname{Cor}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Frob}{\operatorname{Frob}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\MW}{\operatorname{MW}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\cts}{\mathrm{cts}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\title{Marked cubic twists realize prescribed pairs of three-primary Tate--Shafarevich groups, after Koymans--Smith and Wu--Zhu\thanks{AI-produced. The mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. Earlier checks and introductory exposition were by Claude Opus~5.5 and Claude Fable~5.2 (Anthropic), each at effort max. The present complete audit, statement-led reconstruction and separate review were by GPT-6 Astra in the same mode; see the Method note. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{6 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Koymans and Smith developed governing Cassels--Tate pairings for cubic twists; Wu and Zhu applied them to rank-two twists with prescribed three-primary Tate--Shafarevich group. We prescribe both full three-primary groups of a pair of three-isogenous marked cubic twists. For every $m\ge n\ge0$, there are $\gg H^2/(\log H)^3$ parameters of height at most $H$ giving rank one, primary groups $(\Z/3)^{2n}$ and $(\Z/3)^{2m}$, and an exact three-adic basis from the marked point. Every nonzero primary class has an explicit genus-one model that is everywhere locally soluble and has no rational point. A rank-two construction gives the same simultaneous prescriptions, two completed basis points, and exact localization images and kernels. The rank-two rank, group prescription and completed bases at $n=0$ follow from Wu and Zhu. Explicit finite descent matrices and an exact defect formula determine when the first two Cassels--Tate pairings already settle the full primary groups. Frei and Tinkov\'a's unconditional prime-values theorem supplies both quantitative families. The text was produced and checked by GPT-6 Astra (OpenAI), ChatGPT Pro mode, with earlier Claude Opus~5.5 and Fable~5.2 contributions at effort max; no human has checked it.
+\end{abstract}
+\tableofcontents
+
+\section{Main theorems and their arithmetic meaning}
+\label{sec-selmer-main}
+
+The question is to prescribe simultaneously the full three-primary
+Tate--Shafarevich groups of two three-isogenous cubic twists,
+while also specifying their rank and the three-adic index of a marked point.
+The governing-pairing method of
+\citet[\S4.1 and Proposition~4.1]{KS2024}, and its product-twist form in
+\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}, provide the starting point.
+Theorem~\ref{thm-selmer-main-rankone} constructs quantitative rank-one
+families with both primary groups prescribed and with an exact marked
+three-adic basis. Theorem~\ref{thm-selmer-main-ranktwo} extends the
+rank-two construction of \citet[Theorems~A and~B]{WuZhu2026} to simultaneous
+nonzero primary groups on the two curves. The new ingredient is a second,
+independent governing block for the constant-character descent. Both
+constructions give explicit genus-one failures of the Hasse principle.
+
+Theorem~\ref{thm-selmer-main-descent} gives the complete classical descent
+matrices and an exact formula for the defect remaining after the first
+pairings. This separates the computation of three-torsion from the
+determination of the full primary groups. The prime counts use the
+unconditional Artin-symbol theorem of
+\citet[Theorem~1.4 and Corollary~1.6]{FT2025}; no Riemann hypothesis is
+needed for that theorem or for its applications here.
+
+For $D\in\Q^\times$, set
+\begin{equation}\label{eq-selmer-curves}
+ A_D:y^2=x^3+16D^2,\qquad C_D:y^2=x^3-432D^2.
+\end{equation}
+The curve $C_D$ is the Jacobian of $u^3+v^3=D$, with the rational
+point at infinity as origin. Let $\phi:A_D\to C_D$ be the
+three-isogeny with kernel generated by $T_D=(0,4D)$, and let
+$\psi:C_D\to A_D$ be its dual. Our convention is
+\[
+ S_\phi(D)=\Sel^\phi(A_D/\Q)\subset H^1(\Q,\F_3),\qquad
+ S_\psi(D)=\Sel^\psi(C_D/\Q)\subset\Q^\times/\Q^{\times3}.
+\]
+Thus the Sha quotients of these groups are respectively
+$\Sha(A_D)[\phi]$ and $\Sha(C_D)[\psi]$. Put
+$s_\phi=\dim S_\phi$ and $s_\psi=\dim S_\psi$.
+The completion $E(\Q)^{\wedge3}$ means
+$\varprojlim_a E(\Q)/3^aE(\Q)$.
+
+The marked family comes from $D=\lambda(\lambda-1)$ and
+\begin{equation}\label{eq-selmer-marked-point}
+ P_\lambda=(4D,4D(2\lambda-1)),\qquad
+ \lambda\in\Q\setminus\{0,1\}.
+\end{equation}
+Replacing $D$ by a rational cube multiple gives isomorphic curves.
+The positive cube-free integer representative for
+$\lambda=a/b$ in lowest terms, $b>0$, is the cube-free part of
+$|ab(a-b)|$. The height is $H(a/b)=\max(|a|,b)$.
+
+\begin{mainthm}[Marked rank one with prescribed primary groups]
+\label{thm-selmer-main-rankone}
+Let $m\geq n\geq0$. Choose distinct primes $q_1,\ldots,q_{2m}$
+such that
+\begin{equation}\label{eq-selmer-fixed-primes}
+ \begin{aligned}
+ q_i&\equiv1\pmod9 &&(1\leq i\leq2n),\\
+ q_i&\equiv8\pmod9 &&(2n<i\leq2m),
+ \end{aligned}
+ \qquad
+ q_j\in(\F_{q_i}^{\times})^3
+ \quad(i\leq2n,\ j\ne i).
+\end{equation}
+Such lists exist. Set $D=\prod_iq_i$, with $D=1$ for an empty
+list, $d=30$ and $c=Dd^3$. There are a fixed Galois extension
+$\mathcal H/\Q$ and fixed conjugacy classes in it, specified in
+Definition~\ref{def-selmer-artin-prescription}, for which
+$\gg_D B^2/(\log B)^3$ pairs $0<a,b\leq B$ satisfy
+\begin{equation}\label{eq-selmer-three-primes}
+ \begin{gathered}
+ (p_1,p_2,p_3)=(a,b,ca+b)\text{ are distinct primes in those classes},\\
+ a\equiv b\equiv11\pmod{90},\qquad a\equiv b\equiv1\pmod D.
+ \end{gathered}
+\end{equation}
+For each such pair put $k=Dp_1p_2p_3$. Then
+\begin{equation}\label{eq-selmer-rankone-primary}
+ \rk A_k(\Q)=\rk C_k(\Q)=1,\qquad
+ \Sha(A_k)[3^\infty]\simeq(\Z/3)^{2n},\qquad
+ \Sha(C_k)[3^\infty]\simeq(\Z/3)^{2m}.
+\end{equation}
+Moreover $s_\phi(k)=2n$, $s_\psi(k)=2m+2$, and the marked
+parameter and its normalized point are
+\begin{equation}\label{eq-selmer-rankone-marked}
+ \lambda=\frac{p_3}{b},\qquad
+ \lambda(\lambda-1)=k\left(\frac d b\right)^3,\qquad
+ P=\left(\frac{4kd}{b},4k\left(\frac{2p_3}{b}-1\right)\right).
+\end{equation}
+They give the exact completed bases
+\begin{equation}\label{eq-selmer-rankone-bases}
+ A_k(\Q)^{\wedge3}=\Z_3P\oplus\langle T_k\rangle,\qquad
+ C_k(\Q)^{\wedge3}=\Z_3\phi P.
+\end{equation}
+These are also $H^1_\cts(\Q,T_3A_k)$ and
+$H^1_\cts(\Q,T_3C_k)$. Localization on the first group is an
+isomorphism onto $A_k(\Q_3)$. Localization on the second is
+injective with image $C_{k,1}(\Q_3)$, the formal subgroup of a
+minimal equation, and cokernel $(\Z/3)^2$.
+
+The resulting distinct square-free twists and distinct marked parameters
+satisfy
+\begin{equation}\label{eq-selmer-rankone-count}
+ \#\{k\leq X\}\gg_D\frac{X^{2/3}}{(\log X)^3},\qquad
+ \#\{H(\lambda)\leq H\}\gg_D\frac{H^2}{(\log H)^3}.
+\end{equation}
+Every nonzero class of the second primary group has an identified
+genus-one model
+\begin{equation}\label{eq-selmer-main-diagonal}
+ V^3-d_e^2U^3-8kd_eW^3=0,\qquad
+ d_e=\prod_{i=1}^{2m}q_i^{e_i},\quad 0\ne e\in\F_3^{2m}.
+\end{equation}
+For the first primary group the corresponding models are
+\begin{equation}\label{eq-selmer-main-normcubic}
+ 27kZ^3+N_{L_e/\Q}(U\theta+V\sigma\theta)=0,
+ \qquad 0\ne e\in\F_3^{2n},
+\end{equation}
+where $\chi_e=\sum e_i\chi_{q_i}$, $L_e$ is its cyclic cubic
+field, $\chi_e(\sigma)=1$, and $0\ne\theta\in L_e$ has trace
+zero. Each model is everywhere locally soluble and has no rational
+point. Opposite vectors give inverse Jacobian identifications on the
+same underlying curve.
+\end{mainthm}
+
+The adjective ``marked'' matters: a rank-one twist need not have
+$P_\lambda$ as a three-adic generator. Theorem~\ref{thm-selmer-main-rankone}
+prescribes both primary groups and controls that index at the same time.
+It proves a quantitative family of failures of the Hasse principle for
+explicit genus-one curves.
+
+There are also analytic consequences from external theorems. For either
+curve $E$ in Theorem~\ref{thm-selmer-main-rankone}, the Kummer exact sequence
+\[
+0\longrightarrow E(\Q)\otimes\Q_3/\Z_3
+ \longrightarrow\Sel_{3^\infty}(E/\Q)
+ \longrightarrow\Sha(E)[3^\infty]\longrightarrow0
+\]
+gives Selmer corank one. The unrestricted low-corank converse of
+\citet[Theorem~1.1, p.~3]{OpenAIConverse2026} therefore gives analytic
+rank one and finiteness of the entire Tate--Shafarevich group, and
+\citet[Theorem~1.1, p.~3]{OpenAIBSD2026} gives the full
+Birch--Swinnerton-Dyer leading-term formula with its stated period and
+regulator conventions. These are applications of those two theorems;
+neither is an input to Theorems~A--C. Computing the full regulator requires
+the integral Mordell--Weil lattice: the displayed marked basis controls
+its index at three. The prime-to-three factors of Sha are not evaluated
+by the present construction.
+
+Here is the precise fixed Artin input to the theorem. For
+$r\geq0$ write
+\begin{equation}\label{eq-selmer-N-group}
+ N_r=\F_3^r\times\F_3^{\binom r2},\qquad
+ (v,z)(w,z')=(v+w,z+z'+(v_iw_j)_{i<j}).
+\end{equation}
+The involution $\iota(v,z)\iota^{-1}=(-v,z)$ is an automorphism.
+
+\begin{definition}[The fixed governing fields and prime classes]
+\label{def-selmer-artin-prescription}
+Put $r=2m$, $u=2n$, and $K=\Q(\zeta_3)$. On $G_{\Q,S}$,
+$S=\{\infty\}\cup\{p:p\mid3D\}$, let $f_i$ be the
+Kummer cocycle of $q_i$, using real cube roots. Choose cochains
+$h^-_{ij}$ with $dh^-_{ij}=f_i\smile f_j$. Let $H^-$ be the
+extension defined by the homomorphism
+$(f_i,-h^-_{ij},\varepsilon)$ to $N_r\rtimes\langle\iota\rangle$,
+where $\varepsilon$ is the cyclotomic character. For $r=0$ take
+$H^-=K$. For the conductor-$q_i$ characters $\chi_i$,
+$1\leq i\leq u$, choose supported cochains
+$dh^+_{ij}=\chi_i\smile\chi_j$ and let $H^+$ be defined by
+$(\chi_i,-h^+_{ij})$ with group $N_u$; take $H^+=\Q$ if $u=0$.
+Lemma~\ref{lem-selmer-supported-governing} proves that these choices exist
+with the stated full groups. Set $\mathcal H=H^-H^+$.
+
+Let $B^-$ and $B^+$ be the alternating matrices obtained by multiplying
+the two Cassels--Tate pullbacks at $D$, on these ordered classes, by
+three. Choose an alternating form $Z^\pm$ nondegenerate on
+$\operatorname{rad}B^\pm$ and zero on a nondegenerate complement;
+its upper-triangular entries define an element of the corresponding
+centre in \eqref{eq-selmer-N-group}. The classes for $p_1,p_2,p_3$ are
+the conjugacy classes of
+\begin{equation}\label{eq-selmer-artin-prescription}
+ \begin{array}{c|cc}
+ &H^-&H^+\\\hline
+ p_1&(0,Z^-)\iota&(0,Z^+)\\
+ p_2,p_3&\iota&1.
+ \end{array}
+\end{equation}
+The definition permits any of the indicated cochain and symplectic
+choices; it requires no guessed value of a reference pairing.
+\end{definition}
+
+Our second theorem records the finite descent without discarding its
+embeddings. At a prime $p\equiv1\pmod3$, choose a primitive root
+$g_p$ and define $\chi_p$ on units by
+$x^{(p-1)/3}=g_p^{\chi_p(x)(p-1)/3}\pmod p$. At three put
+\begin{equation}\label{eq-selmer-unit-character}
+ \chi_3(\pm1)=0,\qquad\chi_3(\pm2)=1,\qquad\chi_3(\pm4)=2
+ \quad\text{modulo }9.
+\end{equation}
+Write $h_3(x)=(v_3(x)\bmod3,\chi_3(x3^{-v_3(x)}))$ and set
+\begin{equation}\label{eq-selmer-local-three}
+ \begin{array}{c|c}
+ h_3(D)=(a,b)&L_3(D)\\\hline
+ (0,0)&0\\
+ (0,b),\ b\ne0&\langle(0,1)\rangle\\
+ (1,b)&\F_3^2\\
+ (2,b)&\langle(2,b)\rangle.
+ \end{array}
+\end{equation}
+
+\begin{mainthm}[The two matrices and their exact paired defect]
+\label{thm-selmer-main-descent}
+Let $D>1$ be positive and cube-free, $e_p=v_p(D)$ for $p\mid D$.
+The group $S_\psi(D)$ is the kernel on
+$v=(v_p)_{p\mid D}\in\F_3^{\{p:p\mid D\}}$, embedded as
+$t=\prod_{p\mid D}p^{v_p}$, of
+\begin{equation}\label{eq-selmer-psi-rows}
+ e_p\sum_{q\mid D,\ q\ne p}v_q\chi_p(q)
+ -v_p\chi_p(D/p^{e_p})=0\quad(p\mid D,\ p\equiv1\pmod3),
+ \qquad h_3(t)\in L_3(D).
+\end{equation}
+For $S_\phi(D)$ the candidate characters are $\chi_3$ of
+conductor nine and $\chi_q$ for $q\mid D$, $q\equiv1\pmod3$.
+Write their coefficient vector as $(c_q)$, with the index three
+denoting conductor nine. The full embedded group is given by
+\begin{align}
+ &\sum_qc_q\chi_q(p)=0
+ &&(p\mid D,\ p\equiv2\pmod3),\label{eq-selmer-phi-inert}\\
+ &e_p\sum_{q\ne p}c_q\chi_q(p)-c_p\chi_p(D/p^{e_p})=0
+ &&(p\mid D,\ p\equiv1\pmod3),\label{eq-selmer-phi-split}\\
+ &v\sum_{q\ne3}c_q\chi_q(3)-w c_3=0
+ &&((v,w)\text{ in a basis of }L_3(D)).\label{eq-selmer-phi-three}
+\end{align}
+There are no additional local equations. When $D=1$ the same matrix
+description gives $S_\psi=0$, $S_\phi=\langle\chi_3\rangle$;
+both curves have rank zero and trivial three-primary Sha.
+
+For $D>1$, let $t_\phi,t_\psi$ be the ranks of the alternating
+pullbacks of the Cassels--Tate pairings to $S_\phi,S_\psi$.
+These pairings are computable by terminating exact algorithms. Then
+\begin{equation}\label{eq-selmer-full-selmer-dimensions}
+ \dim\Sel_3(A_D)=s_\phi+s_\psi-t_\psi,\qquad
+ \dim\Sel_3(C_D)=s_\phi+s_\psi-t_\phi-1.
+\end{equation}
+If $U=s_\phi+s_\psi-1-t_\phi-t_\psi$ and $r=\rk A_D(\Q)$,
+then
+\begin{align}\label{eq-selmer-exact-defect}
+ U-r={}&\dim\im\bigl(\phi:\Sha(A_D)[3]\longrightarrow\Sha(C_D)[3]\bigr)
+ \notag\\[-2pt]
+ &+\dim\im\bigl(\psi:\Sha(C_D)[3]\longrightarrow\Sha(A_D)[3]\bigr).
+\end{align}
+Equality $U=r$ holds exactly when $\Sha(A_D)[3^\infty]$ is
+killed by $\phi$ and $\Sha(C_D)[3^\infty]$ is killed by $\psi$.
+In that case these are finite elementary groups of dimensions
+$t_\phi,t_\psi$, and the pullback radicals are the rational
+isogeny Kummer images. No finiteness hypothesis on Sha is required.
+\end{mainthm}
+
+The matrix description is classical isogeny descent;
+\citet[\S3, p.~5]{ER2004} gives both nullspaces in cubic-residue
+coordinates, following Selmer. The diagonal Kummer models are also the
+specialization of \citet[Definition~1.3 and Theorem~3.1]{CP2015}.\footnote{In the verification on p.~8 of that preprint, the numerator of the final fraction equated to $y^2$ must be $(uX^3-u^{-1}Y^3)^2$. The preceding difference-of-squares identity supplies the missing square; the stated theorem is unchanged.}
+The exact defect explains what remains after
+both first pairings have been computed. In particular, if a nontorsion
+point is known, the finite condition $U=1$ is equivalent to rank one
+and the killed-isogeny primary condition in the theorem. It does not
+decide every rank-one specialization.
+
+\begin{mainthm}[Rank two with simultaneous prescribed primary groups]
+\label{thm-selmer-main-ranktwo}
+Let $m\ge n\ge0$, let $r=2m$, $u=2n$, and choose distinct
+primes $q_1,\ldots,q_r$ with
+$q_i\equiv1\pmod9$ for $i\le u$, $q_i\equiv8\pmod9$ for
+$i>u$, and $q_j\in(\F_{q_i}^{\times})^3$ whenever
+$i\le u$ and $j\ne i$. Put $D=\prod_iq_i$ and $c=54000D$.
+Use the fields $H^-,H^+$ and central elements $Z^-,Z^+$
+of Definition~\ref{def-selmer-artin-prescription}, and put
+\[
+ \widetilde H^-=H^-(\sqrt[3]{2},\sqrt[3]{3}),\qquad
+ \widetilde{\mathcal H}=\widetilde H^-H^+.
+\]
+Over $K=\Q(\zeta_3)$, write the two added Kummer coordinates
+as $(e_2,e_3)\in\F_3^2$. There are
+$\gg_D B^2/(\log B)^6$ pairs $0<a,b\le B$ for which
+\begin{equation}\label{eq-selmer-six-primes}
+ \begin{gathered}
+ (p_1,p_2,p_3,p_4,p_5,p_6)
+   =(a,b,ca+b,ca-b,2ca-b,(c/2)a-b)\\
+ \text{are distinct positive primes},\qquad
+ a\equiv41,\quad b\equiv31\pmod{90},\qquad
+ a\equiv b\equiv1\pmod D,
+ \end{gathered}
+\end{equation}
+and their Artin conjugacy classes are represented by
+\begin{equation}\label{eq-selmer-ranktwo-artin}
+ \begin{array}{c|cc}
+ &\widetilde H^-&H^+\\ \hline
+ p_2&((0,Z^-),1,0)&(0,Z^+)\\
+ p_3&((0,0),0,1)&1\\
+ p_1,p_4,p_5,p_6&\iota&1.
+ \end{array}
+\end{equation}
+In the first two rows the involution coordinate is trivial;
+in the last row all Kummer and central coordinates are zero.
+
+For every such pair, set $k=D\prod_{j=1}^6p_j$. Then
+\begin{equation}\label{eq-selmer-ranktwo-primary}
+ \rk A_k(\Q)=\rk C_k(\Q)=2,\quad
+ \Sha(A_k)[3^\infty]\simeq(\Z/3)^{2n},\quad
+ \Sha(C_k)[3^\infty]\simeq(\Z/3)^{2m}.
+\end{equation}
+The two isogeny Selmer dimensions are $s_\phi=2n$ and
+$s_\psi=2m+3$. For
+\begin{equation}\label{eq-selmer-ranktwo-pairs}
+ \begin{aligned}
+ u_P&=-ca p_3/60,& v_P&=p_4p_6/30,\\
+ u_Q&=-p_4p_5/60,& v_Q&=bp_3/60,
+ \end{aligned}
+\end{equation}
+define
+$R(u,v)=(4k/v,\,4k(2u+v)/v)$, and put
+$P=R(u_P,v_P)$, $Q=R(u_Q,v_Q)$. These give bases
+\begin{equation}\label{eq-selmer-ranktwo-bases}
+ \begin{aligned}
+ A_k(\Q)^{\wedge3}&=\Z_3P\oplus\Z_3Q\oplus\langle T_k\rangle,\\
+ C_k(\Q)^{\wedge3}&=\Z_3\phi P\oplus\Z_3\phi Q.
+ \end{aligned}
+\end{equation}
+They also identify the corresponding absolute groups
+$H^1_\cts(\Q,T_3A_k)$ and $H^1_\cts(\Q,T_3C_k)$.
+The first localization map is surjective onto $A_k(\Q_3)$;
+the second has image $C_{k,1}(\Q_3)$ and cokernel
+$(\Z/3)^2$. Both kernels are free of rank one.
+
+The point $P$ is the normalized marked point for
+\begin{equation}\label{eq-selmer-ranktwo-lambda}
+ \lambda=-\frac{bp_5}{p_4p_6},\qquad
+ \lambda(\lambda-1)=k\left(\frac{30}{p_4p_6}\right)^3.
+\end{equation}
+The distinct twists and parameters satisfy
+\begin{equation}\label{eq-selmer-ranktwo-count}
+ \#\{k\le X\}\gg_D\frac{X^{1/3}}{(\log X)^6},\qquad
+ \#\{H(\lambda)\le H\}\gg_D\frac{H}{(\log H)^6}.
+\end{equation}
+The fixed classes $\prod_iq_i^{e_i}$ and
+$\sum_{i\le u}e_i\chi_{q_i}$ identify all nonzero primary
+classes with the diagonal and norm cubics
+\eqref{eq-selmer-main-diagonal} and \eqref{eq-selmer-main-normcubic},
+respectively, with this value of $k$.
+\end{mainthm}
+\paragraph{Scope.} The constructions realize the ordered exponents
+$m\ge n\ge0$ in ranks one and two. The paired criterion need not decide
+every specialization: a positive defect is exactly the sum of the two
+isogeny-image dimensions in \eqref{eq-selmer-exact-defect}. The rank-two
+families have completely determined three-primary groups; the low-corank
+analytic theorems just cited apply to the rank-one families.
+
+\section{Proof overview}
+\label{sec-selmer-overview}
+
+The three-prime identity gives a rational point whose Kummer class has
+two independent moving-prime coordinates together with rational
+three-torsion. All other Selmer coordinates can therefore be placed
+at fixed primes. The local matrix at three imposes exactly one relation
+on the three moving coordinates; the opposite matrix leaves exactly
+the fixed split-prime characters. This accounts for every isogeny
+Selmer class before any pairing is used.
+
+The main difficulty is to force nondegenerate forms on both fixed
+subspaces without spoiling the prime identity. Pairwise Selmer cups
+vanish, but global vanishing alone would allow extra ramification in
+the fields defined by their primitives. We prove a supported
+inflation lemma and remove every unwanted inertia character with a
+cubic Dirichlet character. The resulting two governing fields have
+groups $N_{2m}\rtimes C_2$ and $N_{2n}$. They are disjoint because
+the first has no nontrivial odd-order quotient. This is what permits
+independent prescriptions for the two pairings.
+
+The cochain comparison makes the change in each matrix a sum of
+central Frobenius coordinates at the moving primes. At an inert prime
+the correct coordinate is half the centre of Frobenius squared. We
+prescribe a symplectic form only on the radical of the reference
+pairing, so either choice of the common reciprocity sign gives a
+nondegenerate final form. Frei--Tinkov\'a's theorem then gives the
+prime tuples: its maximal-abelian compatibility condition is exactly
+the congruence condition already imposed.
+
+The two forms force the rank upper bound to be one. Nondegeneracy on
+the full three-torsion rules out any point of order nine in Sha, and
+therefore determines the entire primary groups. The rational Kummer
+rows prove that the marked point is a three-adic basis. Finally its
+formal parameter has valuation one at three; the differential of
+$\phi$ then identifies the companion formal image. The cubic torsors
+follow by descending the rational translation by $T_D$.
+
+\section{The isogenies and the complete local descent}
+\label{sec-selmer-descent}
+
+This section proves the matrix part of Theorem~\ref{thm-selmer-main-descent}
+and fixes the Kummer and pairing conventions used in the construction.
+The isogenies on \eqref{eq-selmer-curves} are
+\begin{align}
+ \phi(x,y)&=\left(\frac{x^3+64D^2}{x^2},
+             \frac{y(x^3-128D^2)}{x^3}\right),\label{eq-selmer-isogeny-phi}\\
+ \psi(x,y)&=\left(\frac{x^3-1728D^2}{9x^2},
+             \frac{y(x^3+3456D^2)}{27x^3}\right).
+ \label{eq-selmer-isogeny-psi}
+\end{align}
+They extend across their displayed poles. Substitution proves the
+target equations, and the addition law gives $\psi\phi=[3]$.
+The kernels are respectively the constant group generated by $T_D$
+and $\mu_3$. On $u^3+v^3=D$, the coordinates
+$X=12D/(u+v)$ and $Y=36D(u-v)/(u+v)$ give $C_D$.
+
+\begin{lemma}[Rational three-primary torsion]
+\label{lem-selmer-rational-three-torsion}
+For every positive cube-free integer $D$, the three-primary torsion
+of $A_D(\Q)$ is $\langle T_D\rangle$. For $D>1$,
+$C_D(\Q)[3]=0$. When $D=1$ the latter group has order three,
+generated by $(12,36)$.
+\end{lemma}
+\paragraph{Proof idea.} The three-division polynomial determines rational
+three-torsion, and the triplication formula excludes a rational point
+whose triple is $T_D$ or $-T_D$. Thus the primary conclusion reduces to
+one cubic polynomial over $\F_5$.
+\begin{proof}
+The three-division polynomials, with their factor three removed,
+are $x(x^3+64D^2)$ and $x(x^3-1728D^2)$. For $D>1$ the
+nonzero factors have no rational root: at a divisor of $D$
+their cube valuations would be $2$ or $4$ modulo three.
+The roots $x=0$ give $\pm T_D$ on $A_D$ and no rational
+point on $C_D$. If $D=1$, the extra candidate $x=-4$ on $A_1$
+requires $y^2=-48$; $x=12$ on $C_1$ gives $y=\pm36$.
+
+On $y^2=x^3+b$ the triplication identity is
+\begin{equation}\label{eq-selmer-triplication}
+ x([3]R)=\frac{x(R)^9-96b x(R)^6+48b^2x(R)^3+64b^3}
+ {9x(R)^2(x(R)^3+4b)^2}.
+\end{equation}
+Indeed $\psi_3=3x(x^3+4b)$, $\psi_2=2y$, and
+$\psi_4=4y(x^6+20bx^3-8b^2)$; expanding
+$x\psi_3^2-\psi_4\psi_2$ gives the numerator. If $[3]R=\pm T_D$,
+the denominator is nonzero and $u=x(R)^3/(16D^2)$ satisfies
+\begin{equation}\label{eq-selmer-third-torsion-cubic}
+ u^3-96u^2+48u+64=0.
+\end{equation}
+Modulo five its values at $0,1,2,3,4$ are $4,2,4,1,4$,
+so the cubic is irreducible. A rational $R$ would make $u$
+rational. This excludes nine-torsion, and a multiple reduces
+every higher three-power order to nine.
+\end{proof}
+
+\subsection{The multiplicative Kummer map}
+
+The divisor of $y-4D$ is $3(T_D)-3(O)$. This gives
+\begin{equation}\label{eq-selmer-delta-map}
+ \delta(O)=1,\quad\delta(T_D)=D^{-1},\quad\delta(-T_D)=D,
+ \quad\delta(x,y)=y-4D\quad(x\ne0)
+\end{equation}
+modulo cubes, over $\Q$ or a completion. The exceptional
+value at $-T_D$ is $-8D$, hence $D$ modulo cubes; the value
+at $T_D$ is its inverse. The cover for a class $t$ is
+\begin{equation}\label{eq-selmer-diagonal-descent}
+ V^3-t^2U^3-8DtW^3=0.
+\end{equation}
+In the chart $W=1$ the map is $(x,y)=(UV,tU^3+4D)$;
+the identities $(y-4D)(y+4D)=x^3$ and $y+4D=V^3/t$
+verify it. The map extends to the projective curves, so its
+local solubility is equivalent to membership in the local
+Kummer image. Substitution in \eqref{eq-selmer-marked-point} gives
+\begin{equation}\label{eq-selmer-marked-kummer}
+ \delta(P_\lambda)=[\lambda(\lambda-1)^2].
+\end{equation}
+
+\begin{lemma}[Every local image]\label{lem-selmer-local-images}
+Let $D$ be positive and cube-free. For $p\mid D$, $p\ne3$,
+the image of $\delta:A_D(\Q_p)\to\Q_p^\times/\Q_p^{\times3}$
+is the line generated by $D$. At three it is $L_3(D)$ in
+\eqref{eq-selmer-local-three}. Away from $3D$ it is the unramified
+subgroup, and the real image is trivial.
+\end{lemma}
+\paragraph{Proof idea.} The factorization
+$(y-4D)(y+4D)=x^3$ determines the bad-prime images away from three.
+At three, normalize the diagonal cubic by cube factors and lift its
+primitive zeros modulo $27$; this gives every entry of the local table.
+\begin{proof}
+Suppose first $p\ne2,3$ divides $D$, and put $e=v_p(D)$.
+For $k=v_p(y-4D)$ there are three possibilities. If $k<e$,
+both factors $y\pm4D$ have valuation $k$, and their ratio is a
+principal unit, hence a cube. Their product is a cube, so their
+common cube class has square one and is trivial. If $k>e$,
+then $[y+4D]=[8D]=[D]$, whence $[y-4D]=[D]^{-1}$.
+If $k=e$, the other factor must have valuation greater than $e$;
+otherwise the product has valuation $2e$, not divisible by three.
+Now $[y-4D]=[-8D]=[D]$. The image is contained in the line,
+and $-T_D$ supplies its generator. At $p=2\mid D$ the local
+cube-class group has order three and is already generated by $D$.
+
+Here is an exact finite verification at three. For
+$\sum A_ix_i^3=0$, remove cube factors from the coefficients so
+their valuations lie in $\{0,1,2\}$. If these valuations
+are distinct, the least valuation among nonzero terms is unique
+and no local point exists. Otherwise choose a repeated valuation
+$r$, divide by $3^r$, and absorb powers $3^{3j}$ into the
+variables to make the new coefficient valuations lie in
+$\{0,1,2\}$. At least two coefficients are now units. A primitive
+zero must have a unit variable at a unit coefficient: if all those
+variables were divisible by three, the remaining term could not
+cancel them, whether or not its variable was a unit.
+
+Normalize one such variable to one. The cube residues modulo $27$ are
+\[
+ \mathcal C=\{0,\pm1,\pm8,\pm10\}.
+\]
+The exact test is
+\begin{equation}\label{eq-selmer-local27-test}
+ \exists j\ (3\nmid A_j),\quad \exists c_i\in\mathcal C\ (i\ne j):
+ \qquad A_j+\sum_{i\ne j}A_ic_i\equiv0\pmod{27}.
+\end{equation}
+Necessity follows by reduction. For sufficiency, choose integer
+cube roots of the $c_i$ modulo $27$ and vary the coordinate
+initially equal to one. The polynomial value has valuation at
+least three and its derivative valuation one. The strict
+Hensel inequality $3>2$ supplies a zero in $\Q_3$.
+
+Apply the test to $(-t^2,1,-8Dt)$ for
+$D=3^a2^b$, $t=3^v2^w$, $a,b,v,w\in\{0,1,2\}$.
+The complete result, giving the allowed pairs $(v,w)$, is
+\[
+\begin{array}{c|ccc}
+ &b=0&b=1&b=2\\\hline
+ a=0&\{(0,0)\}&\{(0,0),(0,1),(0,2)\}&\{(0,0),(0,1),(0,2)\}\\
+ a=1&\F_3^2&\F_3^2&\F_3^2\\
+ a=2&\{(0,0),(1,0),(2,0)\}&
+       \{(0,0),(1,2),(2,1)\}&\{(0,0),(1,1),(2,2)\}.
+\end{array}
+\]
+Each entry is obtained from the seven residues in
+\eqref{eq-selmer-local27-test} after the stated coefficient normalization.
+The table treats all eighty-one pairs of local classes and is
+precisely \eqref{eq-selmer-local-three}.
+
+For the remaining primes use $y_0^2+Dy_0=x_0^3$, with
+$(x,y)=(4x_0,8y_0+4D)$. Its discriminant is $-27D^4$.
+Away from $3D$ it has good reduction and the isogeny degree
+is prime to the residue characteristic. Reduction and the
+formal group give the unramified Kummer image, which in
+multiplicative coordinates is the unit subgroup. Finally
+$\R^\times=\R^{\times3}$.
+\end{proof}
+
+\paragraph{Proof idea.} The preceding local images give the multiplicative
+matrix directly. The dual matrix is their annihilator under local Tate
+duality, expressed using cubic Dirichlet characters; this also accounts
+for the conductor-nine coordinate.
+\begin{proof}[Proof of the matrix assertions in Theorem~\ref{thm-selmer-main-descent}]
+The unramified conditions force every valuation outside $3D$
+to be divisible by three. If $3\nmid D$, the table at three
+also forces its valuation to vanish modulo three. Since $-1$
+is a cube, every candidate therefore has a unique expression
+$\prod_{p\mid D}p^{v_p}$ modulo cubes.
+
+At a split prime $p\mid D$, the coordinates of the candidate
+are $(v_p,\sum_{q\ne p}v_q\chi_p(q))$. Membership in the
+line through $(e_p,\chi_p(D/p^{e_p}))$ is exactly
+\eqref{eq-selmer-psi-rows}. At an inert prime that line is the whole
+one-dimensional local group. The three-adic condition is the
+remaining part of \eqref{eq-selmer-psi-rows}.
+
+Local Tate duality identifies the Kummer images of dual
+isogenies as exact annihilators: use compatibility of the
+connecting maps with the finite-module and elliptic-curve
+pairings in \citet[I.2.3 and I.3.4--3.5]{Milne2006}.
+The global characters unramified away from $3D$ are generated
+by the conductor-nine character and the conductor-$q$ characters
+at split divisors of $D$. The degree-three part of the
+Kronecker--Weber description has one such character at each
+$q\equiv1\pmod3$, and one at three; higher prime powers
+give no additional character of order three.
+
+The local component of $\chi_q$ at $p\ne q$ has value
+$v_p(x)\chi_q(p)$. At its own conductor prime its value on
+a unit is $-\chi_q(x)$ and its value on the uniformizer is
+zero, the sign being fixed by the product formula. Pairing
+these characters with $D$ gives \eqref{eq-selmer-phi-inert} and
+\eqref{eq-selmer-phi-split}; pairing with a basis of $L_3(D)$ gives
+\eqref{eq-selmer-phi-three}. The unramified conditions annihilate
+one another elsewhere, so there are no omitted rows.
+
+If $D=1$, the multiplicative space is zero and $L_3=0$,
+whereas the conductor-nine character survives. The two Kummer
+sequences and the isogeny index formula below give rank zero.
+Both isogeny Sha kernels consequently vanish, and their
+composition is multiplication by three, so both full primary
+groups vanish as well.
+\end{proof}
+
+\begin{example}[A minimal rank-one descent]\label{ex-selmer-D6}
+For $D=6$, the multiplicative coordinates are $2,3$ and the
+local images at both bad primes are the whole local groups.
+Thus $s_\psi=2$. The only candidate constant character has
+conductor nine; the full local image at three kills it, so
+$s_\phi=0$. The point $(24,120)$ has class $[96]=[12]$,
+independent of $\delta(-T)=[6]$. It is nontorsion by
+Lemma~\ref{lem-selmer-rational-three-torsion}. The bound below gives
+rank one and trivial full three-primary groups, without an
+analytic rank calculation.
+\end{example}
+
+\section{The first pairings and the full primary groups}
+\label{sec-selmer-pairings}
+
+The two first pairings measure exactly the loss between the
+isogeny rank bound and the rank. We specify the descent inputs
+before proving the defect formula.
+
+\begin{lemma}[Kummer dimensions and the first-pairing bound]
+\label{lem-selmer-pairing-rank-bound}
+For $D>1$ put $a=\dim\Sha(A_D)[\phi]$,
+$b=\dim\Sha(C_D)[\psi]$ and $r=\rk A_D(\Q)$. Then
+\begin{equation}\label{eq-selmer-a-b-dimensions}
+ a+b=s_\phi+s_\psi-r-1,\qquad
+ r\leq s_\phi+s_\psi-1-t_\phi-t_\psi.
+\end{equation}
+The bound $r\leq s_\phi+s_\psi-1$ holds also at $D=1$.
+Equality in this latter bound makes both full primary groups zero.
+\end{lemma}
+\paragraph{Proof idea.} The rational isogeny indices give the total
+dimension before pairing. The two pairing ranks then remove precisely
+the two detectable Sha contributions.
+\begin{proof}
+Let $q_\phi=\dim C_D(\Q)/\phi A_D(\Q)$ and
+$q_\psi=\dim A_D(\Q)/\psi C_D(\Q)$. The rational sequence
+induced by $\psi\phi=[3]$ gives the isogeny index formula
+$q_\phi+q_\psi=r+1$, since $|A_D[\phi](\Q)|=3$ and
+$|C_D[\psi](\Q)|=1$; see also
+\citet[Introduction, p.~2]{VBF2018}.
+The Selmer exact sequences give $a=s_\phi-q_\phi$ and
+$b=s_\psi-q_\psi$. Rational Kummer images lie in the
+pairing radicals, so $t_\phi\leq a$ and $t_\psi\leq b$.
+This proves the formulas. Equality in the bound without
+pairings makes both isogeny Sha kernels zero. If an element
+on either side is killed by three, its image under the
+isogeny lies in the opposite kernel. Thus it too is zero.
+Every nonzero primary element has a nonzero multiple of order
+three, proving the last assertion.
+\end{proof}
+
+\begin{proposition}[Termination and full-three dimensions]
+\label{prop-selmer-pairing-termination}
+For $D>1$ the first pairings on $S_\phi(D)$ and $S_\psi(D)$
+admit terminating exact computations. Their ranks give
+\eqref{eq-selmer-full-selmer-dimensions}, without assuming finiteness
+of Sha or knowing the rational rank.
+\end{proposition}
+\paragraph{Proof idea.} The construction of van Beek and Fisher reduces
+the entries to full-three lifts, norm equations and local symbols.
+We check that the required searches terminate without knowing the
+rational rank, then use the full-Selmer image to identify the radicals.
+\begin{proof}
+We use the full-three lift and local-symbol construction of
+\citet[Lemma~1.1, Definition~1.2, Theorems~2.8 and~2.11]{VBF2018}.
+Its required searches terminate here for the following reasons.
+The obstruction to lifting an isogeny Selmer class to the
+full three-torsion module is locally zero, because local
+rational points supply full Kummer lifts. For the $\mu_3$
+obstruction module, Brauer--Hasse--Noether kills the global
+obstruction. For the constant module, first restrict to
+$K=\Q(\zeta_3)$, apply that theorem, and corestrict;
+multiplication by two is injective on the three-torsion.
+The precise local-global statement is
+\citet[VIII.4.2, p.~241]{MilneCFT2020}.
+
+The norm equations in the lift construction therefore have
+solutions. With $M=K(\sqrt[3]D)$, a rational multiplicative
+class $a$ has a witness $\xi_0\in M$ with $N_{M/K}\xi_0=a$.
+If $\tau$ fixes the real cube root, then
+\[
+ \xi=\frac{a}{\xi_0\tau\xi_0}\in\Q(\sqrt[3]D),
+ \qquad N_{\Q(\sqrt[3]D)/\Q}\xi=a.
+\]
+The norm equality after base change to $K$ is
+$a^3/(a\cdot a)=a$. Enumerating rational coefficients in
+this cubic field consequently finds a witness. For a constant
+character, construct its Kummer representative over $K$ by a
+cyclic cubic resolvent, and enumerate coefficients of a
+witness in $M$ for the associated norm equation.
+Theorem~2.8 of the cited paper gives the descent-invariant
+lift. These are finite dimensional number-field searches with
+guaranteed solutions.
+
+Include the primes dividing $6D$, the supports of the Kummer
+representatives, the denominators of the witnesses, and all
+primes where their principal ideals are not units. Outside
+this finite set the data are unramified units and the local
+invariant is zero. At a remaining place the desired local
+point exists. Its Kummer coset is open, and removing the
+finitely many zeros and poles of the evaluation functions
+leaves a nonempty open subset. Enumerate rational approximations
+and precision until a strict Hensel inequality certifies a
+point in that subset. This search terminates. A quotient
+congruent to one with $v(w-1)>2v(3)$ is a cube by Hensel
+at one, so sufficiently accurate approximations certify the
+evaluation classes. Exact Hilbert-symbol evaluation finishes
+the finite sum. No practical running-time bound is asserted.
+In the rational cubic norm direction,
+\citet[Algorithm~3.6 and Theorem~3.7]{VBF2018} also gives an
+efficient alternative to exhaustive search.
+
+The image of the full-three Selmer group in the opposite
+isogeny Selmer group is exactly its first-pairing radical
+\citep[Introduction, equation~(2)]{VBF2018}. The initial term
+for $A_D$ is zero, since $C_D[\psi](\Q)=0$; for $C_D$
+it is $A_D[\phi](\Q)/\psi C_D[3](\Q)$ of dimension one,
+by Lemma~\ref{lem-selmer-rational-three-torsion}. Dimensions in the
+two exact sequences give \eqref{eq-selmer-full-selmer-dimensions}.
+\end{proof}
+
+\paragraph{Proof idea.} Apply the isogenies to the full three-torsion of
+Sha and compute their image dimensions from the two radicals. Vanishing
+of these images excludes order-nine elements and hence determines the
+entire primary groups.
+\begin{proof}[Proof of the defect assertion in Theorem~\ref{thm-selmer-main-descent}]
+Continue with $a,b,r$ as in \eqref{eq-selmer-a-b-dimensions}.
+The full Kummer sequences give
+\[
+ \dim\Sha(A_D)[3]=a+b-t_\psi,\qquad
+ \dim\Sha(C_D)[3]=a+b-t_\phi.
+\]
+The kernels of $\phi$ and $\psi$ on these groups have
+dimensions $a,b$, so their image dimensions are $b-t_\psi$
+and $a-t_\phi$. Their sum is $U-r$, proving
+\eqref{eq-selmer-exact-defect}.
+
+If $U=r$, both nonnegative image dimensions vanish. Hence
+$a=t_\phi$, $b=t_\psi$, and the entire three-torsion on
+each side equals its isogeny kernel with a nondegenerate
+restricted Cassels--Tate form. If $x$ had order nine, then
+$3x\ne0$ would lie in this three-torsion, but for every
+element $y$ of that three-torsion,
+\[
+ \langle3x,y\rangle=\langle x,3y\rangle=0.
+\]
+This contradicts nondegeneracy. A multiple reduces any higher
+order to nine, so the full primary group equals its
+three-torsion. It is finite because the isogeny Selmer group
+is finite. The same argument excludes nonzero divisible
+primary subgroups.
+
+Conversely, if the full primary groups are killed by the
+respective isogenies, both images in \eqref{eq-selmer-exact-defect}
+vanish, so $U=r$. Rational Kummer images always lie in the
+pullback radicals. Nondegeneracy of the Sha quotient under
+equality gives the reverse inclusion.
+\end{proof}
+
+\begin{corollary}[A finite rank-one criterion and three-adic bases]
+\label{cor-selmer-paired-rankone}
+Suppose a nontorsion point on $A_D(\Q)$ is known. The finite
+test $U=1$ is equivalent to rank one and the primary condition
+of Theorem~\ref{thm-selmer-main-descent}. On that locus exact rational
+three-division produces bases of both free three-adic completions.
+\end{corollary}
+\paragraph{Proof idea.} A nontorsion point makes the rank lower bound one.
+Equality in the paired upper bound then gives the full primary statement,
+and repeated division by three determines a completed basis.
+\begin{proof}
+The point and the bound give $1\leq r\leq U$, while
+\eqref{eq-selmer-exact-defect} characterizes equality.
+To saturate $P$ at three, solve $[3]Q=P+jT_D$, $j=0,1,2$,
+by factoring the division equations and checking rational
+coordinates. Replace $P$ by such a $Q$ and repeat. Each
+replacement divides its nonzero integral coefficient in the
+rank-one free group by three, so the process stops. The
+result has free index prime to three. Apply the same
+procedure to $\phi P$ on $C_D$, where there are no
+three-primary torsion translates. Prime-to-three torsion
+causes no obstruction, since multiplication by three is an
+automorphism on it. The resulting bases are three-adic;
+a prime-to-three integral index may remain.
+\end{proof}
+
+\begin{proposition}[Absolute Tate-module cohomology in positive rank]
+\label{prop-selmer-absolute-cohomology}
+For an elliptic curve $E/\Q$ of positive rational rank,
+$T_3H^1(\Q,E)=T_3\Sha(E)$. If $T_3\Sha(E)=0$, then
+\begin{equation}\label{eq-selmer-absolute-completion}
+ E(\Q)^{\wedge3}=H^1_\cts(\Q,T_3E).
+\end{equation}
+In particular finite $\Sha(E)[3^\infty]$ suffices.
+\end{proposition}
+\paragraph{Proof idea.} The positive-rank theorem of \citet{CS2013}
+identifies the divisible Weil--Ch\^atelet contribution with that of Sha.
+The inverse-limit Kummer sequence then gives the assertion.
+\begin{proof}
+The equality of maximal divisible subgroups in positive
+algebraic rank is \citet[Theorem~A(3)]{CS2013}. A compatible
+sequence of three-power division points in a torsion abelian
+group lies in its maximal divisible subgroup; taking Tate
+modules gives the first assertion. Inverse limits of the
+Kummer sequences give
+\[
+ 0\longrightarrow E(\Q)^{\wedge3}
+ \longrightarrow H^1_\cts(\Q,T_3E)
+ \longrightarrow T_3H^1(\Q,E)\longrightarrow0.
+\]
+The rational quotient transition maps are surjective and
+the finite torsion terms satisfy the Mittag--Leffler
+condition, so there is no inverse-limit correction.
+\end{proof}
+\section{Supported governing extensions}
+\label{sec-selmer-governing}
+
+This section constructs the two finite extensions in
+Definition~\ref{def-selmer-artin-prescription} with no auxiliary
+ramification. The support matters because the local twisting
+comparison must account for every ramified place.
+
+\begin{lemma}[Supported inflation]\label{lem-selmer-supported-inflation}
+If $S$ is a finite set of rational places containing three and
+infinity, inflation
+\[
+ H^2(G_{\Q,S},\F_3)\longrightarrow H^2(G_\Q,\F_3)
+\]
+is injective, for the trivial coefficient module $\F_3$.
+\end{lemma}
+\paragraph{Proof idea.} A global primitive may have unwanted inertia.
+At every omitted split prime its restriction can be cancelled by a cubic
+Dirichlet character of that conductor; at an omitted inert prime it is
+already zero. Only finitely many cancellations are needed.
+\begin{proof}
+Put $N=\ker(G_\Q\to G_{\Q,S})$. Suppose a normalized
+two-cocycle on the quotient becomes $db$ on $G_\Q$.
+For $n\in N$, normalization gives
+$b(gn)=b(g)+b(n)$ and $b(ng)=b(n)+b(g)$.
+Thus $b|_N$ is a conjugation-invariant homomorphism.
+
+For $q\notin S$, its restriction to inertia factors through
+the tame three-primary quotient: wild inertia is pro-$q$.
+Conjugation by Frobenius multiplies that quotient by $q$,
+so invariance forces the restriction to vanish unless
+$q\equiv1\pmod3$. In the latter case the space of possible
+restrictions is one-dimensional and is generated by the
+cubic Dirichlet character of conductor $q$. Only finitely
+many inertia restrictions of $b$ are nonzero: a continuous
+map from a profinite group to a finite set factors through
+a finite quotient, and its finite extension is ramified at
+only finitely many primes.
+
+Subtract the finite sum of conductor-$q$ characters cancelling
+these restrictions. This changes neither $db$ nor its values
+as a two-cocycle. The new $b|_N$ vanishes on all inertia
+outside $S$, hence on their closed normal closure, which is
+$N$. The identity $b(gn)=b(g)$ now makes $b$ descend to
+$G_{\Q,S}$. The original cocycle was already a coboundary
+there.
+\end{proof}
+
+\begin{lemma}[The two supported extensions]
+\label{lem-selmer-supported-governing}
+Let $D>1$ be positive and cube-free, and
+$S=\{\infty\}\cup\{p:p\mid3D\}$. Independent classes
+$d_1,\ldots,d_r\in S_\psi(D)$ give a finite Galois extension
+$H^-/\Q$, unramified outside $3D$, of group
+$N_r\rtimes\langle\iota\rangle$. Its abelian quotient over
+$K=\Q(\zeta_3)$ is the radical extension
+$K(\sqrt[3]{d_1},\ldots,\sqrt[3]{d_r})$.
+Independent characters $\chi_1,\ldots,\chi_u\in S_\phi(D)$
+give a totally real Galois extension $H^+/\Q$, unramified
+outside $3D$, of group $N_u$, whose abelian quotient is their
+compositum of cyclic cubic fields. The coordinate homomorphisms
+are those in Definition~\ref{def-selmer-artin-prescription}.
+\end{lemma}
+\paragraph{Proof idea.} Local isotropy and global reciprocity kill the
+pairwise cup products. Supported inflation supplies primitives without
+new ramification, and commutators determine the full central extension.
+\begin{proof}
+We first show that each pairwise cup vanishes. At a finite
+place containing $\mu_3$, necessarily $p\equiv1\pmod3$,
+the multiplicative local Selmer image is a line: at bad
+primes this is Lemma~\ref{lem-selmer-local-images}, and at good
+primes it is the unramified line. The cup of two elements
+of a line is zero because degree-one cup products are
+alternating in characteristic three. The opposite local
+Selmer image is its annihilator in a two-dimensional space,
+hence is also a line and has the same property. At a place
+not containing $\mu_3$, local finite-module duality gives
+$H^2(\Q_p,\F_3)=0$, since its dual is $\mu_3(\Q_p)$.
+This includes three. Real cohomology with three-torsion
+coefficients vanishes too.
+
+Identify $\mu_3\otimes\mu_3$ with $\F_3$ after fixing
+$\zeta_3$. Restriction to $K$ converts either cup into a
+Brauer class. It is zero at all places, and hence globally
+by Brauer--Hasse--Noether. Restriction followed by
+corestriction is multiplication by two, so each cup was
+already zero over $\Q$. All classes are unramified outside
+$S$; Lemma~\ref{lem-selmer-supported-inflation} now gives primitives
+on $G_{\Q,S}$, rather than only on the absolute group.
+
+Choose real cube roots of the $d_i$ and write their cocycles
+additively as $f_i$, with cyclotomic character $\varepsilon$.
+For $dh_{ij}=f_i\smile f_j$ and $z_{ij}=-h_{ij}$ one has
+\[
+ z_{ij}(gh)=z_{ij}(g)+z_{ij}(h)
+                   +f_i(g)\varepsilon(g)f_j(h).
+\]
+Together with $f_i(gh)=f_i(g)+\varepsilon(g)f_i(h)$,
+this is exactly the law of $N_r\rtimes C_2$ in
+\eqref{eq-selmer-N-group}. Real cube roots give $f_i(\iota)=0$;
+the coboundary equation at $(\iota,\iota)$ gives
+$2h_{ij}(\iota)=0$, so $h_{ij}(\iota)=0$ as well.
+The continuous homomorphism thus defines the required
+finite extension, with its asserted ramification support.
+
+The classes $d_i$ remain independent over $K$: if a rational
+product becomes a cube in $K$, its norm makes its square a
+rational cube, whence the product itself is a cube. The
+image over $K$ therefore surjects onto $\F_3^r$.
+Commutators of lifts of the coordinate vectors have central
+coordinates $v_iw_j-w_iv_j$; these generate every coordinate
+of $\F_3^{\binom r2}$. The image is all of $N_r$.
+Complex conjugation gives the full semidirect product.
+
+For the constant characters use
+$dh_{ij}=\chi_i\smile\chi_j$ and $z_{ij}=-h_{ij}$.
+There is no cyclotomic factor in their multiplication law.
+Independence gives the full first-coordinate quotient, and
+the same commutator calculation gives the full group $N_u$.
+Its odd order forces complex conjugation to be trivial, so
+the extension is totally real.
+\end{proof}
+
+\section{The multi-prime Cassels--Tate comparison}
+\label{sec-selmer-comparison}
+
+We now prove the comparison under exactly the local triviality
+hypotheses used for the prime tuples. It is the cochain method
+of \citet[Proposition~4.1]{KS2024}. The direct product-twist
+construction on the multiplicative block is developed in
+\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}.
+We give the full calculation in both isogeny directions,
+including the second governing block and its compatibility
+with the first.
+
+\begin{proposition}[Comparison in both isogeny directions]
+\label{prop-selmer-pairing-comparison}
+Let $d_i\in S_\psi(D)$ and $\chi_j\in S_\phi(D)$ be the
+independent classes of Lemma~\ref{lem-selmer-supported-governing}.
+Let $t>0$ be cube-free and prime to $6D$, a local cube at
+every prime dividing $6D$. Suppose every $d_i$ is a cube
+in $\Q_p$ and every $\chi_j$ is zero on $G_{\Q_p}$ for
+every $p\mid t$. They then lie in the corresponding Selmer
+groups at both $D$ and $Dt$.
+
+Write $\Theta_n^\psi,\Theta_n^\phi$ for the pullbacks of
+Cassels--Tate to these fixed subspaces. There are fixed
+$\epsilon_\psi,\epsilon_\phi\in\F_3^\times$, determined
+only by the coefficient, Weil-pairing and reciprocity
+conventions, such that
+\begin{align}
+ \Theta_{Dt}^\psi(d_i,d_j)-\Theta_D^\psi(d_i,d_j)
+ &=\frac{\epsilon_\psi}{3}
+       \sum_{p\mid t}v_p(t)(z_p^-)_{ij},\label{eq-selmer-psi-comparison}\\
+ \Theta_{Dt}^\phi(\chi_i,\chi_j)-\Theta_D^\phi(\chi_i,\chi_j)
+ &=\frac{\epsilon_\phi}{3}
+       \sum_{p\mid t}v_p(t)(z_p^+)_{ij}.
+       \label{eq-selmer-phi-comparison}
+\end{align}
+Here $z_p^+$ is the central coordinate of Frobenius in
+$H^+$. In $H^-$, a split Frobenius is central and its
+coordinate is $z_p^-$; an inert Frobenius is conjugate to
+$(0,z_p^-)\iota$. Equivalently, $z_p^-$ is half the central
+coordinate of its square. The formulas are independent of
+the supported primitives used to define the fields.
+\end{proposition}
+\paragraph{Proof idea.} Following the cochain method of Koymans--Smith
+and its product-twist form of Wu--Zhu, compare the two torsion extensions
+using the same underlying module. Their changes have a supported
+primitive, so the common unrestricted primitive cancels. Local invariants
+then read off the central Frobenius coordinates; at inert primes the
+coordinate is half the centre of Frobenius squared.
+\begin{proof}
+At the old primes, a local cube root of $t$ identifies the
+curves and their isogeny Kummer images. At a new prime the
+fixed classes are zero. Elsewhere all local conditions are
+unramified, and the real condition has no three-primary
+content. This proves the common-Selmer assertion.
+
+We give the cochain calculation for both directions at once.
+Let $V$ denote $\mu_3$ for the multiplicative direction and
+$\F_3$ for the constant direction, and let
+$W=\Hom(V,\mu_3)$. The relevant full-torsion sequences are
+\begin{equation}\label{eq-selmer-torsion-extensions}
+ \begin{array}{ll}
+ 0\longrightarrow\F_3\longrightarrow A_n[3]
+       \longrightarrow\mu_3\longrightarrow0,&V=\mu_3,\\
+ 0\longrightarrow\mu_3\longrightarrow C_n[3]
+       \longrightarrow\F_3\longrightarrow0,&V=\F_3.
+ \end{array}
+\end{equation}
+Their extension characters, in $H^1(\Q,\mu_3)$, are the
+class of $n^2$. One can see the first directly from the
+nonrational torsion point
+$(-4\alpha^2,4n\sqrt{-3})$, $\alpha^3=n$: changing
+$\alpha$ by $\zeta_3$ changes its lift of the quotient by
+twice the corresponding multiple of $T_n$. The second is
+the same calculation for coefficient $-432n^2$; its character
+is $[-27n^2]=[n^2]$. These are also the explicit module
+sequences in \citet[Section~4.1]{KS2024}. In particular the
+change from $n=D$ to $Dt$ is $2\chi_t$ in both cases.
+
+Fix an abelian-group section $s_n:V\to E_n[3]$ in the
+appropriate line of \eqref{eq-selmer-torsion-extensions}. The
+algebraic twist isomorphism identifies the underlying
+sequences and their Weil pairings. Accordingly, the induced
+trilinear coefficient map
+$\mu_3\otimes V\otimes V\to\mu_3$ differs from our chosen
+scalar identification by one fixed nonzero scalar $\kappa$.
+It is the same at every place and for every pair of indices.
+
+Represent two fixed classes by cocycles $f,g$ with values in
+$V$. Choose at each relevant place a full local point-Kummer
+lift $\Phi_{n,v}$ of $f$. In the Weil-pairing definition of
+Cassels--Tate, choose a global two-cochain $e_n$ such that
+\[
+ de_n=d(s_nf)\smile g.
+\]
+Such a cochain exists: a global full-torsion lift of $f$,
+whose existence was proved in
+Proposition~\ref{prop-selmer-pairing-termination}, differs from
+$s_nf$ by a $W$-valued one-cochain; its cup with $g$ gives
+the required primitive. The pairing is
+\begin{equation}\label{eq-selmer-CT-cochain}
+ \Theta_n(f,g)=\sum_v\inv_v
+ \bigl((s_nf-\Phi_{n,v})\smile g-e_n\bigr).
+\end{equation}
+All terms here are local Brauer classes. Replacing $e_n$
+by another primitive changes the terms by a global Brauer
+class, whose invariant sum is zero. This also follows from
+\citet[Definition~1.2]{VBF2018} and the cochain formulation
+in the proof of \citet[Proposition~4.1]{KS2024}.
+
+Let $z=-h$ be the central cochain for this pair, so
+$dz=-f\smile g$. The cup differential gives
+\begin{equation}\label{eq-selmer-triple-primitive}
+ d(\chi_t\smile z)=\chi_t\smile f\smile g.
+\end{equation}
+Since the torsion extension changes by $2\chi_t$, we may
+choose, under the preceding identification,
+\[
+ e_{Dt}=e_D+2\kappa\,\chi_t\smile z.
+\]
+Its coboundary is the required one. A different choice
+changes only a global Brauer class and has no effect on
+the sum. We do not require the common primitive $e_D$ to
+be unramified outside the old and new places. Its possible
+auxiliary ramification cancels in $e_{Dt}-e_D$, which is
+the displayed supported cup product.
+
+At an old place choose the embedding of the radical of $t$
+so that $\chi_t$ is the zero local cocycle. The twist
+isomorphism carries $\Phi_{D,v}$ to $\Phi_{Dt,v}$, so the
+local terms in \eqref{eq-selmer-CT-cochain} agree. At a new place
+choose embeddings for which all the fixed $f_i$ are zero
+cocycles. This is automatic at split primes, since their
+cube roots lie locally in the ground field. At inert primes
+the locally trivial cocycles are coboundaries and a common
+conjugation in the radical quotient removes them. For
+constant characters, local triviality is already equality
+of cocycles to zero. At each new place we may therefore
+take $\Phi_{n,v}=0$. At a place outside the old and new
+sets, the torsion modules, the fixed classes, $\chi_t$,
+and $z$ are unramified. The local point-Kummer lifts can
+also be taken unramified, since the curves have good
+reduction and the residue characteristic is not three.
+After the common $e_D$ cancels, the difference of the
+two local terms is therefore an unramified Brauer
+class, whose invariant is zero. This argument concerns
+the difference and makes no unramifiedness assertion
+about either individual primitive.
+Subtracting \eqref{eq-selmer-CT-cochain} now
+gives the local sum of $-2\kappa\,\chi_t\smile z$ at
+the new primes. Since $-2=1$ in $\F_3$, reciprocity gives
+\[
+ \inv_p(\chi_t\smile z)
+       =\pm\frac{v_p(t)z(\Frob_p)}3.
+\]
+The single Artin-convention sign combined with $\kappa$
+is $\epsilon_\psi$ or $\epsilon_\phi$, proving the formulas.
+
+For clarity, the inert normalization is intrinsic to the
+rational conjugacy class. From \eqref{eq-selmer-N-group},
+\[
+ ((v,z)\iota)^2=(0,2z-B(v,v)),\qquad
+ B(v,v)=(v_iv_j)_{i<j}.
+\]
+Conjugation can remove $v$, since multiplication by two is
+invertible. The square is central, and the centre is fixed
+by the whole group; hence the resulting coordinate is
+$z_p^-=(2z-B(v,v))/2$. In $H^+$ Frobenius itself is
+central, including at primes inert in $K$, and no half-square
+normalization occurs.
+
+Finally, changing a supported primitive adds a global
+$\F_3$-character $\eta$ unramified outside $3D$.
+The change in the asserted sum is the sum of local invariants
+of $\chi_t\smile\eta$. Its old-place terms vanish because
+$t$ is a local cube; away from the old and new places it is
+unramified. Global reciprocity therefore makes the new-place
+sum zero, as required.
+\end{proof}
+
+\section{The three-prime rank-one family}
+\label{sec-selmer-rankone}
+
+We prove Theorem~\ref{thm-selmer-main-rankone}, retaining the marked
+point throughout the descent. Its local image and the torsor
+models are proved in the two following subsections.
+
+\paragraph{Proof idea.} As in the proof overview, the three moving primes
+supply the rational Kummer classes and the fixed primes carry both
+pairings. Independent central prescriptions make the fixed blocks
+nondegenerate. Frei--Tinkov\'a's theorem then counts the compatible
+prime tuples.
+\begin{proof}[Proof of Theorem~\ref{thm-selmer-main-rankone}]
+Write $r=2m$, $u=2n$. To construct the fixed primes, first
+choose the inert primes $q\equiv8\pmod9$. Inductively choose
+each split prime to split completely in the cube-root
+splitting fields of every preceding prime and to be one
+modulo nine and every preceding split prime. These are
+identity conditions in a fixed compositum, so Chebotarev
+supplies infinitely many choices. Splitting makes every
+preceding prime a cube modulo the new prime; the congruence
+conditions make the new prime a cube modulo each preceding
+split prime. This proves \eqref{eq-selmer-fixed-primes}.
+
+At the base twist $D$ the classes $[q_i]$ belong to
+$S_\psi(D)$. At a split fixed prime the other factors are
+cubes and the local line is generated by that prime. At an
+inert fixed prime it is the entire local group. At three
+every $q_i$ is a cube, and all other conditions are
+unramified. The first $u$ conductor-$q_i$ characters also
+belong to $S_\phi(D)$: they vanish on the other fixed
+primes by the mutual cube condition; at their own prime the
+other factors are cubes and their uniformizer value is zero.
+At three, $D\equiv1\pmod9$, so the local $\psi$-Kummer image
+is zero. Its annihilator is the entire local character space,
+which contains the restrictions of the conductor-$q_i$ characters. Valuations prove independence of the multiplicative
+classes, and ramification proves independence of the characters.
+
+If $m=n=0$, take $H^-=K$, $H^+=\Q$ and empty pairing
+matrices directly. Otherwise apply
+Lemma~\ref{lem-selmer-supported-governing}.
+The two fields
+$H^-$ and $H^+$ are disjoint over $\Q$. Indeed a common
+Galois quotient has odd order. Any homomorphism from
+$N_r\rtimes\langle\iota\rangle$ to an odd-order group
+kills $\iota$. It then kills each coordinate generator
+$x_i=(e_i,0)$ because $\iota x_i\iota^{-1}=x_i^{-1}$,
+and kills their commutators, which generate the centre.
+It is therefore trivial. The maximal abelian subfield of
+their compositum is exactly
+\begin{equation}\label{eq-selmer-governing-abelian}
+ \mathcal H^{\rm ab}=K\prod_{i=1}^{u}L_{q_i}.
+\end{equation}
+This also covers the empty cases with the conventions in
+Definition~\ref{def-selmer-artin-prescription}.
+
+Every alternating form on an even-dimensional space has an
+even-dimensional radical and a nondegenerate complement.
+The forms $Z^\pm$ in that definition therefore exist, and
+both $B^\pm+Z^\pm$ and $B^\pm-Z^\pm$ are nondegenerate:
+on the complement they equal $B^\pm$, and on the radical
+they equal $\pm Z^\pm$. Thus the prescriptions
+\eqref{eq-selmer-artin-prescription} do not require choosing the
+sign in Proposition~\ref{prop-selmer-pairing-comparison}.
+
+We next check all consequences for a qualifying prime tuple.
+Its moving primes are $2\pmod9$ and $1\pmod D$, while
+$D\equiv1\pmod9$. Hence $k$ is square-free, prime to six,
+and $k\equiv-1\pmod9$. For $S_\psi(k)$ the candidate
+space has $r+3$ prime coordinates. At a fixed split prime,
+all other factors are cubes and the complete row vanishes,
+including its own-prime coefficient. The inert bad primes
+give no equation. At three the image is zero; the fixed
+columns are local cubes and the three moving columns have
+the same nonzero unit coordinate. The entire nonzero matrix is
+\begin{equation}\label{eq-selmer-rankone-psi-matrix}
+ [\,0_{1\times r}\mid1\quad1\quad1\,].
+\end{equation}
+Thus $s_\psi=r+2$. The opposite candidates are the $u$
+fixed characters and the conductor-nine character. All
+fixed characters survive: the mutual residue conditions
+handle the fixed primes, and the moving primes are one
+modulo their conductors. At three there is no restriction.
+At a moving prime the fixed characters vanish but the
+conductor-nine character is nonzero. Consequently
+\begin{equation}\label{eq-selmer-rankone-phi-space}
+ S_\phi(k)=\langle\chi_{q_1},\ldots,\chi_{q_u}\rangle.
+\end{equation}
+
+Set $u_0=Dd^2a$, $v_0=b/d$. Then
+$u_0+v_0=p_3/d$ and $u_0v_0(u_0+v_0)=k$.
+Substitution gives the point $P$ in \eqref{eq-selmer-rankone-marked}.
+Its two rational Kummer classes are
+\begin{equation}\label{eq-selmer-rankone-Kummer-rows}
+ \delta(-T_k)=[k],\qquad
+ y(P)-4k=(2d)^3D^2a^2p_3,\qquad
+ \delta(P)=[D^2a^2p_3].
+\end{equation}
+Their moving-prime rows are $(1,1,1)$ and $(2,0,1)$.
+They are independent and their span meets the fixed-prime
+subspace only in zero. Lemma~\ref{lem-selmer-rational-three-torsion}
+therefore makes $P$ nontorsion. These two rows and the $r$
+fixed classes exhaust $S_\psi(k)$. Finally
+$\lambda(\lambda-1)=ca p_3/b^2=k(d/b)^3$, and scaling
+$P_\lambda$ by $(d/b)^2,(d/b)^3$ gives precisely $P$.
+
+Put $t=p_1p_2p_3$. It is a local cube at every divisor
+of $6D$: at the fixed primes it is one modulo that prime;
+at three it is $-1\pmod9$; at two every unit is a cube.
+At each new prime the fixed multiplicative classes are
+unit cubes because the prime is inert, and the fixed
+characters are locally zero by their conductor congruences.
+Proposition~\ref{prop-selmer-pairing-comparison} applies in both
+directions. Only $p_1$ contributes a nonzero central
+coordinate. In the first field
+$((0,Z^-)\iota)^2=(0,2Z^-)$, so its normalized coordinate
+is $Z^-$. The reference blocks become
+$B^-+\epsilon_\psi Z^-$ and $B^++\epsilon_\phi Z^+$,
+both nondegenerate. Their ranks are $r,u$.
+
+Lemma~\ref{lem-selmer-pairing-rank-bound} gives rational rank at
+most $(r+2)+u-1-r-u=1$, and the point gives equality.
+The complete isogeny Sha kernels consequently have
+dimensions $r,u$ and nondegenerate forms. The exact defect
+theorem makes the full primary groups the elementary groups
+in \eqref{eq-selmer-rankone-primary}.
+The rational $\phi$ quotient has dimension zero, so
+$C_k(\Q)=\phi A_k(\Q)$ and $\psi C_k(\Q)=3A_k(\Q)$.
+The two rational rows in \eqref{eq-selmer-rankone-Kummer-rows}
+are therefore a basis modulo three. Finite generation gives
+\eqref{eq-selmer-rankone-bases}. Proposition~\ref{prop-selmer-absolute-cohomology}
+gives the absolute-cohomology assertion. The fixed subspaces
+map bijectively to the two primary groups, so the torsor
+construction in Proposition~\ref{prop-selmer-identified-torsors}
+gives \eqref{eq-selmer-main-diagonal}--\eqref{eq-selmer-main-normcubic}.
+
+It remains to produce and count the prime tuples. Work on
+the CRT lattice modulo $M=90D$ imposed by \eqref{eq-selmer-three-primes}.
+The three affine forms have pairwise independent linear
+parts. At a prime dividing $M$ their values are fixed units.
+At a prime $\ell\nmid M$, the three prohibited values are
+three distinct lines through the origin in $\F_\ell^2$;
+their complement has exactly $(\ell-1)(\ell-2)>0$ elements.
+Thus there is no fixed prime divisor. All three forms are
+positive on a fixed two-dimensional cone. By
+\eqref{eq-selmer-governing-abelian}, their Artin classes restrict
+to conjugation on $K$ and the identity on every $L_{q_i}$,
+which agrees with the CRT congruences. These are precisely
+the maximal-abelian compatibility conditions of
+\citet[Theorem~1.4 and Corollary~1.6]{FT2025}.
+
+That theorem gives a positive weighted asymptotic on any
+fixed positive box of scale $B$, and hence
+$\gg_D B^2/(\log B)^3$ prime tuples with all values
+$O_D(B)$. Removing coincidences costs only $O_D(B)$.
+Now $k\ll_D B^3$, and a fixed $k$ comes from at most
+$3!$ ordered assignments of its three moving prime factors.
+This proves the first bound in \eqref{eq-selmer-rankone-count}.
+The fraction $p_3/b$ is reduced and determines $b,p_3$,
+then $a=(p_3-b)/c$. Its height is $p_3\ll_D B$, so the
+parameter map is injective and gives the second bound.
+The exact local image is proved immediately below.
+\end{proof}
+
+\subsection{The marked local image at three}
+
+\begin{proposition}\label{prop-selmer-rankone-localization}
+The localization assertions of Theorem~\ref{thm-selmer-main-rankone}
+hold with the full local groups. In particular these local
+groups are already pro-three groups.
+\end{proposition}
+\paragraph{Proof idea.} The minimal local model splits as its formal
+group and rational three-torsion. The marked point becomes a formal
+generator after subtracting $T_k$; the differential of $\phi$ transports
+that generator to the companion formal subgroup.
+\begin{proof}
+Since $k\equiv-1\pmod9$, it is a cube of a unit in
+$\Q_3$. Scaling by the square and cube of that unit reduces
+the local groups to $A_1:y^2=x^3+16$ and
+$C_1:y^2=x^3-432$. Their discriminant valuations are three
+and nine, both below twelve, so the equations are minimal.
+The singular residue point of $A_1$ is $(-1,0)$. It does
+not lift to an integral local point: $x\equiv-1\pmod3$
+gives $x^3+16\equiv6\pmod9$, whereas a $y$ divisible
+by three has square zero modulo nine. Hence every local
+point belongs to the identity component. Its nonsingular
+residue group has three elements, generated by $T$.
+
+For the formal parameter $z=-x/y$, the invariant differential
+has integral coefficients. Its integral is $z$ plus terms
+whose $z^j$ coefficient has denominator dividing $j$.
+For $v_3(z)\geq1$ and $j\geq2$,
+$jv_3(z)-v_3(j)>v_3(z)$. Thus the formal logarithm and
+its inverse converge on $3\Z_3$, preserve valuation, and
+give $A_{k,1}(\Q_3)\simeq3\Z_3$. Since $T_k$ has
+order three and nontrivial reduction,
+\begin{equation}\label{eq-selmer-local-A-split}
+ A_k(\Q_3)=A_{k,1}(\Q_3)\oplus\langle T_k\rangle.
+\end{equation}
+
+In the identity used to construct $P$,
+$v_3(u_0)=2$ and $v_3(v_0)=-1$. Equivalently
+$v_3(x(P))=1$, $v_3(y(P)-4k)=3$, and
+$v_3(y(P)+4k)=0$. The slope for adding $-T_k$ is
+$(y(P)+4k)/x(P)$ of valuation $-1$. The addition formulas
+give valuations $-2,-3$ for the coordinates of $P-T_k$.
+Its formal parameter has valuation one and therefore
+generates the entire formal group over $\Z_3$. Together
+with the global completed basis $P,T_k$, this proves the
+isomorphism onto \eqref{eq-selmer-local-A-split}.
+
+Differentiating \eqref{eq-selmer-isogeny-phi}--\eqref{eq-selmer-isogeny-psi}
+with $\omega=dx/(2y)$ gives
+\[
+ \phi^*\omega_{C_k}=\omega_{A_k},\qquad
+ \psi^*\omega_{A_k}=3\omega_{C_k}.
+\]
+Thus $\phi$ is an isomorphism of formal groups and,
+since it kills $T_k$, its entire local image is
+$C_{k,1}(\Q_3)$. The local $\psi$ Kummer image is zero
+by the first row of \eqref{eq-selmer-local-three}, so
+$\psi:C_k(\Q_3)\to A_k(\Q_3)$ is surjective. Its
+kernel has no nontrivial $\Q_3$-point, because it is
+$\mu_3$, so it is an isomorphism of compact groups.
+On the formal groups its image is $3A_{k,1}(\Q_3)$ by
+the logarithm and differential formula. Therefore
+\[
+ C_k(\Q_3)/C_{k,1}(\Q_3)
+ \simeq A_k(\Q_3)/(3A_{k,1}(\Q_3))\simeq(\Z/3)^2.
+\]
+Globally $C_k(\Q)=\phi A_k(\Q)$ and its completed
+basis is $\phi P$. It generates the formal local group,
+so localization is injective with exactly the asserted
+image and cokernel. Proposition~\ref{prop-selmer-absolute-cohomology}
+permits the cohomological formulation as well.
+\end{proof}
+
+\subsection{Equations with identified Jacobian actions}
+
+\begin{proposition}[The two kinds of isogeny torsor]
+\label{prop-selmer-identified-torsors}
+For $t\in S_\psi(D)$, equation \eqref{eq-selmer-diagonal-descent}
+represents its image in $\Sha(C_D)[\psi]$. For a nonzero
+$\chi\in S_\phi(D)$, let $L/\Q$ be its cyclic cubic
+field, choose $\sigma$ with $\chi(\sigma)=1$, and let
+$0\ne\theta\in L$ have trace zero. Then
+\begin{equation}\label{eq-selmer-norm-torsor}
+ 27DZ^3+N_{L/\Q}(U\theta+V\sigma\theta)=0
+\end{equation}
+is a torsor under $A_D$, with descent convention
+$\sigma R=R+T_D$. These models are locally soluble
+everywhere. They have a rational point exactly when their
+Selmer class belongs to the corresponding rational Kummer
+image.
+\end{proposition}
+\paragraph{Proof idea.} The diagonal model is the multiplicative Kummer
+cover. For a constant-character class, the trace-zero plane in its cyclic
+cubic field gives a norm cubic; an explicit change of coordinates records
+the translation cocycle and its sign.
+\begin{proof}
+For the first equation adjoin $\rho$ with $\rho^3=t$,
+and put $u=\rho U/W$, $v=V/(\rho W)$.
+It becomes $v^3-u^3=8D$, hence the Fermat cubic
+$(v/2)^3+(-u/2)^3=D$. The descent automorphism
+$(u,v)\mapsto(\zeta_3u,\zeta_3^{-1}v)$ has order three
+and no fixed point on the smooth projective cubic: its
+only projective eigenvectors are the coordinate axes,
+none lying on the cubic. It is consequently translation
+by a nonzero three-torsion point. Thus the Jacobian is
+$C_D$, with kernel type $\mu_3$. The rational map to
+$A_D$ already computed is the corresponding $\psi$-cover.
+Its local and global solubility assertions are precisely
+the Selmer and Kummer definitions.
+
+For the second equation put
+$\alpha=U\theta+V\sigma\theta$, $\beta=\sigma\alpha$,
+and $\gamma=\sigma^2\alpha=-\alpha-\beta$. The linear
+change of projective coordinates over $L$
+\begin{equation}\label{eq-selmer-norm-change}
+ [X:Y:W]=[12DZ:4D(\alpha+2\beta):\alpha]
+\end{equation}
+identifies \eqref{eq-selmer-norm-torsor} with
+$Y^2W=X^3+16D^2W^3$, because the difference of the two
+sides is
+$-64D^2(27DZ^3+\alpha\beta\gamma)$.
+The change is invertible. Indeed $\theta,\sigma\theta$
+are a rational basis of the trace-zero plane: otherwise
+$\sigma$ would have a rational eigenvalue on that plane,
+which would be one, forcing a nonzero fixed trace-zero
+element. The corresponding change to $\alpha,\beta$
+is also invertible over $L$; a zero determinant would
+make $\sigma\theta/\theta$ a rational cube root of one,
+giving the same contradiction.
+
+Translation by $T_D$ on the plane model is
+\begin{equation}\label{eq-selmer-translation-matrix}
+ [X:Y:W]\longmapsto
+ [X:-Y/2+6DW:-Y/(8D)-W/2].
+\end{equation}
+The matrix has cube equal to the identity, preserves the
+equation, and sends $O$ to $T_D$. The addition law on its
+dense affine domain identifies it with translation, so
+the equality holds everywhere. Write $f$ for
+\eqref{eq-selmer-norm-change}. Applying $\sigma$ to its coefficients
+replaces $\alpha,\beta$ by $\beta,-\alpha-\beta$ and gives
+\[
+ \sigma(f)=\tau_{-T_D}\circ f,
+ \qquad
+ \tau_{-T_D}[X:Y:W]
+   =[X:-Y/2-6DW:Y/(8D)-W/2].
+\]
+The conjugated coordinate map and the point cocycle have
+opposite signs. Indeed, for $R=f^{-1}(O)$,
+$O=\sigma(f(R))=\sigma(f)(\sigma R)$, whence
+$f(\sigma R)=T_D$ and $\sigma R=R+T_D$.
+Thus the descended curve has precisely the asserted
+cocycle. Translations act trivially on
+the Jacobian, proving the Jacobian identification.
+The solubility statements follow from the isogeny Kummer
+sequence, and reversing $\chi$ reverses the action.
+\end{proof}
+
+\begin{remark}[Why the opposite classes need norm cubics]\label{rem-selmer-opposite-norm-cubics}
+Every nonsingular diagonal cubic
+$aU^3+bV^3+cW^3=0$ has Jacobian $C_{abc}$. To reduce it
+to the preceding calculation, take $D=abc$,
+$t=-a^2/b^2$, and in \eqref{eq-selmer-diagonal-descent} replace
+$U$ by $-bU/a$, $V$ by $V$, and $W$ by $W/(2a)$.
+The resulting equation is the original one divided by $b$.
+Its Jacobian coefficient is therefore $-432(abc)^2$.
+It cannot be isomorphic over $\Q$ to $A_D$: two short
+$j=0$ equations are isomorphic only when their constant
+coefficients differ by a rational sixth power, whose sign
+is positive. Thus diagonal equations cannot replace the
+norm cubics for nonzero classes on $A_D$.
+\end{remark}
+
+\begin{example}[The empty fixed-prime block]\label{ex-selmer-empty-fixed-primes}
+Taking $m=n=0$, one admissible tuple is
+\[
+ a=11,\quad b=191,\quad p_3=297191,\quad k=624398291.
+\]
+The three displayed values are prime, and the Artin
+prescriptions are vacuous beyond inertness. The point and
+parameter are
+\[
+ P=(392292120,7769881569164),\qquad\lambda=297191/191.
+\]
+Theorem~\ref{thm-selmer-main-rankone} proves rank one, vanishing
+of both full primary groups, and the exact local images.
+The primality checks here can be made by trial division
+through $\sqrt{297191}<546$, and direct substitution
+verifies the point and the identity \eqref{eq-selmer-rankone-marked}.
+\end{example}
+\section{A rank-two extension of the construction}
+\label{sec-selmer-ranktwo}
+
+Families of cubic twists of rank at least two are classical:
+\citet[\S9 and Theorem~7, pp.~960--965]{StewartTop1995}
+give the relevant sextic construction.
+For $n=0$, the rank, the primary-group prescription, the six linear
+forms, the fixed-prime Selmer basis and the twist count are due to
+\citet[Theorems~A--B, Propositions~5.1 and~5.3]{WuZhu2026}.
+Their rational Kummer basis and vanishing opposite Selmer group also
+imply the completed bases in this case. Allowing fixed split primes
+introduces an independent constant-character block, which prescribes
+simultaneously nonzero primary groups on both curves. We also identify
+the marked localization maps and the two types of torsor explicitly.
+The following proof extends their construction using the two-direction
+comparison already established.
+
+\subsection{The fields and the complete two descents}
+
+\paragraph{Proof idea.} Extend Wu--Zhu's six-prime construction by the
+fixed split-prime block. The complete descent has three independent
+rational Kummer rows. The two governing pairings force the matching
+upper bound, and the same prime-values theorem gives the counts.
+The local generators are determined in the next proposition.
+\begin{proof}[Proof of Theorem~\ref{thm-selmer-main-ranktwo}]
+Retain $r=2m$ and $u=2n$. For the empty case take
+$H^-=K$, $H^+=\Q$ and empty pairing matrices.
+Otherwise the fields exist by
+Lemma~\ref{lem-selmer-supported-governing}.
+The maximal abelian
+extension of $K$ in $H^-$ is
+$K(\sqrt[3]{q_1},\ldots,\sqrt[3]{q_r})$.
+Valuations at $2,3,q_1,\ldots,q_r$ show that the classes
+of these numbers are independent in $K^\times/K^{\times3}$.
+For example, the valuation of $3$ at the prime above three
+is two, which is nonzero modulo three. Consequently
+\begin{equation}\label{eq-selmer-ranktwo-governing-group}
+ \Gal(\widetilde H^-/K)=N_r\times\F_3^2,\qquad
+ \Gal(\widetilde H^-/\Q)
+       =(N_r\times\F_3^2)\rtimes\langle\iota\rangle,
+\end{equation}
+where $\iota$ negates the first Kummer coordinates and the
+two added coordinates, and fixes the centre of $N_r$.
+Indeed, an intersection with the elementary Kummer
+extension would be an abelian quotient of $N_r$ and
+therefore lie in the stated maximal abelian extension.
+This proves the disjointness just used.
+
+The odd-quotient argument in the proof of
+Theorem~\ref{thm-selmer-main-rankone} applies to the two added
+generators as well. It proves
+$\widetilde H^-\cap H^+=\Q$ and
+\begin{equation}\label{eq-selmer-ranktwo-abelian}
+ \widetilde{\mathcal H}^{\rm ab}
+       =K\prod_{i=1}^{u}L_{q_i}.
+\end{equation}
+The Artin classes \eqref{eq-selmer-ranktwo-artin} are thus
+well-defined nonempty conjugacy classes. At $p_2$ they say
+that every fixed $q_i$ and $3$ are cubes, while $2$ is
+a noncube. At $p_3$ every fixed $q_i$ and $2$ are cubes,
+while $3$ is a noncube. A change of the prime of $K$
+over either rational prime reverses both Kummer
+coordinates; it does not change the central coordinate
+in $H^-$.
+
+We compute the entire isogeny Selmer groups, not merely
+subspaces. The moving primes have residues
+\begin{equation}\label{eq-selmer-six-residues}
+ (p_1,p_2,p_3,p_4,p_5,p_6)
+           \equiv(5,4,4,5,5,5)\pmod9.
+\end{equation}
+Since $D\equiv1\pmod9$, this gives $k\equiv1\pmod9$.
+At each fixed split prime the moving primes are
+congruent to $(1,1,1,-1,-1,-1)$, all cubes.
+Every other fixed factor is a cube there by hypothesis.
+Thus all fixed-prime rows and all fixed columns of the
+$\psi$-descent matrix vanish.
+
+Only $p_2,p_3$ among the moving primes split in $K$.
+Normalize the residue character at $p_2$ so that
+$\chi_{p_2}(2)=1$; then $\chi_{p_2}(3)=0$ and
+$\chi_{p_2}(c)=1$. If $t=\chi_{p_2}(a)$, its complete
+row, including the own-prime coefficient, is
+\[
+ (t,t+2,t+1,t+1,t+2,t).
+\]
+For example, the own-prime coefficient is the negative
+of the sum of the other five coefficients, namely
+$-(5t+4)=t+2$ in $\F_3$.
+At $p_3$, normalize $\chi_{p_3}(3)=1$; then
+$\chi_{p_3}(2)=\chi_{p_3}(c)=0$. With
+$w=\chi_{p_3}(a)$, its row is
+\[
+ (w,w,w+1,w,w+1,w+1).
+\]
+At three the local $\psi$ image is zero because $k$ is a
+local cube. The six unit classes in
+\eqref{eq-selmer-six-residues} have the same nonzero
+coordinate modulo local cubes. Subtracting $t+1$ and
+$w$ times this last row from the first and second rows
+gives the complete matrix
+\begin{equation}\label{eq-selmer-ranktwo-psi-matrix}
+ [\,0_{3\times r}\mid M\,],\qquad
+ M=
+ \begin{pmatrix}
+ 2&1&0&0&1&2\\
+ 0&0&1&0&1&1\\
+ 1&1&1&1&1&1
+ \end{pmatrix}.
+\end{equation}
+Its minor in columns $2,3,4$ is one, so
+$s_\psi=r+6-3=r+3$.
+
+The opposite candidate characters consist of the $u$
+fixed characters, the conductor-nine character, and the
+two characters of conductors $p_2,p_3$. The fixed
+characters satisfy every local condition. Their values
+at the moving primes are zero because those primes are
+congruent to $\pm1$ modulo each fixed conductor. The
+moving characters vanish on every fixed $q_i$ by their
+cube prescriptions. Local Tate duality, including the
+own-prime unit coefficient, makes the remaining
+conditions the transpose of the three rows just
+computed, after a nonzero rescaling of the conductor-nine
+row. The rank is three. Therefore the three added
+characters have zero coefficient in a Selmer class and
+\begin{equation}\label{eq-selmer-ranktwo-phi-space}
+ S_\phi(k)=\langle\chi_{q_1},\ldots,\chi_{q_u}\rangle,
+ \qquad s_\phi=u.
+\end{equation}
+No local condition has been omitted: outside $3k$ it is
+unramified, at two all odd units are cubes, at inert bad
+primes the $\psi$ image is the full multiplicative cube
+class group, and the preceding three rows treat all
+remaining conditions.
+
+\subsection*{Two points and the pairing blocks}
+
+The two pairs in \eqref{eq-selmer-ranktwo-pairs} satisfy
+\begin{equation}\label{eq-selmer-ranktwo-sums}
+ u_P+v_P=-bp_5/30,\qquad
+ u_Q+v_Q=-ca p_6/15.
+\end{equation}
+Direct multiplication, using $c=54000D$, gives
+$u_Pv_P(u_P+v_P)=u_Qv_Q(u_Q+v_Q)=k$.
+For any $uv(u+v)=k$ one has
+\[
+ \left(\frac{4k(2u+v)}v\right)^2
+       -\left(\frac{4k}v\right)^3=16k^2,\qquad
+ \frac{y(R(u,v))-4k}{k}=\frac{8u}{v}.
+\]
+This proves that $P,Q$ are rational points and computes
+their Kummer classes without an unproved independence
+assertion. The rows for
+$\delta(-T_k)$, $\delta(P)/[k]$, and $\delta(Q)/[k]$
+on the six moving primes are
+\begin{equation}\label{eq-selmer-ranktwo-Kummer}
+ R=
+ \begin{pmatrix}
+ 1&1&1&1&1&1\\
+ 1&0&1&2&0&2\\
+ 0&2&2&1&1&0
+ \end{pmatrix}.
+\end{equation}
+The entries on each fixed prime in these three rows
+are $(1,1,0)^{\rm t}$. The minor in columns $1,2,5$
+is one in $\F_3$. Hence the three rational Kummer
+classes are independent and their span meets the
+fixed-prime subspace only in zero. Since
+$A_k(\Q)[3^\infty]=\langle T_k\rangle$, the free
+rational rank is at least two.
+
+Put $t_0=\prod_jp_j$. It is a local cube at every old
+place dividing $6D$: its residue is $-1$ at a fixed
+split prime, it is a unit at an inert fixed prime,
+it is one modulo nine, and it is an odd unit at two.
+At every new prime the fixed multiplicative classes
+are local cubes and the fixed additive characters
+are zero. Thus both directions of
+Proposition~\ref{prop-selmer-pairing-comparison} apply.
+The only nonzero old central coordinate among the
+six Frobenius classes is $Z^-$ or $Z^+$ at $p_2$.
+The auxiliary Kummer coordinates do not occur in the
+old cochain blocks. The two fixed pairing matrices
+at $k$ are consequently
+\[
+ B^-+\epsilon_\psi Z^-,
+ \qquad B^++\epsilon_\phi Z^+.
+\]
+As in the rank-one construction, they are nondegenerate
+for either value of either sign. Their ranks are $r$
+and $u$. The pairing bound gives
+\[
+ \rk A_k(\Q)\le(r+3)+u-1-r-u=2.
+\]
+The two points give equality. Each fixed subspace
+therefore maps bijectively to its isogeny Sha kernel,
+and the exact defect formula makes the full primary
+groups precisely \eqref{eq-selmer-ranktwo-primary}.
+It also gives $C_k(\Q)=\phi A_k(\Q)$ and
+$\psi C_k(\Q)=3A_k(\Q)$. The three rows
+\eqref{eq-selmer-ranktwo-Kummer} are a basis of
+$A_k(\Q)/3A_k(\Q)$, which proves
+\eqref{eq-selmer-ranktwo-bases} by finite generation.
+Proposition~\ref{prop-selmer-absolute-cohomology} identifies
+these completions with the absolute cohomology groups.
+Proposition~\ref{prop-selmer-identified-torsors} supplies all
+the stated genus-one models.
+
+The identities
+$\lambda=(u_P+v_P)/v_P$ and
+$\lambda(\lambda-1)=k/v_P^3$ give
+\eqref{eq-selmer-ranktwo-lambda}; the usual square and
+cube scaling identifies the marked point with $P$.
+
+\subsection*{Prime values and distinctness}
+
+Impose the displayed CRT conditions modulo $90D$.
+All six forms have unit values at every prime dividing
+this modulus. Their coefficient determinants have
+prime factors only among $2,3,5$ and the divisors of
+$D$: with the two coordinate forms removed, the four
+slopes are $c,-c,-2c,-c/2$, and their differences
+introduce only $2$ and $3$.
+Consequently, for every prime $\ell\nmid90D$ the six
+forbidden lines through the origin are distinct. Their
+complement has
+$(\ell-1)(\ell-5)>0$ elements, since $\ell\ge7$.
+The system has no fixed prime divisor and has finite
+complexity. All six values are positive on a fixed
+two-dimensional cone, for instance on any positive
+box with $b<(c/2)a$.
+
+The maximal abelian field
+\eqref{eq-selmer-ranktwo-abelian} checks the remaining
+Artin compatibility. The primes $p_2,p_3$ are one
+modulo three and split in $K$; the four others are two
+modulo three and have conjugation on $K$. Every prime
+is $\pm1$ modulo a fixed conductor $q_i$ and therefore
+acts trivially on $L_{q_i}$. These agree exactly with
+\eqref{eq-selmer-ranktwo-artin}. Theorem~1.4 and
+Corollary~1.6 of \citet{FT2025} now give
+$\gg_D B^2/(\log B)^6$ prime tuples in a fixed box of
+scale $B$. Coincident prime values lie on finitely
+many lines and cost $O_D(B)$ pairs.
+
+Since $k\ll_D B^6$ and a fixed $k$ has at most $6!$
+ordered assignments of its six moving prime factors,
+the first estimate in \eqref{eq-selmer-ranktwo-count}
+follows. The fraction in
+\eqref{eq-selmer-ranktwo-lambda} is reduced. Its
+numerator and denominator are each $O_D(B^2)$.
+For a fixed reduced fraction there are at most two
+choices for $b$ among its numerator prime factors
+and at most two choices for $p_4$ among its denominator
+prime factors; then $a=(p_4+b)/c$ is determined.
+Thus its multiplicity is at most four, proving the
+second estimate.
+\end{proof}
+
+\subsection{The two localization kernels}
+
+\begin{proposition}\label{prop-selmer-ranktwo-localization}
+In Theorem~\ref{thm-selmer-main-ranktwo}, let
+\[
+ \eta=\frac{\log_{A_k}(Q+T_k)}
+            {\log_{A_k}(P-T_k)}\in\Z_3.
+\]
+The localization kernels in
+\eqref{eq-selmer-ranktwo-bases} are, respectively,
+\[
+ \Z_3\bigl(Q+T_k-\eta(P-T_k)\bigr),\qquad
+ \Z_3(\phi Q-\eta\phi P).
+\]
+The two images and the second cokernel are exactly
+those stated in the theorem.
+\end{proposition}
+\paragraph{Proof idea.} The first marked point generates the local
+formal group. The ratio of the two formal logarithms therefore gives
+the unique relation between the two completed free generators; the
+rational three-torsion determines its remaining coordinate.
+\begin{proof}
+Because $k\equiv1\pmod9$, the same local minimal models
+as in Proposition~\ref{prop-selmer-rankone-localization}
+apply. The rational numbers defining $P$ satisfy
+$v_3(u_P)=2$, $v_3(v_P)=-1$, and
+$v_3(u_P+v_P)=-1$. Thus
+$v_3(x(P))=1$, $v_3(y(P)-4k)=3$, and
+$v_3(y(P)+4k)=0$. The addition formula gives formal
+parameter of valuation one for $P-T_k$, exactly as
+in that proposition. Hence $P-T_k$ generates the
+formal group and $\log_{A_k}(P-T_k)$ generates
+$3\Z_3$.
+
+For $Q$, both $u_Q$ and $v_Q$ have valuation $-1$,
+while their sum has valuation two. It follows that
+$Q$ reduces to $-T_k$, so $Q+T_k$ belongs to the formal
+group and the displayed $\eta$ lies in $\Z_3$.
+The local group is the direct sum of the formal
+group and $\langle T_k\rangle$. Therefore a combination
+of the global completed basis vanishes locally
+exactly when its torsion coordinate is zero and
+its two formal logarithms cancel; this gives the
+first asserted kernel and surjectivity.
+The isogeny $\phi$ induces an isomorphism of formal
+groups and preserves the ratio of these logarithms.
+It kills $T_k$. Its image on the full local group
+is the companion formal subgroup, whose quotient
+is $(\Z/3)^2$ by
+Proposition~\ref{prop-selmer-rankone-localization}. This
+proves the second assertion and its kernel.
+\end{proof}
+
+\section*{Method}
+The mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT
+Pro mode.
+Earlier targeted reading and computation were by Claude Opus~5.5
+(Anthropic) at effort max; introductory exposition was also revised by
+Claude Fable~5.2 (Anthropic) at effort max. The present audit was performed
+on 6--7 December 2026 UTC by GPT-6 Astra in the same mode. It included
+line-by-line proof and citation checks, a separate reconstruction from
+the main statements using the primary literature, and a separate
+whole-paper referee. It pinned the Koymans--Smith citation to its dated PDF,
+corrected a missing square in the cited Cohen--Pazuki verification, made
+the classical descent and Wu--Zhu credits precise, and added the
+explicitly attributed low-corank analytic consequences.
+
+The reproducible programs \nolinkurl{check_from_definitions},
+\nolinkurl{check_height200}, \nolinkurl{rerun_attached_example} and
+\nolinkurl{referee_cochain_controls} are available through the workbench
+\url{\workbenchurl}. They check all eighty-one pairs of three-adic cube
+classes, all $98$ admissible empty-block tuples with $a,b\le3000$,
+both descent matrices on all $48\,925$ reduced parameters of height at
+most $200$, the torsion and marked Kummer classes for each parameter, the
+isogeny and torsor identities, and the finite governing-group cochain
+identities. Controls reject the insufficient modulo-nine solubility
+test, a corrupted Kummer exponent, the unnormalized inert central
+coordinate, and the missing square in the cited descent verification. These finite computations accompany the proofs; global
+reciprocity, the pairing construction and the prime asymptotics use the
+arguments and cited theorems stated in the text. The analytic consequences
+use the two cited October preprints as external theorems, whose complete
+proofs were not independently re-proved in this audit.
+
+No human has checked the mathematics. Our text is dedicated to the
+public domain under CC0~1.0. The permanent record address is
+\url{\recordurl}.
+
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Cohen and Pazuki(2015)]{CP2015}
+Henri Cohen and Fabien Pazuki.
+\newblock Elementary $3$-descent with a $3$-isogeny.
+\newblock \url{https://arxiv.org/abs/0903.4963v3}, version 3,
+  30 June 2015. Definition 1.3 and Theorem 3.1.
+
+\bibitem[Elkies and Rogers(2004)]{ER2004}
+Noam~D. Elkies and Nicholas~F. Rogers.
+\newblock Elliptic curves $x^3+y^3=k$ of high rank.
+\newblock \url{https://arxiv.org/abs/math/0403116v1}, 6 March 2004.
+  Section 3, p. 5.
+
+\bibitem[OpenAI(2026a)]{OpenAIConverse2026}
+OpenAI.
+\newblock The Selmer converse for elliptic curves at every prime.
+\newblock 7 October 2026. Theorem 1.1, p. 3.
+\newblock \url{https://github.com/openai/math/tree/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026}.
+
+\bibitem[OpenAI(2026b)]{OpenAIBSD2026}
+OpenAI.
+\newblock Exact Birch--Swinnerton-Dyer formula from low Selmer corank.
+\newblock 7 October 2026. Theorem 1.1, p. 3.
+\newblock \url{https://github.com/openai/math/tree/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026}.
+
+\bibitem[{\c C}iperiani and Stix(2013)]{CS2013}
+Mirela {\c C}iperiani and Jakob Stix.
+\newblock Weil--Ch\^atelet divisible elements in Tate--Shafarevich groups {I}:
+  The Bashmakov problem for elliptic curves over {$\mathbb Q$}.
+\newblock \emph{Compositio Mathematica}, 149\penalty0 (5):\penalty0 729--753,
+  2013.
+\newblock \doi{10.1112/S0010437X12000747}.
+\newblock URL
+  \url{https://www.math.uni-frankfurt.de/~stix/research/preprints/CIPERIANI_STIX-bashmakoDivSha20120905.pdf}.
+
+\bibitem[Frei and Tinkov\'a(2027)]{FT2025}
+Christopher Frei and Magdal\'ena Tinkov\'a.
+\newblock Linear constellations in primes with arithmetic restrictions.
+\newblock \emph{Mathematika}, 73(1), e70142, 2027.
+\newblock \doi{10.1112/mtk.70142}. Published online 26 November 2026.
+\newblock With an appendix by Christopher Frei, Joachim K\"onig, and
+  Magdal\'ena Tinkov\'a. Theorem 1.4 and Corollary 1.6 also appear in
+  \url{https://arxiv.org/abs/2408.17441v3}, version 3, 5 November 2025.
+
+\bibitem[Koymans and Smith(2024)]{KS2024}
+Peter Koymans and Alexander Smith.
+\newblock Sums of rational cubes and the {$3$}-Selmer group, 2024.
+\newblock URL \url{https://arxiv.org/pdf/2405.09311v1}.
+\newblock arXiv version 1, submitted 15 May 2024; title-page date
+  16 May 2024. Definition 2.2,
+  Sections 4.1 and 4.3, Proposition 4.1.
+
+\bibitem[Milne(2006)]{Milne2006}
+James~S. Milne.
+\newblock \emph{Arithmetic Duality Theorems}.
+\newblock BookSurge, second edition, 2006.
+\newblock URL \url{https://www.jmilne.org/math/Books/ADTnot.pdf}.
+
+\bibitem[Milne(2020)]{MilneCFT2020}
+James~S. Milne.
+\newblock Class field theory, 2020.
+\newblock URL \url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}.
+\newblock Version 4.03, 6 August 2020.
+
+\bibitem[Stewart and Top(1995)]{StewartTop1995}
+C.~L. Stewart and J.~Top.
+\newblock On ranks of twists of elliptic curves and power-free values of binary
+  forms.
+\newblock \emph{Journal of the American Mathematical Society}, 8\penalty0
+  (4):\penalty0 943--973, 1995.
+\newblock \doi{10.1090/S0894-0347-1995-1290234-5}.
+\newblock URL \url{https://www.math.rug.nl/~top/StewartTop.pdf}.
+\newblock Section 9, pp. 960--965; Theorem 7, p. 965.
+
+\bibitem[van Beek and Fisher(2018)]{VBF2018}
+Monique van Beek and Tom Fisher.
+\newblock Computing the Cassels--Tate pairing on {$3$}-isogeny Selmer groups
+  via cubic norm equations.
+\newblock \emph{Acta Arithmetica}, 185\penalty0 (4):\penalty0 367--396, 2018.
+\newblock URL \url{https://arxiv.org/pdf/1711.02432}.
+\newblock Locators refer to the author preprint of 7 November 2017.
+
+\bibitem[Wu and Zhu(2026)]{WuZhu2026}
+Hongfeng Wu and Li~Zhu.
+\newblock Rank-two twists of the Fermat cubic with {$3$}-primary
+  Tate--Shafarevich group {$(\mathbb Z/3\mathbb Z)^{2m}$}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.29541v1}.
+\newblock Version 1, November 22, 2026; Theorems A and B; Lemmas 6.1--6.2 and
+  Corollary 6.3.
+
+\end{thebibliography}
+\end{document}

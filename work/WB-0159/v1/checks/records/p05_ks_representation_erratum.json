@@ -1,0 +1,181 @@
+{
+  "id": "P05-SRC-ERRATUM-001",
+  "utc": "2026-12-07T00:42:37.932508+00:00",
+  "supersedes": [
+    "P05-SRC-001 unqualified false-date criticism",
+    "paper05 global KS source-note assertion that the incoming date was wrong"
+  ],
+  "finding": "The actual incoming HTML v1 URL currently displays internal date 24 August 2026; the PDF v1 displays 16 May 2024. Both identify arXiv submission 15 May 2024. The incoming date was supported by its linked representation. The earlier unqualified criticism was overbroad.",
+  "cause_status": "Observed representation mismatch. No claim is made about its cause, author revision history, or rendering mechanism.",
+  "html": {
+    "url": "https://arxiv.org/html/2405.09311v1",
+    "path": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/koymans_smith_v1_current.html",
+    "internal_date": "2026-08-24",
+    "arxiv_submission_date": "2024-05-15",
+    "bytes": 1565890,
+    "sha256": "cac3877593b4497692f5dfa828186f92b6e8da10bde81dfa31fbf48ed981b08c",
+    "web_reference": "turn633256744view0",
+    "title_date_locator": "web lines 45--50",
+    "checked_loci": [
+      "Section 4.1 in full",
+      "Proposition 4.1 statement and complete proof in Section 4.3"
+    ]
+  },
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2405.09311v1",
+    "path": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/koymans_smith_v1_recheck.pdf",
+    "title_page_date": "2024-05-16",
+    "arxiv_submission_date": "2024-05-15",
+    "pages": 52,
+    "bytes": 581202,
+    "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0",
+    "same_bytes_as_original_retained_pdf": true,
+    "checked_loci": [
+      "Section 4.1, pp. 28--29",
+      "Proposition 4.1 and complete proof, pp. 30--31"
+    ]
+  },
+  "comparison": "Numbering, nonzero d/m hypotheses, k in {1,2}, local-cube condition at primes dividing 6dm, intersected Selmer groups, generalized Redei-symbol formula, cochain construction and final differential identity agree at the inspected loci. This does not claim that every byte or every section of both representations was compared.",
+  "mathematical_impact": "No theorem-scope change found at the cited loci; existing source-scope verdict remains PASS.",
+  "remedy": "Pin the outgoing source URL to https://arxiv.org/pdf/2405.09311v1 and explicitly identify its 16 May 2024 title-page date. Record the HTML discrepancy and withdraw the unqualified incoming-date criticism.",
+  "manuscript_action_owner": "Root; this source worker did not edit the manuscript.",
+  "previous_source_record": {
+    "key": "KS2024",
+    "url": "https://arxiv.org/pdf/2405.09311v1",
+    "resolved_url": "https://arxiv.org/pdf/2405.09311v1",
+    "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/koymans_smith_v1.pdf",
+    "bytes": 581202,
+    "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0",
+    "status": 200,
+    "pdf_header": "%PDF-",
+    "apa": "Koymans, P., & Smith, A. (2024). Sums of rational cubes and the 3-Selmer group. arXiv:2405.09311v1.",
+    "pdf_pages": 52,
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "locators": "Definition 2.2: PDF/printed p.7; §4.1: pp.28–29; Proposition 4.1 and complete proof: pp.30–31; main distribution theorem: pp.2–5.",
+    "scope": "Proposition4.1 compares twists mp^e and mq^e, e∈{1,2}, provided p/q is a local cube at every prime dividing6dm, on the intersection of the relevant isogeny Selmer groups. The proof uses the Weil-pairing cochain formula and a generalized Rédei symbol. §4.1 gives the torsion extension character dn²/16. Target uses the method, supplies its product-twist argument, and applies both coefficient directions; it does not pretend the printed proposition itself states arbitrary product-twist comparison.",
+    "verdict": "PASS mathematics; FIX cited manuscript date",
+    "limits": "Nearest proposition proof and module calculation read, not the entire analytic distribution proof.",
+    "metadata": "The PDF title page is dated16May2024 and arXiv submission is15May2024. The target note saying24August2026 is false for its linked v1. Both authors’ current official paper lists still identify the work as a2024 submitted preprint.",
+    "web_refs": [
+      "turn623442745view0",
+      "turn445887003view0",
+      "turn445887003view1"
+    ],
+    "last_integrity_check_utc": "2026-12-07T00:22:32.698479+00:00"
+  },
+  "previous_finding": {
+    "id": "P05-SRC-001",
+    "severity": "correction",
+    "location": "bibliography KS2024",
+    "finding": "Linked arXivv1 is dated16May2024, not24August2026.",
+    "action": "Replace unsupported date with16May2024; optionally state submitted15May2024."
+  },
+  "before": {
+    "records/p05_source_audit.md": {
+      "bytes": 27736,
+      "sha256": "5b6863f86d05490693f9d806962678d71798e6f924c50e0ca43825de1bf73747"
+    },
+    "records/p05_source_audit.json": {
+      "bytes": 51806,
+      "sha256": "e3394077a9bf0b407af66bf3752d95f5602956758fc58840b7a4e987c760a1b0"
+    },
+    "LITERATURE.md": {
+      "bytes": 19006,
+      "sha256": "4fae28283726bb5672b4900c43abff104a4733dc63ac3a235d44fea1c2bb4554"
+    },
+    "LITERATURE.tsv": {
+      "bytes": 82192,
+      "sha256": "21103b1ee2a3151c5afd0510fd49d0c0492cdd9fef5c0071d3f64f589c4dd5d4"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 122240,
+      "sha256": "2b14d1641d99382e45f5242bcb23081e01607b705e5ad5b6b04a839302da8008"
+    },
+    "records/p05_literature_consolidation.json": {
+      "bytes": 26602,
+      "sha256": "78a533c6f7af88fdd5a49e0e230e0b469620ccdb44776b66b3e61a76548bec59"
+    }
+  },
+  "previous_global_bib_entry": "@misc{selmer-ks2024,\n  author = {Koymans, Peter and Smith, Alexander},\n  title = {Sums of rational cubes and the {3}-Selmer group},\n  year = {2024},\n  eprint = {2405.09311},\n  archivePrefix = {arXiv},\n  version = {v1},\n  date = {2024-05-16},\n  url = {https://arxiv.org/abs/2405.09311v1},\n  note = {Definition 2.2 p. 7; Section 4.1 pp. 28--29; Proposition 4.1 and complete proof pp. 30--31. Printed proposition is a single-prime replacement under old-place local-cube hypotheses; target separately proves its product comparison. Both torsion-module directions checked. Submission 15 May 2024; title-page date 16 May 2024, correcting the target original date. Entire analytic distribution proof not re-audited.},\n  auditrole = {manuscript-used},\n  verification = {verified for explicitly stated scope},\n  verificationdate = {2026-12-07},\n  verificationrecord = {records/p05_source_audit.md; records/p05_source_audit.json; records/p05_literature_consolidation.json; manuscript key KS2024}\n}\n",
+  "previous_consolidated_source": {
+    "key": "selmer-ks2024",
+    "local": "KS2024",
+    "kind": "misc",
+    "author": "Koymans, Peter and Smith, Alexander",
+    "title": "Sums of rational cubes and the {3}-Selmer group",
+    "year": "2024",
+    "url": "https://arxiv.org/abs/2405.09311v1",
+    "note": "Definition 2.2 p. 7; Section 4.1 pp. 28--29; Proposition 4.1 and complete proof pp. 30--31. Printed proposition is a single-prime replacement under old-place local-cube hypotheses; target separately proves its product comparison. Both torsion-module directions checked. Submission 15 May 2024; title-page date 16 May 2024, correcting the target original date. Entire analytic distribution proof not re-audited.",
+    "fields": {
+      "eprint": "2405.09311",
+      "archivePrefix": "arXiv",
+      "version": "v1",
+      "date": "2024-05-16"
+    },
+    "role": "manuscript-used"
+  },
+  "global_record_amendment": "Only the newly added paper05 KS entry and paper05 prose/TSV record were amended; the pre-paper05 byte prefixes remain exact. Earlier criticism is quoted/preserved in the erratum.",
+  "after": {
+    "records/p05_source_audit.md": {
+      "bytes": 30338,
+      "sha256": "fef6d95e4fbb2e504c40fc370189a4994f120c722bd89736c6e1b7ff99c1ad3d"
+    },
+    "records/p05_source_audit.json": {
+      "bytes": 55049,
+      "sha256": "752afc8d1c14b42e8175d9a15c2fd189ab74548cbb2cc1780c9403bf87a737de"
+    },
+    "LITERATURE.md": {
+      "bytes": 20072,
+      "sha256": "a12e1742c152b93dedb31b7ffba1a7733e18c54e6c47ac9f5a067082726c69dc"
+    },
+    "LITERATURE.tsv": {
+      "bytes": 82522,
+      "sha256": "887389d36394d799f5fa8a910113710cacaa4aade6f4da361572d3bfcae18e4c"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 122570,
+      "sha256": "cb0c21679ce2ab5f39d45bc61f66d5fa2e8cc4272725546c4a292a7d6874da44"
+    },
+    "records/p05_literature_consolidation.json": {
+      "bytes": 28633,
+      "sha256": "ea74426846bcd503041282c583f8992fcdc2417d8ce8b880b563d8cc061ae730"
+    }
+  },
+  "pre_paper05_prefix_preservation": {
+    "LITERATURE.md": true,
+    "LITERATURE.tsv": true,
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": true
+  },
+  "counts_unchanged": {
+    "bib_entries_before": 129,
+    "bib_entries_after": 146,
+    "tsv_rows_before": 128,
+    "tsv_rows_after": 145,
+    "normalized_distinct_works_before": 119,
+    "normalized_distinct_works_after": 135,
+    "manuscript_used_global_keys_after": 121,
+    "audit_only_keys_after": 25,
+    "normalized_cited_works_after": 110,
+    "p01_used_keys": 103,
+    "p01_citation_occurrences": 222,
+    "p08_used_keys": 6,
+    "p08_citation_occurrences": 10,
+    "p05_original_used_keys": 8,
+    "p05_original_citation_occurrences": 19,
+    "p05_revised_used_keys": 12,
+    "p05_revised_citation_occurrences": 25,
+    "paper05_added_bibkeys": 17
+  }
+}

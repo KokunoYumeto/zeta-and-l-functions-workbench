@@ -1,0 +1,165 @@
+{
+  "reviewer": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "release_utc": "2026-12-07T00:48:20.432692+00:00",
+  "source": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+    "sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1",
+    "bytes": 89991
+  },
+  "pdf": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.pdf",
+    "sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+    "bytes": 518523,
+    "pages": 24
+  },
+  "all_statement_and_proof_environments_comparison": {
+    "mainthm": {
+      "initial_count": 3,
+      "final_count": 3,
+      "byte_identical": true
+    },
+    "definition": {
+      "initial_count": 1,
+      "final_count": 1,
+      "byte_identical": true
+    },
+    "lemma": {
+      "initial_count": 5,
+      "final_count": 5,
+      "byte_identical": true
+    },
+    "proposition": {
+      "initial_count": 6,
+      "final_count": 6,
+      "byte_identical": true
+    },
+    "corollary": {
+      "initial_count": 1,
+      "final_count": 1,
+      "byte_identical": true
+    },
+    "remark": {
+      "initial_count": 1,
+      "final_count": 1,
+      "byte_identical": true
+    },
+    "example": {
+      "initial_count": 2,
+      "final_count": 2,
+      "byte_identical": true
+    },
+    "proof": {
+      "initial_count": 16,
+      "final_count": 16,
+      "byte_identical": true
+    }
+  },
+  "visual_checks": [
+    {
+      "page": 13,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "4301ee21eabfeab6f4d5fd9e5beec7f08c6003aed6c43b82d35157936d4b96d7"
+    },
+    {
+      "page": 14,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "5a413c385ca7be5a12b54846fc9149b5f378319b35b1c61ae8808dd3b02038cb"
+    },
+    {
+      "page": 15,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "c091caa188e1aefcd7c3152731c9f828323f7198c3cea2a90730242652726d99"
+    },
+    {
+      "page": 16,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "4d7ee4cb85eaa3805e5ef50cdc3e0ced7a075d39dfcc0f806516b20f9ff4cb50"
+    },
+    {
+      "page": 17,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "bd86301ca1b15be2193107fcc96c59f60616dbe4e361dcf60e21f6b1e42cd477"
+    },
+    {
+      "page": 18,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "7d16edfb634f1eb260598af757986bdd23ea2e2b60460c63d1e03430821ca8ef"
+    },
+    {
+      "page": 19,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "8e2b80ddac6de9b7d1674b7f7f501a734432bba5fd0add9d49bae4621bc294a7"
+    },
+    {
+      "page": 20,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "0645fe0f04ca8cc404bb39bb112a1841bec9034b2b8131d07fe65b4af53d4098"
+    },
+    {
+      "page": 21,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "0d3ca7b201e471e24f0a7ccd72c3de90d3838f55272292644e6a72df3215ae0b"
+    },
+    {
+      "page": 22,
+      "pixels_identical_to_referee_actually_viewed_candidate": true,
+      "width": 834,
+      "height": 1179,
+      "pixel_sha256": "d286d6e5b1c6324b28eec3e0d4526d957f613e9558fdd9e36fed71b0735836ba"
+    },
+    {
+      "page": 6,
+      "actually_viewed_final_render": true,
+      "image_sha256": "d4013caa81dfc021e2edb3472fcb7ec8cb7cee2e6e2b4d3e6dc4c2c627f91a42",
+      "result": "PASS; legible, no clipping/overlap, corrected wording/metadata confirmed"
+    },
+    {
+      "page": 23,
+      "actually_viewed_final_render": true,
+      "image_sha256": "5791f5bce9efbe40818bdae0265b177ae8cda6efe6512455b6db30ab899e3c05",
+      "result": "PASS; legible, no clipping/overlap, corrected wording/metadata confirmed"
+    },
+    {
+      "page": 24,
+      "actually_viewed_final_render": true,
+      "image_sha256": "0a98f288c923786b89bd60ae6cb6f01b54b407f2ca56019d31ddb3aa7c81f4e7",
+      "result": "PASS; legible, no clipping/overlap, corrected wording/metadata confirmed"
+    }
+  ],
+  "final_build": "Three passes exit 0; no undefined/rerun warnings or overfull boxes.",
+  "independent_reconstruction_sha256": "9951a2beaf8e6c5a31d738be24899b43725186ca1d6f98620c472920f56d34e3",
+  "independent_reconstruction_comparison": "PASS; see p05_referee_reconciliation.json",
+  "source_record_reviewed": "p05_source_audit.md including P05-SRC-ERRATUM-001; all 25 revised occurrences / 12 distinct keys covered by source worker.",
+  "unresolved_counts": {
+    "mathematics": 0,
+    "credit_and_citation": 0,
+    "presentation": 0,
+    "computational_scope": 0,
+    "referee_release_conditions": 0
+  },
+  "verdict": "PASS — exact final source and PDF approved by the nonediting whole-paper referee.",
+  "scope_limits": [
+    "No human or formal-verification claim.",
+    "Finite arithmetic controls do not certify global theorems.",
+    "The two October external analytic consequences rely on the cited theorem statements; their complete 82/94-page proofs were not independently re-proved in this audit.",
+    "Root owns all-page combined visual signoff, promotion, and final archive/storage checks."
+  ]
+}

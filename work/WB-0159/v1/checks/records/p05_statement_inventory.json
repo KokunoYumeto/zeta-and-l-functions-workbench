@@ -1,0 +1,630 @@
+{
+  "source_sha256": "e48669de12b47ce843d0fde97a4987b011ba364b2d64187ff5c0f2843e94f16b",
+  "rows": [
+    {
+      "label": "eq-selmer-curves",
+      "number": "(1)",
+      "source_line": 80,
+      "draft_page": "2",
+      "check": "Curve definitions, signs and cube-scaling convention.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-marked-point",
+      "number": "(2)",
+      "source_line": 98,
+      "draft_page": "2",
+      "check": "Marked point substitution in A_D.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "thm-selmer-main-rankone",
+      "number": "A",
+      "source_line": 108,
+      "draft_page": "2",
+      "check": "Fixed-prime existence; supported full governing groups; disjointness and abelian compatibility; complete descents; rational Kummer independence; two nondegenerate pairing blocks; exact-defect full-primary conclusion; completed bases; identified torsors and exact local images; prime count and bounded multiplicity.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-fixed-primes",
+      "number": "(3)",
+      "source_line": 111,
+      "draft_page": "2",
+      "check": "Fixed-prime residues and mutual cubic conditions; Chebotarev construction.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-three-primes",
+      "number": "(4)",
+      "source_line": 125,
+      "draft_page": "2",
+      "check": "Three-prime identity, distinctness, CRT and Artin conditions.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-primary",
+      "number": "(5)",
+      "source_line": 132,
+      "draft_page": "3",
+      "check": "Rank-one and full-primary conclusions from two nondegenerate fixed blocks.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-marked",
+      "number": "(6)",
+      "source_line": 139,
+      "draft_page": "3",
+      "check": "Marked parameter cube scaling and exact point coordinates.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-bases",
+      "number": "(7)",
+      "source_line": 145,
+      "draft_page": "3",
+      "check": "Rational Kummer basis modulo3 and exact completed bases.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-count",
+      "number": "(8)",
+      "source_line": 157,
+      "draft_page": "3",
+      "check": "B\u00b2/log\u00b3B prime tuples, degree3 twist size, factorial/injective multiplicities.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-main-diagonal",
+      "number": "(9)",
+      "source_line": 163,
+      "draft_page": "3",
+      "check": "Multiplicative diagonal torsor and all fixed nonzero primary classes.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-main-normcubic",
+      "number": "(10)",
+      "source_line": 168,
+      "draft_page": "3",
+      "check": "Constant-character norm torsor, trace-zero coordinates and identified action.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-N-group",
+      "number": "(11)",
+      "source_line": 188,
+      "draft_page": "3",
+      "check": "Two-step nilpotent multiplication and conjugation action; finite controls.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "def-selmer-artin-prescription",
+      "number": "1.1",
+      "source_line": 195,
+      "draft_page": "4",
+      "check": "Supported cup primitives; full N-groups; complex conjugation; disjointness; alternating complement/radical construction; well-defined central conjugacy classes, including empty blocks.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-artin-prescription",
+      "number": "(12)",
+      "source_line": 217,
+      "draft_page": "4",
+      "check": "Central prescriptions compatible with the exact maximal abelian field.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-unit-character",
+      "number": "(13)",
+      "source_line": 232,
+      "draft_page": "4",
+      "check": "Conductor-nine character coordinates on local unit cube classes.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-local-three",
+      "number": "(14)",
+      "source_line": 237,
+      "draft_page": "4",
+      "check": "Complete local3table;81 cases from diagonal cubic and strict Hensel.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "thm-selmer-main-descent",
+      "number": "B",
+      "source_line": 248,
+      "draft_page": "4",
+      "check": "All local rows including exponent two, conductor nine and D=1; finite exact pairing algorithms; opposite radical/full-Selmer equality; two restricted isogeny-image dimensions; full-primary criterion without a finiteness assumption.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-psi-rows",
+      "number": "(15)",
+      "source_line": 253,
+      "draft_page": "4",
+      "check": "Split-prime local-line condition with exponent e_p and own-prime diagonal.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-phi-inert",
+      "number": "(16)",
+      "source_line": 264,
+      "draft_page": "4",
+      "check": "Inert-prime annihilator row for constant characters.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-phi-split",
+      "number": "(17)",
+      "source_line": 266,
+      "draft_page": "4",
+      "check": "Split-prime annihilator including own-conductor negative unit value.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-phi-three",
+      "number": "(18)",
+      "source_line": 268,
+      "draft_page": "4",
+      "check": "Local3annihilator including the conductor-nine sign.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-full-selmer-dimensions",
+      "number": "(19)",
+      "source_line": 277,
+      "draft_page": "5",
+      "check": "Full-three Selmer dimensions from opposite pairing radicals and rational kernel terms.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-exact-defect",
+      "number": "(20)",
+      "source_line": 283,
+      "draft_page": "5",
+      "check": "Restricted isogeny-image dimensions sum to U\u2212rank; equivalence with full killed-isogeny condition.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "thm-selmer-main-ranktwo",
+      "number": "C",
+      "source_line": 303,
+      "draft_page": "5",
+      "check": "Auxiliary Kummer disjointness; six-prime matrix and dual transpose; two exact points and three rational rows; both fixed pairing blocks; full groups and completed bases; marked local kernels; six-form compatibility and both bounded-multiplicity counts.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-six-primes",
+      "number": "(21)",
+      "source_line": 318,
+      "draft_page": "5",
+      "check": "Six distinct positive prime forms and specified CRT classes.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-artin",
+      "number": "(22)",
+      "source_line": 328,
+      "draft_page": "5",
+      "check": "Added2/3Kummer coordinates and central Artin prescriptions.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-primary",
+      "number": "(23)",
+      "source_line": 340,
+      "draft_page": "5",
+      "check": "Rank-two and both primary groups via exact paired bound.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-pairs",
+      "number": "(24)",
+      "source_line": 347,
+      "draft_page": "5",
+      "check": "Both uv(u+v)=k identities and the two rational points.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-bases",
+      "number": "(25)",
+      "source_line": 356,
+      "draft_page": "6",
+      "check": "Three rational Kummer rows give both completed bases.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-lambda",
+      "number": "(26)",
+      "source_line": 369,
+      "draft_page": "6",
+      "check": "Reduced marked parameter and cube scaling to k.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-count",
+      "number": "(27)",
+      "source_line": 374,
+      "draft_page": "6",
+      "check": "Degree6 twist count and degree2 parameter height, multiplicities6! and4.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-isogeny-phi",
+      "number": "(28)",
+      "source_line": 432,
+      "draft_page": "7",
+      "check": "Phi target equation, kernel and unit differential.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-isogeny-psi",
+      "number": "(29)",
+      "source_line": 435,
+      "draft_page": "7",
+      "check": "Psi target equation, kernel and differential factor3; composite triplication.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "lem-selmer-rational-three-torsion",
+      "number": "3.1",
+      "source_line": 444,
+      "draft_page": "7",
+      "check": "Division polynomials and cube-free valuations; C1 exception; triplication cubic has no root modulo5; exclusion of all higher three-power torsion.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-triplication",
+      "number": "(30)",
+      "source_line": 460,
+      "draft_page": "7",
+      "check": "Exact triplication x-coordinate from the addition law.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-third-torsion-cubic",
+      "number": "(31)",
+      "source_line": 468,
+      "draft_page": "7",
+      "check": "Necessary cubic for rational9torsion, irreducible modulo5.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-delta-map",
+      "number": "(32)",
+      "source_line": 480,
+      "draft_page": "7",
+      "check": "Kummer map and its exceptional values at O,\u00b1T.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-diagonal-descent",
+      "number": "(33)",
+      "source_line": 487,
+      "draft_page": "7",
+      "check": "Diagonal cubic cover, rational chart and multiplicative descent class.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-marked-kummer",
+      "number": "(34)",
+      "source_line": 495,
+      "draft_page": "7",
+      "check": "Marked Kummer class \u03bb(\u03bb\u22121)^2 after cube scaling.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "lem-selmer-local-images",
+      "number": "3.2",
+      "source_line": 499,
+      "draft_page": "8",
+      "check": "Bad-prime valuation cases, separate p2 case, good integral model, real cubes; exhaustive mod27 criterion with strict Hensel lifting and81-class reproduction.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-local27-test",
+      "number": "(35)",
+      "source_line": 536,
+      "draft_page": "8",
+      "check": "Primitive diagonal zero modulo27 lifts because v(f)\u22653>2v(f\u2032).",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "ex-selmer-D6",
+      "number": "3.3",
+      "source_line": 614,
+      "draft_page": "9",
+      "check": "Dimensions(0,2); point(24,120); Kummer classes12 and6 independent; rank1 and full-primary vanishing from the bound.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "lem-selmer-pairing-rank-bound",
+      "number": "4.1",
+      "source_line": 634,
+      "draft_page": "9",
+      "check": "Rational isogeny-index sum r+1; a+b identity; alternating-rank bounds; zero isogeny kernels kill all primary torsion.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-a-b-dimensions",
+      "number": "(36)",
+      "source_line": 637,
+      "draft_page": "9",
+      "check": "Isogeny Sha-kernel dimension sum from rational index formula.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-pairing-termination",
+      "number": "4.2",
+      "source_line": 663,
+      "draft_page": "10",
+      "check": "Locally trivial full-lift obstruction and global Brauer injection; restriction/corestriction for constant coefficients; norm and local searches terminate; opposite full-Selmer radicals give exact dimensions.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "cor-selmer-paired-rankone",
+      "number": "4.3",
+      "source_line": 763,
+      "draft_page": "11",
+      "check": "Known nontorsion lower bound plus U=1; exact primary criterion; finite repeated3-division terminates and gives completed generators.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-absolute-cohomology",
+      "number": "4.4",
+      "source_line": 786,
+      "draft_page": "11",
+      "check": "Positive algebraic rank is precisely CS A(3); maximal divisible WC and Sha groups agree; inverse-limit Kummer exactness; finite primary Sha kills its Tate module.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-absolute-completion",
+      "number": "(37)",
+      "source_line": 789,
+      "draft_page": "11",
+      "check": "Absolute Tate-module cohomology equals completion under the stated hypotheses.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "lem-selmer-supported-inflation",
+      "number": "5.1",
+      "source_line": 818,
+      "draft_page": "12",
+      "check": "Primitive on omitted inertia is conjugation-invariant; tame relation kills inert-prime values; finitely many cubic Dirichlet characters cancel split inertia; descent to G_Q,S.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "lem-selmer-supported-governing",
+      "number": "5.2",
+      "source_line": 855,
+      "draft_page": "12",
+      "check": "Local isotropy and H2 vanishings; global cup vanishing via K and reciprocity; supported primitives; independent vector images and commutators fill the centre.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-pairing-comparison",
+      "number": "6.1",
+      "source_line": 939,
+      "draft_page": "13",
+      "check": "Both torsion extensions change by2chi_t; fixed common scalar; unrestricted e_D cancels; coherent old/new local choices; unramified remaining differences; inert half-square; global reciprocity for primitive changes.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-psi-comparison",
+      "number": "(38)",
+      "source_line": 956,
+      "draft_page": "13",
+      "check": "Multiplicative fixed-block comparison from supported primitive difference.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-phi-comparison",
+      "number": "(39)",
+      "source_line": 960,
+      "draft_page": "13",
+      "check": "Constant-character fixed-block comparison with its own common scalar.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-torsion-extensions",
+      "number": "(40)",
+      "source_line": 980,
+      "draft_page": "14",
+      "check": "Both full-torsion extension modules and identical n\u00b2 cube class.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-CT-cochain",
+      "number": "(41)",
+      "source_line": 1020,
+      "draft_page": "14",
+      "check": "Cassels\u2013Tate invariant-sum expression with global and local lifts.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-triple-primitive",
+      "number": "(42)",
+      "source_line": 1032,
+      "draft_page": "14",
+      "check": "Cup-differential sign and supported change of primitive.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-governing-abelian",
+      "number": "(43)",
+      "source_line": 1145,
+      "draft_page": "16",
+      "check": "Exact rank-one maximal abelian governing subfield.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-psi-matrix",
+      "number": "(44)",
+      "source_line": 1170,
+      "draft_page": "16",
+      "check": "Complete rank-one multiplicative descent row on moving coordinates.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-phi-space",
+      "number": "(45)",
+      "source_line": 1180,
+      "draft_page": "16",
+      "check": "Complete opposite rank-one Selmer space of fixed conductor characters.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-rankone-Kummer-rows",
+      "number": "(46)",
+      "source_line": 1188,
+      "draft_page": "16",
+      "check": "Independent torsion/marked rational moving Kummer rows.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-rankone-localization",
+      "number": "7.1",
+      "source_line": 1261,
+      "draft_page": "17",
+      "check": "Minimal local models; singular residue class has no lift; split formal/torsion group; formal parameter of P\u2212T has valuation1; isogeny differentials1,3; exact companion formal image and(Z/3)^2 quotient.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-local-A-split",
+      "number": "(47)",
+      "source_line": 1287,
+      "draft_page": "17",
+      "check": "Full local A-group splits into formal group and rational three-torsion.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-identified-torsors",
+      "number": "7.2",
+      "source_line": 1331,
+      "draft_page": "18",
+      "check": "Diagonal Fermat cover; trace-zero basis invertibility; norm coordinate change; translation matrix; opposite signs of conjugated coordinate map and point cocycle; exact Jacobian actions and solubility.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-norm-torsor",
+      "number": "(48)",
+      "source_line": 1337,
+      "draft_page": "18",
+      "check": "Trace-zero norm cubic gives the constant-character torsor.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-norm-change",
+      "number": "(49)",
+      "source_line": 1365,
+      "draft_page": "18",
+      "check": "Invertible projective norm-to-A coordinate change and exact cubic identity.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-translation-matrix",
+      "number": "(50)",
+      "source_line": 1382,
+      "draft_page": "18",
+      "check": "Order-three projective translation, curve preservation and cocycle sign.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "rem-selmer-opposite-norm-cubics",
+      "number": "7.3",
+      "source_line": 1409,
+      "draft_page": "19",
+      "check": "Diagonal change gives Jacobian coefficient\u2212432(abc)^2; rational sixth powers preserve sign, excluding the opposite model.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "ex-selmer-empty-fixed-primes",
+      "number": "7.4",
+      "source_line": 1424,
+      "draft_page": "19",
+      "check": "Exact prime, parameter and point reproduction;98 admissible pairs; off-congruence b=23 changes spsi to3.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-governing-group",
+      "number": "(51)",
+      "source_line": 1469,
+      "draft_page": "20",
+      "check": "Added2/3Kummer extension is independent by valuations, yielding full group.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-abelian",
+      "number": "(52)",
+      "source_line": 1485,
+      "draft_page": "20",
+      "check": "Rank-two maximal abelian field unchanged over Q.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-six-residues",
+      "number": "(53)",
+      "source_line": 1500,
+      "draft_page": "20",
+      "check": "Six moving residues modulo9 and k\u22611.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-psi-matrix",
+      "number": "(54)",
+      "source_line": 1534,
+      "draft_page": "20",
+      "check": "Complete3by6 matrix rank3 and own-prime coefficients.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-phi-space",
+      "number": "(55)",
+      "source_line": 1559,
+      "draft_page": "21",
+      "check": "Opposite transpose conditions kill all three added characters.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-sums",
+      "number": "(56)",
+      "source_line": 1572,
+      "draft_page": "21",
+      "check": "Exact sums of the two rank-two pairs, checked symbolically.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "eq-selmer-ranktwo-Kummer",
+      "number": "(57)",
+      "source_line": 1589,
+      "draft_page": "21",
+      "check": "Three independent rational Kummer rows spanning the moving kernel.",
+      "verdict": "correct as printed"
+    },
+    {
+      "label": "prop-selmer-ranktwo-localization",
+      "number": "8.1",
+      "source_line": 1695,
+      "draft_page": "22",
+      "check": "P\u2212T formal generator; Q+T formal; integral logarithm ratio; primitive torsion-corrected kernel; phi preserves ratio and exact companion image.",
+      "verdict": "correct as printed"
+    }
+  ],
+  "formal_statements": 19,
+  "proofs": 16,
+  "numbered_displays": 57,
+  "root_events": 76,
+  "referee_events": 76,
+  "events_so_far": 244,
+  "findings": {
+    "mathematics": 1,
+    "credit_and_citation": 3,
+    "presentation": 7
+  },
+  "withdrawn_findings": [
+    "C01: incoming HTML date supported; own audit criticism withdrawn"
+  ],
+  "status": "complete; posting-ready",
+  "final_source_sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1",
+  "final_pdf_sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc"
+}

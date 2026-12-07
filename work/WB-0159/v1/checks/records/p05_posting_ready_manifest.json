@@ -1,0 +1,49 @@
+{
+  "assembled_utc": "2026-12-07T00:52:29.849968+00:00",
+  "paper": "E_SO_SELMER",
+  "status": "posting-ready",
+  "final_referee_release_utc": "2026-12-07T00:48:20.432692+00:00",
+  "frozen_reproof_sha256": "9951a2beaf8e6c5a31d738be24899b43725186ca1d6f98620c472920f56d34e3",
+  "frozen_comparison_sha256": "1b75e1e00f33c7127b6cb88eff01a3dcbe3b25271dc0d155d632bd2dc40632cb",
+  "all_release_gates_closed": true,
+  "files": [
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/posting_ready/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.pdf",
+      "bytes": 518523,
+      "sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc"
+    },
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/posting_ready/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+      "bytes": 89991,
+      "sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1"
+    },
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/posting_ready/BUILD.md",
+      "bytes": 2501,
+      "sha256": "e785eb789c823cd0f1429ef63777471acb624bc801a24dff7ac09df1cce76b47"
+    }
+  ],
+  "support_files_at_promotion": [
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/REVIEW.md",
+      "sha256": "40d4d18b73ac6fa78e2bbdd3a49ab3d35ffac97bb11fdc50e80aa70b86573b89",
+      "bytes": 21904
+    },
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/CHECK_EVENTS.tsv",
+      "sha256": "76a9866b7b2d47750224e3f21f7d3d11f291c23531e84c62ae77dbc8a68184fb",
+      "bytes": 98991
+    },
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/CHANGES.md",
+      "sha256": "7ac4887ac7f63d73d59457066e0363b5f86e68e0918b01e38d707f9d34308fd2",
+      "bytes": 6232
+    },
+    {
+      "path": "WAITING/papers/05_E_SO_SELMER/DEPOSIT.md",
+      "sha256": "f9831566cfb16224a7c71a198fddc9c87ad3a53b5e2fdc992027ac24a4ad3956",
+      "bytes": 7709
+    }
+  ],
+  "verification_utc": "2026-12-07T00:52:48.812294+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "freeze_utc": "2026-12-07 00:36:01 UTC",
+  "input_sha256": "15eefd438bed5f214879bec1b3a52a37bd189a819eb97e3c43e827d527c8fc04",
+  "files": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p05_fresh_independent.md",
+      "sha256": "9951a2beaf8e6c5a31d738be24899b43725186ca1d6f98620c472920f56d34e3",
+      "bytes": 55553,
+      "mode": "0o444"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p05_independent_checks.py",
+      "sha256": "882dda45b532562fc1b63b381fbdbe19bec7851536b94c36b46c7e505868dc87",
+      "bytes": 4604,
+      "mode": "0o444"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p05_independent_checks.json",
+      "sha256": "e72daf584f3d7c7f9d49e8b3a5c5012a641a604bb9070beee99150619ce47326",
+      "bytes": 6781,
+      "mode": "0o444"
+    }
+  ]
+}

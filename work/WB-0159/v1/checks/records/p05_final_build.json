@@ -1,0 +1,40 @@
+{
+  "built_utc": "2026-12-07T00:42:44.952868+00:00",
+  "source_sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1",
+  "pdf_sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+  "source_bytes": 89991,
+  "pdf_bytes": 518523,
+  "pages": 24,
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p05_final_build",
+    "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex"
+  ],
+  "environment_overrides": {
+    "TEXMF": "{/usr/share/texlive/texmf-dist,/usr/share/texmf,/etc/texmf}",
+    "TEXMFVAR": "/workspace/scratch/26bba572f9b0/tmp/tex_local",
+    "TEXFORMATS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:",
+    "TEXFONTMAPS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:"
+  },
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "undefined_or_rerun_warnings": [],
+  "overfull_box_count": 0,
+  "overfull_box_widths_pt": [],
+  "visual_status": "PASS: all 24 pages covered by actual views; root viewed final changed pages 6,23,24 individually, other 21 renders byte-identical to previously actually viewed pages.",
+  "visual_manifest": "records/p05_final_visual_manifest.json"
+}

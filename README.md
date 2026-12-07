@@ -22,6 +22,7 @@ hypothesis, its generalizations and zero-free regions give in arithmetic and in 
 | [WB-0139](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0139.md) | [The zeros at small negative heat time, after Montgomery, Taylor and Dobner](https://hexagonmath.org/2612.00378) | deposited, version 1 | [`work/WB-0139/v1`](work/WB-0139/v1/README.md) |
 | [WB-0151](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0151.md) | [A lower bound for the Weil form on the conditioned space of Andrews, Connes and La Gatta](https://hexagonmath.org/2612.00505) | deposited, version 1 | [`work/WB-0151/v1`](work/WB-0151/v1/README.md) |
 | [WB-0152](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0152.md) | [Prime fibres in the abelian covers of Connes and Consani](https://hexagonmath.org/2612.00489) | deposited, version 1 | [`work/WB-0152/v1`](work/WB-0152/v1/README.md) |
+| [WB-0159](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0159.md) | [Marked cubic twists realize prescribed pairs of three-primary Tate–Shafarevich groups, after Koymans–Smith and Wu–Zhu](https://hexagonmath.org/2612.00633) | deposited, version 1 | [`work/WB-0159/v1`](work/WB-0159/v1/README.md) |
 
 ## How this repository works
 

@@ -1,0 +1,84 @@
+{
+  "reviewer": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "review_utc": "2026-12-07T00:40:22.995250+00:00",
+  "source_path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+  "source_sha256_at_visual_review": "6367e37903e773aa7556af3ba3c6aaf88fc6ebd0c6196105b8e1d62725708c19",
+  "pdf_path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.pdf",
+  "pdf_sha256": "163a869f5e1d7f9df8d55602208a7a728b4865411f8949e2515775aac2e89c74",
+  "method": "Each of PDF pages 13\u201324 rendered with PyMuPDF at scale 1.4 and actually viewed individually. Earlier three-image output was truncated and was not counted as inspection.",
+  "pages": [
+    {
+      "page": 13,
+      "image_sha256": "65eb19225ef661f81dd874ed0a6fe5240dd1e08aeffee8347820bb5b28f61781",
+      "observation": "End of supported governing-field proof and start of Proposition 6.1; equations (38)\u2013(39), superscripts, and proof terminator are intact.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 14,
+      "image_sha256": "de0ebf9a3be3e4928d86161446b2d1463110be7c4933a22376a09e00e5d8d8dc",
+      "observation": "Proposition 6.1 continuation, torsion sequences (40), primitive formula (41), and cup differential (42) are legible and aligned.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 15,
+      "image_sha256": "68fd5e48986c0929f0ad1e87dcf1d975ace3d17caf8a849122844892c66d5d85",
+      "observation": "Local cancellation and inert half-square proof; the half-square fraction, central-coordinate equation, and section 7 opening render cleanly.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 16,
+      "image_sha256": "d452b0c593d0c2add45cad791a726bbbbc9a31f92f6ea9ffb6376cfd617c1f90",
+      "observation": "Rank-one proof, abelian field (43), local row (44), Selmer basis (45), and marked Kummer calculations (46) fit the text block.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 17,
+      "image_sha256": "520fe12bae6d4601250fc66de14651fe13a8e2d0d8b5de892b9fb258bd580b3d",
+      "observation": "Rank-one prime count and Proposition 7.1; local direct sum (47), logarithm discussion, and references are readable.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 18,
+      "image_sha256": "fa36e28b4c2c6ae525f21e341c04843b21eb2d48fda50458a11b92955d3558d8",
+      "observation": "Companion local quotient and Proposition 7.2; norm cubic (48), coordinate change (49), and translation (50) are intact.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 19,
+      "image_sha256": "c5a4ca32a5c69821b01232fb7d089dd46e5e1a7e671316f7955ac8f3fba9e1dd",
+      "observation": "Torsor cocycle sign, Remark 7.3, Example 7.4, and expanded Wu\u2013Zhu credit are readable; section 8 and its proof outline have sensible breaks.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 20,
+      "image_sha256": "619cce8907a4a7c0e9559b08678c3da171b9a513b46b4c8a71b3287d05ec0f9c",
+      "observation": "Rank-two fields (51)\u2013(52), residues (53), and full three-by-six matrix (54) render without clipping or overlap.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 21,
+      "image_sha256": "6f8068110dd00a05689ed6c9a073823b3ea40c9716b735979f922b2e22c8d938",
+      "observation": "Opposite Selmer basis (55), point products (56), Kummer matrix (57), and rank-two pairing bounds are legible.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 22,
+      "image_sha256": "bb5ed3dfd061591b48d60877481647959226531777e219f34f74a4ec5b004ac0",
+      "observation": "Six-form count, Proposition 8.1, logarithm ratio, and both localization kernels fit cleanly; proof ends visibly.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 23,
+      "image_sha256": "7e41ae1ec3dfaf8d74ab1ff53238833db24aa05010410a38f52afeab48f17495",
+      "observation": "Method and first references render cleanly; code identifiers and URLs wrap legibly. The conditional reconstruction completion statement still requires the freeze comparison gate.",
+      "visual_result": "PASS"
+    },
+    {
+      "page": 24,
+      "image_sha256": "66822d2407e026d56a56d456d90379fd93cf9d596de42ccc0102be133dfce5fc",
+      "observation": "Remaining references and long URLs render cleanly. KS bibliography currently links HTML while giving PDF dates; representation pin is the pending targeted correction.",
+      "visual_result": "PASS"
+    }
+  ],
+  "result": "PASS for observed mathematics/editorial content and visual pages 13\u201324, subject to pending targeted representation/overview changes and independent re-proof reconciliation."
+}

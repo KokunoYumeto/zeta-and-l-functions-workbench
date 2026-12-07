@@ -1,0 +1,185 @@
+{
+  "pdf_sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+  "previous_pdf_sha256": "163a869f5e1d7f9df8d55602208a7a728b4865411f8949e2515775aac2e89c74",
+  "pages": [
+    {
+      "page": 1,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_01.png",
+      "sha256": "8e0a50afb8a565e8bfba7c1b3f8f73f16cc1561b2c477c43fe32f1f6c956ec04",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 2,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_02.png",
+      "sha256": "479c5bc130582eb7225dec4224dc7f5ed6f846f1e9684f930c3ff03bce7e463e",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 3,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_03.png",
+      "sha256": "c1d9cab463eb0018cc161225d4a01ae2f63dcdfe15890cac9575c2e926dc11a9",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 4,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_04.png",
+      "sha256": "0138e209ad939af7ca375ddc4a94e23e7db9e25dd98c5b61765b73cbfcfc813f",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 5,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_05.png",
+      "sha256": "458a0ca3e53c37bdf2a22d3956c52d058f0fff049c74af24d05c176aefdabcc1",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 6,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_06.png",
+      "sha256": "d4013caa81dfc021e2edb3472fcb7ec8cb7cee2e6e2b4d3e6dc4c2c627f91a42",
+      "unchanged_from_actually_viewed_candidate": false,
+      "final_coverage": "root actual final-page view"
+    },
+    {
+      "page": 7,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_07.png",
+      "sha256": "398598b2d403092fa3c52e6a73d27ef3fb48423fbbf9a29bc0c18b981184b10d",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 8,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_08.png",
+      "sha256": "1e775601b0c0142b1c08b02b292e84a47ff058035d4872af2deaa3cd5fe33434",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 9,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_09.png",
+      "sha256": "fb150d5ee5da87674f0a0f8550e22ab8a1155df650e99864b6025f50685da112",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 10,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_10.png",
+      "sha256": "33770efe729a787d6acd2acadcdc2a6d459849620107d7b975a73453511cdf44",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 11,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_11.png",
+      "sha256": "a1403e68e41db84289281bc045f0fcc14ded7ad5ea0d107e35b0e04b39f2fd57",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 12,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_12.png",
+      "sha256": "7355025a6925906db08d4ff4c96a323806aae3989e567a95bd07c15140850cbf",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to root-viewed candidate"
+    },
+    {
+      "page": 13,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_13.png",
+      "sha256": "61a8e459246ed3a13e7f1152081352505c1d173517a17888ed832a23b406fd27",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 14,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_14.png",
+      "sha256": "d573424a40466525ff6cbd995e9518499a75c61342dd6b65476e565c5204ae56",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 15,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_15.png",
+      "sha256": "d78718f77f91710bd05b4bbe6be80880489a8b469885c67d42c016815d3bfa8a",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 16,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_16.png",
+      "sha256": "5f58dc6bdbe70293b5c8b341d668876cf34bec72559348be004a308393d6ee86",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 17,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_17.png",
+      "sha256": "be94a1d6c3ce9576aa6709a540078c6b6e02057c67662a438bd1c0f6fccf6c04",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 18,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_18.png",
+      "sha256": "bec1b4e12c5123e09845c0f7e8e919e6eeb1134ebef862415b01152b613cce22",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 19,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_19.png",
+      "sha256": "b896562991fb3294c8232079808c6603085e089ab32192511ab50f34801038fb",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 20,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_20.png",
+      "sha256": "8c5054b93e94f97d9a75b87e4f428d761af1dc57eea7ff36fc9749e618dddf16",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 21,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_21.png",
+      "sha256": "22438bf61efc37ccaa6bed540e4bd51b9d755b9a2d854eb32a1938fd59e9455c",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 22,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_22.png",
+      "sha256": "b9334f429a5445e5696f0769fb54610a64e40d8efa7e067bf48eb6970c89cd82",
+      "unchanged_from_actually_viewed_candidate": true,
+      "final_coverage": "byte-identical to referee-viewed candidate"
+    },
+    {
+      "page": 23,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_23.png",
+      "sha256": "5791f5bce9efbe40818bdae0265b177ae8cda6efe6512455b6db30ab899e3c05",
+      "unchanged_from_actually_viewed_candidate": false,
+      "final_coverage": "root actual final-page view"
+    },
+    {
+      "page": 24,
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_visual_final/page_24.png",
+      "sha256": "0a98f288c923786b89bd60ae6cb6f01b54b407f2ca56019d31ddb3aa7c81f4e7",
+      "unchanged_from_actually_viewed_candidate": false,
+      "final_coverage": "root actual final-page view"
+    }
+  ],
+  "changed_pages": [
+    6,
+    23,
+    24
+  ],
+  "root_final_changed_pages_actually_viewed": [
+    6,
+    23,
+    24
+  ],
+  "root_visual_review_utc": "2026-12-07T00:49:38.007318+00:00"
+}

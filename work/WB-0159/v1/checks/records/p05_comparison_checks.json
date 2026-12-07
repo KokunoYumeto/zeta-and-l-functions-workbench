@@ -1,0 +1,104 @@
+{
+  "norm_map": {
+    "F_projectively_equals": "[-1] o tau_T o f",
+    "sigma_f": "tau_{-T} o f",
+    "sigma_F": "tau_T o F",
+    "coordinate_identities_verified": true,
+    "point_cocycles_by_semilinear_descent": {
+      "f": "+T",
+      "F": "-T"
+    }
+  },
+  "rank_two_rows": {
+    "target_descent_rows": [
+      [
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "target_rational_rows": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        1,
+        1,
+        0
+      ]
+    ],
+    "fresh_to_target_descent": [
+      "L2-S",
+      "L3",
+      "S"
+    ],
+    "fresh_to_target_kummer": [
+      "t",
+      "-p-t",
+      "-q-t"
+    ],
+    "matrix_times_rational_transpose_mod3": "zero",
+    "target_minors_mod3": [
+      1,
+      1
+    ]
+  },
+  "torsion_cubic_values_mod5": [
+    4,
+    2,
+    4,
+    1,
+    4
+  ],
+  "D6": {
+    "on_curve": true,
+    "delta_minus": 96,
+    "cube_class_representative": 12,
+    "independent_of_6": true
+  },
+  "empty_block_example": {
+    "primes": [
+      11,
+      191,
+      297191
+    ],
+    "k": 624398291,
+    "point_and_marked_identity": true
+  },
+  "rank_two_lambda_degree": 2
+}

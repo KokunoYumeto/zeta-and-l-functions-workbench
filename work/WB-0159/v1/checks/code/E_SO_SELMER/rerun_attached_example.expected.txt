@@ -1,0 +1,2 @@
+example: primes, lambda identity, P on A_k, P not torsion: OK; s_phi = 0 s_psi = 2
+family m = n = 0, a, b <= 3000 : admissible tuples 98 | (s_phi, s_psi) = (0, 2) with the point identity: 98 | mismatches: 0 | control (b, s_psi) with b = 5 mod 9: (23, 3)

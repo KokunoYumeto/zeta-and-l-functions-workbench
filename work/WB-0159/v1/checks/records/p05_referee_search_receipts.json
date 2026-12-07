@@ -1,0 +1,221 @@
+{
+  "utc": "2026-12-07T00:34:50.726967+00:00",
+  "queries": [
+    {
+      "engine": "system1",
+      "query": "\"prescribed\" \"Tate\" \"cubic twists\" \"rank\" Selmer"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Tate-Shafarevich\" \"rank-two\" \"Wu\" \"Zhu\""
+    },
+    {
+      "engine": "system1",
+      "query": "\"isogenous\" \"three-primary\" \"Tate\" prescribed"
+    },
+    {
+      "engine": "system1",
+      "query": "\"marked\" \"cubic twists\" \"Koymans\" Smith"
+    },
+    {
+      "engine": "system2",
+      "query": "site:arxiv.org \"Tate-Shafarevich\" \"isogenous\" \"cubic\""
+    },
+    {
+      "engine": "system2",
+      "query": "site:arxiv.org \"marked cubic twists\""
+    },
+    {
+      "engine": "system2",
+      "query": "site:arxiv.org \"rank one\" \"prescribed\" \"Tate\""
+    },
+    {
+      "engine": "system2",
+      "query": "site:arxiv.org \"Prescribed three-primary\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:hexagonmath.org \"cubic\" \"Tate\" \"rank\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:hexagonmath.org \"Selmer\" \"prescribed\""
+    },
+    {
+      "engine": "system1",
+      "query": "\"cubic twists\" \"Tate–Shafarevich\" \"rank one\""
+    },
+    {
+      "engine": "system1",
+      "query": "\"Tate-Shafarevich\" \"simultaneous\" \"3-isogeny\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:github.com/openai/math \"Selmer converse\" \"every prime\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:hexagonmath.org \"Tate\" \"three-primary\""
+    },
+    {
+      "engine": "system1",
+      "query": "\"Fermat cubic\" \"rank one\" \"Tate-Shafarevich\" prescribed"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Elementary 3-descent with a 3-isogeny\" local images"
+    },
+    {
+      "engine": "system1",
+      "query": "\"cubic twists\" \"Tate-Shafarevich groups\" simultaneous prescribed"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Koymans\" \"Smith\" \"Tamagawa ratios and unbounded Selmer moments\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:github.com/openai/math \"Selmer\" \"formalization\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:github.com/openai/math \"Selmer\" \"axiom\""
+    },
+    {
+      "engine": "system1",
+      "query": "site:hexagonmath.org \"Selmer converse\" \"every prime\""
+    }
+  ],
+  "primary_pdf_receipts": [
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/koymans_smith_v1.pdf",
+      "url": "https://arxiv.org/pdf/2405.09311v1",
+      "bytes": 581202,
+      "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0",
+      "decisive_pages_personally_read": [
+        1,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/wu_zhu_v1.pdf",
+      "url": "https://arxiv.org/pdf/2611.29541v1",
+      "bytes": 229313,
+      "sha256": "56368d94dca587cc37b7cf709a218c8db55b4722928653c8dc8126719a006771",
+      "decisive_pages_personally_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/ciperiani_stix.pdf",
+      "url": "https://www.math.uni-frankfurt.de/~stix/research/preprints/CIPERIANI_STIX-bashmakoDivSha20120905.pdf",
+      "bytes": 642389,
+      "sha256": "54bd3013a7219f2f4303847dc5990a1ba9b96c9381a8f832e0a16331aa792099",
+      "decisive_pages_personally_read": [
+        2,
+        18
+      ]
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/elkies_rogers.pdf",
+      "url": "https://arxiv.org/pdf/math/0403116v1",
+      "bytes": 137547,
+      "sha256": "7bec1b52e43f0aaed1bee34e777438d663c6835d426b8e0dd155a7233172a57f",
+      "decisive_pages_personally_read": [
+        1,
+        5
+      ]
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/cohen_pazuki_v3.pdf",
+      "url": "https://arxiv.org/pdf/0903.4963v3",
+      "bytes": 382229,
+      "sha256": "133950c3b80f1a591018383369fca75d67a7fb675923742419bdca2788eba12e",
+      "decisive_pages_personally_read": [
+        1,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_referee_sources/openai_selmer_converse_20261007.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
+      "bytes": 869458,
+      "sha256": "bdb2f21b345a4f0fc9943a4e39bee27fedae5cf1e6842c40b3a77bd528ddea01",
+      "pages_read_for_statement_and_application_scope": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        67,
+        68,
+        69
+      ],
+      "boundary": "Full upstream proof and companion inputs not re-audited."
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_referee_sources/openai_exact_bsd_20261007.pdf",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf",
+      "bytes": 874353,
+      "sha256": "64b46603e174462e5bb32d242852eb7f0afe6e519f26534e42fd3f178a16b885",
+      "pages_read_for_statement_and_application_scope": [
+        3,
+        7,
+        8,
+        90,
+        91,
+        92
+      ],
+      "boundary": "Full upstream proof and companion inputs not re-audited."
+    }
+  ],
+  "scope": "Bounded independent novelty/source search; absence from results is not proof of absolute priority. No external PDF or text extraction is part of the deliverables.",
+  "primary_abstract_scope_only": [
+    {
+      "url": "https://arxiv.org/abs/2606.31649",
+      "authors": "Peter Koymans and Alexander Smith",
+      "title": "Tamagawa ratios and unbounded Selmer moments",
+      "date": "2026-06-30",
+      "scope": "Selmer average growth; no exact marked full-primary prescription identified in inspected abstract."
+    },
+    {
+      "url": "https://impan.pl/en/publishing-house/banach-center-publications/all/118/0/113102/orders-of-tate-shafarevich-groups-for-the-cubic-twists-of-x-0-27",
+      "authors": "Andrzej Dąbrowski and Lucjan Szymaszkiewicz",
+      "title": "Orders of Tate–Shafarevich groups for the cubic twists of X_0(27)",
+      "date": "2019",
+      "doi": "10.4064/bc118-8",
+      "scope": "Computational analytic-order distributions; abstract/metadata only."
+    },
+    {
+      "url": "https://hexagonmath.org/2611.01209v1",
+      "contributor": "Brice Pouly",
+      "title": "Exact Selmer dimensions and signed averages in two elliptic families",
+      "date": "2026-11-28",
+      "scope": "Two-Selmer dimensions and parity averages; abstract/metadata only."
+    },
+    {
+      "url": "https://hexagonmath.org/2612.00036v1",
+      "contributor": "Peter Graham",
+      "title": "Arbitrarily many independent order-25 classes in Tate–Shafarevich groups of elliptic curves over the rationals",
+      "date": "2026-12-01",
+      "scope": "Varying j, quadratic twists, order25 subgroups; abstract/metadata only."
+    }
+  ]
+}

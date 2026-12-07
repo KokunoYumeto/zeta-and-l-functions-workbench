@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-07T00:26:19.012725+00:00",
+  "source_sha256": "e48669de12b47ce843d0fde97a4987b011ba364b2d64187ff5c0f2843e94f16b",
+  "revision_sha256": "45121574db937e6a9aee0fd77a5992c35795d3b355efaf1d54b25176a6e21961",
+  "proof_outlines": 16,
+  "mathematical_core_statements_changed": false,
+  "external_context_application": "OpenAI low-corank Theorems1.1, separately checked by nonediting referee; not an input to A\u2013C",
+  "main_theorem_reconstruction_status": "pending frozen proof review; method wording is release-draft wording, not current gate certification",
+  "title": "Marked cubic twists realize prescribed pairs of three-primary Tate--Shafarevich groups, after Koymans--Smith and Wu--Zhu"
+}

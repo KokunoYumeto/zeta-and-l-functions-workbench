@@ -1,0 +1,153 @@
+{
+  "downloaded_utc": "2026-12-07T00:08:46.159412+00:00",
+  "sources": [
+    {
+      "key": "KS2024",
+      "url": "https://arxiv.org/pdf/2405.09311v1",
+      "resolved_url": "https://arxiv.org/pdf/2405.09311v1",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/koymans_smith_v1.pdf",
+      "bytes": 581202,
+      "sha256": "daff4e64033ad83023a1071d3be034b8ee8d1b7c1ce201af39c4fcbed2c0aec0",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "FT2025",
+      "url": "https://arxiv.org/pdf/2408.17441v3",
+      "resolved_url": "https://arxiv.org/pdf/2408.17441v3",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/frei_tinkova_v3.pdf",
+      "bytes": 942019,
+      "sha256": "afde08dfdba4d41bdb0f344a47f01009159cb64a61ccb2777f95b05a3e9e1561",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "WuZhu2026",
+      "url": "https://arxiv.org/pdf/2611.29541v1",
+      "resolved_url": "https://arxiv.org/pdf/2611.29541v1",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/wu_zhu_v1.pdf",
+      "bytes": 229313,
+      "sha256": "56368d94dca587cc37b7cf709a218c8db55b4722928653c8dc8126719a006771",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "CS2013",
+      "url": "https://www.math.uni-frankfurt.de/~stix/research/preprints/CIPERIANI_STIX-bashmakoDivSha20120905.pdf",
+      "resolved_url": "https://www.math.uni-frankfurt.de/~stix/research/preprints/CIPERIANI_STIX-bashmakoDivSha20120905.pdf",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/ciperiani_stix.pdf",
+      "bytes": 642389,
+      "sha256": "54bd3013a7219f2f4303847dc5990a1ba9b96c9381a8f832e0a16331aa792099",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "Milne2006",
+      "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+      "resolved_url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/milne_adt.pdf",
+      "bytes": 2136045,
+      "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "MilneCFT2020",
+      "url": "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
+      "resolved_url": "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/milne_cft.pdf",
+      "bytes": 2072714,
+      "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "StewartTop1995",
+      "url": "https://www.math.rug.nl/~top/StewartTop.pdf",
+      "resolved_url": "https://www.math.rug.nl/~top/StewartTop.pdf",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/stewart_top.pdf",
+      "bytes": 2652819,
+      "sha256": "f02cc070db09e8ee7b172f5a4324e64de2b955546362bc2f1f10d0b2fb01a821",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    },
+    {
+      "key": "VBF2018",
+      "url": "https://arxiv.org/pdf/1711.02432v1",
+      "resolved_url": "https://arxiv.org/pdf/1711.02432v1",
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/van_beek_fisher_v1.pdf",
+      "bytes": 368029,
+      "sha256": "35b7158dfccb1f01d1955b807325cd793ea650c70dcacfb9cc97b48eaa7ba767",
+      "status": 200,
+      "pdf_header": "%PDF-"
+    }
+  ],
+  "additional_sources": [
+    {
+      "key": "ER2004",
+      "url": "https://arxiv.org/pdf/math/0403116",
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/elkies_rogers.pdf",
+      "bytes": 137547,
+      "pages": 10,
+      "sha256": "7bec1b52e43f0aaed1bee34e777438d663c6835d426b8e0dd155a7233172a57f",
+      "read_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scope": "Primary prior matrix formula: §3 p.5 gives cubic-residue matrix for positive cube-free k, both nullspaces and rank bound; explicitly attributes descent to Selmer. Models/isogenies pp.1–3. Recommend direct credit after target TheoremB."
+    },
+    {
+      "key": "CP2009",
+      "url": "https://arxiv.org/pdf/0903.4963v3",
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/cohen_pazuki_v3.pdf",
+      "bytes": 382229,
+      "pages": 38,
+      "sha256": "133950c3b80f1a591018383369fca75d67a7fb675923742419bdca2788eba12e",
+      "read_pages": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "scope": "Definition1.3 p.4; Theorem3.1 and complete proof pp.7–9 give Kummer map and diagonal cubic torsor; Theorem4.1 pp.9–11 gives other3-descent cubic models; §5 pp.16–21 includes Lemma5.9 local mod9 tests. Lemma5.9 has no separately displayed proof at that locus; target has its own local proof."
+    },
+    {
+      "key": "Hexagon2612.00600",
+      "url": "https://hexagonmath.org/pdf/2612.00600v1",
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p05_sources/hexagon_2612_00600.pdf",
+      "bytes": 288921,
+      "pages": 12,
+      "sha256": "5521a554b4bb7e8aefaa49e7feba9df2f2a552ae84e0f64a3832af4098b98d7a",
+      "read_pages": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "scope": "SunayVenkat,5December2026titlepage. Primitive divisors, integral cube representations and rank≥4 square-free families; §6p.10 explicitly discusses Wu–Zhu as separate rational-rank/Sha work. No competing simultaneous marked primary-prescription result located. Only scope inspected; unrelated main proofs not audited."
+    }
+  ],
+  "published_FT_access": {
+    "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/pdf/10.1112/mtk.70142",
+    "raw_http": 403,
+    "web_access": "success; exacttheorem/corollary/proofread",
+    "pages": 80,
+    "sha256": null
+  },
+  "last_integrity_check_utc": "2026-12-07T00:22:32.698479+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-07T00:49:38.007318+00:00",
+  "source_sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1",
+  "pdf_sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+  "active_findings": 11,
+  "counts": {
+    "mathematics": 1,
+    "credit_and_citation": 3,
+    "presentation": 7
+  },
+  "promotion": "not yet; comparison root read and final referee receipt required"
+}

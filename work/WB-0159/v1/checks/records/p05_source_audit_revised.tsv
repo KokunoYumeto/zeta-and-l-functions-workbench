@@ -1,0 +1,26 @@
+line	key	global_key	command
+63	KS2024	selmer-ks2024	\citet[\S4.1 and Proposition~4.1]{KS2024}
+64	WuZhu2026	selmer-wu-zhu2026	\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}
+68	WuZhu2026	selmer-wu-zhu2026	\citet[Theorems~A and~B]{WuZhu2026}
+78	FT2025	selmer-ft2027	\citet[Theorem~1.4 and Corollary~1.6]{FT2025}
+195	OpenAIConverse2026	selmer-openai-converse2026	\citet[Theorem~1.1, p.~3]{OpenAIConverse2026}
+197	OpenAIBSD2026	selmer-openai-bsd2026	\citet[Theorem~1.1, p.~3]{OpenAIBSD2026}
+315	ER2004	selmer-elkies-rogers2004	\citet[\S3, p.~5]{ER2004}
+317	CP2015	selmer-cohen-pazuki2015	\citet[Definition~1.3 and Theorem~3.1]{CP2015}
+628	Milne2006	selmer-milne-adt2006	\citet[I.2.3 and I.3.4--3.5]{Milne2006}
+692	VBF2018	selmer-vanbeek-fisher2018	\citet[Introduction, p.~2]{VBF2018}
+717	VBF2018	selmer-vanbeek-fisher2018	\citet[Lemma~1.1, Definition~1.2, Theorems~2.8 and~2.11]{VBF2018}
+727	MilneCFT2020	selmer-milne-cft2020	\citet[VIII.4.2, p.~241]{MilneCFT2020}
+762	VBF2018	selmer-vanbeek-fisher2018	\citet[Algorithm~3.6 and Theorem~3.7]{VBF2018}
+767	VBF2018	selmer-vanbeek-fisher2018	\citep[Introduction, equation~(2)]{VBF2018}
+847	CS2013	selmer-ciperiani-stix2013	\citet{CS2013}
+852	CS2013	selmer-ciperiani-stix2013	\citet[Theorem~A(3)]{CS2013}
+994	KS2024	selmer-ks2024	\citet[Proposition~4.1]{KS2024}
+996	WuZhu2026	selmer-wu-zhu2026	\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}
+1065	KS2024	selmer-ks2024	\citet[Section~4.1]{KS2024}
+1096	VBF2018	selmer-vanbeek-fisher2018	\citet[Definition~1.2]{VBF2018}
+1097	KS2024	selmer-ks2024	\citet[Proposition~4.1]{KS2024}
+1318	FT2025	selmer-ft2027	\citet[Theorem~1.4 and Corollary~1.6]{FT2025}
+1527	StewartTop1995	selmer-stewart-top1995	\citet[\S9 and Theorem~7, pp.~960--965]{StewartTop1995}
+1531	WuZhu2026	selmer-wu-zhu2026	\citet[Theorems~A--B, Propositions~5.1 and~5.3]{WuZhu2026}
+1764	FT2025	selmer-ft2027	\citet{FT2025}

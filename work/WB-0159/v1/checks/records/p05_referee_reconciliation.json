@@ -1,0 +1,67 @@
+{
+  "review_utc": "2026-12-07T00:42:01.168920+00:00",
+  "frozen_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p05_fresh_independent.md",
+  "frozen_sha256": "9951a2beaf8e6c5a31d738be24899b43725186ca1d6f98620c472920f56d34e3",
+  "frozen_bytes": 55553,
+  "read_scope": "Entire file, all 577 lines, including proof, references, all exposure receipts, and limitations; read only after root authorization following immutable freeze.",
+  "target_source_initial_sha256": "e48669de12b47ce843d0fde97a4987b011ba364b2d64187ff5c0f2843e94f16b",
+  "target_candidate_sha256": "6367e37903e773aa7556af3ba3c6aaf88fc6ebd0c6196105b8e1d62725708c19",
+  "comparisons": [
+    {
+      "fresh_sections": "1–2",
+      "topic": "Local models, both embedded Selmer matrices, D=1",
+      "conclusion": "Equivalent. The frozen reconstruction uses delta=[y+4D], inverse to the target delta=[y−4D]; the global and local kernels are unchanged. Its direct local-three valuation proof independently recovers the same four cases."
+    },
+    {
+      "fresh_sections": "3",
+      "topic": "Paired defect and full-primary conclusion",
+      "conclusion": "Equivalent. Its adjoint-annihilator proof retains divisible summands explicitly; its order-nine contradiction follows from both restricted isogeny images being zero. The target instead uses nondegeneracy on full three-torsion. Both exclude all higher and divisible primary parts without assuming finiteness."
+    },
+    {
+      "fresh_sections": "4",
+      "topic": "Supported primitives, full groups, disjointness, extra radicals",
+      "conclusion": "Equivalent. The frozen proof cancels finitely many auxiliary inertia characters directly; the target first proves supported inflation. Both establish the actual full groups and abelianizations, including the empty blocks."
+    },
+    {
+      "fresh_sections": "5",
+      "topic": "Product-twist comparison and fixed common scalar",
+      "conclusion": "Equivalent with one exposition clarification: the arbitrary common primitive need not be unramified. The target explicitly cancels it, leaving the supported primitive difference. The frozen phrase “all data are unramified” must be understood for that difference. Both use a single scalar per direction and the same zero-vector inert conjugacy representative."
+    },
+    {
+      "fresh_sections": "6",
+      "topic": "Rank-one rows, point, rank, full groups",
+      "conclusion": "Equivalent after the global Kummer inversion. Frozen rational rows (1,1,1),(1,0,2) span the same moving kernel as the target torsion and point rows."
+    },
+    {
+      "fresh_sections": "7",
+      "topic": "Rank-two rows, points, pairing ranks",
+      "conclusion": "Equivalent. Frozen first local row (0,2,1,1,2,0) plus twice the all-one row is target (2,1,0,0,1,2). The second row and sum row agree. Frozen point rows invert to the target raw point classes; subtracting the torsion row gives exactly the target normalized rows."
+    },
+    {
+      "fresh_sections": "8",
+      "topic": "Completed bases and full local images",
+      "conclusion": "Equivalent. The explicit local formal parameter proves three-adic saturation. Target Proposition 8.1 additionally displays the precise logarithm-ratio kernel generators beyond the main input assertion of free rank one."
+    },
+    {
+      "fresh_sections": "9",
+      "topic": "Diagonal and norm torsors",
+      "conclusion": "Equivalent underlying curves and complete primary enumeration. The frozen discussion allows one global inverse convention; the target fixes sigma and computes both the conjugated coordinate-map sign and the opposite point-cocycle sign, resolving the exact label."
+    },
+    {
+      "fresh_sections": "10",
+      "topic": "Absolute continuous cohomology",
+      "conclusion": "Valid alternative proof. The frozen argument localizes compatible division chains and annihilates the finite local groups using open rational-point closure at three. The target invokes the precisely applicable positive-algebraic-rank Ciperiani–Stix theorem."
+    },
+    {
+      "fresh_sections": "11",
+      "topic": "Frobenius compatibility and counts",
+      "conclusion": "Equivalent hypotheses and exponents. The frozen degree-two rational-function argument gives fiber bound two for the rank-two parameter; the target uses the valid weaker bound four. Either bound proves the same asymptotic lower bound."
+    },
+    {
+      "fresh_sections": "12–14",
+      "topic": "Computations, imports, exposure disclosure",
+      "conclusion": "Frozen scope and isolation are explicit. Its checks are independently generated and do not claim a computed nontrivial governing field or numeric Cassels–Tate matrix. Imported duality/prime theorems are identified. The discrepancy in KS HTML/PDF dates properly surfaced here and has led to an audit erratum."
+    }
+  ],
+  "result": "PASS: no incompatible hypothesis, contradiction, or unresolved target mathematical gap. Clarify support of the primitive difference and exact inverse conventions in the post-freeze comparison, without altering the frozen file."
+}

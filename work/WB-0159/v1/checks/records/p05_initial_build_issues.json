@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T00:28:14.622234+00:00",
+  "source_sha256": "45121574db937e6a9aee0fd77a5992c35795d3b355efaf1d54b25176a6e21961",
+  "passes": 3,
+  "errors": 0,
+  "undefined_references": 0,
+  "overfull_pt": [
+    3.88498,
+    51.23888
+  ],
+  "fix": "Rephrased opening line and used breakable typeset program names; also implemented two separately checked credit/computation precisions.",
+  "revised_sha256": "e9f62fdf5dbbd129f83d256934a76e49e6a7545aca8f19705d832394414bb5bb"
+}

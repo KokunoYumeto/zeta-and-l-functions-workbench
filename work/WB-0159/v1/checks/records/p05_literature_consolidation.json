@@ -1,0 +1,715 @@
+{
+  "paper": "E_SO_SELMER",
+  "completed_utc": "2026-12-07T00:35:59.198802+00:00",
+  "writer": "/root/p05_sources; GPT-6 Astra (ChatGPT Pro mode; reasoning effort not exposed)",
+  "scope": "Authorized append of 12 manuscript-used and 5 audit-only verified source-use records; old bytes preserved as exact prefixes.",
+  "before": {
+    "LITERATURE.md": {
+      "bytes": 13829,
+      "sha256": "71615885e0dfe4bf7c37ad02a52e9dc447204cc8c030b53d6fbbb5e9f18bc879"
+    },
+    "LITERATURE.tsv": {
+      "bytes": 68120,
+      "sha256": "4fe2d9653d22a9837f82eb338421b192d2583f4ae2b5349acf87f80dfc4ad5b4"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 103658,
+      "sha256": "e8bd3296103e841c3fdeecd66c09e62861c5b66b20870f63b638013f4680073e"
+    }
+  },
+  "after": {
+    "LITERATURE.md": {
+      "bytes": 20072,
+      "sha256": "a12e1742c152b93dedb31b7ffba1a7733e18c54e6c47ac9f5a067082726c69dc"
+    },
+    "LITERATURE.tsv": {
+      "bytes": 82522,
+      "sha256": "887389d36394d799f5fa8a910113710cacaa4aade6f4da361572d3bfcae18e4c"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 122570,
+      "sha256": "cb0c21679ce2ab5f39d45bc61f66d5fa2e8cc4272725546c4a292a7d6874da44"
+    }
+  },
+  "append_hashes": {
+    "LITERATURE.md": {
+      "bytes": 6243,
+      "sha256": "42b632a14f988c4414640527c852fa94ae0e8daef8674af0434082991581f3fe"
+    },
+    "LITERATURE.tsv": {
+      "bytes": 14402,
+      "sha256": "a9d0ea908d478dbeb64e4b24f8af0d132bc89a2b98dbd48e8aca9a554789644b"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 18912,
+      "sha256": "382293f2d92d23e17d15b878213c730d4a22809c4072eebc2a5b3fa8cd9ed2b4"
+    }
+  },
+  "prefix_preservation": {
+    "LITERATURE.md": true,
+    "LITERATURE.tsv": true,
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": true
+  },
+  "counts": {
+    "bib_entries_before": 129,
+    "bib_entries_after": 146,
+    "tsv_rows_before": 128,
+    "tsv_rows_after": 145,
+    "normalized_distinct_works_before": 119,
+    "normalized_distinct_works_after": 135,
+    "manuscript_used_global_keys_after": 121,
+    "audit_only_keys_after": 25,
+    "normalized_cited_works_after": 110,
+    "p01_used_keys": 103,
+    "p01_citation_occurrences": 222,
+    "p08_used_keys": 6,
+    "p08_citation_occurrences": 10,
+    "p05_original_used_keys": 8,
+    "p05_original_citation_occurrences": 19,
+    "p05_revised_used_keys": 12,
+    "p05_revised_citation_occurrences": 25,
+    "paper05_added_bibkeys": 17
+  },
+  "normalized_work_aliases": {
+    "selmer-milne-adt2006": "brauer-milne-finite-duality"
+  },
+  "normalization_basis": "Prior verified p08 consolidation had 119 works/99 cited works. Only Milne ADT matches an existing work; the 17 new keys represent 16 new works, of which 11 are new cited works and 5 audit-only. Existing Stacks aliases remain one normalized work.",
+  "new_key_mapping": {
+    "KS2024": "selmer-ks2024",
+    "FT2025": "selmer-ft2027",
+    "WuZhu2026": "selmer-wu-zhu2026",
+    "CS2013": "selmer-ciperiani-stix2013",
+    "Milne2006": "selmer-milne-adt2006",
+    "MilneCFT2020": "selmer-milne-cft2020",
+    "StewartTop1995": "selmer-stewart-top1995",
+    "VBF2018": "selmer-vanbeek-fisher2018",
+    "ER2004": "selmer-elkies-rogers2004",
+    "CP2015": "selmer-cohen-pazuki2015",
+    "OpenAIConverse2026": "selmer-openai-converse2026",
+    "OpenAIBSD2026": "selmer-openai-bsd2026"
+  },
+  "audit_only_keys": [
+    "selmer-venkat2026",
+    "selmer-pouly2026",
+    "selmer-ks-moments2026",
+    "selmer-dabrowski-szymaszkiewicz2019",
+    "selmer-graham-order25-2026"
+  ],
+  "changed_keys": [
+    "selmer-ks2024",
+    "selmer-ft2027",
+    "selmer-wu-zhu2026",
+    "selmer-ciperiani-stix2013",
+    "selmer-milne-adt2006",
+    "selmer-milne-cft2020",
+    "selmer-stewart-top1995",
+    "selmer-vanbeek-fisher2018",
+    "selmer-elkies-rogers2004",
+    "selmer-cohen-pazuki2015",
+    "selmer-openai-converse2026",
+    "selmer-openai-bsd2026",
+    "selmer-venkat2026",
+    "selmer-pouly2026",
+    "selmer-ks-moments2026",
+    "selmer-dabrowski-szymaszkiewicz2019",
+    "selmer-graham-order25-2026"
+  ],
+  "removed_keys": [],
+  "modified_existing_keys": [],
+  "sources": [
+    {
+      "key": "selmer-ks2024",
+      "local": "KS2024",
+      "kind": "misc",
+      "author": "Koymans, Peter and Smith, Alexander",
+      "title": "Sums of rational cubes and the {3}-Selmer group",
+      "year": "2024",
+      "url": "https://arxiv.org/pdf/2405.09311v1",
+      "note": "Definition 2.2 p. 7; Section 4.1 pp. 28--29; Proposition 4.1 and complete proof pp. 30--31. Printed proposition is a single-prime replacement under old-place local-cube hypotheses; target separately proves its product comparison. Both torsion-module directions checked. Submission 15 May 2024; the cited PDF title-page date is 16 May 2024. Representation erratum P05-SRC-ERRATUM-001: current HTML v1 displays 24 August 2026, matching the incoming HTML-based citation. The earlier claim that the incoming date was wrong was overbroad and is withdrawn. HTML/PDF Section 4.1 and Proposition 4.1 with full proof were compared and agree at those loci. No cause of the date mismatch is asserted. Entire analytic distribution proof not re-audited.",
+      "fields": {
+        "eprint": "2405.09311",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2024-05-16"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-ft2027",
+      "local": "FT2025",
+      "kind": "article",
+      "author": "Frei, Christopher and Tinková, Magdaléna",
+      "title": "Linear constellations in primes with arithmetic restrictions",
+      "year": "2027",
+      "url": "https://doi.org/10.1112/mtk.70142",
+      "note": "First online 26 November 2026; with appendix by Frei, König and Tinková. Inspected arXiv v3 dated 5 November 2025: Theorem 1.4 pp. 4--5, Corollary 1.6 p. 5, nearest proof Section 10 p. 49. Matched published statements pp. 6--7 and proof pp. 66--67. Unconditional Artin theorem; maximal-abelian compatibility, no field-disjointness hypothesis. Both target prime-value applications checked. Published raw PDF returned HTTP 403, but publisher PDF/text was read; arXiv file retained and hashed. The separate primitive-root theorem assumes Hooley RH and is not used.",
+      "fields": {
+        "journal": "Mathematika",
+        "volume": "73",
+        "number": "1",
+        "eid": "e70142",
+        "doi": "10.1112/mtk.70142",
+        "eprint": "2408.17441",
+        "archivePrefix": "arXiv"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-wu-zhu2026",
+      "local": "WuZhu2026",
+      "kind": "misc",
+      "author": "Wu, Hongfeng and Zhu, Li",
+      "title": "Rank-two twists of the Fermat cubic with {3}-primary Tate--Shafarevich group {$(\\mathbb Z/3\\mathbb Z)^{2m}$}",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.29541v1",
+      "note": "Theorems A/B pp. 1--2; Proposition 3.1 pp. 4--5; Propositions 5.1 and 5.3 and full proofs pp. 7--8; Lemmas 6.1--6.2 and Corollary 6.3 pp. 8--11; final proofs pp. 11--12. Prior inert-prime multiplicative block, product comparison, rank-two n=0 family, both primary groups and quantitative count. The rational Kummer basis also implies completed bases in that case. Fixed split primes and independent additive block are the target extension.",
+      "fields": {
+        "eprint": "2611.29541",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2026-11-22"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-ciperiani-stix2013",
+      "local": "CS2013",
+      "kind": "article",
+      "author": "Çiperiani, Mirela and Stix, Jakob",
+      "title": "Weil--Châtelet divisible elements in Tate--Shafarevich groups {I}: The Bashmakov problem for elliptic curves over {$\\mathbb Q$}",
+      "year": "2013",
+      "url": "https://www.math.uni-frankfurt.de/~stix/research/preprints/CIPERIANI_STIX-bashmakoDivSha20120905.pdf",
+      "note": "Author preprint Theorem A(3) p. 2 and actual proof Proposition 21 p. 18 checked. Positive algebraic rank is sufficient; no extra analytic, reduction, residual-representation or finiteness hypothesis in part (3). Equality of maximal divisible subgroups gives the target Tate-module equality and completed Kummer consequence. Preprint page numbers are not journal page numbers.",
+      "fields": {
+        "journal": "Compositio Mathematica",
+        "volume": "149",
+        "number": "5",
+        "pages": "729--753",
+        "doi": "10.1112/S0010437X12000747"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-milne-adt2006",
+      "local": "Milne2006",
+      "kind": "book",
+      "author": "Milne, James S.",
+      "title": "Arithmetic duality theorems",
+      "year": "2006",
+      "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+      "note": "Same work as existing global key brauer-milne-finite-duality; new paper05 locator record only. I.2.3 is Corollary 2.3, printed p. 28/PDF 36; I.3.4 is Corollary 3.4, printed pp. 43--44/PDF 51--52; I.3.5 is Remark 3.5 there; underlying Theorem 3.2 and proof printed pp. 41--43/PDF 49--51. Characteristic-zero local duality and Weil-pairing compatibility give exact-annihilator Kummer images, including over Q_3. No full-book audit.",
+      "fields": {
+        "edition": "2",
+        "publisher": "BookSurge",
+        "related": "brauer-milne-finite-duality",
+        "relatedtype": "same-work"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-milne-cft2020",
+      "local": "MilneCFT2020",
+      "kind": "misc",
+      "author": "Milne, James S.",
+      "title": "Class field theory",
+      "year": "2020",
+      "url": "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
+      "note": "Version 4.03, 6 August 2020. VIII.4.2, printed p. 241/PDF 250, and nearest proof read, including cyclic-norm Example 4.4. Brauer injection plus restriction/corestriction of degree two on 3-torsion supports the global obstruction argument. No full-book audit.",
+      "fields": {
+        "version": "4.03",
+        "date": "2020-08-06"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-stewart-top1995",
+      "local": "StewartTop1995",
+      "kind": "article",
+      "author": "Stewart, C. L. and Top, J.",
+      "title": "On ranks of twists of elliptic curves and power-free values of binary forms",
+      "year": "1995",
+      "url": "https://www.math.rug.nl/~top/StewartTop.pdf",
+      "note": "All six scanned pages in Section 9, printed pp. 960--965/PDF 18--23, visually inspected; Theorem 7 and proof printed p. 965. Prior sextic and two independent maps give rank at least two, not exact rank, primary-group prescriptions or marked completions. Source PDF retained; temporary render images deleted after inspection.",
+      "fields": {
+        "journal": "Journal of the American Mathematical Society",
+        "volume": "8",
+        "number": "4",
+        "pages": "943--973",
+        "doi": "10.1090/S0894-0347-1995-1290234-5"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-vanbeek-fisher2018",
+      "local": "VBF2018",
+      "kind": "article",
+      "author": "van Beek, Monique and Fisher, Tom",
+      "title": "Computing the Cassels--Tate pairing on {3}-isogeny Selmer groups via cubic norm equations",
+      "year": "2018",
+      "url": "https://arxiv.org/pdf/1711.02432v1",
+      "note": "Locators refer to author preprint 7 November 2017: introduction p. 2 and Eq. (2); Lemma 1.1 p. 5; Definition 1.2 p. 6; Theorem 2.8 p. 14; Theorem 2.11 pp. 16--17; Algorithm 3.6/Theorem 3.7 p. 20; factoring caveat Remark 3.8 p. 21. Relevant proofs read. Full-Selmer image/radical equality has no Sha-finiteness assumption; introductory statements refer to general pairing theory. Runtime theorem bounds iterations, not polynomial factoring cost.",
+      "fields": {
+        "journal": "Acta Arithmetica",
+        "volume": "185",
+        "number": "4",
+        "pages": "367--396",
+        "doi": "10.4064/aa171108-11-4",
+        "eprint": "1711.02432",
+        "archivePrefix": "arXiv",
+        "version": "v1"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-elkies-rogers2004",
+      "local": "ER2004",
+      "kind": "incollection",
+      "author": "Elkies, Noam D. and Rogers, Nicholas F.",
+      "title": "Elliptic curves {$x^3+y^3=k$} of high rank",
+      "year": "2004",
+      "url": "https://arxiv.org/abs/math/0403116v1",
+      "note": "Inspected preprint dated 6 March 2004. Section 3 p. 5 gives both cubic-residue matrix nullspaces and rank bound, explicitly attributing underlying descent to Selmer. Models/isogenies on preceding pages also read. Direct classical credit for target Theorem B.",
+      "fields": {
+        "editor": "Buell, Duncan",
+        "booktitle": "Algorithmic Number Theory",
+        "series": "Lecture Notes in Computer Science",
+        "volume": "3076",
+        "pages": "184--193",
+        "publisher": "Springer",
+        "doi": "10.1007/978-3-540-24847-7_13",
+        "eprint": "math/0403116",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2004-03-06"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-cohen-pazuki2015",
+      "local": "CP2015",
+      "kind": "misc",
+      "author": "Cohen, Henri and Pazuki, Fabien",
+      "title": "Elementary {3}-descent with a {3}-isogeny",
+      "year": "2015",
+      "url": "https://arxiv.org/abs/0903.4963v3",
+      "note": "Inspected version 3 dated 30 June 2015, distinct from original 2009 publication in Acta Arithmetica 140(4), 369--404, DOI 10.4064/aa140-4-6. Definition 1.3 p. 4; Theorem 3.1 and proof pp. 7--9; Theorem 4.1 and proof pp. 9--11; local tests Lemma 5.9 pp. 20--21, which has no separately displayed proof at that locus. A missing numerator square in the Theorem 3.1 proof on p. 8 is a printed typo, visually confirmed; the target identity is correctly squared.",
+      "fields": {
+        "eprint": "0903.4963",
+        "archivePrefix": "arXiv",
+        "version": "v3",
+        "date": "2015-06-30",
+        "doi": "10.4064/aa140-4-6"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-openai-converse2026",
+      "local": "OpenAIConverse2026",
+      "kind": "misc",
+      "author": "{OpenAI}",
+      "title": "The Selmer converse for elliptic curves at every prime",
+      "year": "2026",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
+      "note": "Theorem 1.1, p. 3; final contradiction and completion in §9.5, pp. 67–68. For any elliptic curve over Q and any prime p, full p-power Selmer corank r in {0,1} implies both ranks equal r and the entire Sha finite. No reduction, CM, residual-representation, torsion, or isogeny restriction. It does not assert the BSD leading-term formula. Rank one plus finite 3-primary Sha gives full 3-power Selmer corank one. External-background application only; not an input to A--C. Exact statement, hypotheses, application and final proof-completion passage read. Full upstream proofs/dependencies not re-audited. Full integral Mordell--Weil regulator must not be replaced by a marked-point height without its index.",
+      "fields": {
+        "date": "2026-10-07",
+        "howpublished": "Public preprint"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-openai-bsd2026",
+      "local": "OpenAIBSD2026",
+      "kind": "misc",
+      "author": "{OpenAI}",
+      "title": "Exact Birch--Swinnerton-Dyer Formula from Low Selmer Corank",
+      "year": "2026",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf",
+      "note": "Theorem 1.1 and conventions, p. 3; final proof of Theorem 1.1, p. 92. For any elliptic curve over Q with full q-power Selmer corank zero or one at any prime q, both ranks equal that corank, the entire Sha is finite and the full BSD leading-term formula holds with all finite Euler/Tamagawa factors, total real period for a minimal Neron differential, and regulator of the full integral Mordell–Weil lattice. Rank one plus finite 3-primary Sha gives full 3-power Selmer corank one. External-background application only; not an input to A--C. Exact statement, hypotheses, application and final proof-completion passage read. Full upstream proofs/dependencies not re-audited. Full integral Mordell--Weil regulator must not be replaced by a marked-point height without its index.",
+      "fields": {
+        "date": "2026-10-07",
+        "howpublished": "Public preprint"
+      },
+      "role": "manuscript-used"
+    },
+    {
+      "key": "selmer-venkat2026",
+      "local": null,
+      "kind": "misc",
+      "author": "Venkat, Sunay",
+      "title": "Primitive Divisors and Multiple Representations on Fermat Cubic Twists",
+      "year": "2026",
+      "url": "https://hexagonmath.org/pdf/2612.00600v1",
+      "note": "Audit-only neighboring work. Primary PDF title page 5 December 2026; abstract p. 1, Theorem 2.1 p. 2, Section 6 especially p. 10 inspected for scope. Primitive divisors, integral cube representations and high-rank square-free families; Section 6 distinguishes Wu--Zhu rational rank/Sha constructions from denominator-specific integral multiplicity. Unrelated main proofs not audited; not used as a premise.",
+      "fields": {
+        "date": "2026-12-05",
+        "eprint": "2612.00600",
+        "archivePrefix": "Hexagon",
+        "version": "v1"
+      },
+      "role": "audit-only"
+    },
+    {
+      "key": "selmer-pouly2026",
+      "local": null,
+      "kind": "misc",
+      "author": "Pouly, Brice",
+      "title": "Exact Selmer dimensions and signed averages in two elliptic families",
+      "year": "2026",
+      "url": "https://hexagonmath.org/2611.01209v1",
+      "note": "Audit-only abstract/metadata screening on the primary Hexagon record. Two-Selmer dimensions, parity and cyclic-cubic trace-zero averages concern different families, not the simultaneous marked 3-primary prescription. No full-proof audit. Record header displays 28 November 2026; version-history and underlying Zenodo edition display 27 November 2026. Both dates retained without silently identifying them. Raw PDF request returned HTTP 403; accessible primary abstract suffices for this limited scope.",
+      "fields": {
+        "date": "2026-11-28",
+        "eprint": "2611.01209",
+        "archivePrefix": "Hexagon",
+        "version": "v1"
+      },
+      "role": "audit-only"
+    },
+    {
+      "key": "selmer-ks-moments2026",
+      "local": null,
+      "kind": "misc",
+      "author": "Koymans, Peter and Smith, Alexander",
+      "title": "Tamagawa ratios and unbounded Selmer moments",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.31649v1",
+      "note": "Audit-only abstract/metadata screening, independently opened by referee and source worker. Framework for bounded or unbounded Selmer averages via Greenberg--Wiles ratios, with a theorem in the constant torsion-module case. Does not advertise exact fixed-rank simultaneous marked primary prescriptions. No main-proof audit and no target premise.",
+      "fields": {
+        "date": "2026-06-30",
+        "eprint": "2606.31649",
+        "archivePrefix": "arXiv",
+        "version": "v1"
+      },
+      "role": "audit-only"
+    },
+    {
+      "key": "selmer-dabrowski-szymaszkiewicz2019",
+      "local": null,
+      "kind": "article",
+      "author": "Dąbrowski, Andrzej and Szymaszkiewicz, Lucjan",
+      "title": "Orders of Tate--Shafarevich groups for the cubic twists of {$X_0(27)$}",
+      "year": "2019",
+      "url": "https://impan.pl/en/publishing-house/banach-center-publications/all/118/0/113102/orders-of-tate-shafarevich-groups-for-the-cubic-twists-of-x-0-27",
+      "note": "Audit-only publisher abstract/metadata screening, independently opened by referee and source worker. Numerical searches for analytic orders and their frequency distributions, extending earlier computations. Does not certify the target exact primary-group construction. No full-paper proof audit and no target premise.",
+      "fields": {
+        "journal": "Banach Center Publications",
+        "volume": "118",
+        "pages": "125--135",
+        "doi": "10.4064/bc118-8"
+      },
+      "role": "audit-only"
+    },
+    {
+      "key": "selmer-graham-order25-2026",
+      "local": null,
+      "kind": "misc",
+      "author": "Graham, Peter",
+      "title": "Arbitrarily many independent order-25 classes in Tate--Shafarevich groups of elliptic curves over the rationals",
+      "year": "2026",
+      "url": "https://hexagonmath.org/2612.00036v1",
+      "note": "Audit-only primary abstract/metadata screening. Record contributor is Peter Graham; declared AI-produced mathematical work. Varying j-invariants and quadratic twists with arbitrarily many order-25 subgroup classes and rank at most one; not full elementary 3-primary group prescriptions. No main-proof audit, Lean rerun or target proof dependence. First version 1 December 2026.",
+      "fields": {
+        "date": "2026-12-01",
+        "eprint": "2612.00036",
+        "archivePrefix": "Hexagon",
+        "version": "v1"
+      },
+      "role": "audit-only"
+    }
+  ],
+  "revised_citations": [
+    {
+      "line": 63,
+      "key": "KS2024",
+      "global_key": "selmer-ks2024",
+      "command": "\\citet[\\S4.1 and Proposition~4.1]{KS2024}"
+    },
+    {
+      "line": 64,
+      "key": "WuZhu2026",
+      "global_key": "selmer-wu-zhu2026",
+      "command": "\\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}"
+    },
+    {
+      "line": 68,
+      "key": "WuZhu2026",
+      "global_key": "selmer-wu-zhu2026",
+      "command": "\\citet[Theorems~A and~B]{WuZhu2026}"
+    },
+    {
+      "line": 78,
+      "key": "FT2025",
+      "global_key": "selmer-ft2027",
+      "command": "\\citet[Theorem~1.4 and Corollary~1.6]{FT2025}"
+    },
+    {
+      "line": 195,
+      "key": "OpenAIConverse2026",
+      "global_key": "selmer-openai-converse2026",
+      "command": "\\citet[Theorem~1.1, p.~3]{OpenAIConverse2026}"
+    },
+    {
+      "line": 197,
+      "key": "OpenAIBSD2026",
+      "global_key": "selmer-openai-bsd2026",
+      "command": "\\citet[Theorem~1.1, p.~3]{OpenAIBSD2026}"
+    },
+    {
+      "line": 315,
+      "key": "ER2004",
+      "global_key": "selmer-elkies-rogers2004",
+      "command": "\\citet[\\S3, p.~5]{ER2004}"
+    },
+    {
+      "line": 317,
+      "key": "CP2015",
+      "global_key": "selmer-cohen-pazuki2015",
+      "command": "\\citet[Definition~1.3 and Theorem~3.1]{CP2015}"
+    },
+    {
+      "line": 628,
+      "key": "Milne2006",
+      "global_key": "selmer-milne-adt2006",
+      "command": "\\citet[I.2.3 and I.3.4--3.5]{Milne2006}"
+    },
+    {
+      "line": 692,
+      "key": "VBF2018",
+      "global_key": "selmer-vanbeek-fisher2018",
+      "command": "\\citet[Introduction, p.~2]{VBF2018}"
+    },
+    {
+      "line": 717,
+      "key": "VBF2018",
+      "global_key": "selmer-vanbeek-fisher2018",
+      "command": "\\citet[Lemma~1.1, Definition~1.2, Theorems~2.8 and~2.11]{VBF2018}"
+    },
+    {
+      "line": 727,
+      "key": "MilneCFT2020",
+      "global_key": "selmer-milne-cft2020",
+      "command": "\\citet[VIII.4.2, p.~241]{MilneCFT2020}"
+    },
+    {
+      "line": 762,
+      "key": "VBF2018",
+      "global_key": "selmer-vanbeek-fisher2018",
+      "command": "\\citet[Algorithm~3.6 and Theorem~3.7]{VBF2018}"
+    },
+    {
+      "line": 767,
+      "key": "VBF2018",
+      "global_key": "selmer-vanbeek-fisher2018",
+      "command": "\\citep[Introduction, equation~(2)]{VBF2018}"
+    },
+    {
+      "line": 847,
+      "key": "CS2013",
+      "global_key": "selmer-ciperiani-stix2013",
+      "command": "\\citet{CS2013}"
+    },
+    {
+      "line": 852,
+      "key": "CS2013",
+      "global_key": "selmer-ciperiani-stix2013",
+      "command": "\\citet[Theorem~A(3)]{CS2013}"
+    },
+    {
+      "line": 994,
+      "key": "KS2024",
+      "global_key": "selmer-ks2024",
+      "command": "\\citet[Proposition~4.1]{KS2024}"
+    },
+    {
+      "line": 996,
+      "key": "WuZhu2026",
+      "global_key": "selmer-wu-zhu2026",
+      "command": "\\citet[Lemma~6.2 and Corollary~6.3]{WuZhu2026}"
+    },
+    {
+      "line": 1065,
+      "key": "KS2024",
+      "global_key": "selmer-ks2024",
+      "command": "\\citet[Section~4.1]{KS2024}"
+    },
+    {
+      "line": 1096,
+      "key": "VBF2018",
+      "global_key": "selmer-vanbeek-fisher2018",
+      "command": "\\citet[Definition~1.2]{VBF2018}"
+    },
+    {
+      "line": 1097,
+      "key": "KS2024",
+      "global_key": "selmer-ks2024",
+      "command": "\\citet[Proposition~4.1]{KS2024}"
+    },
+    {
+      "line": 1318,
+      "key": "FT2025",
+      "global_key": "selmer-ft2027",
+      "command": "\\citet[Theorem~1.4 and Corollary~1.6]{FT2025}"
+    },
+    {
+      "line": 1527,
+      "key": "StewartTop1995",
+      "global_key": "selmer-stewart-top1995",
+      "command": "\\citet[\\S9 and Theorem~7, pp.~960--965]{StewartTop1995}"
+    },
+    {
+      "line": 1531,
+      "key": "WuZhu2026",
+      "global_key": "selmer-wu-zhu2026",
+      "command": "\\citet[Theorems~A--B, Propositions~5.1 and~5.3]{WuZhu2026}"
+    },
+    {
+      "line": 1764,
+      "key": "FT2025",
+      "global_key": "selmer-ft2027",
+      "command": "\\citet{FT2025}"
+    }
+  ],
+  "draft_snapshot": {
+    "path": "drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+    "sha256": "6367e37903e773aa7556af3ba3c6aaf88fc6ebd0c6196105b8e1d62725708c19",
+    "lines": 1967,
+    "provisional_for_final_source": true
+  },
+  "source_citations": {
+    "original_record": "records/p05_source_audit.tsv",
+    "revision_record": "records/p05_source_audit_revised.tsv",
+    "primary_neighbor_web_refs": [
+      "turn691809619view0",
+      "turn894076792view0",
+      "turn609964558view1",
+      "turn609964558view2"
+    ]
+  },
+  "verification_limits": "Source statements and nearest proof passages checked as recorded. All audit-only entries have limited scope; no uninspected main proofs used as premises. OpenAI full upstream proofs/dependencies not re-audited.",
+  "source_audit_receipts": {
+    "p05_source_audit.md": {
+      "path": "records/p05_source_audit.md",
+      "bytes": 31541,
+      "sha256": "08154e94a0da275c6cd9b2a3b4cacf1e2b75f188cb2eb0c5373070a330bb005c"
+    },
+    "p05_source_audit.json": {
+      "path": "records/p05_source_audit.json",
+      "bytes": 72878,
+      "sha256": "545331837eeda3f7d74631ee531e8e2e90af0d6fb901a3f352e2b0552699db21"
+    },
+    "p05_source_audit.tsv": {
+      "path": "records/p05_source_audit.tsv",
+      "bytes": 6400,
+      "sha256": "4e9c29e7c1279963d2ef0bbe3148b045448089ae4b11ae85e2eead3e4b0942f0"
+    },
+    "p05_source_audit_revised.tsv": {
+      "path": "records/p05_source_audit_revised.tsv",
+      "bytes": 1868,
+      "sha256": "a690cc4cb4ba7390ba552bc860ea478bc082fea619974102a9615c0880d33fac"
+    },
+    "p05_final_citation_audit.tsv": {
+      "path": "records/p05_final_citation_audit.tsv",
+      "bytes": 11719,
+      "sha256": "c1f0a10850bc5ddfa85021d27450c450eea44490778e10826c9c58c725a0a455"
+    }
+  },
+  "final_validation_utc": "2026-12-07T00:42:37.932508+00:00",
+  "new_entry_brace_balance": 0,
+  "duplicate_fields_in_new_entries": 0,
+  "audit_errata": [
+    {
+      "id": "P05-SRC-ERRATUM-001",
+      "record": "records/p05_ks_representation_erratum.json",
+      "utc": "2026-12-07T00:42:37.932508+00:00",
+      "previous_source": {
+        "key": "selmer-ks2024",
+        "local": "KS2024",
+        "kind": "misc",
+        "author": "Koymans, Peter and Smith, Alexander",
+        "title": "Sums of rational cubes and the {3}-Selmer group",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2405.09311v1",
+        "note": "Definition 2.2 p. 7; Section 4.1 pp. 28--29; Proposition 4.1 and complete proof pp. 30--31. Printed proposition is a single-prime replacement under old-place local-cube hypotheses; target separately proves its product comparison. Both torsion-module directions checked. Submission 15 May 2024; title-page date 16 May 2024, correcting the target original date. Entire analytic distribution proof not re-audited.",
+        "fields": {
+          "eprint": "2405.09311",
+          "archivePrefix": "arXiv",
+          "version": "v1",
+          "date": "2024-05-16"
+        },
+        "role": "manuscript-used"
+      },
+      "amended_key": "selmer-ks2024"
+    }
+  ],
+  "post_append_metadata_amendments": [
+    {
+      "utc": "2026-12-07T00:42:37.932508+00:00",
+      "key": "selmer-ks2024",
+      "reason": "The actual incoming HTML v1 URL currently displays internal date 24 August 2026; the PDF v1 displays 16 May 2024. Both identify arXiv submission 15 May 2024. The incoming date was supported by its linked representation. The earlier unqualified criticism was overbroad.",
+      "url_before": "https://arxiv.org/abs/2405.09311v1",
+      "url_after": "https://arxiv.org/pdf/2405.09311v1"
+    }
+  ],
+  "source_audit_receipts_history": [
+    {
+      "utc": "2026-12-07T00:48:04.315466+00:00",
+      "reason": "Final source/citation metadata pin; global literature unchanged.",
+      "previous": {
+        "p05_source_audit.md": {
+          "bytes": 30338,
+          "sha256": "fef6d95e4fbb2e504c40fc370189a4994f120c722bd89736c6e1b7ff99c1ad3d"
+        },
+        "p05_source_audit.json": {
+          "bytes": 55049,
+          "sha256": "752afc8d1c14b42e8175d9a15c2fd189ab74548cbb2cc1780c9403bf87a737de"
+        },
+        "p05_source_audit.tsv": {
+          "bytes": 6400,
+          "sha256": "4e9c29e7c1279963d2ef0bbe3148b045448089ae4b11ae85e2eead3e4b0942f0"
+        },
+        "p05_source_audit_revised.tsv": {
+          "bytes": 1868,
+          "sha256": "a690cc4cb4ba7390ba552bc860ea478bc082fea619974102a9615c0880d33fac"
+        }
+      }
+    }
+  ],
+  "final_source_snapshot": {
+    "utc": "2026-12-07T00:48:04.315466+00:00",
+    "source": {
+      "path": "drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.tex",
+      "bytes": 89991,
+      "sha256": "211671d591fca84300b49c830256787c70e286dec3ce272ac6c291aed1dab1a1"
+    },
+    "pdf": {
+      "path": "drafts/05_E_SO_SELMER/AUDIT_WAITING_PAPERS_20261206_E_SO_SELMER.pdf",
+      "bytes": 518523,
+      "sha256": "65eef357895636c40f9c54b079ffd6ae52cb4a623ca1714d979af0b6af9639bc",
+      "pages": 24
+    },
+    "citation_commands": 25,
+    "distinct_keys": 12,
+    "keys": [
+      "CP2015",
+      "CS2013",
+      "ER2004",
+      "FT2025",
+      "KS2024",
+      "Milne2006",
+      "MilneCFT2020",
+      "OpenAIBSD2026",
+      "OpenAIConverse2026",
+      "StewartTop1995",
+      "VBF2018",
+      "WuZhu2026"
+    ],
+    "citation_inventory": {
+      "path": "records/p05_final_citation_audit.tsv",
+      "bytes": 11719,
+      "sha256": "c1f0a10850bc5ddfa85021d27450c450eea44490778e10826c9c58c725a0a455"
+    },
+    "ks_pdf_url_pinned": true,
+    "referee_release_status": "pending at metadata preparation; root/referee own release gate"
+  }
+}

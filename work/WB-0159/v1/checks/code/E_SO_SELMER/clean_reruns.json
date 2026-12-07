@@ -1,0 +1,192 @@
+{
+  "model": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "python": "Python 3.12.16",
+  "programs": [
+    {
+      "program": "check_from_definitions.py",
+      "sha256": "d91c3f9d982cf15c58e88ea14f54bbb2f1856d9a26e47c5db7ab530b398d54b0",
+      "start_utc": "2026-12-07T00:35:02.665647+00:00",
+      "end_utc": "2026-12-07T00:35:03.873463+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "check_from_definitions.py"
+      ],
+      "before": [
+        "check_from_definitions.py"
+      ],
+      "after": [
+        "check_from_definitions.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "93b6195f413783a8ff7135aa69a05d2b839700bc188f09051c4158e45c8f26a5",
+      "stdout": "local3: 81 cube-class pairs match; soluble counts = [1, 3, 3, 9, 9, 9, 3, 3, 3]\nfalse control: (1,3,9) has a primitive zero mod9 but no Q3 point: REJECTED\nisogenies: both curve equations, composition, triplication and differential identities: PASS\nno9torsion cubic: no root in F5: PASS\nrank2: both products, both points and marked parameter identity: PASS\nnorm torsor: change of cubic equation and order-three translation matrix: PASS\nexternal source control: CP p8 unsquared numerator gives-1, corrected square gives4: REJECTED/REPAIRED\nrank2: local matrix rank3, rational Kummer rank3, kernel equality: PASS\nfalse control: corrupted marked Kummer exponent violates a local row: REJECTED\ngoverning group: N2 associativity and all27 inert conjugation normalizations: PASS\nfalse control: raw inert centre0 becomes normalized centre1 for radical(1,1): REJECTED\nALL EXACT DEFINITION CHECKS PASSED\n",
+      "exact_match_with_initial_run": true,
+      "revision": "CP falsecontrol refined to positive source parameter and nonexceptional cubeclass, as separately checked by referee."
+    },
+    {
+      "program": "check_height200.py",
+      "sha256": "0a741e17bfa4b26b7923c65daf9660ccb2ec66094e0366882741438aba0f31fa",
+      "start_utc": "2026-12-07T00:22:20.752381+00:00",
+      "end_utc": "2026-12-07T00:22:22.772433+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "check_height200.py"
+      ],
+      "before": [
+        "check_height200.py"
+      ],
+      "after": [
+        "check_height200.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "aed78041ee68c184967b15356f8bc7769beb432c993b4ac0faab1d87a9ac6cdc",
+      "stdout": "known cases: D=1 gives (s_phi,s_psi)=(1,0); D=6 gives (0,2): PASS\nreduced parameters: 48925 ; distinct positive cube-free D: 11538\nboth finite matrices evaluated; rational Kummer classes checked: 97850\ndimension histogram (s_phi,s_psi):\n(0, 1) 3\n(0, 2) 8002\n(0, 3) 15720\n(0, 4) 12840\n(0, 5) 4466\n(0, 6) 532\n(1, 1) 66\n(1, 2) 3196\n(1, 3) 2778\n(1, 4) 776\n(1, 5) 30\n(2, 1) 26\n(2, 2) 392\n(2, 3) 88\n(2, 4) 10\nALL HEIGHT200 MATRIX CHECKS PASSED\n",
+      "exact_match_with_initial_run": true
+    },
+    {
+      "program": "referee_cochain_controls.py",
+      "sha256": "8ad651949f4f1f7a6d626d68461ac3711d5e225ce094dc8dbf23bccfec99d135",
+      "start_utc": "2026-12-07T00:22:22.772575+00:00",
+      "end_utc": "2026-12-07T00:22:23.189113+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "referee_cochain_controls.py"
+      ],
+      "before": [
+        "referee_cochain_controls.py"
+      ],
+      "after": [
+        "referee_cochain_controls.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "8ac55b7e9d7ea616cd778634ee7ef9389f6d38e0f86092c96052cb860c933b2b",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"group_order\": 54,\n  \"central_coboundary_pairs\": 2916,\n  \"associativity_and_cup_differential_triples\": 157464,\n  \"inert_conjugacy_checks\": 27,\n  \"false_raw_coordinate_rejections\": 12,\n  \"false_unhalved_square_rejections\": 18,\n  \"counterexample\": {\n    \"F\": [\n      1,\n      1,\n      0,\n      -1\n    ],\n    \"square\": [\n      0,\n      0,\n      2,\n      1\n    ],\n    \"intrinsic_coordinate\": 1\n  },\n  \"scope\": \"Abstract group and cochain algebra only; no arithmetic or global-pairing certificate.\"\n}\n",
+      "exact_match_with_initial_run": true
+    },
+    {
+      "program": "rerun_attached_example.py",
+      "sha256": "a776ff5a477ccd260522e2827e5445de95a073ab6f8cd7df16d9292dc9ba446e",
+      "start_utc": "2026-12-07T00:22:23.189301+00:00",
+      "end_utc": "2026-12-07T00:22:23.281764+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "rerun_attached_example.py"
+      ],
+      "before": [
+        "rerun_attached_example.py"
+      ],
+      "after": [
+        "rerun_attached_example.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "ec90dada7ba4b8badc46684bef904416d53dc8177b08dae9cb88f6f04d236b60",
+      "stdout": "example: primes, lambda identity, P on A_k, P not torsion: OK; s_phi = 0 s_psi = 2\nfamily m = n = 0, a, b <= 3000 : admissible tuples 98 | (s_phi, s_psi) = (0, 2) with the point identity: 98 | mismatches: 0 | control (b, s_psi) with b = 5 mod 9: (23, 3)\n",
+      "exact_match_with_initial_run": true
+    },
+    {
+      "program": "independent_statement_checks.py",
+      "sha256": "882dda45b532562fc1b63b381fbdbe19bec7851536b94c36b46c7e505868dc87",
+      "start_utc": "2026-12-07T00:43:07.530044+00:00",
+      "end_utc": "2026-12-07T00:43:08.117418+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "independent_statement_checks.py"
+      ],
+      "before": [
+        "independent_statement_checks.py"
+      ],
+      "after": [
+        "independent_statement_checks.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "e72daf584f3d7c7f9d49e8b3a5c5012a641a604bb9070beee99150619ce47326",
+      "exact_match_with_frozen_independent_output": true,
+      "scope": "Illustrative18representatives,finitekernelsandtwoexplicitprimeexamples. Exhaustive81localclassproof-backedtest is separate."
+    },
+    {
+      "program": "p05_comparison_checks.py",
+      "sha256": "4dc2fbb340672636ae030b14eb97597b76ecb13f0f52e7bda338627c4568ae33",
+      "start_utc": "2026-12-07T00:50:24.018329+00:00",
+      "end_utc": "2026-12-07T00:50:24.490405+00:00",
+      "isolated_directory": "/workspace/scratch/26bba572f9b0/tmp/p05_comparison_clean_dlkz5za1",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "p05_comparison_checks.py"
+      ],
+      "before": [
+        "p05_comparison_checks.py"
+      ],
+      "after": [
+        "p05_comparison_checks.json",
+        "p05_comparison_checks.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "/workspace/scratch/26bba572f9b0/tmp/p05_comparison_clean_dlkz5za1/p05_comparison_checks.json\nAll postfreeze comparison checks passed.\n",
+      "stdout_sha256": "a0b1b7ac082f096a65e204b7a2c3c7807e3ffd4ed48f961fa0106f1c0874793b",
+      "expected_file": "p05_comparison_checks.expected.json",
+      "generated_json_sha256": "40e392ed2f4919c68056c736888aed3a1dda258ec56b7c3ca999909abb85a1b7",
+      "exact_match_with_postfreeze_generated_json": true,
+      "scope": "Postfreeze algebraic reconciliation only. Writes a JSON result next to its program; stdout reports that path followed by All postfreeze comparison checks passed."
+    }
+  ],
+  "boundary": "Each empty folder held only one delivered self-contained program. Installed SymPy is a declared environment dependency for the polynomial checks. No external files were read.",
+  "superseded_runs": [
+    {
+      "program": "check_from_definitions.py",
+      "sha256": "d094879e7a85ac9b5c926a9f396ad30a0e476aae2b6c615f17ad092ade804071",
+      "start_utc": "2026-12-07T00:22:19.464021+00:00",
+      "end_utc": "2026-12-07T00:22:20.752231+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "check_from_definitions.py"
+      ],
+      "before": [
+        "check_from_definitions.py"
+      ],
+      "after": [
+        "check_from_definitions.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "d5a91d43c8be72d705ae047e0964bf098f7d8033a9eaeec3475bef8341dadb7e",
+      "stdout": "local3: 81 cube-class pairs match; soluble counts = [1, 3, 3, 9, 9, 9, 3, 3, 3]\nfalse control: (1,3,9) has a primitive zero mod9 but no Q3 point: REJECTED\nisogenies: both curve equations, composition, triplication and differential identities: PASS\nno9torsion cubic: no root in F5: PASS\nrank2: both products, both points and marked parameter identity: PASS\nnorm torsor: change of cubic equation and order-three translation matrix: PASS\nrank2: local matrix rank3, rational Kummer rank3, kernel equality: PASS\nfalse control: corrupted marked Kummer exponent violates a local row: REJECTED\ngoverning group: N2 associativity and all27 inert conjugation normalizations: PASS\nfalse control: raw inert centre0 becomes normalized centre1 for radical(1,1): REJECTED\nALL EXACT DEFINITION CHECKS PASSED\n",
+      "exact_match_with_initial_run": true
+    },
+    {
+      "program": "check_from_definitions.py",
+      "sha256": "3a85d9e8a29ad1cc65ff4942574900ca2fc7b46fe8841c09010c172747af773b",
+      "start_utc": "2026-12-07T00:31:07.600664+00:00",
+      "end_utc": "2026-12-07T00:31:08.994857+00:00",
+      "isolated_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "check_from_definitions.py"
+      ],
+      "before": [
+        "check_from_definitions.py"
+      ],
+      "after": [
+        "check_from_definitions.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout_sha256": "fea279dab62a8c63bdb77ac882b07ba9723b140d8efec8fe1962d1d886b0adff",
+      "stdout": "local3: 81 cube-class pairs match; soluble counts = [1, 3, 3, 9, 9, 9, 3, 3, 3]\nfalse control: (1,3,9) has a primitive zero mod9 but no Q3 point: REJECTED\nisogenies: both curve equations, composition, triplication and differential identities: PASS\nno9torsion cubic: no root in F5: PASS\nrank2: both products, both points and marked parameter identity: PASS\nnorm torsor: change of cubic equation and order-three translation matrix: PASS\nexternal source control: CP p8 unsquared numerator gives2, corrected square gives16: REJECTED/REPAIRED\nrank2: local matrix rank3, rational Kummer rank3, kernel equality: PASS\nfalse control: corrupted marked Kummer exponent violates a local row: REJECTED\ngoverning group: N2 associativity and all27 inert conjugation normalizations: PASS\nfalse control: raw inert centre0 becomes normalized centre1 for radical(1,1): REJECTED\nALL EXACT DEFINITION CHECKS PASSED\n",
+      "exact_match_with_initial_run": true,
+      "revision": "Added independently checked external CP missing-square control."
+    }
+  ]
+}

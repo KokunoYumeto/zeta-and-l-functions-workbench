@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-07T00:52:29.849968+00:00",
+  "posting_ready_manifest": "0a1067f23ab05c2189f2634032955bd62b0bad3839cc431b68ed063bbe8534f8",
+  "paper_events": 244,
+  "new_events": 68,
+  "global_events": 592,
+  "active_findings": {
+    "mathematics": 15,
+    "credit and citation": 20,
+    "presentation": 23
+  },
+  "global_finding_total": 58,
+  "complete_papers": [
+    "01",
+    "08",
+    "05"
+  ],
+  "next_paper": "22",
+  "next_progress_utc": "2026-12-07T01:10:00+00:00",
+  "next_checkpoint_utc": "2026-12-07T01:25:00+00:00",
+  "final_integrity_utc": "2026-12-07T00:52:48.812294+00:00"
+}

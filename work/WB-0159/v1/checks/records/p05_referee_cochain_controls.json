@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-07T00:22:55.644116+00:00",
+  "source": "code/E_SO_SELMER/referee_cochain_controls.py",
+  "sha256": "8ad651949f4f1f7a6d626d68461ac3711d5e225ce094dc8dbf23bccfec99d135",
+  "command": "python3 referee_cochain_controls.py",
+  "clean_directory_initial_contents": [
+    "referee_cochain_controls.py"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "result": {
+    "status": "PASS",
+    "group_order": 54,
+    "central_coboundary_pairs": 2916,
+    "associativity_and_cup_differential_triples": 157464,
+    "inert_conjugacy_checks": 27,
+    "false_raw_coordinate_rejections": 12,
+    "false_unhalved_square_rejections": 18,
+    "counterexample": {
+      "F": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "square": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "intrinsic_coordinate": 1
+    },
+    "scope": "Abstract group and cochain algebra only; no arithmetic or global-pairing certificate."
+  }
+}

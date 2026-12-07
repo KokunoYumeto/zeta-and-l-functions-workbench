@@ -1,0 +1,12 @@
+local3: 81 cube-class pairs match; soluble counts = [1, 3, 3, 9, 9, 9, 3, 3, 3]
+false control: (1,3,9) has a primitive zero mod9 but no Q3 point: REJECTED
+isogenies: both curve equations, composition, triplication and differential identities: PASS
+no9torsion cubic: no root in F5: PASS
+rank2: both products, both points and marked parameter identity: PASS
+norm torsor: change of cubic equation and order-three translation matrix: PASS
+external source control: CP p8 unsquared numerator gives-1, corrected square gives4: REJECTED/REPAIRED
+rank2: local matrix rank3, rational Kummer rank3, kernel equality: PASS
+false control: corrupted marked Kummer exponent violates a local row: REJECTED
+governing group: N2 associativity and all27 inert conjugation normalizations: PASS
+false control: raw inert centre0 becomes normalized centre1 for radical(1,1): REJECTED
+ALL EXACT DEFINITION CHECKS PASSED
