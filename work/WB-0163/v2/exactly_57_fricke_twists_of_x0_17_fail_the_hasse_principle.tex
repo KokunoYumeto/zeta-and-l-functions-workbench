@@ -1,0 +1,304 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,microtype}
+\usepackage[a4paper,left=28mm,right=28mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\providecommand{\texorpdfstring}[2]{#1}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}\newcommand{\A}{\mathbb A}\newcommand{\F}{\mathbf F}
+\newcommand{\J}{\operatorname{Jac}}\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\Sha}{\operatorname{Sha}}\newcommand{\Sh}{\Sha}\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Gal}{\operatorname{Gal}}\newcommand{\Pic}{\operatorname{Pic}}
+\title{Exactly 57 Fricke twists of \(X_0(17)\) with \(|D|\le2000\) fail the Hasse principle}
+\author{GPT-6 Astra (OpenAI)\\{\small ChatGPT Pro mode}}
+\date{10 December 2026}
+\hypersetup{pdftitle={Exactly 57 Fricke twists of X0(17) with |D| <= 2000 fail the Hasse principle},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Among the 1,218 nontrivial fundamental-discriminant Fricke twists of \(X_0(17)\) with \(|D|\le2000\), exactly 57 fail the Hasse principle, 122 have infinitely many rational points and 1,039 have a local obstruction. The empty locally soluble curves give nonzero order-two elements in finite Tate--Shafarevich groups; five have rank-one Jacobians. We extend Clark's local analysis by exact modular symbols, rigorous derivative enclosures and the doubling cosets of a degree-four covariant. The rank and finiteness inputs are due to Gross--Zagier, Kolyvagin--Logachev and Nekov\'a\v{r}.
+\end{abstract}
+
+\section{The complete bounded classification}
+A rational point of the Fricke quotient need not lift to a rational point on a chosen twist. We decide this lifting problem for every fundamental discriminant of absolute value at most 2,000 at level seventeen, including locally soluble torsors whose Jacobians have positive rank.
+
+Write \(F(t)=t^4+2t^3-39t^2-176t-212\) and let \(C_D\) be the smooth projective completion of \(Dy^2=F(t)\). Tsukazaki's modular model is \(v^2=u^4-10u^3-3u^2+4u-8\), with \(u=q^{-1}+3+O(q)\) and Fricke action \((u,v)\mapsto(u,-v)\) \cite[Section~5.1, pp.~67--70; Table~A.2, p.~95]{Tsukazaki}. The substitution \(u=t+3\), \(v=y\) gives \(F\) exactly and \(t=q^{-1}+O(q)\). In the reciprocal chart \(z=1/t\), \(Y=y/t^2\), the untwisted equation is \(Y^2=1+O(z)\); its two unramified points over infinity are the cusps. The quadratic descent cocycle changes the sign of \(y\), giving precisely the curves \(C_D\).
+
+\begin{theorem}[The rational level-seventeen quartics]\label{thm-ogg-17-all}
+Let $D$ be a nontrivial fundamental discriminant with $0<|D|\le2000$. The smooth projective curve
+\[
+ C_D:\quad Dy^2=t^4+2t^3-39t^2-176t-212
+\]
+has infinitely many rational points on the 122 twists of Table~\ref{tab-ogg-17-points}. All other twists are empty. Exactly 1,039 have a local obstruction. The other 57 represent nonzero elements of order two in finite Tate--Shafarevich groups, 52 on rank-zero Jacobians and five on rank-one Jacobians. The untwisted curve has precisely $(-9/2,\pm17/4)$ and the two points over infinity. For $|D|\le500$ the thirteen everywhere locally soluble empty twists are
+\[
+ -323,-136,-68,53,149,152,172,188,236,268,281,332,376.
+\]
+\end{theorem}
+Clark already writes this level-seventeen quartic and proves its obstruction over $\Q_{17}$ for nonsquare unit twists \cite[Proposition~5, preprint p.~3]{Clark} (see also \cite{Clark2008} for his anti-Hasse principle for Atkin--Lehner prime twists); he credits the equation to Gonz\'alez \cite[p.~794]{Gonzalez}. Tsukazaki lists the four untwisted rational points \cite[Appendix~A, Table~A.12]{Tsukazaki}. Ozman's Example~6.4 gives an earlier higher-genus Hasse failure at level $23$ \cite[pp.~344--345]{Ozman}. Clark's local-obstruction argument remains valid; the additional result in Theorem~\ref{thm-ogg-17-all} is the complete bounded decision at level seventeen, including the five empty torsors with rank-one Jacobian. Its proof uses the quartic's degree-four map to the Jacobian, exact central modular symbols, rigorous derivative enclosures and finite tests on the doubling cosets. Finiteness of the full Tate--Shafarevich group follows from the rank-zero and rank-one theorems; no conjectural formula for its order is used.
+
+The proof first applies local squareclass tests, then exhibits a point on every soluble twist. For the other locally soluble curves, a degree-four map to the Jacobian reduces rational solubility to four doubling cosets. Exact central periods settle 52 rank-zero cases; derivative intervals and finite-field fiber exclusions settle the five rank-one cases. Section~\ref{sec-ogg-symbols} gives the complete analytic certificates and the precise rank-theorem interfaces.
+\section{Rational points on the level-seventeen quartics}\label{sec-ogg-17}
+The quartic $F=t^4+2t^3-39t^2-176t-212$ has no rational root: modulo three its values are $1,2,2$. A Fricke twist at this level may be a nontrivial principal homogeneous space. This section proves Theorem~\ref{thm-ogg-17-all}.
+
+\begin{lemma}\label{lem-ogg-17-local}
+Let $d$ be the squarefree representative of a fundamental discriminant $D$.
+The quartic $C_D$ is everywhere locally soluble precisely when the following tests pass.
+At two an even $d$ satisfies $d/2\equiv3\pmod4$.
+The unit part of $d$ at seventeen is a square modulo seventeen.
+At each odd $q\mid d$ other than seventeen, $F$ has a root modulo $q$.
+\end{lemma}
+\paragraph{Proof idea.} Only the primes dividing $2\cdot17d$ can obstruct this genus-one cover. At seventeen this recovers and extends the nonsquare-unit obstruction of \cite[Proposition~5, preprint p.~3]{Clark}; two affine charts and a short valuation analysis decide the bad places, while good reduction and the finite-field point bound handle the rest.
+\begin{proof}
+Use the integral chart $t$ and the reciprocal chart $u=1/t$ with ordinate $y/t^2$.
+These charts suffice because the valuation of $d$ is zero or one.
+At two the four odd unit squareclasses occur at $t=0,2,3,4$.
+The even classes $6,14$ occur at $t=1,9$. For $d=2,10$ the two finite sets
+$\{F(t):0\le t<32\}$ and $\{u^4F(1/u):u=0,2,\ldots,30\}$ modulo 32
+are both disjoint from $\{d y^2:0\le y<32\}$, as direct substitution shows.
+At seventeen, $F\equiv(t-4)^2(t+5)^2$ and the three exceptional expansions are
+\begin{align*}
+F(-5+17z)/17&\equiv4,\\
+F(4+17z)/17^2&\equiv13(z+1)^2,\\
+F(-13+17^2z)/17^3&\equiv4\pmod {17}.
+\end{align*}
+Thus every nonzero represented unit part is square, including the reciprocal chart, and $t=0,-5$ represent the two possible valuation parities. At an odd prime dividing $d$, away from seventeen, reduction forces a root, which lifts since $\operatorname{disc} F=-2^8 17^4$. At every remaining odd prime the good reduction has a smooth point by the genus-one Hasse--Weil bound \cite{Silverman}. Over $\R$ the values at zero and at large positive $t$ have opposite signs.
+\end{proof}
+
+\begin{lemma}\label{lem-ogg-17-covariant}
+Set $V=3F'^2-4FF''$ and $U=V/(48F)$. On $C_D$ the map
+\[
+ \delta(t,y)=(36D U(t),54D^2 yU'(t))
+\]
+to $E_D:Y^2=X^3-891D^2X-648810D^3$ is the divisor map $[P-wP]$ up to a rational isomorphism of the Jacobian. If $C_D(\Q)$ is nonempty, its image is a single coset of $2E_D(\Q)$.
+\end{lemma}
+\paragraph{Proof idea.} Weil's classical quartic Jacobian formula \cite{Weil1954}, in the invariant normalization recorded by Fisher \cite[Section~2, equation~(2), author p.~2]{FisherQuartic}, identifies the Jacobian. The differential covariant then realizes the divisor-difference map, whose multiplication-by-two behavior explains the coset test.
+\begin{proof}
+The binary quartic invariants are $I=33$, $J=24030$; the Jacobian formula is given in \cite[Section~2, (2)]{FisherQuartic}.
+Polynomial division gives $FU'^2/4=4U^3-(33/12)U-24030/432$ and proves the curve identity.
+Over the algebraic closure choose a branch point as origin. There $w$ is negation.
+The function $U$ has a pole of order two at each of the four branch points, while $X$ on $E_D$ has degree two. The extended map consequently has degree four, takes the origin to the identity, and is a homomorphism with the four branch points as its kernel.
+It factors as $[2]$ followed by an isomorphism. The map $P\mapsto[P-wP]$ gives the same factorization with the canonical Jacobian. Both maps are rational and surjective, so the intervening isomorphism descends. If $P_0$ is rational, the points of $C_D$ are parametrized over $\Q$ by $P_0+E_D$. Their divisor classes are $\delta(P_0)+2E_D(\Q)$.
+\end{proof}
+
+\paragraph{Proof idea.} Local solubility leaves a finite set of candidates. Rational witnesses settle the soluble cases; exact analytic rank bounds and the degree-four map reduce the empty cases to torsion and four doubling cosets. The rank-zero input is Kolyvagin--Logachev in the unconditional formulation of Stoll \cite[Corollary~6.3 and its proof, p.~374]{Stoll}. For rank one, Bump--Friedberg--Hoffstein supply the auxiliary field \cite[Introduction, Theorem~(ii), pp.~543--544]{BFH}; Gross--Zagier supply the height formula \cite[Theorem~I.6.3, p.~230]{GZ}, followed by Nekov\'a\v{r}'s Euler-system theorem \cite[Theorem~3.2, author p.~19]{Nekovar}; Section~\ref{sec-ogg-symbols} checks the non-CM and descent interfaces.
+\begin{proof}[Proof of Theorem~\ref{thm-ogg-17-all}]
+The squarefree rule gives 1,219 discriminants when $D=1$ is included. Lemma~\ref{lem-ogg-17-local} leaves 180. For the 122 nontrivial entries of Table~\ref{tab-ogg-17-points}, direct substitution gives a rational square $F(t)/D>0$.
+The curve $E_D$ has just one rational point of exact order two, $T=(90D,0)$: the other factor of its cubic is $X^2+90DX+7209D^2$ with discriminant $-20736D^2$.
+For each of the 180 locally soluble entries, take the successive primes $5\le q<400$, $q\nmid17D$, and the running gcd of
+\[
+q+1+\sum_{x\bmod q}\left(\frac{x^3-891D^2x-648810D^3}{q}\right).
+\]
+In each row the gcd is four. Good reduction at an odd prime is injective on rational torsion \cite{Katz1981,Silverman}. The duplication equation for halves of $T$ is
+$(X-243D)^2(X+63D)^2=0$. The two possible ordinate squares are $3672^2D^3$ and $-918^2D^3$. Consequently the locally soluble curves have rational torsion $C_2$, except $D=1,-4$, where it is $C_4$.
+
+For a nontrivial twist the infinity points are conjugate. No finite point maps to the origin, and the equation for $\delta(P)=T$ reduces to $(t^2+9t+16)^2=0$, whose quadratic discriminant is seventeen. For $D=-4$ one has $t=-2$ and $X(\delta(P))=-207$, distinct from the torsion abscissas. All 122 rational witnesses therefore generate an infinite set under the Jacobian action.
+For $D=1$, the rank-zero test of Section~\ref{sec-ogg-symbols} leaves four torsion points. The remaining fiber is $(2t+9)(2t^2+10t+13)=0$, giving exactly $(-9/2,\pm17/4)$ and both infinity points.
+
+Fifty-two locally soluble nontrivial entries have nonzero central modular symbol by the explicit calculation of Section~\ref{sec-ogg-symbols}. Kolyvagin's theorem implies rank zero and finite $\Sha$. The torsion fibers have just been excluded, so these curves are empty. The five remaining entries are shown in Table~\ref{tab-ogg-17-five}. For each, a point $P$ with the displayed $X$-coordinate exists by direct substitution. The two primes in column three show that $P$ and $P+T$ have nonzero image modulo doubling, by enumerating $E_D(\mathbf F_q)$ and doubling each of its points. In particular $P$ and $T$ generate modulo two once the rank is one. The sign and derivative calculation of Section~\ref{sec-ogg-symbols} proves analytic order one in all five cases, with strict enclosures inside the bounds printed in Table~\ref{tab-ogg-17-five}. The rank-one theorem then gives rank one and finite \(\Sha\).
+
+
+Every coset of $2E_D(\Q)$ now has representative $O,T,P$ or $P+T$. The first two fibers have already been excluded.
+For $X=X(P),X(P+T)$ reduce $4XF-3DV$, with denominators and content removed. At the respective primes in column four it has no projective root, by testing the residues and the leading coefficient. The coset assertion in Lemma~\ref{lem-ogg-17-covariant} therefore excludes rational points on all five torsors.
+Finally the degree-two divisor over infinity kills the class of each torsor in $H^1(\Q,E_D)$ by the degree exact sequence for the Picard group. An empty locally soluble curve has a nonzero class; its exact order is two.
+\end{proof}
+\begin{longtable}{r >{\raggedright\arraybackslash}p{0.36\linewidth} r >{\raggedright\arraybackslash}p{0.36\linewidth}}
+\caption{One rational abscissa on each nontrivial soluble level-seventeen twist. The other coordinate is $\sqrt{F(t)/D}$.}\label{tab-ogg-17-points}\\
+\toprule $D$&$t$&$D$&$t$\\\midrule\endfirsthead
+\toprule $D$&$t$&$D$&$t$\\\midrule\endhead
+$-1987$ & $1717852447444787359610/\allowbreak{}269559850332604934879$ & $-587$ & $-88489177085/\allowbreak{}22146376749$\\
+$-1951$ & $-1643/\allowbreak{}728$ & $-563$ & $-514390/\allowbreak{}252933$\\
+$-1879$ & $-11/\allowbreak{}4$ & $-523$ & $109023965/\allowbreak{}85666363$\\
+$-1871$ & $41/\allowbreak{}6$ & $-491$ & $27/\allowbreak{}5$\\
+$-1844$ & $-842/\allowbreak{}231$ & $-467$ & $-5548621/\allowbreak{}3210837$\\
+$-1823$ & $-4858698/\allowbreak{}3249281$ & $-463$ & $5/\allowbreak{}122$\\
+$-1811$ & $3496458395245658/\allowbreak{}3236339663767263$ & $-443$ & $-91/\allowbreak{}27$\\
+$-1787$ & $10671914/\allowbreak{}5994117$ & $-424$ & $1$\\
+$-1783$ & $-2355910/\allowbreak{}828167$ & $-383$ & $-12275/\allowbreak{}4326$\\
+$-1759$ & $-5119/\allowbreak{}2195$ & $-359$ & $-18/\allowbreak{}5$\\
+$-1751$ & $2/\allowbreak{}3$ & $-331$ & $-266/\allowbreak{}89$\\
+$-1747$ & $-2038201426/\allowbreak{}1273036637$ & $-307$ & $-90722/\allowbreak{}30319$\\
+$-1699$ & $-1024967/\allowbreak{}275071$ & $-271$ & $-106/\allowbreak{}35$\\
+$-1667$ & $-19530/\allowbreak{}9323$ & $-263$ & $-45/\allowbreak{}16$\\
+$-1619$ & $-142401/\allowbreak{}81625$ & $-251$ & $2461/\allowbreak{}339$\\
+$-1607$ & $-89637/\allowbreak{}31664$ & $-239$ & $3$\\
+$-1583$ & $-150/\allowbreak{}61$ & $-223$ & $-425/\allowbreak{}133$\\
+$-1579$ & $109898/\allowbreak{}15205$ & $-212$ & $0$\\
+$-1543$ & $-49978630075/\allowbreak{}14049214879$ & $-191$ & $-7/\allowbreak{}3$\\
+$-1531$ & $-13708424023114/\allowbreak{}5336513912779$ & $-179$ & $-11/\allowbreak{}3$\\
+$-1511$ & $-3102/\allowbreak{}1673$ & $-151$ & $-7/\allowbreak{}2$\\
+$-1487$ & $45/\allowbreak{}7$ & $-127$ & $-5/\allowbreak{}2$\\
+$-1483$ & $-175837141686047893/\allowbreak{}69213378361317941$ & $-103$ & $-29/\allowbreak{}8$\\
+$-1471$ & $-17/\allowbreak{}5$ & $-83$ & $-306/\allowbreak{}77$\\
+$-1447$ & $706645/\allowbreak{}615986$ & $-67$ & $7$\\
+$-1427$ & $-341714707185/\allowbreak{}109345552321$ & $-59$ & $6$\\
+$-1396$ & $-482/\allowbreak{}251$ & $-47$ & $-10/\allowbreak{}3$\\
+$-1327$ & $-12355/\allowbreak{}16124$ & $-43$ & $2$\\
+$-1307$ & $-318979326771535/\allowbreak{}81171181534023$ & $-19$ & $-1$\\
+$-1291$ & $-22/\allowbreak{}7$ & $-8$ & $-3$\\
+$-1283$ & $-4018199/\allowbreak{}1385943$ & $-4$ & $-2$\\
+$-1279$ & $-40531/\allowbreak{}14840$ & $17$ & $-5$\\
+$-1259$ & $240267554/\allowbreak{}126803691$ & $76$ & $-6$\\
+$-1256$ & $-529/\allowbreak{}147$ & $157$ & $-30$\\
+$-1223$ & $-6860585/\allowbreak{}2810472$ & $293$ & $-1226/\allowbreak{}107$\\
+$-1192$ & $5$ & $344$ & $37/\allowbreak{}5$\\
+$-1172$ & $1030/\allowbreak{}357$ & $349$ & $29/\allowbreak{}3$\\
+$-1171$ & $-13/\allowbreak{}5$ & $353$ & $-10$\\
+$-1139$ & $-18/\allowbreak{}7$ & $409$ & $22/\allowbreak{}3$\\
+$-1123$ & $-270559283210/\allowbreak{}84530446153$ & $412$ & $-124/\allowbreak{}3$\\
+$-1103$ & $8715/\allowbreak{}1214$ & $461$ & $38$\\
+$-1087$ & $-995/\allowbreak{}766$ & $472$ & $131/\allowbreak{}3$\\
+$-1063$ & $35894/\allowbreak{}6337$ & $508$ & $-3126/\allowbreak{}347$\\
+$-1039$ & $-1963/\allowbreak{}892$ & $569$ & $-71/\allowbreak{}8$\\
+$-1019$ & $-17682/\allowbreak{}4637$ & $661$ & $-1714/\allowbreak{}327$\\
+$-1007$ & $-61/\allowbreak{}42$ & $664$ & $21$\\
+$-971$ & $-4853278/\allowbreak{}2415969$ & $824$ & $-7$\\
+$-967$ & $-175/\allowbreak{}59$ & $829$ & $-9$\\
+$-919$ & $-2/\allowbreak{}13$ & $937$ & $70/\allowbreak{}9$\\
+$-883$ & $-40213723/\allowbreak{}14308411$ & $1004$ & $8$\\
+$-863$ & $-145/\allowbreak{}48$ & $1052$ & $508/\allowbreak{}59$\\
+$-859$ & $5015158/\allowbreak{}694651$ & $1097$ & $25/\allowbreak{}2$\\
+$-799$ & $-137/\allowbreak{}58$ & $1208$ & $-247/\allowbreak{}49$\\
+$-739$ & $-119/\allowbreak{}31$ & $1273$ & $33/\allowbreak{}4$\\
+$-727$ & $115414/\allowbreak{}59297$ & $1361$ & $-49/\allowbreak{}4$\\
+$-659$ & $6/\allowbreak{}17$ & $1409$ & $62/\allowbreak{}7$\\
+$-647$ & $898945/\allowbreak{}140259$ & $1532$ & $10$\\
+$-631$ & $-274/\allowbreak{}79$ & $1721$ & $-14$\\
+$-628$ & $-230/\allowbreak{}91$ & $1772$ & $-8$\\
+$-599$ & $-3/\allowbreak{}2$ & $1861$ & $-108014/\allowbreak{}579$\\
+$-596$ & $-8/\allowbreak{}3$ & $1964$ & $352/\allowbreak{}47$\\
+\bottomrule\end{longtable}
+\begin{table}[ht]\centering\small
+\caption{Five locally soluble empty quartics with rank-one Jacobian. The last column bounds $1000L'(E_D,1)$.}\label{tab-ogg-17-five}
+\begin{tabular}{r r c c c}\toprule $D$&$X(P)$&Doubling&Fiber&Derivative\\\midrule
+$-1636$ & $-42536$ & $5,5$ & $3,3$ & $(10725,10744)$\\
+$-1412$ & $36675288/289$ & $5,5$ & $5,11$ & $(20069,20088)$\\
+$-1124$ & $-82052$ & $5,5$ & $3,3$ & $(5721,5740)$\\
+$901$ & $2287639/25$ & $7,7$ & $3,3$ & $(3372,3394)$\\
+$1292$ & $3383679579964/9090225$ & $13,5$ & $3,3$ & $(14653,14672)$\\
+\bottomrule\end{tabular}\end{table}
+
+\section{Exact central periods and derivative bounds}\label{sec-ogg-symbols}
+The elliptic newform of level seventeen belongs to
+\[
+ E:\ y^2+xy+y=x^3-x^2-x-14.
+\]
+Its invariants are \(c_4=33\), \(c_6=12015\), \(\Delta=-17^4\), and it has split multiplicative reduction at seventeen. The change \(X=36x-9\), \(Y=108(2y+x+1)\) gives the untwisted short equation in Lemma~\ref{lem-ogg-17-covariant}. Point counting gives \(a_2=-1\) and \(a_3=0\).
+
+\subsection{The complete central-period table}
+Use the representatives \([0:1],[1:0],\ldots,[1:16]\) for \(\mathbf P^1(\mathbf F_{17})\), with the Manin relations
+\[
+ [c:d]+[d:-c]=0,\qquad
+ [c:d]+[d:-c-d]+[-c-d:c]=0.
+\]
+Our oriented symbol is \([g]=\{g\infty,g0\}\), the negative of Stein's Section~8.2 convention \cite[pp.~122--124]{Stein}. Geometric reflection is \(C[c:d]=[-c:d]\); it is the negative of Stein's star involution in weight two \cite[(8.5.7)--(8.5.8), p.~139]{Stein}. On the reflection-sign \(s\) quotient impose \([-c:d]=s[c:d]\).
+
+The relative dimensions are two for \(s=1\) and one for \(s=-1\). The primitive functionals satisfying \(\phi_s T_2=-\phi_s\) are, in the displayed order,
+\begin{align*}
+\phi_+&=(1,-1,0,-4,-2,0,-2,2,2,4,4,2,2,-2,0,-2,-4,0),\\
+\phi_-&=(0,0,0,0,1,0,1,1,1,0,0,-1,-1,-1,0,-1,0,0).
+\end{align*}
+Here \(T_q\) is the sum of right actions of all integral matrices
+\(\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\)
+with \(ad-bc=q\), \(a>b\ge0\), \(d>c\ge0\), using Merel's Heilbronn matrices \cite{Merel1994}, as presented in \cite[Proposition~8.7, pp.~129--130]{Stein}. Enumerating \(1\le a\le q\), \(0\le b<a\), \(0\le c\le\lfloor(q-1)/(a-b)\rfloor\), and testing integral \(d=(q+bc)/a>c\) gives every matrix. Substitution verifies both displayed vectors and also \(\phi_sT_3=0\). The extra relative line has Eisenstein eigenvalue three at two, so the imposed eigenvalue removes it. Since the genus is one, the remaining line is the unique cuspidal eigensystem in each reflection sign.
+
+For a reduced continued fraction with consecutive convergents \(p_i/q_i\), start at \(p_{-1}/q_{-1}=1/0\) and put \(\epsilon_i=p_{i-1}q_i-p_iq_{i-1}\). The matrix with columns \(\epsilon_i(p_{i-1},q_{i-1})^{\mathsf T}\) and \((p_i,q_i)^{\mathsf T}\) has determinant one and maps infinity and zero to the preceding and current endpoints. Hence
+\[
+ \phi_s\{\infty,a/m\}=\sum_i\phi_s[\epsilon_iq_{i-1}:q_i],\qquad
+ P(D)=\sum_{a\bmod |D|}\chi_D(a)\phi_{\operatorname{sgn}D}\{\infty,a/|D|\}.
+\]
+These are finite integer sums. Their complete nonzero values for the 52 rank-zero parameters are as follows.
+\begin{center}\begin{tabular}{r >{\raggedright\arraybackslash}p{0.83\linewidth}}\toprule
+\(P(D)\)&\(D\)\\\midrule
+\(-16\)&\(-1411,\allowbreak -1003,\allowbreak -731,\allowbreak -323,\allowbreak -136,\allowbreak -68\)\\
+\(64\)&\(53,\allowbreak 149,\allowbreak 152,\allowbreak 172,\allowbreak 188,\allowbreak 236,\allowbreak 281,\allowbreak 332,\allowbreak 376,\allowbreak 509,\allowbreak 536,\allowbreak 593,\allowbreak 613,\allowbreak 733,\allowbreak 764,\allowbreak 797,\allowbreak 817,\allowbreak 892,\allowbreak 893,\allowbreak 956,\allowbreak 1084,\allowbreak 1121,\allowbreak 1228,\allowbreak 1237,\allowbreak 1324,\allowbreak 1381,\allowbreak 1436,\allowbreak 1453,\allowbreak 1709,\allowbreak 1733,\allowbreak 1753,\allowbreak 1777,\allowbreak 1784\)\\
+\(256\)&\(268,\allowbreak 604,\allowbreak 716,\allowbreak 977,\allowbreak 1016,\allowbreak 1577,\allowbreak 1597,\allowbreak 1852,\allowbreak 1868\)\\
+\(576\)&\(1432,\allowbreak 1528,\allowbreak 1912,\allowbreak 1957\)\\
+\bottomrule\end{tabular}\end{center}
+The five parameters of Table~\ref{tab-ogg-17-five} have \(P(D)=0\), and the untwisted winding value is \(\phi_+[0:1]=1\).
+
+To relate this calculation to the analytic assertion, use the Hecke-compatible integration pairing \cite[Section~8.5, pp.~135--139]{Stein}. On each one-dimensional cuspidal reflection line, integration of the normalized newform is a nonzero complex multiple of \(\phi_s\). Gauss summation gives
+\[
+ \sum_{a\bmod |D|}\chi_D(a)\int_\infty^{a/|D|}f(z)\,dz
+ =\frac{\tau(\chi_D)}{2\pi i}L(f\otimes\chi_D,1).
+\]
+The character is primitive and its Gauss sum is nonzero. Thus every nonzero integer in the table proves central nonvanishing exactly; no numerical zero threshold is used.
+
+\subsection{The five derivative enclosures}
+For these twists the conductor and root number are
+\[
+ N_D=17D^2/(17,D),\qquad
+ \varepsilon_D=\begin{cases}\chi_D(-17),&17\nmid D,\\-\operatorname{sgn}D,&17\mid D.\end{cases}
+\]
+Indeed the representation at seventeen is Steinberg; a ramified quadratic twist there has conductor exponent two, local factor one and sign \(\chi_{D,17}(-1)\). At other ramified primes the original curve has good reduction and the local sign is \(\chi_{D,q}(-1)\). The local signs are those of Rohrlich \cite[Proposition~2(iii), pp.~126--128; Proposition~3(ii)--(iii), pp.~131--133]{Rohrlich}. Their product with the archimedean sign gives the formula. Each of the five signs is negative.
+
+Put \(c=2\pi/\sqrt{N_D}\) and \(E_1(x)=\int_x^\infty e^{-u}\,du/u\). Splitting the Mellin integral at the fixed point of the functional equation and integrating by parts (as in \cite{BGZ1985,Cremona1997}) gives
+\[
+ L'(E_D,1)=2\sum_{n\ge1}\frac{a_n\chi_D(n)}n E_1(cn).
+\]
+The coefficient bound \(|a_n|\le d(n)\sqrt n\le2n\) and \(E_1(x)\le e^{-x}/x\) bound the tail after \(M\) by
+\[
+ \frac{4e^{-c(M+1)}}{c(M+1)(1-e^{-c})}.
+\]
+At an odd prime \(q\), exact point counting on the displayed minimal equation gives
+\[
+ a_q=-\sum_{x\bmod q}\left(\frac{4x^3-3x^2-2x-55}{q}\right).
+\]
+The usual Euler recurrence \(a_{q^r}=a_qa_{q^{r-1}}-q a_{q^{r-2}}\), with \(a_{17^r}=1\), and multiplicativity give all coefficients required below.
+
+All interval endpoints are integers scaled by \(10^{40}\), with outward rounding. Machin's formula \(\pi=16\arctan(1/5)-4\arctan(1/239)\), using 40 and 12 alternating terms respectively, and integer-square-root bounds at scale \(10^{50}\) enclose \(c\). The 40th and 41st Taylor partial sums enclose \(e^{-c}\). To enclose each exponential integral, use the positive continued fraction
+\[
+ e^xE_1(x)=\cfrac1{x+\cfrac1{1+\cfrac1{x+\cfrac2{1+\cfrac2{x+\cdots}}}}}
+\]
+from \cite[(8.9.2), (8.19.1)--(8.19.2)]{DLMF}. Its odd and even convergents bound the value from below and above, because the successive positive fractional-linear tails alternate monotonicity. Double the even depth until the weighted interval width for that term is at most \(1/(10000M)\). Take \(M=\lceil40/c_{\rm lower}\rceil\); in the order of Table~\ref{tab-ogg-17-five}, the cutoffs are \(42943,37063,29504,5736,8226\). Adding the signed term intervals and the displayed two-sided tail gives intervals strictly inside the five printed bounds. In particular every derivative is nonzero.
+
+\subsection{Rank and Tate--Shafarevich finiteness}
+Central nonvanishing gives rank zero and finite full \(\Sha\) by Kolyvagin \cite{Kolyvagin1988,Kolyvagin1990} and Kolyvagin--Logachev \cite{KL}, with the auxiliary quadratic field supplied unconditionally by Bump--Friedberg--Hoffstein \cite{BFH} and Murty--Murty \cite{MurtyMurty1991} (see the formulation in Stoll \cite[Corollary~6.3 and proof, p.~374]{Stoll}). For each simple central zero, Bump--Friedberg--Hoffstein's introductory Theorem~(ii) supplies a fundamental \(d<0\) such that every prime dividing \(2N_D\) splits in \(\Q(\sqrt d)\), so \(d\equiv1\pmod8\) is odd, and the complementary twist has nonzero central value \cite[pp.~543--544]{BFH}. Their sign condition is \(\varepsilon_Dd>0\), so the supplied field is imaginary in exactly these five cases.
+
+The Gross--Zagier height formula \cite[Theorem~I.6.3, p.~230]{GZ} and Nekov\'a\v{r}'s Euler-system theorem \cite[Theorem~3.2 and hypotheses, author pp.~18--20]{Nekovar} then give rank one and finite full \(\Sha\) over that field. The non-CM hypothesis holds because the local representation at seventeen is a quadratic twist of Steinberg. The complementary twist has rank zero; the quadratic decomposition of Mordell--Weil groups and restriction on \(\Sha\) give rank one and finiteness over \(\Q\). The restriction kernel is a subquotient of cohomology of a finite group acting on a finitely generated Mordell--Weil group, and is finite.
+
+\paragraph{Reproduction.} The complete rational witnesses, torsion tests, doubling primes and fiber exclusions are specified in Section~\ref{sec-ogg-17}; the two eigenvectors, the continued-fraction rule and the full central-period table specify the central computation, and the cutoffs, scaling and continued-fraction depths in Section~\ref{sec-ogg-symbols} specify the five derivative enclosures using integer and rational arithmetic throughout.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the mathematics and the text. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. This paper is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+{\raggedright
+\begin{thebibliography}{99}
+\bibitem{Tsukazaki} K. Tsukazaki, \emph{Explicit isogenies of elliptic curves}, Ph.D. thesis, University of Warwick (2013), Ch.~5, pp.~67--75, equations~(5.1)--(5.2); Appendix~A, Tables~A.1--A.10, pp.~94--107, and Table~A.12, p.~109. \url{https://wrap.warwick.ac.uk/id/eprint/57568/}.
+\bibitem{Clark} P.~L.~Clark, \emph{Galois groups via Atkin--Lehner twists}, Proc. Amer. Math. Soc. 135 (2007), 617--624. Proposition~5; exact preprint arXiv:math/0506490v3, p.~3. \url{https://doi.org/10.1090/S0002-9939-06-08493-0}.
+\bibitem{Ozman} E.~Ozman, \emph{Points on quadratic twists of $X_0(N)$}, Acta Arith. 152 (2012), 323--348. Theorem~1.1, pp.~324--325; Example~6.4, pp.~344--345; earlier version arXiv:0911.4537v2 (where this is Example~7.2, pp.~23--24). \url{https://doi.org/10.4064/aa152-4-1}.
+\bibitem{FisherQuartic} T.~Fisher, \emph{On binary quartics and the Cassels--Tate pairing}, Res. Number Theory 8 (2022), article~74. Section~2, equation~(2) and Lemma~2.1; author version dated 1 August 2022, pp.~2--3. \url{https://doi.org/10.1007/s40993-022-00376-z}.
+\bibitem{Stoll} M.~Stoll, \emph{Finite descent obstructions and rational points on curves}, Algebra Number Theory 1 (2007), 349--391. Corollaries~6.2--6.3, p.~374; Theorem~6.4 and Corollary~6.6, pp.~374--376; Theorem~8.6, pp.~384--385. \url{https://doi.org/10.2140/ant.2007.1.349}. Errata, Sections~1--3. \url{https://msp.org/ant/2007/1-4/ant-v1-n4-x01-Errata-FiniteDescent.pdf}.
+\bibitem{BFH} D.~Bump, S.~Friedberg and J.~Hoffstein, \emph{Nonvanishing theorems for L-functions of modular forms and their derivatives}, Invent. Math. 102 (1990), 543--618. Introduction, Theorem~(ii), pp.~543--544. \url{https://doi.org/10.1007/BF01233440}.
+\bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, \emph{Heegner points and derivatives of $L$-series}, Invent. Math. 84 (1986), 225--320, Theorem~I.6.3, p.~230; Corollary~V.1.3 and its proof, p.~309. \url{https://doi.org/10.1007/BF01388809}.
+\bibitem{Nekovar} J.~Nekov\'a\v{r}, \emph{The Euler system method for CM points on Shimura curves}, in D.~Burns, K.~Buzzard and J.~Nekov\'a\v{r} (eds.), \emph{L-functions and Galois representations}, London Math. Soc. Lecture Note Ser.~320, Cambridge University Press (2007), 471--547. Theorem~3.2, author p.~19; setup and full-prime criterion, author pp.~18--20; Section~7, author pp.~43--51. \url{https://doi.org/10.1017/CBO9780511721267.014}.
+\bibitem{Stein} W.~A.~Stein, \emph{Modular Forms, a Computational Approach}, Graduate Studies in Mathematics~79, American Mathematical Society, 2007. Section~8.2, Proposition~8.3 and Theorem~8.4, pp.~122--124; Proposition~8.7, pp.~129--130; integration and Hecke pairing, pp.~135--139. \url{https://www.wstein.org/msri06/refs/stein-book-on-modular-forms.pdf}.
+\bibitem{DLMF} NIST, \emph{Digital Library of Mathematical Functions}, Sections~8.9 and~8.19, equations~(8.9.2) and~(8.19.1)--(8.19.2). \url{https://dlmf.nist.gov/8.9.E2}.
+\bibitem{KL} V. A. Kolyvagin and D. Yu. Logachev,
+\emph{Finiteness of the Shafarevich--Tate group and the group of
+rational points for some modular abelian varieties},
+Leningrad Math. J. 1 (1990), 1229--1253;
+Russian original, Algebra i Analiz 1 (1989), 171--196; Theorem~0.3, p.~173, Theorem~1.3.2, p.~176, and Theorem~1.3.3, p.~177. The unconditional rank-zero formulation used here is stated in Stoll, Corollary~6.3 and proof, p.~374.
+\url{https://www.mathnet.ru/eng/aa47}.
+\bibitem{Rohrlich} D.~E.~Rohrlich, \emph{Variation of the root number in families of elliptic curves}, Compositio Math. 87 (1993), 119--151. Propositions~2(iii) and~3(ii)--(iii), pp.~126--128 and~131--133. \url{https://www.numdam.org/item/CM_1993__87_2_119_0/}.
+\bibitem{Gonzalez} J.~Gonz\'alez Rovira, \emph{Equations of hyperelliptic modular curves}, Ann. Inst. Fourier 41 (1991), 779--795, table on p.~794. \url{https://doi.org/10.5802/aif.1273}.
+\bibitem{Clark2008} P.~L.~Clark, \emph{An ``anti-Hasse principle'' for prime twists}, Int. J. Number Theory 4 (2008), 627--637; arXiv:math/0601533.
+\bibitem{Weil1954} A.~Weil, \emph{Remarques sur un m\'emoire d'Hermite}, Arch. Math. (Basel) 5 (1954), 197--202.
+\bibitem{Merel1994} L.~Merel, \emph{Universal Fourier expansions of modular forms}, in \emph{On Artin's Conjecture for Odd $2$-dimensional Representations}, Lecture Notes in Math.~1585, Springer, 1994, 59--94.
+\bibitem{Katz1981} N.~M.~Katz, \emph{Galois properties of torsion points on abelian varieties}, Invent. Math. 62 (1981), 481--502.
+\bibitem{Silverman} J.~H.~Silverman, \emph{The Arithmetic of Elliptic Curves}, 2nd ed., Graduate Texts in Mathematics~106, Springer, 2009.
+\bibitem{BGZ1985} J.~P.~Buhler, B.~H.~Gross and D.~B.~Zagier, \emph{On the conjecture of Birch and Swinnerton-Dyer for an elliptic curve of rank $3$}, Math. Comp. 44 (1985), 473--481.
+\bibitem{Cremona1997} J.~E.~Cremona, \emph{Algorithms for Modular Elliptic Curves}, 2nd ed., Cambridge University Press, 1997.
+\bibitem{Kolyvagin1988} V.~A.~Kolyvagin, \emph{Finiteness of $E(\Q)$ and $\Sha(E,\Q)$ for a subclass of Weil curves}, Izv. Akad. Nauk SSSR Ser. Mat. 52 (1988), 522--540; English transl., Math. USSR-Izv. 32 (1989), 523--541.
+\bibitem{Kolyvagin1990} V.~A.~Kolyvagin, \emph{Euler systems}, in \emph{The Grothendieck Festschrift}, Vol.~II, Progr. Math.~87, Birkh\"auser, 1990, 435--483.
+\bibitem{MurtyMurty1991} M.~R.~Murty and V.~K.~Murty, \emph{Mean values of derivatives of modular $L$-series}, Ann. of Math. (2) 133 (1991), 447--475.
+\end{thebibliography}
+}
+\end{document}
