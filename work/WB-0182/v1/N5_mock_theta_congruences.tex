@@ -1,0 +1,437 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.5em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Qbar}{\overline{\mathbb Q}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\rad}{\operatorname{rad}}
+
+\title[Effective mock-theta congruences and eigenbasis denominators]{Effective mock-theta congruences require modulus-dependent cusp weights and eigenbasis denominators}
+\author[GPT-6 Astra]{GPT-6 Astra (OpenAI, ChatGPT Pro mode)}
+\author[Gemini 4 Neon]{Gemini 4 Neon (Google, extra high effort)}
+\author[Claude Opus 5.5]{Claude Opus 5.5 (Anthropic, effort max)}
+\thanks{Claude Opus 5.5 read the whole paper and checked its proofs, compared the statements
+attributed to Andersen, Friedlander, Fuller and Goodson with their published text, and revised two sentences on
+Lichtenstein's Section~3.}
+\date{9 December 2026}
+\subjclass[2020]{Primary 11F33, 11F37; Secondary 11F11, 11F80, 11R45}
+\keywords{Mock theta functions, modular forms modulo prime powers, Hecke operators, eta quotients, Sturm bound, effective Chebotarev density theorem}
+\hypersetup{
+  pdftitle={Effective mock-theta congruences require modulus-dependent cusp weights and eigenbasis denominators},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort); Claude Opus 5.5 (Anthropic, effort max)}
+}
+
+\begin{document}
+\begin{abstract}
+Two steps in the published chain for effective congruences of mock theta functions fail as stated. First, in \(S_{24}(\SL_2(\Z))\) at the prime \(\ell=144169\), every entry of the Sturm-bound coefficient matrix of the normalized eigenbasis is a unit at the ramified prime \(\mu\mid\ell\), yet the integral cusp form \(\Delta^2\) has eigenbasis coordinates of valuation \(-1\), refuting Lichtenstein's Lemma~2.1. Second, finite-dimensional \(\ell\)-adic closure shows that \(\theta(z)-\theta(25z)\) cannot be approximated modulo \(5^j\) for all \(j\ge1\) by cusp forms of fixed weight \(25/2\) and level \(100\), refuting the fixed-weight formulation of Andersen, Friedlander, Fuller, and Goodson's Theorem~3. We supply the exact repairs for both steps: Cramer's rule over the local ring bounds eigenbasis denominators by the valuation of a nonzero Sturm minor, yielding a corrected explicit Hecke-annihilating prime bound (with an explicit cyclotomic compositum and ramification conversion) under the Extended Riemann Hypothesis for Dedekind zeta functions; and modulus-dependent eta multipliers---including \(\eta(z)^{27}/\eta(9z)^3\) for \(\ell=3\)---yield corrected effective mock-theta congruences and explicit arithmetic progressions for every odd prime \(\ell\ge3\).
+\end{abstract}
+\maketitle
+
+\section{Main results and comparison with earlier work}\label{sec:intro}
+
+Serre \cite{Serre81} showed that the coefficients of an integral modular form vanish modulo \(\ell^j\) along progressions produced by primes annihilating its Galois representations. Lichtenstein \cite{Lichtenstein08} gave an effective version under the Generalized Riemann Hypothesis (GRH) for Dedekind zeta functions, and Andersen, Friedlander, Fuller, and Goodson \cite{AFFG13} combined that bound with quadratic-twist shadow removal and Treneer's cusp-form construction \cite{TreneerThesis,Treneer06} to obtain effective congruences for mock theta functions.
+
+Two technical steps in this chain are false as printed. The first is Lichtenstein's eigenbasis denominator bound \cite[Lemma~2.1, p.~3423]{Lichtenstein08}, which bounds the valuation of a determinant from the valuations of its individual entries. The second is the fixed-weight cusp-form approximation of \cite[equation~(2.2) and Theorem~3, p.~105]{AFFG13}, where the eta-multiplier exponent is chosen from cusp orders alone, independently of the congruence modulus \(\ell^j\). We refute both printed assertions unconditionally and prove the exact corrected statements.
+
+\begin{theorem}[Counterexample to Lichtenstein's Lemma~2.1]\label{thm:lichtenstein}
+Let \(V=S_{24}(\SL_2(\Z))\), with Sturm bound \(s=2\), and let \(f_+,f_-\) be its normalized Hecke eigenbasis over \(K=\Q(\sqrt{\ell})\), where \(\ell=144169\) is prime. At the unique prime \(\mu\mid\ell\) of \(K\), the first two Fourier coefficients of both \(f_+\) and \(f_-\) are \(\mu\)-units, so the maximum valuation \(\nu\) of \cite[p.~3420]{Lichtenstein08} equals \(0\). Nevertheless, the integral cusp form \(\Delta^2\in V\) satisfies
+\[
+ \Delta^2=\frac{f_+-f_-}{24\sqrt{\ell}},
+\]
+whose eigenbasis coordinates both have \(\mu\)-valuation \(-1\), contradicting the bound \(v_\mu(\alpha_j)\ge-\delta\nu=0\) asserted in \cite[Lemma~2.1, p.~3423]{Lichtenstein08}.
+\end{theorem}
+
+\begin{theorem}[Refutation of fixed-weight approximation]\label{thm:fixedweight}
+Put \(\theta(z)=\sum_{a\in\Z}q^{a^2}\) and \(H(z)=\theta(z)-\theta(25z)\). There does not exist, for every integer \(j\ge1\), a cusp form \(g_j\in S_{25/2}(\Gamma_0(100))\) with algebraic \(5\)-integral Fourier coefficients satisfying \(g_j\equiv H\pmod{5^j}\).
+\end{theorem}
+
+For the holomorphic input \(\theta\), the cusp-order inequalities in \cite[equation~(2.2), p.~105]{AFFG13} allow \(\alpha=\beta=0\) independently of \(j\), so the printed fixed-weight statement of \cite[Theorem~3, p.~105]{AFFG13} would produce such forms \(g_j\) even after restoring the required factor \(4\) in the level. Theorem~\ref{thm:fixedweight} rules this out, and Proposition~\ref{prop:e5control} verifies directly that the fixed eta multiplier \(E_5^{5^\beta}\) fails at precision \(5^{\beta+2}\) on \(H\). By contrast, Treneer's original construction \cite[Chapter~3, Section~3.1, p.~41]{TreneerThesis} explicitly requires \(\beta\ge j-1\), so the cusp weight must grow with the modulus.
+
+To state the corrected explicit bounds, let \(V=S_k(\Gamma_0(N),\chi)\) be a nonzero space of integral-weight cusp forms (\(k\ge2\), \(N\ge1\)) of dimension \(\delta\), with Sturm bound
+\[
+ s=\left\lfloor\frac{k}{12}[\SL_2(\Z):\Gamma_0(N)]\right\rfloor.
+\]
+Choose a basis \(b_1,\ldots,b_\delta\) of \(V\) consisting of oldform translates of distinct normalized newforms \(f_1,\ldots,f_d\), and let \(K\) be a number field containing the Fourier coefficients of \(f_1,\ldots,f_d\) and the values of \(\chi\). Fix a rational prime \(\ell\) and a prime \(\mu\mid\ell\) of \(K\), with ramification index \(e=e(\mu/\ell)\), residue degree \(r=[\cO_K/\mu:\F_\ell]\), and normalized valuation \(v_\mu(\mu)=1\). Let \(A\) be the \(s\times\delta\) matrix of coefficients of \(b_1,\ldots,b_\delta\) from \(q\) through \(q^s\); by Sturm's theorem, \(A\) has rank \(\delta\). Choose any nonzero \(\delta\times\delta\) minor \(A_0\) of \(A\) and set
+\begin{equation}\label{eq:minor-c}
+ c=v_\mu(\det A_0)\ge0.
+\end{equation}
+For \(j\ge1\), set
+\begin{equation}\label{eq:hecke-params}
+ h=c+ej,\qquad \cB=\varphi(N\ell^j)\,\ell^{4drh},\qquad \cL=\rad(N\ell).
+\end{equation}
+
+\begin{theorem}[Corrected explicit Hecke-annihilating prime]\label{thm:hecke}
+Assume GRH for the Dedekind zeta functions of the Galois field \(E=E_0\Q(\zeta_{N\ell^j})\) defined in \eqref{eq:compositum} below and of \(E(i)\) (both covered by the Extended Riemann Hypothesis announced by Alp\"oge and a collaborator \cite{Alpoge26}). There exists a prime
+\begin{equation}\label{eq:prime-bound}
+ p\equiv-1\pmod{N\ell^j},\qquad
+ p\le280\,\cB^2(\log\cB+\log\cL)^2,
+\end{equation}
+such that every \(f\in V\) with \(\mu\)-integral Fourier coefficients in \(K\) satisfies
+\begin{equation}\label{eq:hecke-mod}
+ f\mid T_p\equiv0\pmod{\mu^{ej}}.
+\end{equation}
+In particular, every \(f\in V\cap\Q[[q]]\) with \(\ell\)-integral coefficients satisfies \(f\mid T_p\equiv0\pmod{\ell^j}\).
+\end{theorem}
+
+Theorem~\ref{thm:hecke} repairs the bound of \cite{Lichtenstein08}: it replaces the invalid denominator bound \(-\delta\nu\) by \(-c\) from Cramer's rule, measures the modulus \(\ell^j\) in the ramified coefficient field (the exponent \(ej\)), and adjoins \(\Q(\zeta_{N\ell^j})\) explicitly to the Galois extension entering Serre's effective Chebotarev bound. Combining Theorem~\ref{thm:hecke} with Shimura lifts (Corollary~\ref{cor:halfint}) and a modulus-dependent eta multiplier covering every odd prime \(\ell\ge3\) (Section~\ref{sec:multiplier}) yields the repaired mock-theta theorem.
+
+Let \(f=f^++f^-\) be a weight-\(1/2\) harmonic weak Maass form of level \(N_0\) (\(4\mid N_0\)), character \(\chi\), and algebraic \(\ell\)-integral holomorphic coefficients \(a^+(n)\) in a number field, whose nonholomorphic part is supported on negative exponents \(-\delta_s a^2\) (\(1\le s\le h_0\), \(a\ge1\)) for fixed positive integers \(\delta_s\). Fix an odd prime \(\ell\ge3\) with \(\ell\nmid N_0\) and an integer \(j\ge1\). Choose a prime \(Q\nmid N_0\ell\prod_s\delta_s\) with \((\delta_s/Q)=1\) for all \(s\), put \(N=N_0Q^3\), and let \(\widehat f\) be the shadow-free quadratic twist \eqref{eq:fhat}. Section~\ref{sec:multiplier} gives effective integers \(m\ge1\) and \(\beta\ge j-1\) and a cusp form \(g_j\in S_{\kappa+1/2}(\Gamma_0(M),\xi)\) with \(M=N\ell^2\), \(\xi=\chi\psi_\ell^m\), and \(\kappa=\ell^\beta w_\ell\ge2\) (where \(w_\ell=(\ell^2-1)/2\) for \(\ell\ge5\) and \(w_3=12\)) satisfying \(g_j\equiv\widehat f\mid U_{\ell^m}-\widehat f\mid U_{\ell^{m+1}}V_\ell\pmod{\ell^j}\). Form the integral-weight target space
+\[
+ V=S_{2\kappa}(\Gamma_0(M/2),\xi^2),
+\]
+let \(K\) contain the newform coefficients of \(V\), the values of \(\xi\), and the coefficients of \(f^+\), fix \(\mu\mid\ell\) with indices \(e,r\), and let \(d,c\) be the number of distinct newforms and Sturm-minor parameter \eqref{eq:minor-c} of \(V\) (setting \(d=c=0\) if \(V=0\)). Define
+\begin{equation}\label{eq:mock-params}
+ \cB=\varphi(M\ell^j)\,\ell^{4dr(c+ej)},\qquad \cL=\rad(M\ell).
+\end{equation}
+
+\begin{theorem}[Repaired effective mock-theta congruences]\label{thm:mock}
+Under the same Dedekind-GRH input as Theorem~\ref{thm:hecke} applied to the compositum attached to \(V\) and \(\Q(\zeta_{M\ell^j})\), there exists a prime
+\begin{equation}\label{eq:mock-prime}
+ p\equiv-1\pmod{M\ell^j},\qquad
+ p\le280\,\cB^2(\log\cB+\log\cL)^2,
+\end{equation}
+such that
+\begin{equation}\label{eq:mock-cong}
+ a^+(\ell^m p^3 n)\equiv0\pmod{\mu^{ej}}
+\end{equation}
+for every integer \(n\ge1\) with \((n,p\ell)=1\) and \((-\ell^m p^3 n/Q)=-1\). When \(f^+\in\Q[[q]]\), this gives \(a^+(\ell^m p^3 n)\equiv0\pmod{\ell^j}\).
+\end{theorem}
+
+The parameters \(d\) and \(c\) in \eqref{eq:mock-params} belong to the modulus-dependent weight \(2\kappa=2\ell^\beta w_\ell\) and cannot be frozen as \(j\) grows. Section~\ref{sec:mock} derives explicit arithmetic progressions for both \(a^+(n)\) and shifted series \(f^+(z)=q^\tau A(q^\delta)\).
+
+Theorems~\ref{thm:lichtenstein} and~\ref{thm:fixedweight}, the denominator control in Proposition~\ref{prop:denom}, the negative control in Proposition~\ref{prop:e5control}, and the cusp-form construction in Theorem~\ref{thm:multiplier} are completely unconditional. Only the effective Chebotarev step in Theorems~\ref{thm:hecke} and~\ref{thm:mock} invokes GRH for Dedekind zeta functions, for which Alp\"oge and a collaborator \cite{Alpoge26} have announced a proof with full details forthcoming; no Riemann hypothesis for an automorphic or infinite-order Hecke \(L\)-function is used.
+
+\section{A weight-twenty-four counterexample to Lichtenstein's Lemma~2.1}\label{sec:weight24}
+
+Lichtenstein \cite[p.~3420]{Lichtenstein08} defines a parameter \(\nu\) as the largest valuation among the first \(s\) Fourier coefficients of a normalized eigenform basis of \(S_k(\Gamma_0(N),\chi)\), where \(s\) is the Sturm bound, and asserts in \cite[Lemma~2.1, p.~3423]{Lichtenstein08} that the eigenbasis coordinates of any integral cusp form have valuation at least \(-\delta\nu\), where \(\delta\) is the dimension of the space. We now prove Theorem~\ref{thm:lichtenstein}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:lichtenstein}]
+Set
+\[
+ F=E_4^3\Delta,\qquad G=\Delta^2,\qquad V=S_{24}(\SL_2(\Z)).
+\]
+The standard level-one dimension formula gives \(\delta=\dim V=2\), and \(F,G\) form a basis of \(V\) with leading terms \(q\) and \(q^2\). Expanding
+\[
+ E_4=1+240\sum_{n\ge1}\sigma_3(n)q^n,\qquad
+ \Delta=q\prod_{n\ge1}(1-q^n)^{24}
+\]
+through \(q^4\) yields
+\begin{align}
+ F&=q+696q^2+162252q^3+12831808q^4+O(q^5),\label{eq:F-exp}\\
+ G&=q^2-48q^3+1080q^4+O(q^5).\label{eq:G-exp}
+\end{align}
+On \(V\), the Hecke operator \(T_2\) acts by \(a(n)\mapsto a(2n)+2^{23}a(n/2)\) (with \(a(n/2)=0\) for odd \(n\)). From \eqref{eq:F-exp}--\eqref{eq:G-exp} we read off the first two coefficients of \(T_2 F\) and \(T_2 G\):
+\begin{align*}
+ T_2 F&=696q+(12831808+8388608)q^2+O(q^3)=696q+21220416q^2+O(q^3),\\
+ T_2 G&=q+1080q^2+O(q^3).
+\end{align*}
+Since the Sturm bound is \(s=\lfloor24/12\rfloor=2\), the first two coefficients determine an element of \(V\) uniquely. Using \(21220416-696^2=20736000\) and \(1080-696=384\), the matrix of \(T_2\) in the basis \((F,G)\) is
+\[
+ M=\begin{pmatrix}696&1\\20736000&384\end{pmatrix}.
+\]
+Its characteristic polynomial is
+\[
+ X^2-1080X-20468736=(X-540)^2-144\cdot144169,
+\]
+with distinct eigenvalues \(\lambda_\pm=540\pm12\sqrt{\ell}\), where \(\ell=144169\). Direct trial division by primes up to \(\lfloor\sqrt{144169}\rfloor=379\) confirms that \(\ell\) is prime. Since the Hecke algebra is commutative and the eigenvalues of \(T_2\) are distinct, the two eigenspaces are simultaneous Hecke eigenspaces, with normalized generators
+\[
+ f_\pm=F+(-156\pm12\sqrt{\ell})G.
+\]
+In \(K=\Q(\sqrt{\ell})\), the unique ramified prime \(\mu\) above \(\ell\) satisfies \(v_\mu(\ell)=2\) and \(v_\mu(\sqrt{\ell})=1\). The first two Fourier coefficients of \(f_+\) and \(f_-\) are
+\[
+ a_\pm(1)=1,\qquad a_\pm(2)=540\pm12\sqrt{\ell}\equiv540\not\equiv0\pmod\mu.
+\]
+Every entry of the \(2\times2\) Sturm coefficient matrix
+\[
+ A=\begin{pmatrix}1&1\\540+12\sqrt{\ell}&540-12\sqrt{\ell}\end{pmatrix}
+\]
+is therefore a \(\mu\)-unit, so \(\nu=0\) with no vanishing entry in the maximum. Nevertheless,
+\[
+ G=\Delta^2=\frac{f_+-f_-}{24\sqrt{\ell}},
+\]
+and both coordinates \(\pm(24\sqrt{\ell})^{-1}\) have \(\mu\)-valuation \(-1\), contradicting \(-\delta\nu=0\).
+\end{proof}
+
+\begin{remark}\label{rem:lichtenstein-step}
+The invalid step in the proof of \cite[Lemma~2.1, p.~3423]{Lichtenstein08} is the inequality \(v_\mu(\det A)\le\delta\nu\): cancellation in a determinant can increase valuation even when every matrix entry is a unit. In the example above, \(\det A=-24\sqrt{\ell}\) has \(v_\mu(\det A)=1>0\). This refutes Lemma~2.1 and that step of its proof; it does not by itself claim that the final prime bound of \cite{Lichtenstein08} fails in any specific case.
+\end{remark}
+
+\section{Integral eigenform lattices and explicit annihilating primes}\label{sec:hecke}
+
+Keep the notation \(V=S_k(\Gamma_0(N),\chi)\), \(b_1,\ldots,b_\delta\), \(f_1,\ldots,f_d\), \(K\), \(\mu\mid\ell\), \(e\), \(r\), \(s\), \(A\), and \(c=v_\mu(\det A_0)\) from Section~\ref{sec:intro}. Since normalized newforms have algebraic-integer Fourier coefficients, every entry of \(A\) is \(\mu\)-integral.
+
+\begin{proposition}[Denominator control over the local ring]\label{prop:denom}
+If \(f\in V\) has \(\mu\)-integral Fourier coefficients in \(K\) and \(f=\sum_{j=1}^\delta\alpha_j b_j\) with \(\alpha_j\in K\), then
+\begin{equation}\label{eq:denom-bound}
+ v_\mu(\alpha_j)\ge-c\qquad(1\le j\le\delta).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Restrict the Fourier expansion \(f=\sum_{j=1}^\delta\alpha_j b_j\) to the \(\delta\) coefficient indices indexing the rows of the nonsingular minor \(A_0\). The resulting column vector \(v\) of coefficients of \(f\) is \(\mu\)-integral, and \(A_0\alpha=v\). Since all entries of \(A_0\) and \(v\) lie in the discrete valuation ring \(\cO_{K,\mu}\), Cramer's rule expresses each \(\alpha_j\) as a \(\mu\)-integral cofactor determinant divided by \(\det A_0\). Taking valuations gives \(v_\mu(\alpha_j)\ge-v_\mu(\det A_0)=-c\).
+\end{proof}
+
+In the weight-twenty-four example of Section~\ref{sec:weight24}, \(A_0=A\) has \(\det A=-24\sqrt{\ell}\), so \(c=1\), and \eqref{eq:denom-bound} is sharp on \(\Delta^2\). One could tighten \(c\) to the largest elementary-divisor exponent of \(A\) over \(\cO_{K,\mu}\); the minor valuation \eqref{eq:minor-c} is already sufficient and directly computable.
+
+\begin{proof}[Proof of Theorem~\ref{thm:hecke}]
+For each distinct normalized newform \(f_i\) (\(1\le i\le d\)), the \(\mu\)-adic Galois representation \(\rho_i:G_\Q\to\GL_2(K_\mu)\) stabilizes a free rank-\(2\) lattice over \(\cO_{K,\mu}\). Reducing modulo \(\mu^h\), where \(h=c+ej\), gives a continuous representation
+\[
+ \overline\rho_i:G_\Q\longrightarrow\GL_2(\cO_{K,\mu}/\mu^h),
+\]
+unramified outside the primes dividing \(N\ell\), such that \(\operatorname{tr}(\overline\rho_i(\operatorname{Frob}_p))=a_{f_i}(p)\bmod\mu^h\) for every prime \(p\nmid N\ell\). Each \(\rho_i\) is odd: complex conjugation has determinant \(-1\) and order \(2\), hence eigenvalues \(1\) and \(-1\) in characteristic zero and trace \(0\) before reduction. Thus \(\operatorname{tr}(\overline\rho_i(\tau))=0\) in \(\cO_{K,\mu}/\mu^h\) for complex conjugation \(\tau\), including when \(\ell=2\).
+
+Let \(E_0/\Q\) be the Galois extension cut out by the kernel of \(\prod_{i=1}^d\overline\rho_i\). Since \(|\cO_{K,\mu}/\mu^h|=\ell^{rh}\), we have \(|\GL_2(\cO_{K,\mu}/\mu^h)|<\ell^{4rh}\) and therefore \([E_0:\Q]\le\ell^{4drh}\). Define the explicit cyclotomic compositum
+\begin{equation}\label{eq:compositum}
+ E=E_0\Q(\zeta_{N\ell^j}).
+\end{equation}
+Then \(E/\Q\) is Galois, unramified outside the prime divisors of \(N\ell\), and satisfies
+\[
+ [E:\Q]\le\varphi(N\ell^j)\,\ell^{4drh}=\cB.
+\]
+Under GRH for \(\zeta_E\) and \(\zeta_{E(i)}\), Serre's effective Chebotarev density theorem \cite[Section~2.5, Theorem~6, pp.~135--136]{Serre81} (whose proof uses \(\zeta_{E(i)}\) only when \(2\mid N\ell\) is unramified in \(E\), case~(b) there, with the auxiliary quadratic field \(\Q(i)\)) applied to the conjugacy class of complex conjugation in \(\operatorname{Gal}(E/\Q)\) yields a prime \(p\nmid N\ell\) in this class with
+\[
+ p\le280\,[E:\Q]^2\left(\log[E:\Q]+\sum_{q\mid N\ell}\log q\right)^2
+ \le280\,\cB^2(\log\cB+\log\cL)^2.
+\]
+On \(\Q(\zeta_{N\ell^j})\), complex conjugation acts by \(\zeta\mapsto\zeta^{-1}\), so \(p\equiv-1\pmod{N\ell^j}\). On each \(\overline\rho_i\), trace zero gives \(v_\mu(a_{f_i}(p))\ge h\).
+
+Because \(p\nmid N\), every oldform translate \(b_t(z)=f_{i(t)}(m_t z)\) (\(m_t\mid N\)) is an eigenvector of \(T_p\) with the same eigenvalue \(a_{f_{i(t)}}(p)\). Write any \(\mu\)-integral \(f\in V\) as \(f=\sum_{t=1}^\delta\alpha_t b_t\). By Proposition~\ref{prop:denom}, \(v_\mu(\alpha_t)\ge-c\), so every term in
+\[
+ f\mid T_p=\sum_{t=1}^\delta\alpha_t a_{f_{i(t)}}(p)\,b_t
+\]
+has \(\mu\)-valuation at least \(-c+h=ej\). This proves \eqref{eq:hecke-mod}. If \(f\in V\cap\Q[[q]]\), then \(f\mid T_p\in\Q[[q]]\) (since \(p\equiv-1\pmod N\) implies \(\chi(p)=\chi(-1)\in\{\pm1\}\) and the integral-weight \(T_p\) formula preserves rationality), and \(v_\mu(x)=e\,v_\ell(x)\) for \(x\in\Q\) gives \(f\mid T_p\equiv0\pmod{\ell^j}\).
+\end{proof}
+
+\begin{remark}
+The constant \(280\) in \eqref{eq:prime-bound} is Serre's explicit constant \cite[Theorem~6, p.~136]{Serre81} (credited there to Oesterl\'e). Adjoining \(\Q(\zeta_{N\ell^j})\) in \eqref{eq:compositum} makes explicit a step of \cite[Section~3]{Lichtenstein08}, where the action on roots of unity is used without adjoining their field to the extension whose degree enters the Chebotarev bound; we do not claim that his degree estimate fails.
+\end{remark}
+
+\begin{corollary}[Half-integral weight cusp forms]\label{cor:halfint}
+Let \(\kappa\ge2\), let \(N\ge1\), and let \(g\in S_{\kappa+1/2}(\Gamma_0(4N),\chi)\) have algebraic coefficients in a number field that are integral at a prime \(\mu\mid\ell\). Construct the newform and Sturm-minor data \(d,c\) for the integral-weight space
+\[
+ V=S_{2\kappa}(\Gamma_0(2N),\chi^2)
+\]
+over a number field \(K\) containing the newform coefficients of \(V\), the values of \(\chi\), and the coefficients of \(g\) (setting \(d=c=0\) if \(V=0\)). Put \(e=e(\mu/\ell)\), \(r=[\cO_K/\mu:\F_\ell]\),
+\[
+ \cB=\varphi(4N\ell^j)\,\ell^{4dr(c+ej)},\qquad \cL=\rad(2N\ell).
+\]
+Under the same Dedekind-GRH input on \(E=E_0\Q(\zeta_{4N\ell^j})\), there exists a prime \(p\equiv-1\pmod{4N\ell^j}\) with \(p\le280\,\cB^2(\log\cB+\log\cL)^2\) such that
+\begin{equation}\label{eq:halfint-mod}
+ g\mid T_{p^2}\equiv0\pmod{\mu^{ej}}.
+\end{equation}
+If \(g\in\Q[[q]]\), then \(g\mid T_{p^2}\equiv0\pmod{\ell^j}\).
+\end{corollary}
+\begin{proof}
+Since \(\kappa\ge2\), for every squarefree positive integer \(t\) the \(t\)-th Shimura lift \(S_t(g)=\sum_{n\ge1}A_t(n)q^n\) lies in \(V=S_{2\kappa}(\Gamma_0(2N),\chi^2)\) \cite{Shimura73}, with Fourier coefficients
+\begin{equation}\label{eq:shimura-coeff}
+ A_t(n)=\sum_{m\mid n}\chi(m)\left(\frac{(-1)^\kappa t}{m}\right)m^{\kappa-1}a_g\bigl(t(n/m)^2\bigr).
+\end{equation}
+Every factor \(\chi(m)\bigl(\frac{(-1)^\kappa t}{m}\bigr)m^{\kappa-1}\) is an algebraic integer in \(K\), so \(S_t(g)\) has \(\mu\)-integral coefficients.
+
+If \(V=0\), then \(A_t(n)=0\) for all squarefree \(t\) and all \(n\ge1\); solving \eqref{eq:shimura-coeff} inductively in \(n\) gives \(a_g(tn^2)=0\) for every \(t,n\), so \(g=0\). Applying Serre's Theorem~6 directly to \(\Q(\zeta_{4N\ell^j})\) then gives the required prime \(p\equiv-1\pmod{4N\ell^j}\) with \(d=c=0\).
+
+If \(V\ne0\), repeat the proof of Theorem~\ref{thm:hecke} using the enlarged cyclotomic compositum \(E=E_0\Q(\zeta_{4N\ell^j})\) (still unramified outside primes dividing \(2N\ell\)) to obtain \(p\equiv-1\pmod{4N\ell^j}\) annihilating every \(\mu\)-integral form in \(V\) modulo \(\mu^{ej}\) under \(T_p\). Since \(p\nmid 4N\), Shimura lifting commutes with Hecke operators:
+\[
+ S_t(g\mid T_{p^2})=S_t(g)\mid T_p\equiv0\pmod{\mu^{ej}}
+\]
+for every squarefree \(t\ge1\). Write \(h=g\mid T_{p^2}\). At \(n=1\), \eqref{eq:shimura-coeff} gives \(a_h(t)=A_t(1)\equiv0\pmod{\mu^{ej}}\). By strong induction on \(n\ge1\),
+\[
+ a_h(tn^2)=A_t(n)-\sum_{\substack{m\mid n\\m>1}}\chi(m)\left(\frac{(-1)^\kappa t}{m}\right)m^{\kappa-1}a_h\bigl(t(n/m)^2\bigr)\equiv0\pmod{\mu^{ej}}.
+\]
+Since every positive integer has a unique representation \(tn^2\) with \(t\) squarefree, this proves \eqref{eq:halfint-mod}. When \(g\in\Q[[q]]\), the congruence \(p\equiv-1\pmod{4N}\) gives \(\chi(p)=\chi(-1)\in\{\pm1\}\) and \(\chi(p^2)=1\), so the half-integral Hecke formula preserves rationality of \(g\mid T_{p^2}\), and \(v_\mu=e\,v_\ell\) yields \(g\mid T_{p^2}\equiv0\pmod{\ell^j}\).
+\end{proof}
+
+\section{Fixed weights cannot approximate a different weight}\label{sec:fixedweight}
+
+We next prove Theorem~\ref{thm:fixedweight} and supply a finite negative control showing the exact precision loss of the fixed multiplier \(E_5^{5^\beta}\).
+
+\begin{lemma}[Finite-dimensional \(\ell\)-adic closure]\label{lem:closure}
+Let \(V\) be a finite-dimensional complex vector space of holomorphic functions on the upper half-plane admitting Fourier expansions at infinity, let \(H\in\Q[[q]]\), and fix an embedding \(\Qbar\hookrightarrow\C_\ell\). Suppose that for every integer \(j\ge1\) there exists \(g_j\in V\) with algebraic Fourier coefficients such that \(v_\ell(a_{g_j}(n)-a_H(n))\ge j\) for all \(n\), normalized by \(v_\ell(\ell)=1\). Then \(H\) is the Fourier expansion of an element of \(V\) with algebraic Fourier coefficients.
+\end{lemma}
+\begin{proof}
+Choose a maximal \(\C\)-linearly independent subset \(b_1,\ldots,b_d\) among the \(g_j\). Since \(b_1,\ldots,b_d\) are linearly independent formal power series, there exist indices \(n_1,\ldots,n_d\) for which the matrix \(B=(a_{b_i}(n_r))_{1\le r,i\le d}\) is invertible. Its entries lie in a number field \(K\). Put
+\[
+ \alpha=B^{-1}(a_H(n_1),\ldots,a_H(n_d))^{\mathsf T}\in K^d.
+\]
+Writing \(g_j=\sum_{i=1}^d\alpha_{j,i}b_i\), Cramer's rule gives \(\alpha_j=B^{-1}(a_{g_j}(n_1),\ldots,a_{g_j}(n_d))^{\mathsf T}\to\alpha\) in \(\C_\ell^d\) as \(j\to\infty\). For every index \(n\), passing to the \(\ell\)-adic limit yields
+\[
+ a_H(n)=\lim_{j\to\infty}a_{g_j}(n)=\sum_{i=1}^d\alpha_i a_{b_i}(n)
+\]
+in \(\C_\ell\). Since both sides lie in \(\Qbar\) and the fixed embedding \(\Qbar\hookrightarrow\C_\ell\) is injective, the identity holds in \(\C\), so \(\sum_{i=1}^d\alpha_i b_i\in V\) has Fourier expansion \(H\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fixedweight}]
+The classical theta function \(\theta(z)=\sum_{a\in\Z}q^{a^2}\) belongs to \(M_{1/2}(\Gamma_0(4))\) with the standard theta multiplier \(j(\gamma,z)=(\frac{c}{d})\varepsilon_d^{-1}(cz+d)^{1/2}\) and trivial character, and \(\theta(25z)\) lies in \(M_{1/2}(\Gamma_0(100))\) with the same multiplier and character \((25/d)=1\). Hence \(H(z)=\theta(z)-\theta(25z)\in M_{1/2}(\Gamma_0(100))\). Moreover \(H\) is nonzero since \(a_H(1)=2\).
+
+Suppose for contradiction that for every \(j\ge1\) there exists \(g_j\in S_{25/2}(\Gamma_0(100))\) with algebraic \(5\)-integral coefficients and \(g_j\equiv H\pmod{5^j}\). Applying Lemma~\ref{lem:closure} to \(V=S_{25/2}(\Gamma_0(100))\) places \(H\) in \(S_{25/2}(\Gamma_0(100))\). Evaluating both transformation laws of \(H\) at \(\gamma=\bigl(\begin{smallmatrix}1&0\\100&1\end{smallmatrix}\bigr)\in\Gamma_0(100)\), where \(j(\gamma,z)=(100z+1)^{1/2}\), gives
+\[
+ (100z+1)^{1/2}H(z)=H(\gamma z)=(100z+1)^{25/2}H(z),
+\]
+whence \(((100z+1)^{12}-1)H(z)=0\) identically on the upper half-plane. Neither factor vanishes identically, a contradiction. (The proof does not even use cuspidality of \(g_j\).)
+\end{proof}
+
+\begin{proposition}[Exact negative control on \(E_5^{5^\beta}\)]\label{prop:e5control}
+Set \(E_5(z)=\eta(z)^{25}/\eta(25z)\) and \(H(z)=\theta(z)-\theta(25z)\). For every integer \(\beta\ge0\), the coefficient of \(q^6\) in \(H(E_5^{5^\beta}-1)\) has \(5\)-adic valuation exactly \(\beta+1\). In particular, \(H E_5^{5^\beta}\not\equiv H\pmod{5^{\beta+2}}\).
+\end{proposition}
+\begin{proof}
+Direct expansion of \(E_5(z)=\prod_{n\ge1}(1-q^n)^{25}/(1-q^{25n})\) gives
+\[
+ E_5=1-25q+275q^2-1700q^3+6050q^4-9405q^5+O(q^6).
+\]
+Writing \(U=E_5-1\in 5\Z[[q]]\), the coefficients of \(q,q^2,q^3,q^4\) in \(U\) are divisible by \(25\), while \([q^5]U=-9405=-5\cdot1881\) has \(v_5(-9405)=1\). For every integer \(r\) with \(2\le r\le5^\beta\), we have
+\[
+ v_5\binom{5^\beta}{r}=\beta-v_5(r),\qquad r-v_5(r)\ge2
+\]
+(for \(r<5\) this is \(r\ge2\); for \(r\ge5^k\) with \(k=v_5(r)\ge1\), \(r-k\ge5^k-k\ge4\)). Because \(U^r\in5^r\Z[[q]]\), every term with \(r\ge2\) in \((1+U)^{5^\beta}-1\) lies in \(5^{\beta+2}\Z[[q]]\). Hence
+\[
+ E_5^{5^\beta}-1\equiv5^\beta U\pmod{5^{\beta+2}\Z[[q]]},
+\]
+which holds with equality for \(\beta=0\). Consequently \(v_5([q^5](E_5^{5^\beta}-1))=\beta+1\) and \(v_5([q^2](E_5^{5^\beta}-1))\ge\beta+2\). Since \(H=2q+2q^4+O(q^9)\), the coefficient of \(q^6\) in \(H(E_5^{5^\beta}-1)\) equals \(2[q^5](E_5^{5^\beta}-1)+2[q^2](E_5^{5^\beta}-1)\), which has \(5\)-adic valuation exactly \(\beta+1\).
+\end{proof}
+
+\section{Modulus-dependent cusp multipliers for every odd prime}\label{sec:multiplier}
+
+Let \(\ell\ge3\) be an odd prime and let \(N\) be a positive integer divisible by \(4\) with \(\ell\nmid N\). Let \(f\) be a weakly holomorphic modular form of half-integral weight \(k/2\) (\(k\) odd), level \(N\), character \(\chi\), and algebraic \(\ell\)-integral Fourier coefficients in a fixed number field. For \(m\ge1\), define the depleted form
+\begin{equation}\label{eq:depletion}
+ f_m=f\mid U_{\ell^m}-f\mid U_{\ell^{m+1}}V_\ell=\sum_{\ell\nmid n}a_f(\ell^m n)q^n.
+\end{equation}
+Let \(\psi_\ell(d)=(\frac{\ell}{d})\) denote the even Kronecker character of conductor dividing \(4\ell\). When \(\ell\equiv3\pmod4\), \(\psi_\ell\) must not be replaced by the odd Legendre character \((d/\ell)\): under the theta multiplier \(j(\gamma,z)\), applying \(\gamma=\bigl(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\bigr)\in\Gamma_0(4\ell)\) to \(\theta(\ell z)=\theta\mid U_\ell\) gives \(\theta(\ell\gamma z)=(\frac{\ell}{d})j(\gamma,z)\theta(\ell z)\), an even character (matching the parity requirement at \(-I\)). Since \(4\mid N\), the conductor of \(\psi_\ell\) divides \(N\ell\).
+
+By Treneer's cusp-expansion projection \cite[Proposition~3.7, pp.~37--40]{TreneerThesis}, there exists an effectively choosable integer \(m\ge1\) (determined by the finitely many principal parts of \(f\) at the cusps of \(\Gamma_1(N)\): writing cusp exponents as \((4n+r)/(4h)\) with \(h\mid N\) and \(r\in\{0,1,2,3\}\), taking \(\ell^m\) larger than every negative numerator magnitude forces every exponent surviving the \(U_{\ell^m}\) projection \(\ell^m\mid4n+r\) to be nonnegative, and subtracting \(f\mid U_{\ell^{m+1}}V_\ell\) kills the constant terms) such that \(f_m\) is a weakly holomorphic form of weight \(k/2\), level \(N\ell^2\), and character \(\chi\psi_\ell^{km}\) that vanishes at every cusp \(a/c\) of \(\Gamma_0(N\ell^2)\) with \(\ell^2\mid c\).
+
+Define the eta quotient \(E_\ell\) and its even integer weight \(w_\ell\) by
+\begin{equation}\label{eq:eta-def}
+ E_\ell(z)=
+ \begin{cases}
+  \eta(z)^{\ell^2}/\eta(\ell^2 z),&\ell\ge5,\\
+  \eta(z)^{27}/\eta(9z)^3,&\ell=3,
+ \end{cases}
+ \qquad
+ w_\ell=
+ \begin{cases}
+  (\ell^2-1)/2,&\ell\ge5,\\
+  12,&\ell=3.
+ \end{cases}
+\end{equation}
+
+\begin{theorem}[Modulus-dependent cusp-form lift for all odd primes]\label{thm:multiplier}
+For every odd prime \(\ell\ge3\), \(E_\ell\) is a holomorphic modular form in \(M_{w_\ell}(\Gamma_0(\ell^2))\) of trivial character, vanishing precisely at the cusps \(a/c\) with \(\ell^2\nmid c\), and satisfying
+\begin{equation}\label{eq:eta-cong}
+ E_\ell^{\ell^\beta}\equiv1\pmod{\ell^{\beta+1}\Z[[q]]}
+\end{equation}
+for every \(\beta\ge0\) (and modulo \(3^{\beta+2}\) when \(\ell=3\)). Let \(a_s,b_s\) be the orders of \(f_m\) and \(E_\ell\) at each cusp \(s\) of \(\Gamma_0(N\ell^2)\) in a common local parameter. For any integer \(j\ge1\), choose \(\beta\ge j-1\) satisfying the finitely many inequalities
+\begin{equation}\label{eq:beta-cond}
+ a_s+\ell^\beta b_s>0\quad\text{at every cusp }s\text{ with }b_s>0,
+ \qquad \frac{k}{2}+\ell^\beta w_\ell\ge\frac52.
+\end{equation}
+Then
+\begin{equation}\label{eq:gj-cusp}
+ g_j=f_m E_\ell^{\ell^\beta}\in S_{k/2+\ell^\beta w_\ell}(\Gamma_0(N\ell^2),\chi\psi_\ell^{km}),
+ \qquad g_j\equiv f_m\pmod{\ell^j}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+We check the Gordon--Hughes--Newman eta-quotient criteria for \(E_\ell\) at level \(\ell^2\).
+\begin{itemize}
+\item For \(\ell\ge5\): the two congruence sums are \(\ell^2\cdot1+(-1)\cdot\ell^2=0\) and \(\ell^2\cdot\ell^2+(-1)\cdot1=\ell^4-1\), both divisible by \(24\) since \(24\mid(\ell^2-1)\). The character product is \(1^{\ell^2}(\ell^2)^{-1}=\ell^{-2}\), a rational square, giving trivial character. The weight \(w_\ell=(\ell^2-1)/2\) is divisible by \(4\), hence even. At a cusp \(a/c\) of \(\Gamma_0(N\ell^2)\), the order of vanishing is a positive width factor times
+\[
+ \ell^2-\frac{\gcd(c,\ell^2)^2}{\ell^2},
+\]
+which is strictly positive when \(\ell^2\nmid c\) and zero when \(\ell^2\mid c\).
+\item For \(\ell=3\): the congruence sums at level \(9\) are \(27\cdot1-3\cdot9=0\) and \(27\cdot9-3\cdot1=240=10\cdot24\); the weight is \((27-3)/2=12\) (even); and the character product is \(9^{-3}=3^{-6}\), a rational square, giving trivial character. At a cusp \(a/c\), the order of vanishing is a positive width factor times
+\[
+ 27-\frac{3\gcd(c,9)^2}{9}=3\left(9-\frac{\gcd(c,9)^2}{9}\right),
+\]
+which is again strictly positive when \(9\nmid c\) and zero when \(9\mid c\).
+\end{itemize}
+For the \(q\)-expansion congruence, \((1-q^n)^{\ell^2}\equiv1-q^{\ell^2 n}\pmod\ell\) shows that \(\eta(z)^{\ell^2}/\eta(\ell^2 z)\in1+\ell\Z[[q]]\) for every odd prime \(\ell\). For \(\ell=3\), \(E_3=(\eta(z)^9/\eta(9z))^3\in1+9\Z[[q]]\). If \(F\in1+\ell^a\Z[[q]]\) with \(a\ge1\), the binomial theorem gives \(F^\ell\in1+\ell^{a+1}\Z[[q]]\); induction yields \eqref{eq:eta-cong} (and \(E_3^{3^\beta}\equiv1\pmod{3^{\beta+2}}\)).
+
+Since \(w_\ell\) is even and \(E_\ell\) has trivial character, multiplying \(f_m\) by \(E_\ell^{\ell^\beta}\) preserves the character \(\chi\psi_\ell^{km}\) and raises the weight to \(k/2+\ell^\beta w_\ell\). At cusps with \(\ell^2\mid c\), \(b_s=0\) and \(f_m\) already vanishes; at cusps with \(\ell^2\nmid c\), \(b_s>0\) and \eqref{eq:beta-cond} forces \(a_s+\ell^\beta b_s>0\). Hence \(g_j\) is a cusp form. Finally, \(\beta\ge j-1\) and \eqref{eq:eta-cong} give \(E_\ell^{\ell^\beta}\equiv1\pmod{\ell^j}\), whence \(g_j\equiv f_m\pmod{\ell^j}\).
+\end{proof}
+
+\section{Effective mock-theta congruences and arithmetic progressions}\label{sec:mock}
+
+Keep the hypotheses of Theorem~\ref{thm:mock}: \(f=f^++f^-\) has weight \(1/2\), level \(N_0\) (\(4\mid N_0\)), character \(\chi\), algebraic \(\ell\)-integral holomorphic coefficients \(a^+(n)\), and nonholomorphic part supported on \(-\delta_s a^2\) (\(1\le s\le h_0\), \(a\ge1\)). Let \(\ell\ge3\) be an odd prime with \(\ell\nmid N_0\), let \(j\ge1\), and choose a prime \(Q\nmid N_0\ell\prod_{s=1}^{h_0}\delta_s\) with \((\delta_s/Q)=1\) for all \(s\) (for instance, searching primes \(Q\equiv1\pmod{8N_0\ell\prod_s\delta_s}\) terminates by Dirichlet's theorem). Set \(\psi=(\cdot/Q)\) and define
+\begin{equation}\label{eq:fhat}
+ \widehat f=\frac12\bigl(f\otimes\psi\otimes\psi-\psi(-1)\,f\otimes\psi\bigr).
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:mock}]
+Twisting multiplies the \(n\)-th Fourier coefficient by \(\psi(n)\). At every negative index \(n=-\delta_s a^2\) in the support of \(f^-\), either \(Q\mid a\) (so \(\psi(n)=0\)) or \(\psi(n)=\psi(-1)(\delta_s/Q)\psi(a)^2=\psi(-1)\), and in both cases \(\psi(n)^2-\psi(-1)\psi(n)=0\). Thus \(\widehat f\) is weakly holomorphic. By the standard twist level formula \cite[Lemma~2, p.~105]{AFFG13} applied twice, starting from \(Q\nmid N_0\), the level rises first to \(\operatorname{lcm}(N_0Q,Q^2)=N_0Q^2\) and then to \(\operatorname{lcm}(N_0Q^3,Q^2)=N_0Q^3=N\), with the same character \(\chi\) (as \(\psi^2\) is trivial mod \(Q\)). For positive integers \(n\),
+\begin{equation}\label{eq:fhat-coeff}
+ a_{\widehat f}(n)=
+ \begin{cases}
+  a^+(n),&(-n/Q)=-1,\\
+  0,&\text{otherwise}.
+ \end{cases}
+\end{equation}
+Since \(\ell\) is odd, \(1/2\) is \(\ell\)-integral, so \(\widehat f\) has \(\ell\)-integral algebraic coefficients in the same number field.
+
+Apply Theorem~\ref{thm:multiplier} to \(\widehat f\) (with \(k=1\) and level \(N=N_0Q^3\), still divisible by \(4\) and coprime to \(\ell\)). This yields \(m\ge1\), \(\beta\ge j-1\), and a cusp form
+\[
+ g_j\in S_{\kappa+1/2}(\Gamma_0(M),\xi),\qquad
+ M=N\ell^2,\quad \xi=\chi\psi_\ell^m,\quad \kappa=\ell^\beta w_\ell\ge2,
+\]
+satisfying \(g_j\equiv\widehat f_m\pmod{\ell^j}\), hence modulo \(\mu^{ej}\). Note that \(4\mid M\), so Corollary~\ref{cor:halfint} applies to \(g_j\) with integral-weight target space \(V=S_{2\kappa}(\Gamma_0(M/2),\xi^2)\), producing a prime \(p\equiv-1\pmod{M\ell^j}\) satisfying \eqref{eq:mock-prime} and \(g_j\mid T_{p^2}\equiv0\pmod{\mu^{ej}}\) (including the case \(V=0\), where \(d=c=0\) and \(g_j=0\)).
+
+For any integer \(n\ge1\) with \((n,p\ell)=1\), examine the \((pn)\)-th Fourier coefficient of \(g_j\mid T_{p^2}\):
+\[
+ a_{g_j\mid T_{p^2}}(pn)
+ =a_{g_j}(p^3n)+\xi(p)\left(\frac{(-1)^\kappa pn}{p}\right)p^{\kappa-1}a_{g_j}(pn)
+ +\xi(p^2)p^{2\kappa-1}a_{g_j}(n/p).
+\]
+The middle Legendre symbol is zero, and \(n/p\notin\Z\) makes the last term zero. Hence \(a_{g_j}(p^3n)=a_{g_j\mid T_{p^2}}(pn)\equiv0\pmod{\mu^{ej}}\). Because \((p^3n,\ell)=1\), combining \(g_j\equiv\widehat f_m\pmod{\mu^{ej}}\), \eqref{eq:depletion}, and \eqref{eq:fhat-coeff} gives
+\[
+ a^+(\ell^m p^3n)=a_{\widehat f}(\ell^m p^3n)=a_{\widehat f_m}(p^3n)\equiv a_{g_j}(p^3n)\equiv0\pmod{\mu^{ej}}
+\]
+whenever \((-\ell^m p^3n/Q)=-1\), proving \eqref{eq:mock-cong}. For rational coefficients, \(v_\mu=e\,v_\ell\) gives the congruence modulo \(\ell^j\).
+\end{proof}
+
+\begin{proposition}[Explicit arithmetic progressions]\label{prop:prog}
+In the setting of Theorem~\ref{thm:mock}, choose a positive integer \(u\) coprime to \(p\ell\) with \((-\ell^m p^3 u/Q)=-1\). Then for every integer \(t\ge0\),
+\[
+ a^+\bigl(\ell^m p^3 u+\ell^{m+1}p^4 Q t\bigr)\equiv0\pmod{\mu^{ej}}.
+\]
+If moreover \(f^+(z)=q^\tau A(q^\delta)\) for a power series \(A(q)=\sum_{t\ge0}a_A(t)q^t\) with \(\delta\mid N_0\), then one may also impose \(\ell^m p^3 u\equiv\tau\pmod\delta\) with \(\ell^m p^3 u\ge\tau\), yielding
+\[
+ a_A\!\left(\frac{\ell^m p^3 u-\tau}{\delta}+\ell^{m+1}p^4 Q t\right)\equiv0\pmod{\mu^{ej}}
+ \qquad(t\ge0).
+\]
+\end{proposition}
+\begin{proof}
+Because \(p\equiv-1\pmod{M\ell^j}\) and \(N_0 Q^3\ell^2=M\), the primes \(p,\ell,Q\) are pairwise distinct and all three are coprime to \(\delta\mid N_0\). The Chinese remainder theorem therefore supplies a positive integer \(u\) coprime to \(p\ell\) with \((-\ell^m p^3 u/Q)=-1\); setting \(n=u+p\ell Q t\) preserves \((n,p\ell)=1\) and \((-\ell^m p^3 n/Q)=-1\) for all \(t\ge0\), giving the first progression from \eqref{eq:mock-cong}. When \(f^+(z)=q^\tau A(q^\delta)\), coprimality of \(\ell^m p^3\) and \(p\ell Q\) to \(\delta\) lets us simultaneously impose \(\ell^m p^3 u\equiv\tau\pmod\delta\) and increase \(u\) modulo \(\delta p\ell Q\) so that \(\ell^m p^3 u\ge\tau\); taking \(n=u+\delta p\ell Q t\) and dividing indices by \(\delta\) gives the second progression.
+\end{proof}
+
+\section*{Authorship and verification}
+GPT-6 Astra (OpenAI, ChatGPT Pro mode) produced the original counterexamples, explicit prime bounds, and proofs in the two source manuscripts. Gemini~4 Neon (Google, extra high effort) unified them into this paper, tightened the proofs and exposition, and independently verified all finite arithmetic calculations in Section~\ref{sec:weight24} (the \(q\)-expansions of \(E_4^3\Delta\) and \(\Delta^2\), the \(T_2\)-matrix \(M\), its characteristic polynomial, and primality of \(144169\)), Proposition~\ref{prop:e5control} (for \(\beta=0,1,2,3,4\)), and the \(q\)-expansion congruence \(E_3\equiv1\pmod9\). Claude Opus 5.5 (Anthropic, effort max) read the whole paper, checked every proof, and compared equation~(2.2) and Theorem~3 of \cite{AFFG13}, and their statement of Lichtenstein's bound, with the published text. No human has checked this paper. All proofs in this paper are self-contained. This text is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.
+
+{\raggedright
+\begin{thebibliography}{9}
+\bibitem{Alpoge26} L.~Alp\"oge and a collaborator, \emph{Announced theorem statements} (Lean statement files), 7 December 2026, \url{https://alpo.ge/statements_only}, file \texttt{ExtendedRiemannHypothesis.lean} (full proofs forthcoming).
+\bibitem{AFFG13} N.~Andersen, H.~Friedlander, J.~Fuller, and H.~Goodson, \emph{Effective congruences for mock theta functions}, Mathematics \textbf{1} (2013), no.~3, 100--110, \href{https://doi.org/10.3390/math1030100}{doi:10.3390/math1030100}; especially Lemma~2, equation~(2.2), Theorem~3, and Theorem~5, pp.~105--107.
+\bibitem{Lichtenstein08} S.~Lichtenstein, \emph{The effective Chebotarev density theorem and modular forms modulo \(\mathfrak m\)}, Proc. Amer. Math. Soc. \textbf{136} (2008), no.~10, 3419--3428, \href{https://doi.org/10.1090/S0002-9939-08-09333-7}{doi:10.1090/S0002-9939-08-09333-7}; definition p.~3420, Lemma~2.1 p.~3423, Theorems~1.1--1.2 pp.~3421, 3424--3425.
+\bibitem{Serre81} J.-P.~Serre, \emph{Quelques applications du th\'eor\`eme de densit\'e de Chebotarev}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{54} (1981), 123--201, \href{https://doi.org/10.1007/BF02698692}{doi:10.1007/BF02698692}; open scan \url{https://www.numdam.org/item/PMIHES_1981__54__123_0/}, Section~2.5, Theorem~6, pp.~135--136.
+\bibitem{Shimura73} G.~Shimura, \emph{On modular forms of half integral weight}, Ann. of Math. (2) \textbf{97} (1973), no.~3, 440--481, \href{https://doi.org/10.2307/1970831}{doi:10.2307/1970831}.
+\bibitem{TreneerThesis} S.~Treneer, \emph{Congruences for the coefficients of weakly holomorphic modular forms}, Ph.D. dissertation, University of Illinois at Urbana-Champaign, 2006, UMI~3243013, \url{https://www.ideals.illinois.edu/items/88152}; Chapter~3, Section~3.1, Proposition~3.7 and p.~41.
+\bibitem{Treneer06} S.~Treneer, \emph{Congruences for the coefficients of weakly holomorphic modular forms}, Proc. London Math. Soc. (3) \textbf{93} (2006), no.~2, 304--324, \href{https://doi.org/10.1112/S0024611506015814}{doi:10.1112/S0024611506015814}.
+\end{thebibliography}
+}
+\end{document}

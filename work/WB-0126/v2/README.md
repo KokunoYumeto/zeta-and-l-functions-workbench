@@ -1,0 +1,9 @@
+# Radical identity testing is in coRP
+
+WB-0126, version 2 of its records: [hexagon:2612.00267v2](https://hexagonmath.org/abs/2612.00267v2) (version 2 on Hexagon), deposited 11 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Radical identity testing for integer polynomials given by algebraic circuits is in ${\mathsf{coRP}}$ when the nonnegative radicands and the root degrees are written in binary. This removes the generalized Riemann hypothesis from the earlier upper bounds of Balaji, Nosan, Shirmohammadi and Worrell and gives a one-sided randomized polynomial-time test. The same conclusion holds for nested real odd-root circuits, including zero and negative radicands. If either kind of circuit has an integer value of absolute value at most $2^w$, that integer can be recovered without error in expected time polynomial in the input size and $w$; for flat radicals, deterministic recovery is polynomial also in the numerical least common multiple of the degrees. The proofs use a faithful normalized binomial order, compatible local reductions, and sufficiently dense prime classes whose roots lie in ${\mathbf F}_p$ or ${\mathbf F}_{p^2}$. Rational constants and defined divisions are allowed. For bounded-step programs with exact-zero branches, the resulting simulation has a bounded-error guarantee.
+
+Files: the paper as deposited on Hexagon (`radical_identity_testing_coRP.tex`, and `radical_identity_testing_coRP.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

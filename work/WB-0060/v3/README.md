@@ -1,0 +1,9 @@
+# Poisson limits for all early CUE heat collisions from Ben Arous and Bourgade's extreme gaps
+
+WB-0060, version 3 of its records: [hexagon:2612.00030v3](https://hexagonmath.org/abs/2612.00030v3) (version 3 on Hexagon), deposited 10 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+We transfer Ben Arous and Bourgade's marked extreme-gap theorem to the complete early collision process of a Haar-unitary characteristic polynomial under angular heat flow. On every bounded window at time scale $N^{-8/3}$, all roots are accounted for, each collision is double, and each newly nonreal conjugate pair remains nonreal; the collision times and circular positions converge to a Poisson point process, and the number of nonreal pairs has a Poisson limit. The deterministic input controls an isolated pair of real zeros together with its full complementary divisor and unrestricted linear drift: its first two collision-time coefficients agree with the Lehmer-pair bound of Csordas, Smith and Varga, while the continuation argument identifies the pair and proves its unique crossing. The transfer to the full collision window relies on a simultaneous partition into disjoint pair and singleton Rouché disks that remains valid after the first roots leave the real axis. We also record the exact operator identity relating this angular flow to Hall and Ho's multiplicative polynomial heat flow.
+
+Files: the paper as deposited on Hexagon (`CJ17_2612_00030.tex`, and `CJ17_2612_00030.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

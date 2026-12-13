@@ -1,0 +1,534 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Killip--Nenciu coordinates give the sharp Mellin threshold for Haar unitary derivatives},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode},pdfsubject={Exact Haar derivative law and sharp absolute Mellin domain},pdfkeywords={CUE, derivative moments, Verblunsky coefficients, Mellin transform}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}
+\newcommand{\M}{\mathsf M}
+\newcommand{\dd}{\,d}
+\title{Killip--Nenciu coordinates give the sharp Mellin threshold for Haar unitary derivatives}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every \(N\ge2\), the Mellin expectation of \(X_N=|\Phi_N'(1)|^2\), where \(\Phi_N(z)=\det(zI-U)\) and \(U\) is Haar in \(U(N)\), is absolutely convergent exactly for \(\Re k>-5/4\). Using Killip and Nenciu's independent Verblunsky coordinates, we construct an exact probability kernel with one complex state and a terminal arcsine law. Every admissible nonterminal state has the same sharp Mellin domain, while each fixed terminal transform is entire. The joint final-disk and circle estimate, together with control of all earlier states, extends Rodgers's rank-two threshold to every rank and every admissible nonterminal state.
+\end{abstract}
+
+\section{The sharp domain and the state law}
+\label{sec-cue-mellin-introduction}
+Which inverse moments of a Haar unitary characteristic-polynomial derivative are genuine expectations? A value-moment estimate gives the half-plane \(\Re k>-1/2\), but the derivative has better integrability. We prove that the exact boundary is \(-5/4\), for every rank and for every admissible intermediate state of an explicit probability recursion. Rodgers's earlier rank-two calculation has the same threshold \citep[Lemma~4.4, p.~36]{rodgers}; the issue here is to control the full state law and all earlier coordinates uniformly enough to reach that boundary at every fixed rank.
+
+Killip and Nenciu's independent Verblunsky coordinates provide the starting point \citep[Theorem~1, Proposition~3.3, equations~(2.1)--(2.3)]{kn}. Differentiating their polynomial recurrence introduces one logarithmic-derivative state. A linear combination of the value and derivative telescopes, giving the exact kernel below. Its last circle variable has an arcsine law. Integrating that circle together with the preceding uniform disk reveals the endpoint; the admissibility invariant controls the remaining disk variables.
+
+The \emph{circular unitary ensemble}, or CUE, is Haar probability measure on \(U(N)\). Throughout,
+\begin{equation}\label{eq-cue-mellin-observable}
+ \Phi_N(z)=\det(zI-U),\qquad X_N=|\Phi_N'(1)|^2,\qquad
+ \M_N(k)=\E X_N^k\quad(\Re k>-5/4).
+\end{equation}
+Positive real bases are raised to complex powers using their real logarithm.
+The point \(1\) is fixed before sampling \(U\); it is not a selected eigenvalue. It is also convenient to use
+\begin{equation}\label{eq-cue-mellin-phase}
+ \Lambda_N(z)=\det(I-zU^*)=(-1)^N\overline{\det U}\,\Phi_N(z).
+\end{equation}
+Consequently the absolute values of corresponding derivatives of \(\Lambda_N\) and \(\Phi_N\) agree. Write \(\D=\{z\in\mathbb C:|z|<1\}\), \(\T=\{z:|z|=1\}\), and \(d^2z\) for planar Lebesgue measure. The notation \(\sigma_a\mu\) means the pushforward of a measure \(\mu\) under \(y\mapsto ay\).
+
+\subsection{A probability kernel with one complex state}
+For \(m\ge1\), let \(\rho_m\) be the probability measure
+\[
+ d\rho_m(\beta)=\frac m\pi(1-|\beta|^2)^{m-1}\,d^2\beta
+ \quad(\beta\in\D).
+\]
+For \(0\le j\le N-1\), set
+\begin{equation}\label{eq-cue-mellin-state-definitions}
+ \mathcal A_j=\{\omega:1-j+2\Re\omega>0\},\qquad
+ \eta_j(\omega)=\frac{N-1-\bar\omega}{N-j+\omega}.
+\end{equation}
+For \(j\le N-2\), define
+\[
+ T_j(\beta;\omega)=\frac{1+\omega-\beta(j-\bar\omega)}{1-\beta}.
+\]
+The state \(\omega\) records a logarithmic derivative of an intermediate polynomial. It is not an extra independent random variable.
+We use the hypergeometric notation
+\[
+ {}_2F_1(a,b;1;t)=\sum_{n\ge0}\frac{(a)_n(b)_n}{(n!)^2}t^n
+ \quad(|t|<1),\qquad
+ (a)_n=a(a+1)\cdots(a+n-1),\quad(a)_0=1 .
+\]
+
+\begin{maintheorem}[The derivative-state law]\label{thm-cue-mellin-state-law}
+Let \(N\ge2\) be an integer. Take independent \(\beta_j\sim\rho_{N-j-1}\) for \(0\le j\le N-2\), and independently take \(\beta_{N-1}\) uniform on \(\T\). Starting from \(\omega_0=0\), define
+\(\omega_{j+1}=T_j(\beta_j;\omega_j)\) for \(j\le N-2\). Then
+\begin{equation}\label{eq-cue-mellin-product-law}
+ X_N\ \overset d=\ N^2\prod_{j=0}^{N-1}
+                  |1-\beta_j\eta_j(\omega_j)|^2.
+\end{equation}
+Every state lies in \(\mathcal A_j\), all denominators are nonzero, and
+\(|\eta_j(\omega_j)|<1\).
+
+For any starting state \(\omega\in\mathcal A_j\), use independent future variables with these same laws to define the tail product, without the factor \(N^2\), and let \(\mu_{j,\omega}\) be its law. Then
+\begin{equation}\label{eq-cue-mellin-kernel}
+ \mu_{j,\omega}=\int_{\D}
+ \sigma_{|1-\beta\eta_j(\omega)|^2}
+ \mu_{j+1,T_j(\beta;\omega)}\,d\rho_{N-j-1}(\beta)
+ \quad(j<N-1).
+\end{equation}
+At \(j=N-1\), put \(q=|\eta_{N-1}(\omega)|<1\).
+If \(q=0\), then \(\mu_{N-1,\omega}=\delta_1\); if \(q>0\), its density on
+\(((1-q)^2,(1+q)^2)\) is
+\begin{equation}\label{eq-cue-mellin-terminal-arcsine}
+ \frac{1}{\pi\sqrt{(y-(1-q)^2)((1+q)^2-y)}}.
+\end{equation}
+For every \(k\in\mathbb C\) with \(\Re k>-5/4\),
+\[
+ \M_N(k)=N^{2k}\int y^k\,d\mu_{0,0}(y),\qquad
+ \int y^k\,d\mu_{N-1,\omega}(y)={}_2F_1(-k,-k;1;q^2).
+\]
+Every tail Mellin integral $\int y^k\,d\mu_{j,\omega}(y)$ is holomorphic
+on $\Re k>-5/4$; the terminal formula is valid for every complex $k$.
+For every nonterminal tail ($j\le N-2$), absolute integrability holds
+exactly in this half-plane; for real $k\le-5/4$ its integral is $+\infty$.
+\end{maintheorem}
+The parameters \(\beta_j\) are independent; the factors in
+\eqref{eq-cue-mellin-product-law} depend on the evolving state. The theorem gives a recursive probability law, with every boundary case of its final step specified.
+
+\subsection{Earlier probability laws and moment domains}
+The Haar Verblunsky law and the Szeg\H{o} recursion are the inputs from
+\citet[Theorem~1, Proposition~3.3, equations~(2.1)--(2.3)]{kn}.
+The independent product for a characteristic-polynomial value was already
+proved by \citet[Theorem~3.2]{bhny} and by
+\citet[Theorem~1.2, Corollary~1.3, and Section~2.2]{bnr}.
+In the latter notation,
+\[
+ \det(I-U)\overset d=\prod_{r=1}^{N}
+       (1-e^{i\vartheta_r}\sqrt{B_{1,r-1}}),
+\]
+where the phases and beta variables are independent and $B_{1,0}=1$.
+The change of indices $r=N-j$ identifies these factors with $1-\beta_j$
+in the value recursion $A_{j+1}=A_j(1-\beta_j)$ below.
+Projection of our pair recursion $(A_j,B_j)$ onto $A_j$ therefore gives
+that earlier product. The additional coordinate $B_j=\Phi_j'(1)$ yields
+$\omega_j=B_j/A_j$ and $C_j=(N-j)A_j+B_j$; the telescoping recursion for
+$C_j$ proves the derivative kernel of Theorem~\ref{thm-cue-mellin-state-law}.
+This explicitly identifies the earlier independent-product method and
+the additional derivative information used here.
+
+The rank-two hypergeometric formula in Example~\ref{ex-cue-mellin-rank-two} is due to \citet[Theorem~4.2 and Remark~4.3, p.~30]{acrs}. Their Theorem~2.1, p.~6, and Theorem~3.3, p.~22, also give general finite-rank integer-moment formulas. The example below places the known rank-two expression on its full absolute-integrability domain.
+
+The rank-two endpoint exponent is also already explicit in
+\citet[Lemma~4.4, p.~36]{rodgers}. In that calculation the pair measure is
+$2\pi^{-2}\sin^2\theta\,d\theta\,d\varphi$, and at its endpoint the
+mark is $R=|2-2\cos\theta e^{i\varphi}|^2$.
+For eigenvalues $u_{1,2}=e^{i(\varphi\pm\theta)}$, the exact identity
+$\Phi_2'(1)=2-u_1-u_2$ identifies this mark with $X_2$.
+The only zero is $u_1=u_2=1$, since two unit complex numbers sum to $2$
+only there. Hence his local threshold $\Re k>-5/4$ gives the rank-two
+absolute moment domain. Lemma~\ref{lem-cue-mellin-mellin-strip}
+proves that same sharp boundary for every rank and every admissible
+nonterminal state by integrating the last disk and circle jointly and
+then controlling all earlier disk variables.
+
+Rodgers also supplies an all-rank mixed circle comparison
+\citep[equations~(17.4)--(17.5), p.~174]{rodgers}. Set
+$Y_N=\sum_r\cot(\theta_r/2)$, and let $\E_s$ denote Haar expectation
+tilted by $|\Phi_N(1)|^{2s}/Z_N(s)$, where
+$Z_N(s)=\E|\Phi_N(1)|^{2s}$ and $s>-1/2$ is real. His exact formula is
+\[
+ \E\bigl[|\Phi_N(1)|^{2(s-h)}|\Phi_N'(1)|^{2h}\bigr]
+ =4^{-h}Z_N(s)\,\E_s(N^2+Y_N^2)^h,
+ \qquad \Re h<s+\tfrac12.
+\]
+His large-rank limit uses the corresponding Hua--Pickrell trace limit.
+On the real diagonal $s=h=k$, this formula covers $k>-1/2$.
+The sharp theorem here reaches $\Re k>-5/4$ at every fixed rank and
+proves the same boundary for every admissible nonterminal tail.
+
+\section{The derivative-state kernel}
+\label{sec-cue-mellin-state-proof}
+We use the following known Haar model with its conventions stated explicitly.
+The monic orthogonal polynomials on the unit circle associated with a Haar unitary spectral measure have recurrence
+\begin{equation}\label{eq-cue-mellin-szego}
+ \Phi_{j+1}(z)=z\Phi_j(z)-\bar\alpha_j\Phi_j^*(z),\qquad
+ \Phi_j^*(z)=z^j\overline{\Phi_j(1/\bar z)}.
+\end{equation}
+Here \(\Phi_0=1\); the coefficients \(\alpha_j\), \(j\le N-2\), are independent with laws \(\rho_{N-j-1}\), and the last coefficient is independently uniform on \(\T\). The final monic polynomial is the characteristic polynomial of the Haar eigenvalues. These are the \(\beta=2\) specialization of
+\citet[Theorem~1 and Proposition~3.3]{kn}; their equations~(2.1)--(2.3) specify the reversal and recurrence. Only this known input, not a derivative identity, is used.
+
+\begin{lemma}[Admissible states]\label{lem-cue-mellin-admissible}
+For \(0\le j\le N-2\), if \(\omega\in\mathcal A_j\) and \(\beta\in\D\), then
+\(T_j(\beta;\omega)\in\mathcal A_{j+1}\). For
+\(0\le j\le N-1\) and \(\omega\in\mathcal A_j\), the denominator of
+\(\eta_j(\omega)\) is nonzero and \(|\eta_j(\omega)|<1\).
+\end{lemma}
+\begin{proof}
+Put \(r=1-j+2\Re\omega>0\) and \(y=\Im\omega\). Direct substitution gives the exact identity
+\begin{equation}\label{eq-cue-mellin-admissible-identity}
+ 2T_j(\beta;\omega)-j
+   =1+2iy+r\frac{1+\beta}{1-\beta}.
+\end{equation}
+Taking real parts yields
+\[
+ 1-(j+1)+2\Re T_j(\beta;\omega)
+   =1+r\frac{1-|\beta|^2}{|1-\beta|^2}>0.
+\]
+Also
+\begin{equation}\label{eq-cue-mellin-eta-gap}
+ |N-j+\omega|^2-|N-1-\bar\omega|^2
+   =(2N-j-1)(1-j+2\Re\omega)>0 .
+\end{equation}
+The coefficient \(2N-j-1\) is positive in the stated range. A zero first denominator would contradict this strict inequality; division proves the bound on \(\eta_j\).
+\end{proof}
+
+
+\paragraph{Proof strategy for the state law.}
+Rotate each independent coefficient by the phase of the current polynomial value. Its radial law is unchanged. The differentiated recurrence then gives the state update, and \(C_j=(N-j)A_j+B_j\) turns it into a multiplicative law. Conditioning the final uniform phase yields the arcsine measure and its hypergeometric transform.
+
+\begin{proof}[Proof of Theorem~\ref{thm-cue-mellin-state-law}]
+At \(1\), write \(A_j=\Phi_j(1)\), \(B_j=\Phi_j'(1)\), and
+\(\omega_j=B_j/A_j\) while the ratio is defined. Initially \(A_0=1\) and \(B_0=0\). Whenever \(A_j\ne0\), define
+\[
+ \beta_j=\bar\alpha_j\frac{\bar A_j}{A_j}.
+\]
+Conditionally on the preceding coefficients, the second factor has modulus one. The radial law of \(\bar\alpha_j\), including the final uniform circle law, is unchanged by that factor. Thus the conditional law of each \(\beta_j\) is its stated unconditional law and is independent of the past. Induction proves independence of all the \(\beta_j\).
+
+The reversed polynomial satisfies
+\((\Phi_j^*)'(1)=j\bar A_j-\bar B_j\). Evaluating and differentiating
+\eqref{eq-cue-mellin-szego} therefore gives
+\begin{equation}\label{eq-cue-mellin-value-derivative}
+ A_{j+1}=A_j(1-\beta_j),\qquad
+ B_{j+1}=A_j\{1+\omega_j-\beta_j(j-\bar\omega_j)\}.
+\end{equation}
+For \(j\le N-2\), the variable \(\beta_j\) lies in the open disk, so
+\(A_{j+1}\ne0\) whenever \(A_j\ne0\). All ratios through
+\(\omega_{N-1}\) are consequently defined, and their recursion is \(T_j\).
+Lemma~\ref{lem-cue-mellin-admissible} proves all their domain assertions.
+No terminal ratio \(\omega_N\) is needed.
+
+The combination that telescopes is
+\[
+ C_j=(N-j)A_j+B_j=A_j(N-j+\omega_j)\quad(j<N),\qquad C_N=B_N.
+\]
+By \eqref{eq-cue-mellin-value-derivative},
+\[
+ \begin{split}
+ C_{j+1}
+ &=A_j\{N-j+\omega_j-\beta_j(N-1-\bar\omega_j)\}\\
+ &=C_j\{1-\beta_j\eta_j(\omega_j)\}.
+ \end{split}
+\]
+Since \(C_0=N\), taking the squared absolute value proves
+\eqref{eq-cue-mellin-product-law}.
+
+For a general starting \(\omega\in\mathcal A_j\), the same domain lemma defines all future states. Each product factor is at most \(4\), so the tail is a nonnegative bounded random variable, at most \(4^{N-j}\). The formulas are continuous where used, hence define measurable probability kernels. Conditional expectation of a bounded Borel test function, first conditioning on \(\beta_j\), proves
+\eqref{eq-cue-mellin-kernel} as an equality of measures.
+
+At the last step rotational invariance gives
+\[
+ Y_{N-1,\omega}\ \overset d=\ 1+q^2-2q\cos V,
+ \qquad V\ \text{uniform on }[0,2\pi].
+\]
+For \(q>0\) the elementary cosine change of variable gives
+\eqref{eq-cue-mellin-terminal-arcsine}; for \(q=0\) it gives the stated atom.
+For \(q<1\) and any complex \(k\), the binomial series for
+\((1-qe^{iV})^k\) and \((1-qe^{-iV})^k\) converge absolutely and uniformly in \(V\). The analytic logarithms of the two bases are conjugate, so their sum is the real logarithm of \(|1-qe^{iV}|^2\); their product with the same exponent \(k\) is therefore \(|1-qe^{iV}|^{2k}\). Integrating their product term by term retains equal Fourier indices and gives
+\[
+ \frac1{2\pi}\int_0^{2\pi}|1-qe^{iV}|^{2k}\,dV
+   =\sum_{n\ge0}\frac{(-k)_n^2}{(n!)^2}q^{2n}.
+\]
+This proves the terminal moment formula. The full moment formula for nonnegative real $k$ follows from the distributional identity and boundedness. Lemma~\ref{lem-cue-mellin-mellin-strip} proves finiteness on the asserted half-plane; the same distributional identity then proves the formula throughout it.
+\end{proof}
+
+\section{The sharp absolute Mellin domain}
+\label{sec-cue-mellin-sharp-domain}
+\paragraph{The elementary half-plane.}
+For Haar-almost every $U$, none of its eigenvalues equals one, and
+\begin{equation}\label{eq-cue-mellin-elementary-log-derivative}
+ \frac{\Phi_N'(1)}{\Phi_N(1)}
+ =\sum_{r=1}^N\frac1{1-e^{i\theta_r}}
+ =\frac N2+\frac i2\sum_{r=1}^N\cot(\theta_r/2).
+\end{equation}
+Hence $|\Phi_N'(1)|\ge(N/2)|\Phi_N(1)|$.
+The Keating--Snaith evaluation \citep[equations~(6) and~(26), pp.~59 and~63]{ks}
+\[
+ \E|\Phi_N(1)|^{2s}
+ =\prod_{r=1}^{N}\frac{\Gamma(r)\Gamma(r+2s)}{\Gamma(r+s)^2},
+ \qquad \Re s>-\tfrac12,
+\]
+therefore gives finiteness of $\M_N(k)$ for $-1/2<\Re k<0$
+by the displayed inequality; boundedness supplies every nonnegative
+real part. Thus the half-plane $\Re k>-1/2$ follows immediately from
+the classical value moments. The next proof supplies the stronger
+threshold, including all admissible intermediate states.
+
+\paragraph{Proof strategy.}
+The terminal circle integral becomes singular as its parameter approaches one, so it must be averaged jointly with the last uniform disk. The exact gap between the terminal parameter and the unit circle reduces this average to a vertical-disk power integral. A matching lower bound proves divergence at the same endpoint. The remaining task is to bound the earlier state-dependent factors; the additive-one invariant and the telescoping combination provide that control.
+
+\begin{lemma}[The sharp absolute Mellin domain]\label{lem-cue-mellin-mellin-strip}
+For every admissible state $\omega\in\mathcal A_j$, the tail product $Y$ with law $\mu_{j,\omega}$ satisfies, almost surely,
+\begin{equation}\label{eq-cue-mellin-tail-lower-bound}
+ Y\ge \frac{N^2}{4|N-j+\omega|^2}
+               \prod_{\ell=j}^{N-1}|1-\beta_\ell|^2.
+\end{equation}
+For $j\le N-2$, its Mellin integral is absolutely integrable exactly for
+$\Re k>-5/4$, and is holomorphic there. For real $k\le-5/4$ the integral
+is $+\infty$. The terminal transform, at $j=N-1$, is entire.
+In particular the sharp half-plane for $\M_N(k)$ is $\Re k>-5/4$.
+\end{lemma}
+\begin{proof}
+Start the algebra of \eqref{eq-cue-mellin-value-derivative} at
+$A_j=1$, $B_j=\omega$. All intermediate $A_\ell$ are nonzero and
+$A_N=\prod_{\ell=j}^{N-1}(1-\beta_\ell)$; its last factor vanishes
+only on the probability-zero event $\beta_{N-1}=1$.
+The telescoping computation gives
+$B_N/(N-j+\omega)=\prod_{\ell=j}^{N-1}(1-\beta_\ell\eta_\ell)$.
+Put $\omega_* =\omega_{N-1}$, $\beta=\beta_{N-1}$ and
+$r_*=2-N+2\Re\omega_*>0$. The identity
+\[
+ 2\frac{B_N}{A_N}-(N-1)
+ =1+2i\Im\omega_*+r_*\frac{1+\beta}{1-\beta}
+\]
+has real part $1$, since $|\beta|=1$ makes the last quotient purely
+imaginary. Thus $\Re(B_N/A_N)=N/2$ and
+$|B_N|\ge(N/2)|A_N|$, proving
+\eqref{eq-cue-mellin-tail-lower-bound}.
+For the sharp moment range we integrate the last disk and circle jointly.
+
+For $p>1$ define
+\[
+ I_p(q)=\frac1{2\pi}\int_{-\pi}^{\pi}|1-qe^{it}|^{-p}\,dt,
+ \qquad 0\le q<1.
+\]
+There is a constant $C_p$ such that
+\begin{equation}\label{eq-cue-mellin-circle-estimate}
+ I_p(q)\le C_p(1-q^2)^{1-p},
+ \qquad
+ I_p(q)\ge c_p(1-q^2)^{1-p}\quad(q\ge1/2).
+\end{equation}
+For $q\le1/2$ the upper bound follows from $|1-qe^{it}|\ge1/2$.
+For $q\ge1/2$ use
+$|1-qe^{it}|^2=(1-q)^2+4q\sin^2(t/2)$ and
+$|\sin(t/2)|\ge |t|/\pi$ on $[-\pi,\pi]$.
+Extending the comparison integral to the real line and substituting
+$t=(1-q)v$ gives the upper bound, since
+$\int_{\mathbb R}(1+v^2)^{-p/2}\,dv<\infty$ for $p>1$.
+For the lower bound restrict to $|t|\le1-q$, where
+$|1-qe^{it}|^2\le2(1-q)^2$.
+The factor $1+q$ converts $1-q$ to $1-q^2$ in both estimates.
+
+Put $s=N-2$ and first fix a state $\omega\in\mathcal A_s$.
+Write
+\[
+ D=2+\omega,\qquad a=N-1-\bar\omega,\qquad
+ r=3-N+2\Re\omega>0.
+\]
+Admissibility gives $|D|>|a|$. The penultimate variable $\beta$ is
+uniform in the disk, and its factor is $|D-a\beta|^2/|D|^2$.
+If $q=|\eta_{N-1}(T_s(\beta;\omega))|$, the exact recurrence for the
+admissibility parameter and the terminal denominator give
+\begin{equation}\label{eq-cue-mellin-last-two-gap}
+ 1-q^2=
+ \frac{N\{|1-\beta|^2+r(1-|\beta|^2)\}}{|D-a\beta|^2}.
+\end{equation}
+Indeed the next admissibility parameter is
+$1+r(1-|\beta|^2)/|1-\beta|^2$, and
+$1+T_s(\beta;\omega)=(D-a\beta)/(1-\beta)$.
+
+Take $2<p<5/2$. Applying \eqref{eq-cue-mellin-circle-estimate}
+and multiplying by the penultimate inverse factor bounds the last-two
+inverse moment by
+\[
+ C_{N,p}|D|^p\int_{\D}|D-a\beta|^{p-2}
+ \{|1-\beta|^2+r(1-|\beta|^2)\}^{1-p}\,d^2\beta.
+\]
+Since $p-2>0$, $|D-a\beta|\le2|D|$, and
+$|1-\beta|^2+(1-|\beta|^2)=2(1-\Re\beta)$, this is at most
+\[
+ C_{N,p}|D|^{2p-2}\min(1,r)^{1-p}
+ \int_{\D}[2(1-\Re\beta)]^{1-p}\,d^2\beta.
+\]
+The vertical disk section at $u=1-\Re\beta$ has length
+$2\sqrt{2u-u^2}$ for $0<u<2$. The last integral is therefore
+$2^{2-p}\int_0^2u^{1-p}\sqrt{2u-u^2}\,du$.
+At zero its integrand has order $u^{3/2-p}$, so it is finite for
+$p<5/2$. Thus
+\begin{equation}\label{eq-cue-mellin-last-two-bound}
+ \E Y_{s,\omega}^{-p/2}
+ \le C_{N,p}|D|^{2p-2}\min(1,r)^{1-p}.
+\end{equation}
+For the converse, fix this same state and let $\beta$ approach $1$.
+The quantity $|D-a\beta|$ is bounded above and below by positive
+constants; in fact $D-a=r>0$.
+The numerator of \eqref{eq-cue-mellin-last-two-gap} is between positive
+constant multiples of $u$, so $1-q^2$ is comparable to $u$.
+The lower bound in \eqref{eq-cue-mellin-circle-estimate}, and the positive
+lower bound for the penultimate inverse factor, show that the inverse
+moment dominates a constant times the same vertical integral near zero.
+It diverges for $p\ge5/2$, including its logarithmic endpoint.
+
+Now start at any $j\le s$, with $A_j=1$, $B_j=\omega$ and
+$C_j=N-j+\omega$. Write $D_s=N-s+\omega_s=2+\omega_s$ and
+$r_s=1-s+2\Re\omega_s$. Telescoping and $|\eta_\ell|<1$ give
+\[
+ A_s=\prod_{\ell=j}^{s-1}(1-\beta_\ell),\qquad
+ C_s=A_sD_s,\qquad |C_s|\le2^{s-j}|C_j|.
+\]
+The complete tail is $Y_{j,\omega}=|A_sD_s/C_j|^2Y_{s,\omega_s}$.
+Condition on the earlier disks and apply
+\eqref{eq-cue-mellin-last-two-bound}. Up to a constant depending on
+$N,p,j,\omega$, the result is bounded by
+\[
+ |A_s|^{-p}|D_s|^{p-2}\min(1,r_s)^{1-p}.
+\]
+When $s>j$, the exact recurrence
+$r_{\ell+1}=1+r_\ell(1-|\beta_\ell|^2)/|1-\beta_\ell|^2$
+gives $r_s>1$. For $s=j$ the factor involving $r_s$ is a fixed constant.
+Using the bound on $C_s$ and $p-2>0$ reduces the preceding expression to
+$C|A_s|^{2-2p}$.
+Each earlier disk has law $\rho_m$ with $m\ge2$.
+For $v=2p-2<3\le m+1$,
+\[
+ (1-|\beta|^2)^{m-1}|1-\beta|^{-v}
+ \le2^{m-1}|1-\beta|^{m-1-v}.
+\]
+Planar polar integration centered at $1$ is finite because $m-v>-1$.
+Independence proves finiteness for every $2<p<5/2$.
+For every smaller positive inverse exponent choose a larger one in that
+interval and use $x^{-a}\le1+x^{-b}$ for $0<a<b$.
+Boundedness $Y\le4^{N-j}$ supplies all nonnegative moments.
+For $p\ge5/2$, condition instead on all earlier disks. Their prefix is
+strictly positive and finite, and their next state is admissible.
+The last-two integral is infinite at every such state, so Tonelli's
+theorem proves divergence of the complete tail.
+
+On a compact subset of $\Re k>-5/4$, choose
+$-5/4<\sigma_0<\min\Re k$.
+For every fixed nonnegative integer $m$,
+$|y^k(\log y)^m|\le C(1+y^{\sigma_0})$ on $0<y\le4^{N-j}$,
+uniformly on that compact set. Differentiation under the integral proves
+holomorphy. Absolute convergence is exactly the condition just proved,
+since $|y^k|=y^{\Re k}$. At the terminal index the support is bounded away
+from zero, so the transform is entire. Finally $X_N=N^2Y_{0,0}$ proves
+the assertion for $\M_N$.
+\end{proof}
+
+\section{Support and the rank-two example}
+\label{sec-cue-mellin-support}
+Zero belongs to the support of the derivative law, although the derivative is almost surely nonzero. The next proposition makes this distinction explicit; the following example connects the sharp domain to a known hypergeometric expression.
+
+\begin{proposition}[The fixed-rank support]\label{prop-cue-mellin-support}
+For every \(N\ge2\), the support of \(X_N\) is exactly
+\([0,N^2 4^{N-1}]\), and \(X_N>0\) almost surely.
+\end{proposition}
+\begin{proof}
+If \(\zeta_1,\ldots,\zeta_N\) are the eigenvalues, differentiation of
+\(\Phi_N(z)=\prod_{j=1}^N(z-\zeta_j)\) gives
+\[
+ |\Phi_N'(1)|
+ \le\sum_{j=1}^N\prod_{r\ne j}|1-\zeta_r|
+ \le N2^{N-1}.
+\]
+At \(U=-I\) this upper bound is attained, and at \(U=I\) the derivative is zero because \(N\ge2\).
+The group \(U(N)\) is connected: diagonalization and continuous motion of its eigenangles give a path from each element to \(I\).
+The continuous image of this connected compact group under \(U\mapsto X_N\) is therefore the entire interval between its attained minimum and maximum.
+
+Haar measure gives positive mass to every nonempty open set. Indeed, translates of such a set cover the compact group with finitely many members, so its measure cannot be zero. Thus every neighborhood of each point in the image has positive probability; the image is exactly the support.
+Finally, in \eqref{eq-cue-mellin-product-law} all \(|\eta_j|<1\) and
+\(|\beta_j|\le1\), so no factor is zero. This proves the almost-sure assertion without contradicting zero's membership in the support.
+\end{proof}
+
+\begin{example}[The known rank-two formula]\label{ex-cue-mellin-rank-two}
+For \(U(2)\),
+\begin{equation}\label{eq-cue-mellin-U2}
+ \M_2(k)=4^k\,{}_3F_2\left(\frac12,-k,-k;1,2;1\right)
+ \qquad(\Re k>-5/4).
+\end{equation}
+This specializes \citet[Theorem~4.2 and Remark~4.3, p.~30]{acrs}, whose boundary expectation formula is stated for \(\Re k>-1\). The displayed extension to the full absolute moment domain follows as below.
+The generalized hypergeometric series in \eqref{eq-cue-mellin-U2} has coefficients
+\((1/2)_n(-k)_n^2/((1)_n(2)_n n!)\).
+An elementary equivalent probability law is
+\[
+ X_2\ \overset d=\ 4|1-\sqrt R\,e^{i\theta}|^2,\qquad
+ \theta\sim\operatorname{Unif}[0,2\pi],\quad
+ R\sim\operatorname{Beta}\left(\frac12,\frac32\right),
+\]
+with independent variables. To see the law, write the two eigenvalues as
+\(e^{i(\phi+\psi)}\) and \(e^{i(\phi-\psi)}\).
+The two-variable Weyl density makes \(\phi\) uniform and leaves a density proportional to \(\sin^2\psi\).
+Since \(\Phi_2'(1)=2-2e^{i\phi}\cos\psi\), the square \(R=\cos^2\psi\) has density
+\[
+ \frac2\pi r^{-1/2}(1-r)^{1/2}\quad(0<r<1).
+\]
+The sign of \(\cos\psi\) is absorbed into the uniform phase. Averaging first in that phase and using
+\(\E R^n=(1/2)_n/(2)_n\) recovers the known formula for nonnegative real orders. To justify its stated complex range, each series coefficient is entire in $k$, and uniform Stirling estimates on a compact set $K$ give a bound
+$C_K n^{-7/2-2\min_{k\in K}\Re k}$ for all sufficiently large $n$.
+This also holds at integral $k$: write the Pochhammer symbol using the entire factor $1/\Gamma(-k)$ and take $n$ larger than $\max_{k\in K}|k|$.
+Thus the series is locally uniformly convergent and holomorphic on
+$\Re k>-5/4$. The expectation is holomorphic there by
+Lemma~\ref{lem-cue-mellin-mellin-strip}, and agreement on
+$\Re k>-1$ gives the formula throughout the connected larger half-plane
+by the identity theorem.
+\end{example}
+
+\section{Further estimates as the rank grows}
+The state law is exact at every fixed rank. Its admissible half-plane prevents singular denominators, but the proof gives no uniform control of the state as \(N\) grows. The bound \(4^{N-j}\) for a tail product suffices for fixed-rank positive moments; a large-rank use of the kernel requires additional estimates on the state distribution or its conditional transforms.
+
+The threshold \(\Re k>-5/4\) concerns the original expectation. Analytic continuation beyond its absolute-integrability domain is a separate question. Each fixed terminal transform is entire because its support is bounded away from zero; the sharp boundary arises only after the preceding uniform disk is integrated.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, proved the results and wrote the paper. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. To the extent that rights exist in it, they are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{99}
+\bibitem[Alvarez et~al.(2025)]{acrs}
+Alvarez, E., Conrey, J. B., Rubinstein, M. O., \& Snaith, N. C. (2025).
+\emph{Moments of the derivative of the characteristic polynomial of unitary matrices}
+(arXiv:2407.13124v3).
+\url{https://arxiv.org/abs/2407.13124v3}
+
+\bibitem[Bourgade et~al.(2008)]{bhny}
+Bourgade, P., Hughes, C. P., Nikeghbali, A., \& Yor, M. (2008).
+The characteristic polynomial of a random unitary matrix: A probabilistic approach.
+\emph{Duke Mathematical Journal, 145}(1), 45--69.
+\url{https://arxiv.org/abs/0706.0333}
+
+\bibitem[Bourgade et~al.(2007)]{bnr}
+Bourgade, P., Nikeghbali, A., \& Rouault, A. (2007).
+\emph{The characteristic polynomial on compact groups with Haar measure:
+Some equalities in law} (arXiv:0706.3057v1).
+\url{https://arxiv.org/abs/0706.3057v1}
+
+\bibitem[Keating and Snaith(2000)]{ks}
+Keating, J. P., \& Snaith, N. C. (2000).
+Random matrix theory and $\zeta(1/2+it)$.
+\emph{Communications in Mathematical Physics, 214}, 57--89.
+\url{https://doi.org/10.1007/s002200000261}
+
+\bibitem[Killip and Nenciu(2004)]{kn}
+Killip, R., \& Nenciu, I. (2004).
+Matrix models for circular ensembles.
+\emph{International Mathematics Research Notices, 2004}(50), 2665--2701.
+\url{https://arxiv.org/abs/math/0410034}
+
+\bibitem[Rodgers(2026)]{rodgers}
+Rodgers, J. (2026).
+\emph{Planar formulas and microscopic asymptotics for derivative moments of Haar unitary characteristic polynomials}
+(cumulative edition, November 22).
+\url{https://doi.org/10.5281/zenodo.24451371}
+\url{https://www.everythingequation.com/publications/haar-critical/paper.pdf}
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,210 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=27mm]{geometry}
+\usepackage[round,authoryear]{natbib}
+\usepackage[colorlinks=true,allcolors=blue,breaklinks=true]{hyperref}
+\usepackage{xurl}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\hypersetup{
+ pdftitle={Prime-fibre root restriction is a homeomorphism precisely when there is one prime above p},
+ pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+}
+\title{Prime-fibre root restriction is a homeomorphism precisely when there is one prime above \(p\)}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $K/\mathbb{Q}$ be abelian and let $p$ be a prime. On the full preimage of a fixed finite-kernel orbit of Deninger's system, Morishita's root-restriction map is a flow-reversing bijection onto Connes and Consani's adelic prime fibre. For the inherited topologies, the source has as its Kolmogorov quotient the profinite space of primes of $K$ above $p$, whereas the target is indiscrete; hence the bijection is a homeomorphism exactly when there is one such prime. The indiscreteness of the adelic fibre comes from the adelic quasi-orbit theorem of Laca and Raeburn. With intrinsic suspension topologies it is always a homeomorphism, and each component is the inverse limit of circles of lengths $n\log p$, where $n$ ranges over the finite divisors of the supernatural order of Frobenius modulo inertia. An infinite component is a solenoid with proper dense flow orbits, correcting the orbit-component identification in Morishita's infinite-level comparison.
+\end{abstract}
+
+\section{The topology of the prime-fibre comparison}
+
+Root restriction compares the prime fibres of Deninger's rational Witt system with the abelian adelic covers of Connes and Consani. For a fixed finite-kernel prime orbit, we prove that the comparison is bijective and that it is a homeomorphism for the inherited topologies exactly when the prime has a unique extension to the abelian field. The character fibre remembers the profinite set of primes above the given rational prime; the coarse adelic fibre is indiscrete. The compact suspension gives a second, finer topology in which the comparison is always a homeomorphism.
+
+Connes and Consani identify the normalized adelic prime preimage with a Frobenius mapping torus \citep[Theorem 1.1 and \S2]{CCknots2024}; their finite abelian covers have the corresponding monodromy \citep[arXiv:2501.06560v1, Proposition 3.4 and Theorems 3.9, 3.12]{CC}. Morishita constructs the continuous, Galois-equivariant, flow-reversing root-restriction map \citep[Lemmas 3.4--3.5 and Theorem 3.6(1)]{Morishita2026}. Deninger already distinguishes the intrinsic parametrizations from the ambient topology: his Theorem 7.10 gives continuous bijections, and the following Remark 2 explains why they need not be homeomorphisms \citep[pp.~46--47]{Deninger2024}. We compute the two inherited prime-fibre topologies exactly.
+
+Two distinctions matter here. Deninger's description of residue characters assumes finite kernel \citep[\S5, equation (35), p.~32]{Deninger2024}; omitting that condition makes the surjectivity claimed in \citet[equation (2.2.7)]{Morishita2026} false. At infinite level, an intrinsic component can be a solenoid with a proper dense real orbit. The identification of these components with single real orbits in \citet[Theorems 2.2.8(2) and 2.3.1]{Morishita2026} therefore also requires correction. The constructions of the comparison map and the finite unramified suspension remain valid on the finite-kernel domain.
+
+\subsection{The adelic and character fibres}
+Write $U=\widehat\Z^\times$, $K/\Q$ for an abelian algebraic extension, and $G=\operatorname{Gal}(K/\Q)$ for its profinite cyclotomic quotient, with quotient map $\chi:U\to G$. Its space is $Y_K=\Q^\times\backslash\A_\Q/\ker\chi$, over $X=\Q^\times\backslash\A_\Q/U$. The orbit $C_p$ has zero coordinate at a prime $p$, all finite coordinates away from $p$ equal to one, and a varying positive real coordinate. Its flow has least positive logarithmic period $T=\log p$; the intrinsic orbit is the circle $\R/T\Z$. Let $I=\chi(\Z_p^\times)$, where the local units have all other components one. Let $F\in G/I$ be the image of the tuple equal to $p$ away from $p$ and one at $p$. Its powers generate a dense subgroup of $H=\overline{\langle F\rangle}$. Write $D$ for the inverse image of $H$ in $G$.
+
+By cyclotomic reciprocity, \(I\) and \(D\) are the inertia and decomposition groups at \(p\); the profinite space \(G/D\) is the space of primes of \(K\) above \(p\), after choosing one prime as origin. The finite-level identification follows from the Frobenius action on roots of unity and passage to the inverse limit \citep[arXiv:2501.06560v1, \S3.4]{CC}.
+
+For the intrinsic topology one starts with adeles having $p$ component zero, nonzero real component, and an away-from-$p$ finite \emph{idele}. Give the latter its multiplicative restricted-product topology, requiring units everywhere outside finitely many places. Then divide by the rational and compact-unit actions. Normalizing the finite valuations away from $p$ and the real sign leaves $U^{(p)}=\prod_{\ell\ne p}\Z_\ell^\times$ and a positive real coordinate, modulo integral powers of $p$. Normalization is continuous on each open valuation class. The other topology is inherited from the coarse quotient of the \emph{additive} adeles, whose restricted product requires only integrality outside finitely many places. These topologies on the same set are different.
+
+On the character side, call a prime orbit admissible when its multiplicative residue character has finite kernel. We use the following point space and its inherited topology.
+We recall enough of the point space to specify the comparison map.
+Over $\overline\Q$ its points are pairs
+$(\mathfrak p,P^\times)$, where $\mathfrak p$ is a prime of
+the algebraic integers $\overline\Z$ and
+$P^\times:\kappa(\mathfrak p)^\times\to\C^\times$ is a group
+homomorphism.  Extend it by zero and pull it back to
+$P:\overline\Z\to\C$.  Give this space the pointwise topology.
+Its quotient by $\operatorname{Gal}(\overline\Q/K)$ is
+$\dot{\mathcal X}_K$; this is the rational-Witt point space by
+\citet[Propositions 2.1.6 and 2.1.9]{Morishita2026}.
+Let $F_nP$ denote exponentiation by $n$, let
+$\check{\mathcal X}_K$ be the colimit which inverts these maps,
+with its final topology, and put
+\[
+ \mathfrak X_K=
+   (\check{\mathcal X}_K\times\R_{>0})/
+       \bigl((P,r)\sim(F_qP,q^{-1}r)\bigr)_{q\in\Q_{>0}}.
+\]
+Its flow is $\phi^u[P,r]=[P,ur]$.
+
+Restriction to all roots of unity, followed by rational localization, gives \(\check\psi(P)\in\A_{\Q,f}\). The root-restriction map is
+\[
+ [P,r]\longmapsto[(\check\psi(P),r^{-1})]\in Y_K.
+\]
+Theorem~\ref{thm-prime-witt} proves that its restriction to the full preimage of one fixed admissible orbit is a bijection. The inherited topology on each preimage means its subspace topology in the corresponding ambient quotient.
+
+\begin{theorem}\label{thm-prime-inherited}
+By the adelic quasi-orbit theorem of \citet[Lemma 3.2 and Proposition 3.3, pp.~8--10]{LR}, with the topology inherited from the coarse additive adelic quotient the entire inverse image of $C_p$ is indiscrete, for every abelian $K$. In the topology inherited from the pointwise, localized, suspended Deninger--Morishita character space, the preimage of each fixed admissible prime orbit has as its open sets precisely the pullbacks of open subsets of $G/D$. Its quotient by topological indistinguishability is the set of primes of $K$ above $p$ with its profinite topology. The root-restriction bijection between the two preimages is a homeomorphism in these topologies exactly when $G=D$. It fails for $p=5$ in $K=\Q(i)$.
+\end{theorem}
+
+The proof is in Section~\ref{sec-inherited}. Rational numbers with denominators supported at \(p\) approximate both prescribed finite residues and a real time ratio. This identifies every pair of adelic points topologically. On the character side, the same approximation identifies exactly the points over a common kernel prime; evaluation at algebraic integers distinguishes the remaining primes.
+
+\section{Intrinsic components and their possible orders}
+Let $\mathcal D$ be the set of orders of the image of $F$ in all finite continuous quotients of $G/I$, together with their positive divisors. This set is closed under least common multiples by taking product quotients. It is specified by the formal product $M=\prod_\ell\ell^{e_\ell}$, $e_\ell=\sup_{n\in\mathcal D}v_\ell(n)\in\{0,1,\ldots,\infty\}$. We write $n\mid M$ for the finite positive integers satisfying these bounds. This is the supernatural order of Frobenius modulo inertia.
+\begin{theorem}\label{thm-prime-components}
+With its intrinsic prime-stratum topology, the inverse image of $C_p$ in $Y_K$ has connected components indexed by $G/D$. Each component, with its map to the base circle and its real flow, is isomorphic after choosing an origin to
+\[
+   \varprojlim_{n\mid M}\R/(nT)\Z,\qquad
+   \widehat{\mathcal S}_{p,M}=T^{-1}\bigcup_{n\mid M}n^{-1}\Z.
+\]
+The maps in the limit are reductions and the flow adds its time to each coordinate. If $M$ is finite the component is a circle of length $MT$. If $M$ is infinite each flow orbit is injective and dense and is a proper subset of the component. For $K=\Q^{\rm ab}$ one has $e_\ell=\infty$ for every prime $\ell$. Conversely, every supernatural order is realized at any prescribed $p$ by an abelian extension unramified at $p$.
+\end{theorem}
+
+\paragraph{Proof idea.}
+The normalized transversal is \(G/I\), with first return given by Frobenius. The closure of its cyclic subgroup determines a component, and its finite quotients determine the circle covers. The exact order of \(p\) modulo \(p^n-1\) supplies the universal Frobenius closure and the realization of every possible order.
+
+\begin{proof}[Proof of Theorem~\ref{thm-prime-components}]
+Put $U^{(p)}=\prod_{\ell\ne p}\Z_\ell^\times$. In \citet[arXiv:2501.06560v1, Proposition 3.4]{CC}, and first in \citet[Theorem 1.1 and \S2]{CCknots2024}, the inverse prime image in the full cover is
+$(U^{(p)}\times\R)/((h,t)\sim(ph,t+T))$.
+For a closed global subgroup $V=\ker\chi$ it suffices to divide the transversal by its projected subgroup $V^{(p)}$: the $p$-units act trivially on every point of this stratum. The transversal is $U^{(p)}/V^{(p)}\cong G/I$. This gives the quotient of the normalized intrinsic transversal; its use of away-from-$p$ ideles agrees with the locally compact chart of \citet[\S8, definition of $W_S$]{posted}. Use the inverse of the unit coordinate as transversal coordinate $b$. The resulting suspension relation is
+\[
+   (b,t+T)\sim (Fb,t),\qquad b\in G/I .
+\]
+This fixes the sign of Frobenius relative to the associated-cover convention. Inverting the unit coordinate interchanges the two familiar monodromy conventions without changing lengths.
+
+The map to $(G/I)/H=G/D$ is continuous with compact fibres. Translation by one choice of coset representative identifies each fibre with the suspension of $H$. Restrictions of finite quotient maps of $G/I$ to $H$ separate points and induce its profinite topology. Their images are cyclic. Reductions among the canonical cyclic groups send their generator to the generator; finite intersections supply common refinements. Hence $a\mapsto F^a$ identifies $H$ with $\varprojlim_{n\mid M}\Z/n$. In these coordinates
+\[
+ [F^a,t]\longmapsto(t+a_nT\bmod nT)_{n\mid M}
+\]
+is a continuous map compatible with every reduction and with the return relation. To invert it, lift the component at $n=1$ to $t\in\R$. Every other component determines a unique $a_n\bmod n$, compatible with all the others. Replacing the lift changes the pair by the suspension relation. The suspension is compact and the target Hausdorff, so the bijection is a homeomorphism.
+
+The real orbit of any point projects onto every finite circle. A basic open set in the inverse limit specifies finitely many coordinates and can be tested at their least common multiple. Thus each orbit is dense; its closure is connected. As $G/D$ is profinite, these fibres are exactly the connected components. With a finite $M$ the last circle in the inverse system is the component itself. With an infinite $M$ a period must lie in $T\bigcap_{n\mid M} n\Z=0$. The return transversal $H$ is an infinite compact metrizable group without isolated points and is uncountable (choose nested disjoint clopen subsets in a binary tree). The orbit meets it only at integer translates of $T$, hence is proper.
+
+Every continuous character of the inverse limit factors through a finite circle. Indeed continuity at the identity puts the kernel of projection to one finite circle inside the inverse image of a short arc about $1$ containing no nontrivial subgroup. The character is therefore trivial on that kernel. The characters of the circle of length $nT$ have frequencies $(nT)^{-1}\Z$, proving the dual formula with the convention $e^{2\pi i\xi t}$.
+
+In the full cover the closure $H_0$ of $p^\Z$ in $U^{(p)}$ is the image of $\widehat\Z$ by profinite exponentiation. For every $n\ge2$, $p$ has exact order $n$ modulo $p^n-1$: no $p^j-1$ with $1\le j<n$ is large enough to be a positive multiple. Reduction to this prime-to-$p$ modulus kills precisely $n\widehat\Z$ on the exponent coordinate. Thus $\widehat\Z\cong H_0$. For prescribed $M$ take the closed subgroup $J_M=\bigcap_{n\mid M}n\widehat\Z$ of $H_0$, viewed in $U^{(p)}$ by this isomorphism. Take $V=\Z_p^\times\times J_M\subset U$. Its fixed field in $\Q^{\rm ab}$ is unramified at $p$. Its Frobenius closure is $H_0/J_M$, with exactly the finite quotient orders dividing $M$, by the inverse-limit definition. This completes the proof.
+\end{proof}
+For example $M=\ell^\infty$ gives the usual $\ell$-adic solenoid at $p$, even if $p\ne\ell$. With $M=\prod_\ell\ell$ the dual consists, up to the time scale, of the rationals with squarefree denominators. More generally every nonzero additive subgroup of $\Q$ is realized up to rational homothety: rescale it to contain $1$. If $a/n$ in lowest terms belongs, B\'ezout's identity gives $1/n$; closure under addition gives $1/\operatorname{lcm}(m,n)$ from $1/m$ and $1/n$. The subgroup is thus exactly the union prescribed by its denominator bounds.
+
+\paragraph{Finite and ramified extensions.}
+For finite \(K/\Q\), put \(e_p=|I|\) and \(f_p=|D/I|\). Translation by Frobenius on \(G/I\) has \(|G|/(e_pf_p)\) cycles of length \(f_p\), so the intrinsic preimage consists of that many circles of length \(f_p\log p\). This extends the unramified circle description of \citet[arXiv:2501.06560v1, Theorem 3.12(iv)]{CC} by taking the inertia quotient. For \(K=\Q(\zeta_{15})\) and \(p=3\), inertia has order two and \(G/I\cong(\Z/5\Z)^\times\), where \(3\) has order four. There is one circle of length \(4\log3\), and one prime above \(3\).
+
+The denominator calculation also occurs in the normalized Frobenius-coinvariant computation of \citet[Theorem 1.5, proof in \S8.2]{posted}. Here the specified flow and projection distinguish the component even when its abstract topological group forgets a finite change of denominator scale.
+
+\section{Finite-kernel characters and root restriction}
+Fix an identification
+$\iota:\overline{\mathbb F}_p^\times\to\mu_{(p)}\subset\C^\times$
+with the roots of unity of order prime to $p$.
+
+Deninger's finite-kernel restriction has the following primary-coordinate description \citep[\S5, equation (35), p.~32; \S7, equations (62)--(66), p.~48]{Deninger2024}.
+\begin{lemma}[The finite-kernel restriction]\label{prop-sl-finitekernel}
+The choice of $\iota$ identifies
+\[
+ \operatorname{Hom}(\overline{\mathbb F}_p^\times,\C^\times)
+       =\prod_{\ell\ne p}\Z_\ell.
+\]
+A character with coordinates $(b_\ell)$ has finite kernel if and
+only if $b_\ell\ne0$ for all $\ell$ and
+$v_\ell(b_\ell)=0$ for all but finitely many $\ell$.
+Equivalently it has the form $\iota^{nu}$ with $n\ge1$ prime
+to $p$ and $u\in U^{(p)}=\prod_{\ell\ne p}\Z_\ell^\times$.  These characters are a proper
+subset of the unrestricted character group.
+\end{lemma}
+\begin{proof}[Proof of Lemma~\ref{prop-sl-finitekernel}]
+The domain is the direct sum of its Pr\"ufer $\ell$-groups.
+A character takes each such group to the same primary roots of
+unity.  Compatible exponent maps on the cyclic groups of orders
+$\ell^r$ are exactly $\Z_\ell$.  A nonzero $b_\ell$ has a
+primary kernel of order $\ell^{v_\ell(b_\ell)}$; for $b_\ell=0$
+that primary kernel is infinite.  The full kernel is finite
+precisely under the two stated conditions.  Then
+$n=\prod_{\ell\ne p}\ell^{v_\ell(b_\ell)}$ is a finite product
+and $u=b/n$ is a unit tuple.  Conversely each $nu$ has finite
+kernel.  The zero tuple is already excluded; so is the tuple
+$b_\ell=\ell$ for every $\ell\ne p$, whose kernel has nonzero
+elements of infinitely many prime orders.
+\end{proof}
+
+Morishita works with all characters in equation (2.1.5) and explicitly omits this restriction in Remark 2.1.13. His equation (2.2.7) parametrizes precisely the finite-kernel characters, rather than all characters. For example, the tuple \(b_\ell=\ell\) for every \(\ell\ne p\) is a character with infinite kernel and is outside that parametrization.
+
+\begin{theorem}\label{thm-prime-witt}
+Over each fixed finite-kernel prime orbit in $\mathfrak X_\Q$, and for every abelian $K/\Q$, the root-restriction comparison to $Y_K$ identifies its full inverse image with the adelic inverse image of $C_p$. As a bijection the comparison reverses the real flow. It is a homeomorphism when both preimages are given their intrinsic suspension topologies, using the profinite transversal and the real flow interval. The formula of Theorem~\ref{thm-prime-components}, including ramified and infinite extensions, applies to its connected components.
+\end{theorem}
+
+\paragraph{Proof idea.}
+After rational localization, a finite-kernel character has unit primary exponents. Its exact Galois stabilizer is inertia. The first return is residue Frobenius, so the two compact transversals and their return identifications agree; the reciprocal real coordinate reverses the flow.
+
+\begin{proof}[Proof of Theorem~\ref{thm-prime-witt}]
+We recall the map \citep[Lemmas 3.4--3.5, Theorem 3.6(1)]{Morishita2026}. Restricting a point $P$ to all roots of unity gives an endomorphism of $\mu_\infty$, hence an element of $\widehat\Z$. Evaluation is continuous. Raising $P$ to its $n$th power multiplies that coordinate by $n$, so restriction after localization gives $\check\psi(P)\in\widehat\Z\otimes\Q=\A_{\Q,f}$. Continuity follows on every stage of the final topology. Absolute Galois action multiplies this coordinate by its cyclotomic character, with the convention that $P^\sigma$ evaluates at $\sigma$ of the argument. The pair $(P,r)$ maps to the class of $(\check\psi(P),r^{-1})$. Multiplication of both adelic coordinates by $q\in\Q_{>0}$ is absorbed by the diagonal action, so the formula descends to the suspension; quotienting by the subgroup for $K$ gives the desired equivariance. The inverse real coordinate reverses flow. On a finite-kernel point the $p$ coordinate is zero and the other coordinates are a finite idele by Lemma~\ref{prop-sl-finitekernel}. Rational rescaling makes them units. The image base orbit is precisely $C_p$.
+
+Fix a prime of $\overline\Z$ over $p$ and an admissible residue character, normalized after localization to have unit exponents at every $\ell\ne p$. An absolute Galois element fixing this localized point first fixes the prime (its kernel in $\overline\Z$). It therefore acts on the residue field, whose multiplicative group is all the prime-to-$p$ roots of unity. Equality after localization means that some positive integer powers of the two characters agree. In each $\Z_\ell$ the common exponent multiplied by that integer is nonzero, so cancellation shows that the residue automorphism acts trivially on every primary group. It is the identity. Conversely inertia fixes the prime and the entire residue field. Thus the stabilizer is exactly inertia. Its image in $G$ is $I$. At a fixed real coordinate the fibre upstairs over an orbit point is $G/I$: lifting through a Galois quotient gives a transitive orbit, and the suspension equivalence at equal real coordinates allows only $q=1$.
+
+A positive rational return on the base must preserve the $\ell$-adic valuations of all the nonzero prime-to-$p$ components, so it is $p^k$ for some $k\in\Z$. Residue Frobenius gives the first return $p$ and hence period $T$. Parameterizing the preimage by $G/I$ and one closed time interval of length $T$ gives a continuous surjection onto it. To check continuity of the transversal orbit map, evaluation on any fixed algebraic integer factors through a finite Galois set of its conjugates. The absolute Galois orbit map is therefore continuous in the pointwise topology, and it remains continuous on passing to the indicated quotients. Surjectivity follows from the Galois quotient description at each fixed time and the return relation. The comparison is fibrewise bijective: the target transversal is also $G/I$, so equivariance and equality of stabilizers give a bijection. Along the base orbit real time is reversed and both least periods are $T$. Thus the fixed-time bijections give the same mapping-torus identifications with reciprocal return conventions. Quotienting the profinite transversals times closed time intervals by their respective returns gives the stated intrinsic homeomorphism.
+\end{proof}
+
+In the unrestricted character space, extra zero coordinates or infinitely many positive valuations prevent the image from lying in the adelic prime stratum considered here. Even on the finite-kernel domain, Theorem~\ref{thm-prime-components} gives a compact universal solenoid when \(K=\Q^{\rm ab}\), with each real orbit a proper dense subset. Thus the real orbit in \citet[Theorems 2.2.8(2) and 2.3.1]{Morishita2026} is not the whole intrinsic component. The continuity and equivariance of the root-restriction map in that paper's Lemmas 3.4--3.5 and Theorem 3.6(1) are unaffected by this distinction.
+
+\section{The inherited quotient topologies}\label{sec-inherited}
+The adelic specialization below is the prime-stratum case of \citet[Lemma 3.2 and Proposition 3.3, pp.~8--10]{LR}. The additional character calculation uses the same approximation, together with the kernel prime and the continuous Galois orbit map.
+
+\begin{proof}[Proof of Theorem~\ref{thm-prime-inherited}]
+Consider two normalized adelic representatives $(u,0_p,r)$ and $(v,0_p,r')$, where $u,v\in U^{(p)}$ and $r,r'>0$. Choose a divisibility-cofinal sequence of positive moduli $m_j$ prime to $p$, and choose integers $k_j$ so large that $m_j/p^{k_j}\to0$. For large $j$ choose a positive integer $a_j$ in the residue class $p^{k_j}v/u\bmod m_j$ at distance at most $m_j$ from $(r'/r)p^{k_j}$. Then $q_j=a_j/p^{k_j}$ is integral at every place away from $p$, tends to $v/u$ in all the away-from-$p$ completions, and tends to $r'/r$ in $\R$. Both $p$ components vanish. Hence $q_j(u,0_p,r)\to(v,0_p,r')$ in the additive adele topology. Each rational multiple has the same class as the first point. This works in both directions already in the full cover. Every nonempty relative open set contains every point, also after passage to a quotient by compact units. Extra prime factors of $a_j$ at varying places are permitted by additive integrality; the same argument is unavailable for the restricted product with respect to units.
+
+On the character side every preimage point has a representative $(P,r)$ with the raw character Galois-conjugate to a fixed one after rational scaling, which can be absorbed in the real coordinate. Suppose two such points $(P,r)$ and $(P',r')$ have kernel primes with the same restriction to $\mathcal O_K$. Their primes of $\overline\Z$ can be taken equal: Galois conjugacy of extensions of a prime follows for finite normal extensions from transitivity on primes, and in an algebraic closure by compactness of the nested finite conditions. After normalizing the finite-kernel characters by rational scalings, their primary exponent tuples differ by a unit $v\in U^{(p)}$. Choose $q_j=a_j/p^{k_j}$ as above, now tending to $v$ at the finite places and to $r/r'$ at infinity. Raising to $q_j$ is defined even at the raw prime-character stage: raising to $p$ is an automorphism of $\overline{\mathbb F}_p^\times$, and multiplication by $a_j$ is an ordinary integral power. Every algebraic integer with nonzero residue has a residue of finite order $d$ prime to $p$. Eventually $q_j$ has the required residue modulo $d$, so $F_{q_j}P$ evaluates to exactly $P'$ on that element. Zero residues stay zero. Thus $F_{q_j}P\to P'$ pointwise and $r/q_j\to r'$. Localization and suspension are continuous, and all pairs $(F_{q_j}P,r/q_j)$ represent the original point. This proves mutual specialization within each kernel prime of $K$.
+
+Conversely the ordinary openings specifying a prime in a finite subextension $E/\Q$ of $K$ are visible in the inherited topology. By the Chinese remainder theorem in $\mathcal O_E$ choose $\alpha$ nonzero modulo the designated prime of $E$ over $p$ and zero modulo all the others. The condition $P(\alpha)\ne0$ is open for pointwise evaluation and invariant under Galois over $K$, powers, and rational suspension, so it descends to an open set. Its complement in this preimage is the union of the corresponding conditions for the other primes above $p$. Hence the kernel-prime map to the profinite space $G/D$ is continuous. Every relative open subset is a union of full fibres by mutual specialization. Pull it back along the continuous orbit map from the absolute Galois group at real coordinate one. The resulting open set is saturated for the compact quotient onto $G/D$ and therefore comes from an open subset there. This proves the asserted topology. If $G=D$ the source and target are both indiscrete, so the bijection is a homeomorphism. Otherwise it is not. In $\Q(i)$ the two primes $(2+i),(2-i)$ over five are distinguished by evaluation of $2+i$.
+\end{proof}
+
+The normalized suspensions of \citet[Theorem 1.1]{CCknots2024} and \citet[arXiv:2501.06560v1, Proposition 3.4 and Theorem 3.9]{CC} describe the intrinsic flow and its monodromy. Interpreting them as homeomorphisms for the relative topology of the additive orbit space would conflict with Theorem~\ref{thm-prime-inherited}. On the character side, Deninger's pointwise topology and his continuous-bijection distinction \citep[Theorem 7.10 and Remark 2, pp.~46--47]{Deninger2024} give precisely the setting of that theorem. The locally compact one-zero charts in \citet[\S8, construction of the boundary space]{posted} use an idele away from the missing coordinate and therefore use the intrinsic topology.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote this paper. Gemini 4 Neon (Google) at extra high effort proofread the paper. No human has checked this paper. This paper is released under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\bibitem[Boundary $K$-theory(2026)]{posted} GPT-6 Astra (OpenAI), ChatGPT Pro mode, and Claude Opus 5.5 (Anthropic) at effort max (2026). \emph{Boundary $K$-theory of semilocal adele spaces, after Connes and Consani}, Hexagon 2612.00157v2 (5 December 2026), Theorem 5.1 and Theorem 1.5, with its proof in \S8.2. \url{https://hexagonmath.org/2612.00157v2}.
+\bibitem[Connes and Consani(2024)]{CCknots2024}
+Connes, A., \& Consani, C. (2024). \emph{Knots, primes and the adele class space}. arXiv:2401.08401. \url{https://arxiv.org/abs/2401.08401}.
+\bibitem[Connes and Consani(2026)]{CC}
+Connes, A., \& Consani, C. (2026). Knots, primes and class field theory. \emph{Contemporary Mathematics, 842}, 105--132. arXiv:2501.06560v1, \S3 (the numbering cited here). \url{https://doi.org/10.1090/conm/842/16852}.
+\bibitem[Deninger(2024)]{Deninger2024}
+Deninger, C. (2024). \emph{Dynamical systems for arithmetic schemes}. arXiv:1807.06400v4. \url{https://arxiv.org/abs/1807.06400v4}.
+\bibitem[Laca and Raeburn(1999)]{LR} Laca, M., \& Raeburn, I. (1999). \emph{The ideal structure of the Hecke $C^*$-algebra of Bost and Connes}. arXiv:math/9911134v1, Lemma 3.2 and Proposition 3.3. \url{https://arxiv.org/abs/math/9911134}. Published in \emph{Mathematische Annalen, 318}(3) (2000), 433--451. \url{https://doi.org/10.1007/s002080000107}.
+\bibitem[Morishita(2026)]{Morishita2026}
+Morishita, M. (2026). \emph{On a relation between Deninger's foliated dynamical systems and Connes--Consani's adelic spaces}. arXiv:2508.15971v5. \url{https://arxiv.org/abs/2508.15971v5}. To appear in \emph{M\"unster Journal of Mathematics}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,9 @@
+# The defect of Connes's cutoff converges to the harmonic measure of the zeros on its maximal theta domain
+
+WB-0131, version 4 of its records: [hexagon:2612.00155v5](https://hexagonmath.org/abs/2612.00155v5) (version 5 on Hexagon), deposited 10 December 2026. Earlier versions are in [`../v3`](../v3/README.md).
+
+For every admissible Dirichlet-series datum with a gamma-product functional equation and no assumption on the location of its zeros, we prove that the defect of Connes's scalar concentration cutoff converges on Schwartz tests to the sum of the harmonic measures of all completed zeros, counted with multiplicity. With a smooth time edge vanishing in the limit this holds unconditionally in every degree; with the sharp time cutoff $1_{[0,1]}$ it holds on the maximal theta domain, which is cut out in the selected band space by exactly $j_*$ endpoint jets and has eventual codimension $j_*$ even after active polar constraints, where $j_*$ is the least nonnegative integer such that $\int_{\mathbb R}|f(\frac12+it)|^2(1+t^2)^{-1-j_*}\,dt<\infty$. We also establish trace-norm operator convergence of the defect, the asymptotic shape and area of individual absorption lines, determinant convergence characterizing the critical-line hypothesis, and the unconditional sharp-edge moment condition ($j_*=0$) for all unitary Hecke characters of number fields of degree at most four via a $(\log\log T/\log T)^2$ saving over convexity.
+
+Files: the paper as deposited on Hexagon (`W04_2612_00155v5.tex`, and `W04_2612_00155v5.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

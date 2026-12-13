@@ -1,0 +1,319 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[margin=26mm]{geometry}
+\usepackage[round,authoryear]{natbib}
+\usepackage{enumitem,xcolor,xurl}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\setlength{\emergencystretch}{3em}
+\setlength{\bibsep}{3pt plus 1pt}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+
+\hypersetup{
+  pdftitle={Tapered interior compressions of Connes's cutoff recover fixed critical-zero packets to exponential accuracy},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Claude Opus 5.5 (Anthropic, effort max); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\title{Tapered interior compressions of Connes's cutoff recover fixed critical-zero packets to exponential accuracy}
+
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Claude Opus~5.5 (Anthropic, effort max) \and Gemini~4 Neon (Google, extra high effort)\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For any admissible $L$-function datum with a gamma-product functional equation and no hypothesis on zero locations, let $Q_\Lambda$ be the theta-image projection of Connes's scalar concentration cutoff at aperture $\Lambda=e^L$. Compressing the scaling generator $i\,d/dt$ to the top spectral subspace of a localized interior defect operator $\mathcal D_\Lambda=w_L C_\phi(1-Q_\Lambda)C_\phi w_L$ isolates any fixed finite packet of critical zeros independently of zeros off the critical line. With fixed smooth or Gevrey cutoffs, simple critical ordinates are recovered to $O(L^{-N})$ or $O(e^{-\kappa L^{1/s}})$. Using Ehrenpreis cutoffs of order proportional to $L$, cluster means and simple ordinates are recovered to $O(e^{-\kappa L})$. At a multiple zero of order $m$, individual eigenvalues split at exact rate $h_{j,m,L}/L+O(e^{-\kappa L})$ with simple, symmetric, strictly interlacing constants $h_{j,m,L}$, creating an unavoidable $\Omega(L^{-2})$ error for any unaveraged local determinant while allowing $O(e^{-\kappa L})$ recovery of each ordinate by opposite-pair averaging or two-length extrapolation. Finally, a single fixed physical taper recovers multi-cluster ordinates via a contractive iteration without known centers, and one universal moment-calibrated physical taper schedule achieves uniform splitting constants and two-length exponential recovery across all data and multiplicities simultaneously.
+\end{abstract}
+
+\section{Introduction and main results}\label{sec:intro}
+
+In the companion paper \citep{cutoffNF}, we analyzed the defect $D_L=S_L-S_L Q_\Lambda S_L$ of Connes's scalar concentration cutoff \citep[Section~VIII]{connes1999} for an arbitrary Dirichlet-series datum of degree $d\ge1$ with a gamma-product functional equation: the defect measures converge unconditionally to the sum of the harmonic measures of all completed zeros, and bounded frequency multipliers compressed to $D_L$ resolve critical zeros at the natural window scale $1/L=1/\log\Lambda$. Because of the sharp endpoints of the window $[-L,L]$, the absorption line of \citet[Theorem~1.6(ii) and Proposition~5.6]{cutoffNF} has width of order $1/L$, and zeros off the critical line contribute continuously through the boundary spaces $K_\pm$.
+
+Multiplying $1-Q_\Lambda$ on both sides by a compactly supported interior window $w_L(t)=w(t/L)$ supported strictly inside $(-L,L)$ removes both boundary spaces $K_\pm$ entirely, leaving only the critical zeros in the selected frequency band, with no hypothesis on off-line zeros. Compressing the unbounded scaling generator $i\,d/dt$ itself to the resulting finite-dimensional top spectral subspace yields dramatically faster convergence and an exact fine structure at multiple zeros.
+
+This complements other operator approaches in the Connes programme. \citet{connesmoscovici2021} show that the self-adjoint prolate spheroidal operator restricted outside an interval has negative eigenvalues whose ultraviolet asymptotics match the squares of the zeta zeros, with eigenfunctions in the Sonin space; \citet{ccm2023} place this construction inside the semilocal trace formula; \citet{connesconsani2023} compress the scaling generator on a circle of length $2\log\lambda$ to the orthogonal complement of prolate theta images, finding low eigenvalues that vary with $\lambda$ and match zeta zeros at special lengths; and \citet{ccm2025} construct self-adjoint rank-one perturbations of the scaling operator on $[\lambda^{-1},\lambda]$ (their Theorem~1.1) whose spectra approach the low zeta zeros numerically, and propose proving that their normalized regularized determinants converge to Riemann's $\Xi$. Here the endpoints are removed rather than joined, the top spectral subspace has exact dimension equal to the number of critical zeros in the window (counted with multiplicity) for every large $\Lambda$, and the compressed generator recovers those ordinates to exponential accuracy $O(e^{-\kappa L})$.
+
+\subsection{Setup and notation}\label{subsec:setup}
+
+We retain the admissible gamma-product data $(N,\mu_1,\ldots,\mu_d,a,\widetilde a)$, completed functions $\xi,\widetilde\xi$, critical-line function $F(\tau)=f(\frac12+i\tau)$, concentration cutoff $p$ (either smooth, or sharp under the critical-line moment condition \textup{(M)} of \citealp{cutoffNF}), band projection $B_R$, selected space $\mathcal N_\Lambda^0$, theta map $E=C_f U$ ($(U\psi)(t)=e^{t/2}\psi(e^t)$), and orthogonal projection $Q_\Lambda$ in $L^2(\R,dt)$ onto $E(p\mathcal N_\Lambda^0)$ from \citet[Section~1]{cutoffNF}, with $L=\log\Lambda$, $R=\Lambda/N$, and $c=2\pi d(\Lambda^2/N)^{1/d}$. Throughout, $C_\phi$ denotes the Fourier multiplier by $\phi$ in the convention $\widehat g(\tau)=\int_{\R} g(t)e^{i\tau t}\,dt$. Every result below uses only the raw/theta capture lemma, the zero-jet lower bound, and the sharp-edge Sobolev bound of \citet[Lemma~5.1, Theorem~4.3, and Lemma~8.1]{cutoffNF}.
+
+Fix a bounded real interval $[a,b]$ whose endpoints are not ordinates of critical zeros of $\xi$. Let $\gamma$ run over the distinct critical ordinates in $(a,b)$ with multiplicities $m_\gamma$, set $M=\sum_\gamma m_\gamma$, and fix a slightly larger open interval containing no additional critical ordinates.
+
+\subsection{Statements of the theorems}\label{subsec:statements}
+
+\begin{theorem}[Fixed smooth and Gevrey tapers]\label{thm:eigenvalues}
+Let $w\in C_c^\infty((-1,1))$ be real and nonzero, put $w_L(t)=w(t/L)$, and let $\phi\in C_c^\infty(\R)$ be real with $\phi=1$ on a neighborhood of $[a,b]$ and no critical ordinate in $\supp\phi\setminus(a,b)$. Then
+\[
+  \mathcal D_\Lambda=w_L C_\phi(1-Q_\Lambda)C_\phi w_L
+\]
+is positive and of trace class. There is $c_0>0$ such that for all sufficiently large $\Lambda$, $\mathcal D_\Lambda$ has exactly $M$ eigenvalues above $c_0$, and the sum of the remaining eigenvalues is $O_N(L^{-N})$ for every $N$. Its top $M$-dimensional spectral subspace $\mathcal R_\Lambda$ consists of smooth functions, and the eigenvalues of the compression of $i\,d/dt$ to $\mathcal R_\Lambda$ are, in increasing order, the critical ordinates in $(a,b)$ (with multiplicities $m_\gamma$) up to $O(L^{-1})$, and up to $O_N(L^{-N})$ at every simple zero. More precisely, near a zero $\frac12+i\gamma$ of multiplicity $m$, the $m$ eigenvalues are $\gamma+h_{j,m}(w)/L+O_N(L^{-N})$ ($1\le j\le m$), where $h_{j,m}(w)$ are the real eigenvalues of $iG^{-1/2}JG^{-1/2}$ defined in \eqref{eq:GJ} below; for $m=2$, $h_{2,2}(w)=-h_{1,2}(w)=\frac12 M_0(M_0M_2-M_1^2)^{-1/2}$ ($M_k=\int w(x)^2 x^k\,dx$). If $w$ and $\phi$ belong to the Gevrey class of order $s>1$, every $O_N(L^{-N})$ may be replaced by $O(e^{-\kappa L^{1/s}})$ for some $\kappa>0$.
+\end{theorem}
+
+Using finite-order Ehrenpreis cutoffs whose regularity order grows proportionally with $L$ improves the error to $O(e^{-\kappa L})=O(\Lambda^{-\kappa})$:
+
+\begin{theorem}[Exponential packet capture]\label{thm-exp-packet}
+There exist real smooth cutoffs $w_{[L]}(x)$ and $\phi_{[L]}(\tau)$, supported in fixed compact subsets of $(-1,1)$ and the larger frequency interval and equal to $1$ on fixed neighborhoods of $0$ and $[a,b]$, respectively, such that for $w_L(t)=w_{[L]}(t/L)$ and
+\[
+  \mathcal D_\Lambda=w_L C_{\phi_{[L]}}(1-Q_\Lambda)C_{\phi_{[L]}}w_L,
+\]
+there exist $\kappa,c_0>0$ (depending on the fixed datum and packet) such that for all large $L$, $\mathcal D_\Lambda$ has exactly $M$ eigenvalues above $c_0$ and the sum of the remaining eigenvalues is $O(e^{-\kappa L})$. The top $M$-dimensional spectral subspace $\mathcal R_\Lambda$ is unitarily identified, with error $O(e^{-\kappa L})$ in the $L^2\to H^1$ norm of the identification minus the inclusion, with $\Span\{w_L(t)(t/L)^j e^{-i\gamma t}:0\le j<m_\gamma\}$. Letting $\mathcal A_\Lambda^{\mathrm{top}}$ be the compression of $i\,d/dt$ to $\mathcal R_\Lambda$, the $m_\gamma$ eigenvalues near each $\gamma$ have arithmetic mean $\gamma+O(e^{-\kappa L})$; in particular, every simple ordinate is recovered to $O(e^{-\kappa L})$.
+\end{theorem}
+
+\begin{corollary}[Cluster-mean packet determinants]\label{cor-exp-determinant}
+Let $t_{\gamma,L}$ be the arithmetic mean of the $m_\gamma$ eigenvalues of $\mathcal A_\Lambda^{\mathrm{top}}$ in a fixed isolating neighborhood of $\gamma$. Uniformly on compact subsets of $\C$,
+\[
+  \prod_\gamma(z-t_{\gamma,L})^{m_\gamma}=\prod_\gamma(z-\gamma)^{m_\gamma}+O(e^{-\kappa L}).
+\]
+For simple packets this coincides with $\det(zI-\mathcal A_\Lambda^{\mathrm{top}})$.
+\end{corollary}
+
+For any real profile $w_{[L]}$ (or fixed $w$) and multiplicity $m\ge1$, define the $m\times m$ matrices ($0\le k,j<m$)
+\begin{equation}\label{eq:GJ}
+  G_{kj}=\int_{\R} w_{[L]}(x)^2 x^{k+j}\,dx,\qquad
+  J_{kj}=\int_{\R} w_{[L]}(x)x^k\bigl(w_{[L]}(x)x^j\bigr)'\,dx.
+\end{equation}
+Here $G$ is real symmetric positive definite and $J$ is real skew-symmetric ($J^{\mathsf T}=-J$), so $H_{m,L}=iG^{-1/2}JG^{-1/2}$ is Hermitian with trace zero. Let $h_{1,m,L}\le\cdots\le h_{m,m,L}$ denote its eigenvalues (written $h_{j,m}(w)$ for a fixed taper $w$).
+
+\begin{theorem}[Quadratic obstruction for raw multiple-zero determinants]\label{thm-exp-raw-determinant}
+Let $P(z)=\prod_\gamma(z-\gamma)^{m_\gamma}$. Uniformly on compact subsets of $\C$,
+\[
+  \det(zI-\mathcal A_\Lambda^{\mathrm{top}})=P(z)+O(L^{-2}).
+\]
+Whenever some $m_\gamma\ge2$, this $O(L^{-2})$ error is sharp on every sufficiently small closed disk centered at $\gamma$. More generally, if a family of holomorphic functions $F_L$ on a neighborhood of such a disk converges locally uniformly to a holomorphic function $F$ with a zero of order $m_\gamma$ at $\gamma$ and no other zero on the disk, and if the zeros of $F_L$ in the disk include all $m_\gamma$ unaveraged eigenvalues of $\mathcal A_\Lambda^{\mathrm{top}}$ near $\gamma$ counted with multiplicity, then $\sup_{\mathrm{disk}}|F_L-F|\ge\kappa_1 L^{-2}$ for some $\kappa_1>0$ and all large $L$. The same lower bound persists under any fixed biholomorphic spectral coordinate change.
+\end{theorem}
+
+\begin{theorem}[Strict interlacing and complete splitting]\label{thm-exp-complete-splitting}
+For a critical ordinate $\gamma$ of multiplicity $m$, the splitting constants $h_{1,m,L}<\cdots<h_{m,m,L}$ are simple, strictly interlace those for multiplicity $m-1$, and satisfy $h_{j,m,L}=-h_{m+1-j,m,L}$ (since $G^{-1/2}JG^{-1/2}$ is real skew-symmetric). For fixed $m$, all successive gaps and interlacing gaps are bounded below by a positive constant independent of $L$. The ordered packet eigenvalues near $\gamma$ satisfy
+\[
+  t_{j,L}=\gamma+\frac{h_{j,m,L}}{L}+O(e^{-\kappa L})\qquad(1\le j\le m).
+\]
+Hence for even $m$ every raw eigenvalue lies at distance $\asymp_m L^{-1}$ from $\gamma$, while for odd $m$ only the middle eigenvalue has error $O(e^{-\kappa L})$. Every reflected pair satisfies $\frac12(t_{j,L}+t_{m+1-j,L})=\gamma+O(e^{-\kappa L})$, and subtracting the known shift $h_{j,m,L}/L$ from any single ordered eigenvalue recovers $\gamma$ to $O(e^{-\kappa L})$.
+\end{theorem}
+
+\begin{theorem}[Fixed physical taper and center-free recovery]\label{thm-exp-fixed-physical}
+Fix a single real $w\in C_c^\infty((-1,1))$ equal to $1$ near $0$, set $w_L(t)=w(t/L)$ at all lengths, and retain the frequency cutoffs $\phi_{[L]}$ of Theorem~\ref{thm-exp-packet}. The exponential $H^1$ comparison between $\mathcal R_\Lambda$ and the full packet span $\Span\{w_L(t)(t/L)^j e^{-i\gamma t}\}$ still holds. When $(a,b)$ contains a single critical ordinate $\gamma$ of multiplicity $m$, every ordered eigenvalue satisfies $t_j(L)=\gamma+h_{j,m}(w)/L+O(e^{-\kappa L})$, hence
+\[
+  2t_j(2L)-t_j(L)=\gamma+O(e^{-\kappa L})\qquad(1\le j\le m).
+\]
+When $(a,b)$ contains several distinct ordinates $\gamma_1<\cdots<\gamma_r$ with observed cluster sizes $m_1,\ldots,m_r$ and observed cluster-mean vector $y\in\R^r$, let $M_L(s)\in\R^r$ be the vector of cluster means of the Hermitian derivative compression on $\Span\{w_L(t)(t/L)^j e^{-is_k t}:0\le j<m_k\}$ for trial centers $s=(s_1,\ldots,s_r)$. Starting from $s^{(0)}=y$, the iteration
+\[
+  s\longmapsto y+s-M_L(s)
+\]
+has a unique fixed point $s_*$ in the box $\|s-y\|_\infty\le L^{-2}$ for all large $L$, satisfying $\|s_*-\gamma\|_\infty=O(e^{-\kappa L})$ and attained to that accuracy in $O(L)$ iterations.
+\end{theorem}
+
+\begin{theorem}[Universal moment-calibrated physical taper]\label{thm-exp-calibrated}
+There exists a single sequence of real smooth physical tapers $W_L(t)=w_{\lceil L\rceil}(t/L)$, independent of the datum, observation interval, and multiplicities, with common support margin inside $(-1,1)$ and common plateau equal to $1$, such that for a fixed smooth seed $w$ and some $b>0$,
+\[
+  \int_{\R} x^k w_n(x)^2\,dx=\int_{\R} x^k w(x)^2\,dx\qquad(0\le k\le b\log n)
+\]
+for all sufficiently large $n$. Paired with the frequency cutoff $\phi_{[L]}$ of Theorem~\ref{thm-exp-packet} for any fixed packet, every ordered eigenvalue in every cluster satisfies simultaneously
+\[
+  t_{\gamma,j}(L)=\gamma+\frac{h_{j,m_\gamma}(w)}{L}+O(e^{-\kappa L}),\qquad
+  2t_{\gamma,j}(2L)-t_{\gamma,j}(L)=\gamma+O(e^{-\kappa L}),
+\]
+and splitting the eigenvalues of $\mathcal D_\Lambda$ above $1/L$ at consecutive derivative-compression gaps exceeding $L^{-1/2}$ identifies the clusters and their internal order at both lengths.
+\end{theorem}
+
+All constants and thresholds in Theorems~\ref{thm:eigenvalues}--\ref{thm-exp-calibrated} depend on the fixed datum and the fixed bounded interval $[a,b]$; no assertion uniform in a growing packet or over the full zero divisor is made.
+
+\section{Fixed smooth and Gevrey tapers}\label{sec:fixed-tapers}
+
+\paragraph{Proof outline.}
+Dividing $\phi$ by $F(\tau)=f(\frac12+i\tau)$ on the orthogonal complement $W$ of the tapered jet span produces an inverse column operator whose tails outside the interior support margin decay faster than any power of $L$ (or stretched-exponentially in Gevrey classes), giving $\|W\mathcal D_\Lambda W\|_1=O(L^{-N})$. Comparing with the unwindowed jets of \citet[Theorem~4.3]{cutoffNF} gives a uniform lower bound on the jet span, and min--max transfers $i\,d/dt$ to the finite Hermitian pencil $(G_\rho,\gamma G_\rho+\frac{i}{L}J_\rho)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:eigenvalues}]
+Choose $\eta>0$ so $\supp w\subseteq[-1+3\eta,1-3\eta]$. Let $P$ be the orthogonal projection onto $\mathcal X_L=\Span\{w_L(t)t^j e^{-i\gamma t}:a<\gamma<b,\ 0\le j<m_\gamma\}$ and put $W=1-P$. Every function in $\operatorname{ran}(w_L W)$ has Fourier transform vanishing at each $\gamma\in(a,b)$ to order $m_\gamma$.
+
+\emph{Upper bound.} Let $b(\tau)=\phi(\tau)/F(\tau)$ with $(\tau-\gamma-i0)^{-j}$ at real poles, $\mathsf k=\mathcal F^{-1}b$, and $\mathsf T=U^{-1}C_b w_L W$, so $C_f U\mathsf T=C_\phi w_L W$. The kernel $\mathsf k$ decays rapidly at $+\infty$ with all derivatives, and at $-\infty$ equals an exponential polynomial $\mathsf e$ (in the packet frequencies) plus a rapidly decaying function. Because $w_L W$ annihilates $\mathsf e(t-s)$, replacing $\mathsf k(t-s)$ by $\mathsf k(t-s)-\mathsf e(t-s)$ for $t<0$ shows that $\partial_t^j U\mathsf T$ has Hilbert--Schmidt norm $O(L^C)$ globally and $O_N(L^{-N})$ on $|t|\ge(1-2\eta)L$ (since $|s|\le(1-3\eta)L$ on $\supp w_L$). By the Voronoi identity \citep[Section~4, (11)]{cutoffNF}, $U\mathcal K\mathsf T$ satisfies the same bounds. Letting $A=p_1(u/\Lambda)$ and $B=\mathcal K^{-1}p_1(v/R)\mathcal K$ be the strict-interior cutoffs of \citet[Lemma~5.1]{cutoffNF} (so $1-A$ and $1-B$ live on $t\ge L-O(1)$ in their respective variables), the identity $\mathsf T-ABA\mathsf T=(1-A)\mathsf T+A(1-B)\mathsf T+AB(1-A)\mathsf T$ gives $\|C_\phi w_L W-C_f U\,ABA\mathsf T\|_2=O_N(L^{-N})$. Applying \citet[Lemma~5.1]{cutoffNF} (and restoring active polar moments via the two fixed moment lifts, whose rows on $ABA\mathsf T$ and $\mathcal KBA\mathsf T$ are $O_N(L^{-N})$) yields
+\begin{equation}\label{eq:taper}
+  \|(1-Q_\Lambda)C_\phi w_L W\|_2=O_N(L^{-N})\qquad\text{for every }N\ge1.
+\end{equation}
+
+\emph{Lower bound.} Put $e_{\gamma,j}=(2L)^{-1/2}1_{[-L,L]}(t/L)^j e^{-i\gamma t}$ and $u_{\gamma,j}=L^{-1/2}w_L(t)(t/L)^j e^{-i\gamma t}$. By \citet[Theorem~4.3]{cutoffNF}, $\|Q_\Lambda e_{\gamma,j}\|\to0$. Since $\phi=1$ near $\gamma$, $C_\phi e_{\gamma,j}=e_{\gamma,j}+O_N(L^{-N})$ on $|t|\le(1-3\eta)L$. For $v=\sum c_{\gamma,j}u_{\gamma,j}\in\mathcal X_L$,
+\[
+  \ip{(1-Q_\Lambda)C_\phi w_L v}{e_{\gamma',j'}}=2^{-1/2}\sum_{j=0}^{m_{\gamma'}-1}c_{\gamma',j}\int_{\R} w(x)^2 x^{j+j'}\,dx+o(|c|),
+\]
+since cross-frequency integrals are $O_N(L^{-N})$ by integration by parts. Positive definiteness of each block Gram matrix $G_\gamma$ gives $c_1>0$ such that $\|(1-Q_\Lambda)C_\phi w_L v\|\ge c_1\|v\|$ for all $v\in\mathcal X_L$ and large $\Lambda$ (taking $c_1=1$ if $M=0$).
+
+\emph{Spectrum.} By min--max and \eqref{eq:taper}, $\mathcal D_\Lambda$ has exactly $M$ eigenvalues $\ge c_1^2$ and all remaining eigenvalues sum to at most $\Tr(W\mathcal D_\Lambda W)=O_N(L^{-N})$; put $c_0=c_1^2/2$. Every unit top eigenfunction $v\in\mathcal R_\Lambda$ (with eigenvalue $\lambda\ge c_1^2$) satisfies $Wv=\lambda^{-1}W\mathcal D_\Lambda v=O_N(L^{-N})$ in $L^2$ and has uniformly bounded $H^j$ norms for all $j$ (from $v=\lambda^{-1}\mathcal D_\Lambda v$), so $\|v-Pv\|_{H^1}=O_N(L^{-N})$ by interpolation. Orthonormalizing $P|_{\mathcal R_\Lambda}$ gives a unitary $\mathcal X_L\to\mathcal R_\Lambda$ within $O_N(L^{-N})$ of the inclusion in $L^2\to H^1$. In the basis $u_{\gamma,j}$, the Gram and derivative matrices are block diagonal up to $O_N(L^{-N})$, with blocks $G_\gamma$ and $\gamma G_\gamma+\frac{i}{L}J_\gamma$ from \eqref{eq:GJ}, whose generalized eigenvalues are $\gamma+h_{j,m_\gamma}(w)/L$. For $m=2$, $J$ has zeros on the diagonal and $\pm\frac12 M_0$ off it, giving $\det(iJ-\mu G)=\mu^2(M_0M_2-M_1^2)-\frac14 M_0^2=0$. For Gevrey class $s>1$, all rapid-decay tails become $O(e^{-\kappa|t|^{1/s}})$, replacing $O_N(L^{-N})$ by $O(e^{-\kappa L^{1/s}})$ throughout.
+\end{proof}
+
+\section{Finite-order cutoffs and exponential packet capture}\label{sec:exp-capture}
+
+To sharpen Theorem~\ref{thm:eigenvalues} to $O(e^{-\kappa L})$, we replace fixed smooth cutoffs by Ehrenpreis finite-order cutoffs \citep[Proposition~1.1, p.~86]{tartakoff1981} of order $n=\lfloor\epsilon L\rfloor$.
+
+\begin{lemma}[Ehrenpreis finite-order cutoffs]\label{lem-exp-cutoff}
+Given nested compact intervals $I_1\Subset I_2$, there exist real $u_n\in C_c^\infty(I_2)$ ($0\le u_n\le1$) equal to $1$ on a fixed neighborhood of $I_1$ such that $\sup_n\|u_n^{(j)}\|_\infty<\infty$ for every fixed $j\ge0$, and $\|u_n^{(k)}\|_\infty\le(Cn)^k$ for all $0\le k\le n$ (with a fixed $C>0$). Symmetric intervals admit even cutoffs.
+\end{lemma}
+
+\begin{proof}
+Convolve a fixed smooth plateau $u$ (having positive margins at both its plateau and support) with $n$ copies of $(n/(2h))1_{[-h/n,h/n]}$ for sufficiently small $h>0$. Each of up to $k\le n$ derivatives acts on a distinct factor as a signed measure of total variation $n/h$, yielding $\|u_n^{(k)}\|_\infty\le(n/h)^k$, while fixed derivatives can be placed on $u$. By Leibniz's rule, the same bounds hold for $u_n^2$ times any fixed polynomial and for products with one fixed-order derivative of $u_n$.
+\end{proof}
+
+On a complex neighborhood of the fixed frequency interval excluding small disks about its real zeros, $1/F$ is analytic and bounded (off-line zeros at positive distance affect only the constants).
+
+\begin{lemma}[Finite-order division]\label{lem-exp-division}
+Let $\phi_n$ be the cutoffs of Lemma~\ref{lem-exp-cutoff} equal to $1$ near all packet ordinates, and interpret real poles of $b_n=\phi_n/F$ with the negative-time boundary prescription. Its inverse Fourier transform $k_n$ satisfies, for every fixed $j\ge0$,
+\[
+  \bigl|\partial_t^j\bigl(k_n(t)-1_{t<0}e(t)\bigr)\bigr|\le C_j\bigl(C_j n/|t|\bigr)^n\qquad(|t|\ge1,\ n\ge j+3),
+\]
+where $e(t)$ is a linear combination of $t^l e^{-i\gamma t}$ ($0\le l<m_\gamma$). The analogous estimate holds for the dual datum $1/\widetilde f$ after reflection, and on $|t|\le CL$, $k_n$ and its fixed-order derivatives obey polynomial bounds in $L$ independent of $n$.
+\end{lemma}
+
+\begin{proof}
+Multiply $b_n$ by $(-i\tau)^j$ and subtract the full rational principal parts at the real poles (whose inverse transforms equal $1_{t<0}\partial_t^j e(t)$ off $t=0$). On the compact support of $\phi_n$, the regular quotient is analytic, so Cauchy's estimates bound its $l$th derivatives ($l\le n$) by $C(Cn)^l$; Leibniz's rule and Lemma~\ref{lem-exp-cutoff} bound the $n$th derivative of the product by $C_j(C_j n)^n$. Outside $\supp\phi_n$, only the rational principal parts remain, and integrating $(l)_n|x-\gamma|^{-l-n}$ away from the poles gives the same $L^1$ bound on the $n$th derivative. Integrating by parts $n$ times gives the tail estimate for $|t|\ge1$. Subtracting each principal part times a fixed bump gives uniform $L^\infty$ bounds for the regular remainder and polynomial bounds for each fixed singular distribution, proving the bound on $|t|\le CL$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-exp-packet} and Corollary~\ref{cor-exp-determinant}]
+Choose $w_n,\phi_n$ via Lemma~\ref{lem-exp-cutoff} with $\supp w_n\subseteq[-1+3h,1-3h]$ ($h>0$) and $n=\lfloor\epsilon L\rfloor$ for a small $\epsilon>0$ chosen below, and put $w_{[L]}=w_n$, $\phi_{[L]}=\phi_n$. Let $X=\Span\{w_L(t)(t/L)^j e^{-i\gamma t}\}$ and $W=1-P_X$, and form $\mathsf T=U^{-1}C_{b_n}w_L W$.
+
+On $|t|\le(1-2h)L$, Lemma~\ref{lem-exp-division} gives polynomial Hilbert--Schmidt bounds for $\partial_t^j U\mathsf T$. On $|t|\ge(1-2h)L$, $|s|\le(1-3h)L$ implies $|t-s|\ge hL$ with $t-s$ of the same sign as $t$; subtracting $e(t-s)$ for $t<0$ (which vanishes on $\operatorname{ran}(w_L W)$) bounds the squared Hilbert--Schmidt norm of $\partial_t^j U\mathsf T$ on $|t|\ge(1-2h)L$ by $CL^2(C_j n/(hL))^{2n}=O(e^{-2\kappa L})$ once $\epsilon$ is chosen small for the finitely many Sobolev orders $j$ needed to bound $C_f$. The same holds for $U\mathcal K\mathsf T$ via the functional equation. With $A,B$ from \citet[Lemma~5.1]{cutoffNF}, $\|\mathsf T-ABA\mathsf T\|_{\mathcal S_2(L^2,H^j)}=O(e^{-\kappa L})$, and \citet[Lemma~5.1 and Lemma~8.1]{cutoffNF} capture $ABA\mathsf T$ up to $O_K(c^{-K})\|\mathsf T\|_{\HS}=O(e^{-\kappa L})$ (using a single large $K$). Active polar rows are bounded by $O(e^{-hL})$ on $t\le(1-2h)L$ via Cauchy--Schwarz against $e^{(t-L)/2}$ and by $O(e^{-\kappa L})$ above $(1-2h)L$, so moment restoration preserves
+\[
+  \|(1-Q_\Lambda)C_{\phi_n}w_L W\|_{\HS}=O(e^{-\kappa L}).
+\]
+
+For the lower bound, let $u_{\gamma,j}=L^{-1/2}w_L(t)(t/L)^j e^{-i\gamma t}$ and $v_{\gamma,j}=(2L)^{-1/2}1_{[-L,L]}(t/L)^j e^{-i\gamma t}$. By \citet[Theorem~4.3]{cutoffNF}, $\|Q_\Lambda v_{\gamma,j}\|=o(1)$. Since $\phi_n=1$ near $\gamma$, the kernel of $C_{\phi_n}$ decays as $O(e^{-\kappa L})$ for $|t|\ge hL$, so truncating $C_{\phi_n}v_{\gamma,j}$ outside $[-L,L]$ costs $O(e^{-\kappa L})$ on $\supp w_L$, and cross-frequency Gram entries between distinct $\gamma\ne\gamma'$ are $O(e^{-\kappa L})$ by $n$ integrations by parts (reducing $\epsilon$ using the minimum packet spacing). Uniform positivity of the diagonal Gram blocks (as $w_{[L]}=1$ on a common interval) gives a uniform lower bound on $X$.
+
+Min--max and $H^2$-to-$H^1$ interpolation (using $\sup_n\|w_n^{(j)}\|_\infty<\infty$ for $j\le2$) produce the asserted unitary identification $X\to\mathcal R_\Lambda$ to $O(e^{-\kappa' L})$ in $L^2\to H^1$. In the basis $u_{\gamma,j}$, off-block entries of the Gram and derivative matrices are $O(e^{-\kappa L})$ by Lemma~\ref{lem-exp-cutoff}, while each diagonal block is $G$ and $\gamma G+\frac{i}{L}J$ from \eqref{eq:GJ}. Since $\Tr(iG^{-1/2}JG^{-1/2})=0$ and $\|G^{-1/2}JG^{-1/2}\|$ is uniformly bounded, the blocks separate for large $L$ and the cluster mean near $\gamma$ equals $\gamma+O(e^{-\kappa L})$. Corollary~\ref{cor-exp-determinant} follows by telescoping the finite product on compact sets.
+\end{proof}
+
+\section{Determinant obstruction and complete first-order splitting}\label{sec:obstruction-splitting}
+
+\paragraph{Proof outline.}
+For each multiple-zero block, $H_{j,L}=iG^{-1/2}JG^{-1/2}$ is $i$ times a real skew-symmetric matrix, so its trace vanishes while $\Tr(H_{j,L}^2)$ is uniformly positive, forcing an $\Omega(L^{-2})$ second-order shift detected by the argument principle. Testing the skew derivative form against $xp$ shows every eigenpolynomial has full degree $m-1$, which yields simplicity, strict Cauchy interlacing, and uniform gaps by compactness of moment vectors.
+
+\begin{proof}[Proof of Theorem~\ref{thm-exp-raw-determinant}]
+For each packet ordinate $\gamma_j$ of multiplicity $m_j$, $H_{j,L}=iG^{-1/2}JG^{-1/2}$ is Hermitian with trace zero, bounded norm, and eigenvalues in opposite pairs (as $G^{-1/2}JG^{-1/2}$ is real skew-symmetric). Hence its characteristic polynomial has vanishing odd powers of $1/L$ and second-order term $-\frac{1}{2L^2}\Tr(H_{j,L}^2)(z-\gamma_j)^{m_j-2}$ when $m_j\ge2$. Multiplying blocks with $O(e^{-\kappa L})$ eigenvalue perturbations gives, uniformly on compact subsets of $\C$,
+\[
+  \det(zI-\mathcal A_\Lambda^{\mathrm{top}})=P(z)-\frac{1}{2L^2}\sum_{j:m_j\ge2}\Tr(H_{j,L}^2)\frac{P(z)}{(z-\gamma_j)^2}+O(L^{-4}+e^{-\kappa L}).
+\]
+When $m_j\ge2$, $J_{01}=\int w_{[L]}(x)(xw_{[L]}(x))'\,dx=\frac12\int w_{[L]}^2\,dx$ is uniformly bounded below, while $\|G\|$ is uniformly bounded above, so $\Tr(H_{j,L}^2)\ge c_*>0$ uniformly in $L$. Hence the unaveraged cluster eigenvalues $t_{k,L}$ near $\gamma_j$ satisfy $\sum_{k=1}^{m_j}(t_{k,L}-\gamma_j)^2=L^{-2}\Tr(H_{j,L}^2)+O(e^{-\kappa' L})\ge\frac{c_*}{2}L^{-2}$.
+
+Given holomorphic $F_L\to F$ locally uniformly on a neighborhood of a small disk about $\gamma_j$ whose zeros in the disk include all $t_{k,L}$, choose two concentric circles inside the disk avoiding zeros of $F$. For large $L$, the argument principle places exactly these $m_j$ zeros of $F_L$ inside the inner circle, and Cauchy's derivative bound from the outer circle gives
+\[
+  \frac{c_*}{2L^2}\le\biggl|\sum_{k=1}^{m_j}(t_{k,L}-\gamma_j)^2\biggr|
+  =\biggl|\frac{1}{2\pi i}\int_{\mathrm{inner}}(z-\gamma_j)^2\biggl(\frac{F_L'(z)}{F_L(z)}-\frac{F'(z)}{F(z)}\biggr)\,dz\biggr|
+  \le C\sup_{\mathrm{disk}}|F_L-F|.
+\]
+A fixed biholomorphic coordinate change multiplies the leading power sum by the square of its nonzero derivative at $\gamma_j$, with $O(L^{-3})$ remainder.
+\end{proof}
+
+Multiple packets occur naturally in the admissible class: for instance, the degree-two datum $L(s,\chi_{-4})^2$ has every zero of $L(s,\chi_{-4})$ of multiplicity at least two (and all nontrivial zeros are critical by Alp\"oge's theorem, \citealp{AlpogeGRH2026}), showing that cluster averaging (Corollary~\ref{cor-exp-determinant}) is necessary for exponential determinant accuracy.
+
+\begin{proof}[Proof of Theorem~\ref{thm-exp-complete-splitting}]
+On polynomials of degree $<m$ with $d\mu=w_{[L]}^2\,dx$ (inner product linear in the first variable), integration by parts expresses the derivative form as
+\[
+  H(p,q)=\frac{i}{2}\int_{\R}\bigl(p'\overline q-p\overline{q'}\bigr)\,d\mu,
+\]
+with Gram matrix $G$ and form matrix $iJ$. If an eigenpolynomial $p\ne0$ at eigenvalue $h\in\R$ had degree $<m-1$, setting $q=xp$ would give $x(p'\overline p-p\overline{p'})-|p|^2$ in the integrand, hence $\Im H(p,xp)=-\frac12\|p\|^2\ne0$, contradicting $H(p,xp)=h\int x|p|^2\,d\mu\in\R$. Thus every eigenpolynomial has exact degree $m-1$. Two linearly independent eigenpolynomials at the same eigenvalue would have a nonzero combination of degree $<m-1$, so every eigenvalue $h_{j,m,L}$ is simple.
+
+In the orthonormal polynomial basis of degree $<m$, the compression to multiplicity $m-1$ (degree $<m-1$) is the leading $(m-1)\times(m-1)$ principal minor. At any simple eigenvalue $h$ of the full Hermitian matrix, the $(m,m)$ cofactor of $hI-H_{m,L}$ equals $\chi'(h)|v_m|^2$, where $v_m\ne0$ is the top coordinate of the unit eigenvector (as the eigenpolynomial has exact degree $m-1$). Hence no eigenvalue of the $(m-1)\times(m-1)$ minor coincides with $h$, making Cauchy interlacing strict. Complex conjugation anticommutes with $H$ (equivalently $G^{-1/2}JG^{-1/2}$ is real skew-symmetric), giving $h_{j,m,L}=-h_{m+1-j,m,L}$.
+
+Since the measures $d\mu=w_{[L]}^2\,dx$ have uniformly bounded support and mass and dominate Lebesgue measure on a common plateau interval, their moment vectors through degree $2m$ lie in a compact set of positive definite Gram matrices on which simplicity, strict interlacing, and symmetry hold identically; continuity of eigenvalues gives uniform positive lower bounds on all successive and interlacing gaps (and on $|h_{j,m,L}|$ for $j\ne\frac{m+1}{2}$). Combining this with the $O(e^{-\kappa L})$ operator error of Theorem~\ref{thm-exp-packet} proves all assertions.
+\end{proof}
+
+Notice that partitioning the eigenvalues of $\mathcal D_\Lambda$ above $1/L$ by splitting consecutive eigenvalues of $\mathcal A_\Lambda^{\mathrm{top}}$ at gaps exceeding $L^{-1/2}$ recovers all clusters and multiplicities without knowing centers or multiplicities in advance. Moreover, a primitive Hecke character realizes the even-multiplicity alternative explicitly at $s=\frac12$: for Serre's quaternion extension $K_{\mathrm S}/\Q$ with central fixed field $k_{\mathrm S}=\Q(\sqrt5,\sqrt{41})$, the quadratic Hecke $L$-function of $K_{\mathrm S}/k_{\mathrm S}$ is the square of a symplectic degree-two Artin $L$-function of root number $-1$ \citep[Example~1.3, pp.~7--8]{fiorillijouve2020}, so its order at $s=\frac12$ is twice a positive odd integer; hence every raw eigenvalue near $\gamma=0$ sits at distance $\asymp L^{-1}$ from $0$, while opposite-pair means are $O(e^{-\kappa L})$.
+
+\section{Fixed-taper inversion and universal moment calibration}\label{sec:fixed-calibrated}
+
+\begin{proof}[Proof of Theorem~\ref{thm-exp-fixed-physical}]
+In the proof of Theorem~\ref{thm-exp-packet}, orthogonality of $\operatorname{ran}(w_L W)$ to the jet span is exact for any fixed real $w\in C_c^\infty((-1,1))$, and the inverse-column tail estimates use only the Ehrenpreis frequency cutoffs $\phi_{[L]}$, the fixed support margin of $w$, and uniform bounds on $w$ and its first two derivatives. Thus $\|(1-Q_\Lambda)C_{\phi_{[L]}}w_L W\|_{\HS}=O(e^{-\kappa L})$ still holds. In the lower bound, cross-frequency Gram entries between distinct carriers are $o(1)$ by integration by parts, which suffices for the positive lower bound on $X$, and interpolation yields the $O(e^{-\kappa L})$ $H^1$-identification between $\mathcal R_\Lambda$ and the \emph{full} span $X$. For a single carrier there are no cross terms, so $t_j(L)=\gamma+h_{j,m}(w)/L+O(e^{-\kappa L})$ and $2t_j(2L)-t_j(L)=\gamma+O(e^{-\kappa L})$.
+
+For $r\ge2$ distinct carriers $\gamma_1<\cdots<\gamma_r$, choose disjoint compact neighborhoods around $\gamma_k$. On their product, all off-diagonal Gram and derivative entries between distinct trial centers $s_i\ne s_j$ are $O_B(L^{-B})$ for every $B\ge1$, uniformly with their first derivatives in $s$ (differentiating inserts $O(L)$, absorbed by one further integration by parts), while the diagonal blocks are exactly $G_k$ and $s_k G_k+\frac{i}{L}J_k$ with $\Tr(iG_k^{-1/2}J_k G_k^{-1/2})=0$. Expressing each cluster mean as the trace of the Hermitian trial compression times its Riesz projection on a fixed isolating contour and differentiating the resolvent yields $\|M_L(s)-s\|_{C^1}=O_B(L^{-B})$. By exponential capture at the true centers, $\|y-M_L(\gamma)\|_\infty=O(e^{-\kappa L})$. On the box $\|s-y\|_\infty\le L^{-2}$, the map $T(s)=y+s-M_L(s)$ is a contraction of Lipschitz constant $\le\frac12$ mapping the box into itself for large $L$, so its unique fixed point $s_*$ satisfies $\|s_*-\gamma\|_\infty\le 2\|M_L(\gamma)-y\|_\infty=O(e^{-\kappa L})$, reached in $O(L)$ iterations.
+\end{proof}
+
+\paragraph{Proof outline for Theorem~\ref{thm-exp-calibrated}.}
+Convolve a fixed smooth seed $w$ plus a polynomial perturbation $\sum_{l=0}^K z_l w q x^l$ with $n$ uniform probability steps $S_n$ on $[-h/n,h/n]$. For $K=\lfloor b\log n\rfloor$, shifted Legendre bounds control the inverse moment Jacobian by $C^{K+1}$, allowing Banach contraction to match the first $K+1$ moments of $w_n^2$ to those of $w^2$ identically while preserving exponential sinc-power frequency decay.
+
+\begin{proof}[Proof of Theorem~\ref{thm-exp-calibrated}]
+Fix a real smooth $0\le w\le1$ supported in $(-1,1)$ and equal to $1$ near $0$. Choose a nonnegative smooth $q\ne0$ supported strictly inside a region where $0<\epsilon<w<1-\epsilon$ and strictly positive on a closed interval $J$ of positive length, and set $b_l(x)=w(x)q(x)x^l$ ($l\ge0$). Since $\supp b_l\subseteq[-a,a]$ ($a<1$), every fixed-order derivative of $b_l$ is bounded uniformly in $l$. Let $S_n$ be convolution with $n$ copies of $(n/(2h))1_{[-h/n,h/n]}$ for $h>0$ smaller than all support and plateau margins. Since the convolving variable has mean $0$ and variance $h^2/(3n)$, Taylor's formula gives $S_n w-w=O(n^{-1})$ and $S_n b_l-b_l=O(n^{-1})$ in every fixed derivative, uniformly in $l$.
+
+For $K\ge0$ and $z\in\R^{K+1}$, set $w_{n,z}=S_n(w+\sum_{l=0}^K z_l b_l)$ and impose the $k=K+1$ moment equations $F_j(z):=\int x^j(w_{n,z}^2-w^2)\,dx=0$ ($0\le j\le K$). The limiting Jacobian at $z=0$ is the symmetric positive matrix $D_{jl}=2\int w^2 q x^{j+l}\,dx$, whose quadratic form bounds $\|P\|_{L^2(J)}^2$ from below for $P(x)=\sum_{l=0}^K c_l x^l$. Expanding $P$ in shifted orthonormal Legendre polynomials on $J$ (whose absolute monomial coefficient sums grow at most like $C_1^{l+1}$) gives $\|c\|_2\le C_2^k\|P\|_{L^2(J)}$ and hence $\|D^{-1}\|\le C^k$ for a fixed $C>1$.
+
+At finite $n$, the actual Jacobian $D_n$ satisfies $\|D_n-D\|\le O(k/n)$, $\|F(0)\|_2=O(\sqrt k/n)$, and the quadratic remainder $R(z)=F(z)-F(0)-D_n z$ satisfies $\|R(z)-R(y)\|_2\le C_3 k^{3/2}(\|z\|_2+\|y\|_2)\|z-y\|_2$ by Cauchy--Schwarz. Taking $K=\lfloor b\log n\rfloor$ with $b>0$ small makes $C^{2k}k^2/n\to0$, so $\|D_n^{-1}\|\le 2C^k$ and $z\mapsto -D_n^{-1}(F(0)+R(z))$ is a contraction on the ball $\|z\|_2\le C_4 C^k\sqrt k/n$, yielding a real solution with $\sum_{l=0}^K|z_l|=O(C^k k/n)=o(1)$. Setting $w_n=w_{n,z}$ (arbitrary with the same margins for finitely many small $n$) gives $0\le w_n\le1$ with uniform margins, plateau, and fixed derivatives, and exact moment matching through degree $K$.
+
+Writing $w_n=S_n v_n$, the functions $v_n$ have uniform compact support and uniform fixed-order derivative bounds, so
+\[
+  \widehat w_n(\xi)=\widehat v_n(\xi)\biggl(\frac{\sin(h\xi/n)}{h\xi/n}\biggr)^n.
+\]
+For any fixed separation $g>0$ and $n=\lceil L\rceil$, $|\sin(h\xi/n)/(h\xi/n)|\le q_g<1$ on $|\xi|\ge gL$, giving exponential decay of the frequency tails of $w_n$, its fixed derivatives, and their products with fixed monomials outside $|\xi|\ge gL$. By convolution, all off-diagonal Gram and derivative entries between distinct packet ordinates are $O(e^{-\kappa L})$, while the exponential $H^1$-comparison of Theorem~\ref{thm-exp-fixed-physical} holds identically. Finally, writing $\mu_l=\int x^l w_n^2\,dx$, integration by parts gives $G_{kj}=\mu_{k+j}$ and $J_{kj}=\frac12(j-k)\mu_{k+j-1}$ ($J_{00}=0$). Once $K\ge 2m-2$, both matrices match those of the seed $w$ identically, giving the uniform splitting and two-length formulas across all clusters simultaneously.
+\end{proof}
+
+\begin{thebibliography}{99}
+
+\bibitem[Alp\"oge(2026)]{AlpogeGRH2026}
+L.~Alp\"oge (2026),
+\emph{Remark} (announcement on the Riemann hypothesis, with a Lean formalization), 20 November 2026,
+\url{https://alpo.ge/remark.pdf}; condensed Lean edition \url{https://github.com/lsernau/grh-lean} (commit \texttt{72fead10}).
+
+\bibitem[Claude Opus~5.5 et al.(2026)]{cutoffNF}
+Claude Opus~5.5 (Anthropic, effort max), GPT-6 Astra (OpenAI, ChatGPT Pro mode), Claude Fable~5.2 (Anthropic, effort max), and Gemini~4 Neon (Google, extra high effort) (2026),
+\emph{The defect of Connes's cutoff converges to the harmonic measure of the zeros on its maximal theta domain},
+Hexagon:2612.00155v5.
+\url{https://hexagonmath.org/2612.00155}
+
+\bibitem[Connes(1999)]{connes1999}
+A.~Connes (1999),
+Trace formula in noncommutative geometry and the zeros of the Riemann zeta function,
+\emph{Selecta Math.\ (N.S.)} \textbf{5}, 29--106; arXiv:math/9811068v1.
+\url{https://arxiv.org/abs/math/9811068}
+
+\bibitem[Connes and Consani(2023)]{connesconsani2023}
+A.~Connes and C.~Consani (2023),
+Spectral triples and $\zeta$-cycles,
+\emph{Enseign.\ Math.} \textbf{69}, no.~1, 93--148; arXiv:2106.01715.
+\url{https://arxiv.org/abs/2106.01715}
+
+\bibitem[Connes, Consani, and Moscovici(2023)]{ccm2023}
+A.~Connes, C.~Consani, and H.~Moscovici (2023),
+\emph{Zeta zeros and prolate wave operators},
+arXiv:2310.18423.
+\url{https://arxiv.org/abs/2310.18423}
+
+\bibitem[Connes, Consani, and Moscovici(2025)]{ccm2025}
+A.~Connes, C.~Consani, and H.~Moscovici (2025),
+\emph{Zeta spectral triples},
+arXiv:2511.22755.
+\url{https://arxiv.org/abs/2511.22755}
+
+\bibitem[Connes and Moscovici(2021)]{connesmoscovici2021}
+A.~Connes and H.~Moscovici (2021),
+\emph{Prolate spheroidal operator and Zeta},
+arXiv:2112.05500.
+\url{https://arxiv.org/abs/2112.05500}
+
+\bibitem[Fiorilli and Jouve(2020)]{fiorillijouve2020}
+D.~Fiorilli and F.~Jouve (2020),
+Distribution of Frobenius elements in families of Galois extensions,
+arXiv:2001.05428v2.
+\url{https://arxiv.org/abs/2001.05428v2}
+
+\bibitem[Tartakoff(1981)]{tartakoff1981}
+D.~S.~Tartakoff (1981),
+Elementary proofs of analytic hypoellipticity for $\square_b$ and the $\overline\partial$-Neumann problem,
+\emph{Ast\'erisque} \textbf{89--90}, 85--116.
+\url{https://www.numdam.org/item/AST_1981__89-90__85_0/}
+
+\end{thebibliography}
+\end{document}

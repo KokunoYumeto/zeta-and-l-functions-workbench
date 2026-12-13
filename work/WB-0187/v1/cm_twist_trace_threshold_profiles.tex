@@ -1,0 +1,1666 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype}
+\usepackage[margin=25mm]{geometry}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\eps}{\varepsilon}\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\symb}[3]{\left(\frac{#1}{#2}\right)_{#3}}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{remark}[theorem]{Remark}
+\newtheorem{definition}[theorem]{Definition}\newtheorem{example}[theorem]{Example}
+\hypersetup{pdftitle={Nonzero threshold profiles for CM twist traces from Rubin-Silverberg and Mitsui-Kai, with a power cutoff using Hu's zero-free theorem},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max; Claude Fable 5.2 (Anthropic) at effort max}}
+\title{Nonzero threshold profiles for CM twist traces from Rubin--Silverberg and Mitsui--Kai, with a power cutoff using Hu's zero-free theorem}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode\\Claude Opus 5.5 (Anthropic) at effort max\\Claude Fable 5.2 (Anthropic) at effort max}
+\date{11 December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Prime-line contributions to the root-number-weighted Frobenius traces of quartic and cubic elliptic-curve twists have a nonzero weak profile at every reduced conductor-scaled threshold. For $y^2=x^3-Dx$ and $x^3+y^3=D$, Rubin--Silverberg's complex-multiplication formulas, reciprocity and the Mitsui--Kai prime-element estimates with a squarefree sieve give explicit inverse-square-root densities. Their sum over primitive power directions defines a distribution whose cumulative weights have infinite variation on every positive interval and whose large-scale mean is a positive Euler product over inert primes. Hu's AI-produced zero-free theorem for unitary Hecke characters realizes this distribution on a disjoint union of directions of norm at most $X^\delta$, with a power-saving error, for some $\delta>0$ and twist scale $X$; the complementary prime sum remains open.
+\end{abstract}
+
+
+\section{Introduction}
+He--Lee--Oliver--Pozdnyakov's conductor-binned trace experiments \cite[Introduction]{HLOP} raise the question of which arithmetic contributions produce the observed profiles. We answer this for explicit sets of split primes in the two fixed complex-multiplication families
+\[
+ E_D:y^2=x^3-Dx,\qquad C_D:x^3+y^3=D,
+\]
+where $D$ is a nonzero integer. At a prime of good reduction put $a_p(E)=p+1-\#E(\F_p)$; $w(E)\in\{\pm1\}$ denotes the global root number. The averages below weight the trace by $w(E)$, vary squarefree twists in a smooth multiplicative interval, and use a smooth window in the ratio of the prime to the conductor. The denominator counts all split primes in that window. Every selected rational prime is counted once.
+
+The first Gaussian and Eisenstein lines give inverse-square-root thresholds at $1/64$ and $1/36$ (Theorems~\ref{thm-murm-linedensity} and \ref{thm-murm-cubicdensity}). Primitive fourth-power and cube directions produce further thresholds, including ones below both values. Their signed line sums define a common type of directional distribution with a positive Euler-product mean (Theorem~\ref{thm-murm-directionmean}). Its cumulative weights have infinite variation on every positive interval, but each reduced threshold has a nonzero weak local profile (Theorem~\ref{thm-murm-directionthreshold}). With Hu's zero-free theorem, a disjoint union of directions of norm at most $X^\delta$ realizes the distribution with a power-saving error (Theorem~\ref{thm-murm-powercutoff}). The complete prime average also includes a complementary set whose contribution is open; root-number weights alone do not identify a rank-conditioned average.
+
+The exact trace identities use Rubin--Silverberg's complex-multiplication formulas \cite[Theorems 5.6--5.7, pp.~13--14]{RS} and classical reciprocity. Along a selected line, reciprocity replaces the twisting parameter by a residue character of a rational unit and a root of unity; this determines the trace sign. The trace identities of Theorems~\ref{thm-murm-quartic}, \ref{thm-murm-cubicfull} and \ref{thm-murm-cubicvertex} first appeared in our research note \cite[Theorems 1 and 2]{WB18}, where Claude Fable 5.2 (Anthropic) at effort max found the quartic identity numerically and Claude Opus 5.5 (Anthropic) at effort max proved them. Mitsui's prime-element theorem and Kai's treatment of regions and ray classes \cite[Theorem 1.2.1 and Sections 3--5]{Kai} then count the small-square-divisor terms of a squarefree sieve. A lattice estimate controls its large divisors. The quadratic norm gives the inverse square root, while signed summation in the line index supplies convergence across directions. Reduced-fraction separation and an Abel integral isolate the weak profile at a threshold. Hu's all-unitary zero-free theorem \cite[Theorem 1.2, p.~2]{Hu} is the additional input for the power cutoff.
+
+The root-number signs are known inputs: Rohrlich's local formula \cite[Proposition 2(v), p.~126]{Rohrlich}, Halberstadt's local root-number tables \cite{Halberstadt} in Rizzo's extended presentation \cite[Section 1.1 and Tables I--III, pp.~3--5]{Rizzo}, and Diao's corrected quartic product \cite[Lemma 2.1, Proposition 2.3 and Remark 2.4, pp.~8--10]{Diao}. The contribution here is the explicit trace-weighted squarefree local calculation and its summation over primitive power directions, including the nonzero weak profiles at every reduced threshold.
+
+The averaging measures distinguish this result from related theorems. Analytic murmuration densities were first proved for holomorphic modular forms in the level aspect by Zubrilina \cite{Zubrilina} and in the weight aspect by Bober--Booker--Lee--Lowry-Duda \cite[Theorem 1.1, p.~2]{BBLL}. Wang averages varying imaginary quadratic fields and their class-group characters \cite[Theorems 1--2]{Wang}; Sawin--Sutherland average integer-indexed coefficients, with and without a small-prime sieve, over elliptic curves ordered by height \cite[Theorem 2 and Proposition 7, pp.~2--3 and 10--11]{SS}. Castillo--de Faveri--Dunn's nonvanishing theorem uses Gaussian twisting parameters \cite[Theorems 1.1--1.2]{CFD}. David--Devin--Fazzari--Waxman study rational quartic twists with odd fourth-power-free parameter through one-level density \cite[Theorems 1.1--1.2 and Section 1.2, pp.~3--6]{DDFW}; their restricted Fourier support treats prime sums below the conductor scale. These conclusions do not identify the selected conductor-scale distributions or the complementary prime sum considered here.
+
+\section{Exact quartic trace lines}\label{sec-murm-quartictraces}
+Put
+\[
+ S(D)=\sgn(-D)\begin{cases}-1&D\equiv1,3,11,13\pmod{16},\\1&\text{otherwise},\end{cases}
+\]
+and, when $D\equiv1\pmod4$, let $\kappa(D)=1$ for $D\equiv1,5\pmod{16}$ and $\kappa(D)=-1$ for $D\equiv9,13\pmod{16}$.
+
+\begin{theorem}[Quartic trace lines]\label{thm-murm-quartic}
+Let $m\geq1$ be an odd integer and $t\geq0$ an integer, and require every prime $p$ below to satisfy $p>2$.
+\begin{enumerate}
+\item If $D\equiv2,3\pmod4$ and $p=m^2D^2+t^2$ is prime, then
+\[
+ a_p(E_D)=S(D)(-1)^{(m-1)/2}\,2m|D|.
+\]
+\item If $D\equiv1\pmod4$, $t$ is odd and $p=(m^2D^2+t^2)/2$ is prime, then
+\[
+ a_p(E_D)=S(D)(-1)^{(m-1)/2}m|D|+
+ \kappa(D)(-1)^{(t-1)/2}t.
+\]
+\item If $D\equiv1\pmod4$ and $p=m^2D^2+t^2$ is prime, then $t$ is even and
+\[
+ a_p(E_D)=S(D)\kappa(D)(-1)^{(m-1)/2+t/2}\,2m|D|.
+\]
+\end{enumerate}
+For the first prime form, if instead $m$ is even, or if $v_2(D)\geq2$, then $a_p(E_D)\in\{2t,-2t\}$. No squarefreeness hypothesis is needed for these trace identities.
+\end{theorem}
+
+\subsection{Reciprocity normalizations}
+This section fixes the normalizations of every residue symbol used in the proofs. A Gaussian integer $\pi=a+bi$ is primary if $b$ is even and $a+b\equiv1\pmod4$. For a Gaussian prime $\pi$ of odd norm, $\symb{z}{\pi}{4}$ is the fourth root of unity congruent to $z^{(N\pi-1)/4}$ modulo $\pi$; extend multiplicatively to composite denominators. A positive rational odd denominator includes every Gaussian prime dividing it, with its multiplicity.
+
+At $p\equiv1\pmod4$, let $p=\pi\bar\pi$ with $\pi$ primary. Rubin--Silverberg's Theorem 5.6 gives
+\begin{equation}\label{eq-murm-qtrace}
+ a_p(E_D)=2\Rea\left(\overline{\symb D\pi4}\,\pi\right).
+\end{equation}
+For $p\equiv3\pmod4$, the trace is zero. The latter assertion also follows by pairing $x$ with $-x$ in the elementary point-counting character sum.
+
+\begin{lemma}\label{lem-murm-rational4}
+If $n>0$ is odd and $r\in\Z$ is prime to $n$, then
+\[
+ \symb rn4=1,\qquad \symb in4=\leg2n,\qquad
+ \symb{1+i}n4=i^{-(n^2-1)/8}.
+\]
+If $n^*=(-1)^{(n-1)/2}n$, then for a primary Gaussian prime $\pi\nmid n$,
+$\symb{n^*}{\pi}{4}=\symb\pi n4$.
+\end{lemma}
+\begin{proof}
+All assertions are multiplicative in $n$. For the last displayed exponent this follows because $(x^2-1)(y^2-1)$ is divisible by $64$ for odd $x,y$.
+First let $n=\ell\equiv3\pmod4$. The residue field is $\F_{\ell^2}$ and conjugation is Frobenius. Therefore $r^{(\ell^2-1)/4}=1$. Also $i^{(\ell^2-1)/4}=(-1)^{(\ell^2-1)/8}=\leg2\ell$. Since $(1+i)^{\ell-1}=-i$ in this field, its fourth-power symbol is $i^{-(\ell+1)/4}$, which equals $i^{-(\ell^2-1)/8}$: the difference of exponents is divisible by $4$ because $(\ell+1)(\ell-3)$ is divisible by $32$.
+
+For $\ell\equiv1\pmod4$, write $\ell=\theta\bar\theta$. Conjugate symbols cancel for a rational numerator. For $i$ their product is $(-1)^{(\ell-1)/4}=\leg2\ell$. For $1+i$, use $1-i=-i(1+i)$ to obtain the product $i^{(\ell-1)/4}$, which again equals $i^{-(\ell^2-1)/8}$ because $(\ell-1)(\ell+3)$ is divisible by $32$.
+Finally apply biquadratic reciprocity to $n^*$ and $\pi$. The possible reciprocity sign is $1$, since $N(n^*)=n^2\equiv1\pmod8$. The version for composite primary denominators follows by multiplicativity from the prime version. The reciprocity law is \cite[Theorem 4.21]{Cox}, also written explicitly in \cite[Section 4.2, equation (4.1), pp.~10--11]{CFD}.
+\end{proof}
+The supplement for a primary $\pi=a+bi$ is
+\begin{equation}\label{eq-murm-supp}
+ \symb2\pi4=i^{ab/2},\qquad
+ \symb{-1}\pi4=(-1)^{(p-1)/4}.
+\end{equation}
+The first is the supplement to quartic reciprocity \cite[equation (4.22) and Theorem 4.23(i), pp.~82--83]{Cox}; the second follows immediately from the definition.
+
+\subsection{The signed trace}
+Quartic reciprocity, in Cox's formulation above, moves the rational twist to the denominator. The remaining character depends on the primary associate and the residues at two. Keeping these two effects separate gives the signed trace in every stated parity class.
+
+Put $D=s2^en$, where $s=\pm1$ and $n>0$ is odd. Lemma~\ref{lem-murm-rational4} gives
+\begin{equation}\label{eq-murm-chi4}
+ \symb D\pi4=(-1)^{\frac{p-1}{4}([s<0]+\frac{n-1}{2})}
+ i^{eab/2}\symb\pi n4.
+\end{equation}
+Here $[s<0]$ is $1$ if $s<0$ and $0$ otherwise. If $p=m^2D^2+t^2>2$ is prime, then $\gcd(t,mD)=1$ and $p\nmid2D$. Thus the symbols are defined. The inequality $p>2$ is indispensable: $D=-1,m=t=1$ would otherwise be allowed in the first case.
+
+Let $A=m|D|$. If $A$ is odd, the real part of a primary prime over $p=A^2+t^2$ is $a=\pm A$, the imaginary part is $b=\pm t$, and
+\[
+ \symb\pi n4=\symb in4=\leg2n.
+\]
+If $A$ is even, the real part is $a=\pm t$, the imaginary part is $b=\pm A$, and the same symbol is $1$.
+
+Suppose first $D\equiv3\pmod4$. Equation~\eqref{eq-murm-chi4} is real and equals $(-1)^{t/2}\leg2n$. Primarity gives
+$a=(-1)^{(A-1)/2+t/2}A$. Equation~\eqref{eq-murm-qtrace} becomes
+\[
+ a_p=2A(-1)^{(m-1)/2}\leg{-2}{|D|}.
+\]
+For $D\equiv3\pmod4$, direct use of the quadratic supplements gives $\leg{-2}{|D|}=S(D)$. If instead $D\equiv1\pmod4$, the first factor of \eqref{eq-murm-chi4} is $1$, so the extra factor $(-1)^{t/2}$ remains. In that case $\leg{-2}{|D|}=S(D)\kappa(D)$, proving parts (1) for odd $D$ and (3).
+
+For $D\equiv2\pmod4$, write $A=2mn$. Now $a\equiv3\pmod4$, $b=\beta A$ with $\beta=\pm1$, and $ab/2$ is odd. Substitution in \eqref{eq-murm-chi4}, followed by taking the real part in \eqref{eq-murm-qtrace}, gives
+\[
+ a_p=2A(-1)^{[s<0]+(n-1)/2+(a-1)/2+(m-1)/2+(n-1)/2}
+ =-s(-1)^{(m-1)/2}2A.
+\]
+Since $S(D)=-s$ in this case, part (1) follows.
+
+For part (2), set $u=(A+t)/2$, $v=(t-A)/2$, and $\pi_0=u+vi$. Then $(1+i)\pi_0=A+ti$. If $u$ is odd, its primary associate is $\pi=(-1)^{(t-1)/2}\pi_0$; if $u$ is even, it is $\pi=i(-1)^{(A-1)/2}\pi_0$. Put $k=(n^2-1)/8$. Lemma~\ref{lem-murm-rational4} shows
+$\symb{\pi_0}n4=i^{3k}$. If $\pi=\epsilon\pi_0$, the coefficient $\overline{\symb D\pi4}\epsilon$ is therefore
+\[
+ \begin{cases}(-1)^{(t-1)/2}i^{-3k},&u\text{ odd},\\
+ (-1)^{(A-1)/2}i^{1-k},&u\text{ even}.\end{cases}
+\]
+Multiplying by $u+vi$ and taking twice the real part produces $\sigma A+\tau t$. The following four-row calculation covers both parities of $u$:
+\[
+\begin{array}{c|r|r}
+k\bmod4&\sigma(-1)^{(A-1)/2}&\tau(-1)^{(t-1)/2}\\\hline
+0&1&1\\1&1&-1\\2&-1&-1\\3&-1&1
+\end{array}
+\]
+Since $D\equiv1\pmod4$, replacing $n$ by $D$ with its sign in this table gives $\sigma=S(D)(-1)^{(m-1)/2}$ and $\tau=\kappa(D)(-1)^{(t-1)/2}$. This proves (2).
+
+If $m$ is even, or $v_2(D)\geq2$, the character in \eqref{eq-murm-chi4} is real and the odd coordinate is $\pm t$. Indeed $4\mid A$ in the even-$D$ cases; for $e=2$ the factor $\symb2\pi4^2=\leg2p$ is $1$, and for $e\geq3$ the factor $i^{ab/2}$ is $1$ because $8\mid b$. When $m$ is even and $e\leq1$, the exponent $eab/2$ is even. Equation~\eqref{eq-murm-qtrace} then gives $a_p=\pm2t$. This completes the proof of Theorem~\ref{thm-murm-quartic}.
+
+For example, $13=3^2+2^2$ gives $a_{13}(E_3)=6$. Its affine points over $\F_{13}$ are
+\[
+ (0,0),\quad(4,0),\quad(9,0),\quad(6,\pm4),\quad(7,\pm6);
+\]
+the point at infinity makes eight.
+
+\section{Local root numbers and conductors}\label{sec-murm-roots}
+
+\begin{theorem}[Root numbers]\label{thm-murm-root}
+If $D$ is fourth-power free and $v_2(D)\leq1$, then
+\[
+ w(E_D)=S(D)\prod_{\substack{\ell\text{ odd prime}\\v_\ell(D)=2}}
+ \leg{-1}{\ell}.
+\]
+For squarefree $D>0$ prime to $3$,
+\[
+ w(C_D)=\begin{cases}+1&D\equiv1,2,5\pmod9,\\-1&D\equiv4,7,8\pmod9.\end{cases}
+\]
+In particular, $w(E_D)=S(D)$ for squarefree $D$; square factors cannot be ignored in the general quartic formula.
+\end{theorem}
+
+The distinction between a trace sign and a global root number is controlled by primes whose exponent in $D$ is two. For $F_\alpha:y^2=x^3+\alpha x$, reduce $v_2(\alpha)$ modulo four and write $\alpha=2^eu$ with $u$ odd. The correct $2$-adic table is
+\begin{equation}\label{eq-murm-w2}
+\begin{array}{c|l}
+e&\text{residues for which }W_2(F_\alpha)=-1\\\hline
+0&u\equiv1,5,9,11,13,15\pmod{16}\\
+1&u\equiv1,3\pmod8\\
+2&u\equiv1,3,5,7,11,15\pmod{16}\\
+3&u\equiv5,7\pmod8
+\end{array}
+\end{equation}
+All other entries are $+1$. Diao corrected the valuation-three row of \cite[Lemma 4.7, p.~672]{VA} and the global formula in Proposition 4.8 there. The specialization above is \cite[Lemma 2.1, Proposition 2.3 and Remark 2.4]{Diao}.
+
+\begin{proposition}[Diao's corrected product]\label{prop-murm-sourcecorrection}
+For fourth-power-free $\alpha$, the corrected product formula is
+\begin{equation}\label{eq-murm-rootfull}
+ w(F_\alpha)=-W_2(F_\alpha)
+ \prod_{\substack{\ell\text{ odd}\\v_\ell(\alpha)\text{ odd}}}\leg{-2}\ell
+ \prod_{\substack{\ell\text{ odd}\\v_\ell(\alpha)=2}}\leg{-1}\ell.
+\end{equation}
+\end{proposition}
+\begin{proof}
+For $\ell\geq5$ this is Rohrlich's same proposition, since $v_\ell(\Delta)=3v_\ell(\alpha)$. At $3$, valuations $v_3(\alpha)=1,2,3$ give triples $(2,\infty,3)$, $(3,\infty,6)$, $(4,\infty,9)$ and signs $+1,-1,+1$ in \cite[Table II, p.~4]{Rizzo}, the III, $I_0^*$ and III$^*$ cases in that extended presentation of Halberstadt's table \cite{Halberstadt}. This agrees with \eqref{eq-murm-rootfull}, because $\leg{-2}3=1$ and $\leg{-1}3=-1$.
+
+\end{proof}
+Set $\alpha=-D$ and $n=|D|/2^{v_2(D)}$. The factors with odd valuation equal $\leg{-2}n$, since even exponents disappear from the Jacobi symbol. Inspection of rows $0,1$ of \eqref{eq-murm-w2} shows
+$-W_2(F_{-D})\leg{-2}n=S(D)$. This proves the quartic part of Theorem~\ref{thm-murm-root}.
+
+For $C_D$, the isogenous integral model $y^2+Dy=x^3$ used below has $c_4=0$, $c_6=-216D^2$ and $\Delta=-27D^4$. At $3$, the triple is $(\infty,3,3)$ and $c'_6\equiv D^2\pmod9$. The II/III branches of Halberstadt's table \cite{Halberstadt}, in \cite[Table II, p.~4]{Rizzo}, give $W_3=-1$ exactly when $D^2\equiv1\pmod9$. If $2\mid D$, the $2$-adic triple is $(\infty,5,4)$ with $c'_6\equiv1\pmod4$, and the IV row in the extended presentation \cite[Table III, p.~5]{Rizzo} gives $W_2=-1$; odd $D$ gives good reduction at $2$. Every prime $\ell\geq5$ dividing $D$ contributes $\leg{-3}\ell$, by Rohrlich's formula. Their product, including $2$, is $\leg D3$. Hence $w(C_D)=-W_3\leg D3$, as asserted. Halberstadt's historical qualification \cite{Halberstadt} that finitely many auxiliary curves be modular is discharged by the modularity theorem \cite[Theorem A, p.~843]{BCDT}. The conductor calculation follows.
+
+\begin{proposition}[Conductors of the squarefree families]\label{prop-murm-conductors}
+For nonzero squarefree $D$,
+\[
+ N(E_D)=\begin{cases}32D^2&D\equiv1\pmod4,\\64D^2&D\equiv2,3\pmod4.\end{cases}
+\]
+For positive squarefree $D$ prime to $3$,
+\[
+ N(C_D)=\begin{cases}9D^2&D\equiv\pm2\pmod9,\\27D^2&\text{otherwise}.\end{cases}
+\]
+\end{proposition}
+\paragraph{Proof idea.} Tate's algorithm is used only through its first three additive-reduction exits. The issue is the small prime in each family: the explicit translations below identify which exit applies and hence the exact conductor used to scale the density.
+\begin{proof}
+We use the first branches of Tate's algorithm \cite{TateAlg} in the explicit form of \cite[Section 3.2, pp.~65--68, steps 23--27]{Cremona}. After translating the singular point to the origin, put $n=v_\ell(\Delta)$. If $v_\ell(a_6)<2$, the type is II and the conductor exponent is $n$. If this test fails but $v_\ell(b_8)<3$, the type is III and the exponent is $n-1$. If both fail but $v_\ell(b_6)<3$, the type is IV and the exponent is $n-2$. These exits also certify minimality.
+
+For $E_D$, $\Delta=64D^3$. At an odd prime dividing squarefree $D$, no initial translation is needed and $b_8=-D^2$ has valuation $2$. The type is III, with exponent $3-1=2$, including at $3$. At $2$, if $D$ is even no translation is needed; the same $b_8$ test gives exponent $9-1=8$. If $D$ is odd translate $x=x'+1$. The coefficients become
+\[
+ (a_1,a_2,a_3,a_4,a_6)=(0,3,0,3-D,1-D).
+\]
+A further slope-one change $y=y'+x'$ makes $a_1=a_2=2$, without changing $a_6$ or $b_8$, so the initial Tate tests apply. For $D\equiv3\pmod4$, $a_6$ has valuation $1$, giving type II and exponent $6$. For $D\equiv1\pmod4$, it has valuation at least $2$, whereas
+$b_8=3-6D-D^2\equiv4\pmod8$ has valuation $2$. This gives type III and exponent $5$, proving the first formula.
+
+For the cubic family use the $3$-isogenous curve $E'_D:Y^2=X^3+16D^2$, which has the integral model $y^2+Dy=x^3$ under $X=4x$, $Y=8y+4D$. The degree-three map from $Y^2=X^3+a$ to $Y^2=X^3-27a$ is
+\[
+ (X,Y)\longmapsto\left(\frac{X^3+4a}{X^2},
+ \frac{Y(X^3-8a)}{X^3}\right).
+\]
+Substitution verifies the equation; it sends the origin to the origin and has kernel consisting of the point at infinity and the two points with $X=0$. With $a=16D^2$ its target is a Weierstrass model of $C_D$. Isogenous curves have isomorphic rational Tate modules, hence equal conductors.
+
+The model $y^2+Dy=x^3$ has discriminant $-27D^4$. At every $\ell\neq3$ dividing squarefree $D$, $a_6=b_8=0$ and $b_6=D^2$ has valuation $2$. The initial singular point is already the origin, including at $2$. Thus the type is IV and the conductor exponent is $4-2=2$. Other primes different from $3$ are good. At $3$, where $D$ is a unit, make the integral translation $x=x'-1$, $y=y'+D$. The new coefficients are
+\[
+ (0,-3,3D,3,-1-2D^2),\qquad b_8=3(1-D^2),\qquad n=3.
+\]
+If $D\not\equiv\pm2\pmod9$, $a_6=-1-2D^2$ has valuation $1$, giving type II and exponent $3$. If $D\equiv\pm2\pmod9$, $a_6$ has valuation at least $2$ and $b_8$ has valuation $2$, giving type III and exponent $2$. This proves the second formula.
+\end{proof}
+
+\section{Cubic reciprocity and the exact formulas}
+Put $\omega=e^{2\pi i/3}$. For a split rational prime $p>3$, take the unique associate $\pi=a+b\omega$ satisfying $\pi\equiv2\pmod3$. Define the cubic residue symbol by $\symb z\pi3\equiv z^{(p-1)/3}\pmod\pi$. Then
+\begin{equation}\label{eq-murm-ctrace}
+ a_p(C_D)=-2\Rea\left(\overline{\symb D\pi3}\,\pi\right).
+\end{equation}
+To check its sign from the cited CM theorem, apply \cite[Theorem 5.7]{RS} to $Y^2=X^3+16(-27D^2)$. Its primary generator is $-\pi\equiv1\pmod3$. Since $-27=(1+2\omega)^6$, its sextic symbol is the cubic symbol of $D$, giving exactly \eqref{eq-murm-ctrace}. This also explains why $p=3$ must be excluded.
+
+\begin{lemma}\label{lem-murm-rational3}
+If $n>0$ is prime to $3$ and $r\in\Z$ is prime to $n$, then
+\[
+ \symb rn3=1,\quad
+ \symb\omega n3=\omega^{(n^2-1)/3},\quad
+ \symb{1-\omega}n3=\omega^{-(n^2-1)/3}.
+\]
+For a primary prime $\pi\nmid3n$ one has $\symb n\pi3=\symb\pi n3$.
+\end{lemma}
+\begin{proof}
+At an inert prime $\ell\equiv2\pmod3$, rational numerators have trivial symbol because $(\ell+1)/3$ is an integer and $r^{\ell-1}=1$. Frobenius is conjugation and
+$(1-\omega)^{\ell-1}=-\omega^2$, whence its symbol is $\omega^{2(\ell+1)/3}$. This is $\omega^{-(\ell^2-1)/3}$ because $(\ell+1)^2$ is divisible by $9$. The formula for $\omega$ follows from its order.
+At a split prime, conjugate rational symbols cancel. Using $1-\omega^2=-\omega^2(1-\omega)$ gives the third formula, and the second is its direct unit calculation. Multiplicativity follows from $(x^2-1)(y^2-1)\equiv0\pmod9$ for $3\nmid xy$. Cubic reciprocity \cite[Theorem 4.12]{Cox} gives the last assertion, since a sign change has trivial cubic symbol.
+\end{proof}
+
+\begin{theorem}[Full cubic trace formula]\label{thm-murm-cubicfull}
+Let $D>0$ and $m\geq1$ be integers, let $b\in\Z$, assume $3\nmid D$, and put $A=mD$ and $J=(D^2-1)/3\pmod3$.
+\begin{enumerate}
+\item If $A+b\not\equiv0\pmod3$ and $p=A^2-Ab+b^2>3$ is prime, let $\eps\omega^j(A+b\omega)$ be primary. Then
+\[
+ a_p(C_D)=-2\eps\Rea\bigl(\omega^{j-J(j+1)}(A+b\omega)\bigr).
+\]
+\item If $A+b\equiv0\pmod3$ and $p=(A^2-Ab+b^2)/3>3$ is prime, put $\pi_0=(A+b\omega)/(1-\omega)$ and let $\eps\omega^j\pi_0$ be primary. Then
+\[
+ a_p(C_D)=-2\eps\Rea\bigl(\omega^{j-J(j+2)}\pi_0\bigr).
+\]
+\end{enumerate}
+The unit $\eps\omega^j$ is unique. Squarefreeness and cube-freeness are unnecessary for these identities.
+\end{theorem}
+\begin{proof}
+Both prime hypotheses imply $\gcd(b,D)=1$ and $p\nmid D$. In the second case $A+b\equiv0\pmod3$ makes $\pi_0=((2A-b)+(A+b)\omega)/3$ integral. As $p\neq3$, it has a unique primary associate.
+Modulo $D$, the first primary prime is $\eps\omega^{j+1}b$. Lemma~\ref{lem-murm-rational3} and reciprocity make its symbol $\omega^{J(j+1)}$. In the second case divide this residue by $1-\omega$; its symbol becomes $\omega^{J(j+2)}$. Equation~\eqref{eq-murm-ctrace} proves both formulas.
+\end{proof}
+
+\begin{theorem}[Cubic traces at the vertices]\label{thm-murm-cubicvertex}
+Suppose $D>0$ is squarefree, $3\nmid Dm$, $m\geq1$ and $b$ are integers, and $A=mD$.
+\begin{enumerate}
+\item If $D\equiv1,4,5,8\pmod9$, $A+b\not\equiv0\pmod3$, and $p=A^2-Ab+b^2>3$ is prime, then
+\[
+ w(C_D)a_p(C_D)=\leg m3\frac{3A}{2}+\eps\left(b-\frac A2\right)
+ \quad\text{for an explicitly determined }\eps\in\{\pm1\}.
+\]
+\item If $D\equiv2,7\pmod9$, $A+b\equiv0\pmod3$, and $p=(A^2-Ab+b^2)/3>3$ is prime, then
+\[
+ w(C_D)a_p(C_D)=\leg m3 A.
+\]
+\end{enumerate}
+The full, unweighted formulas, including all residue classes, are given in Theorem~\ref{thm-murm-cubicfull}.
+\end{theorem}
+
+Here is the complete unit calculation needed to deduce Theorem~\ref{thm-murm-cubicvertex}. For the first form, write $a_p=cA+db$. When $D\equiv1,4,5,8\pmod9$, put $s=w(C_D)\leg m3$. The possible pairs are
+\[
+ (c,d)\in\{(2s,-s),(s,s)\}.
+\]
+This follows by multiplying $1,\omega,\omega^2$ into $A+b\omega$ modulo $3$ and choosing its sign to make the constant coordinate $2$ and the $\omega$ coordinate $0$. For completeness the signs for $m\equiv1,2\pmod3$ are
+\[
+\begin{array}{c|rr|r}
+D\bmod9&s\ (m\equiv1)&s\ (m\equiv2)&J\\\hline
+1&1&-1&0\\4&-1&1&2\\5&1&-1&2\\8&-1&1&0
+\end{array}
+\]
+Each pair has $c+d/2=3s/2$ and $d=\pm1$. Multiplying by $w(C_D)$ gives part (1) of Theorem~\ref{thm-murm-cubicvertex}. For the second form $D\equiv2,7\pmod9$ gives $J=1$, so $j-J(j+2)\equiv1$. As $\Tr(\omega/(1-\omega))=-1$ and $\Tr(\omega^2/(1-\omega))=0$, the formula is $a_p=\eps A$. Primarity shows $\eps=w(C_D)\leg m3$; the two rows $(D\bmod9,m\bmod3)=(2,1),(2,2)$ have signs $+,-$, and the rows for $D\equiv7$ have signs $-,+$. This proves part (2).
+
+In the first vertex case the conductor is $27D^2$, and in the second it is $9D^2$. Both norm forms attain their real minimum at $b=A/2$, where $p/N=m^2/36$. For example, $13=(2^2-2\cdot7+7^2)/3$ gives $a_{13}(C_2)=2$. Its nine affine points are the pairs in $\{1,3,9\}^2$, and it has three points at infinity, making twelve.
+
+\section{The local prime factors and their squarefree average}
+
+\begin{theorem}[Mean of the quadratic prime-value local factors]\label{thm-murm-mean}
+For $A\geq1$ let $\nu_A(\ell)$ be the number of roots of $T^2+A^2$ in $\F_\ell$, and put $\chi=\chi_{-4}$. Define
+\[
+ C_A=\prod_\ell\frac{1-\nu_A(\ell)/\ell}{1-1/\ell},\qquad
+ B=\frac4\pi\prod_{\ell>2}\left(1-\frac{\chi(\ell)}{(\ell^2-1)(\ell-\chi(\ell))}\right).
+\]
+The first product is taken over increasing primes; the second is absolutely convergent. Then
+\[
+ C_A=C_1\prod_{\substack{\ell>2\\\ell\mid A}}\frac{\ell-1}{\ell-1-\chi(\ell)}.
+\]
+For each fixed $m\geq1$,
+\[
+ \lim_{X\to\infty}\frac{\sum_{D\leq X}\mu^2(D)C_{mD}}
+ {\sum_{D\leq X}\mu^2(D)}
+ =B\prod_{\substack{\ell>2\\\ell\mid m}}
+ \frac{\ell^2-1}{\ell^2-1-\chi(\ell)\ell}.
+\]
+Here $D$ ranges over positive integers and $\mu$ is the M\"obius function. This statement concerns local factors and neither assumes nor proves the Bateman--Horn conjecture \cite{BH}.
+\end{theorem}
+
+For an odd prime $\ell\mid A$, the polynomial $T^2+A^2$ has exactly one root modulo $\ell$. Its local factor is therefore $1$. For $\ell\nmid A$ it has $1+\leg{-1}\ell$ roots. At $2$ it has one root, so again the local factor is $1$. Consequently
+\begin{equation}\label{eq-murm-constantcorrect}
+ C_A=\prod_{\substack{\ell>2\\\ell\nmid A}}
+ \left(1-\frac{\chi(\ell)}{\ell-1}\right),\qquad \chi=\chi_{-4}.
+\end{equation}
+In particular $C_3=(2/3)C_1$ and $C_5=(4/3)C_1$. The factor at a prime dividing $A$ is neither zero nor $\ell/(\ell-1)$: both the numerator and denominator of the local probability ratio contain $1-1/\ell$.
+
+The convergence follows from the identity
+\begin{equation}\label{eq-murm-c1absolute}
+ C_1=\frac4\pi\prod_{\ell\equiv1\ (4)}
+ \left(1-\frac1{(\ell-1)^2}\right)
+ \prod_{\ell\equiv3\ (4)}\left(1+\frac1{\ell^2-1}\right).
+\end{equation}
+Indeed multiply each local factor of $1/L(1,\chi)=4/\pi$ by the indicated absolutely convergent correction. This also specifies the order of the conditionally convergent expression in \eqref{eq-murm-constantcorrect}.
+
+\paragraph{Proof idea.} The local product is not averaged by exchanging a conditionally convergent product and a limit. We first factor out the fixed Dirichlet value, expand the remaining divisor weights, and use squarefree congruence densities with an absolutely summable majorant.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-mean}]
+The finite modification formula for $C_A/C_1$ follows at once from \eqref{eq-murm-constantcorrect}. Put
+\[
+ a_\ell=\frac{\chi(\ell)}{\ell-1-\chi(\ell)},\qquad
+ a(d)=\prod_{\ell\mid d}a_\ell
+\]
+for odd squarefree $d$, and set $a(1)=1$. For fixed $m$, expand the finite product:
+\[
+ C_{mD}=C_m\sum_{\substack{d\mid D\\(d,2m)=1}}\mu^2(d)a(d).
+\]
+The proportion of squarefree positive integers divisible by a fixed squarefree $d$ tends to $\prod_{\ell\mid d}(\ell+1)^{-1}$. To see this without a probabilistic assumption, write $D=dk$; squarefreeness asks that $k$ be squarefree and prime to $d$. Inclusion--exclusion, using $\mu^2(k)=\sum_{r^2\mid k}\mu(r)$, gives density
+\[
+ \frac1d\prod_{\ell\mid d}\left(1-\frac1\ell\right)
+ \prod_{\ell\nmid d}\left(1-\frac1{\ell^2}\right)
+ =\frac1{\zeta(2)}\prod_{\ell\mid d}\frac1{\ell+1}.
+\]
+The interchange of the mean and the divisor expansion is justified by an absolute majorant. For large $X$, the squarefree count is at least $cX$ for some $c>0$, and the relative number divisible by $d$ is at most $c^{-1}/d$. Furthermore
+\[
+ \sum_{d\text{ odd squarefree}}\frac{|a(d)|}{d}
+ =\prod_{\ell>2}\left(1+\frac{|a_\ell|}{\ell}\right)<\infty.
+\]
+Dominated convergence now gives
+\[
+ \lim_X\frac{\sum_{D\leq X}\mu^2(D)C_{mD}}{\sum_{D\leq X}\mu^2(D)}
+ =C_m\prod_{\substack{\ell>2\\\ell\nmid m}}\left(1+\frac{a_\ell}{\ell+1}\right).
+\]
+For $\ell\mid m$, the ratio between its forced local contribution and the mean local contribution is
+\[
+ \frac{1+a_\ell}{1+a_\ell/(\ell+1)}
+ =\frac{\ell^2-1}{\ell^2-1-\chi(\ell)\ell}.
+\]
+Finally, the mean local factor is $1-\chi(\ell)\ell/(\ell^2-1)$. Dividing it by $1-\chi(\ell)/\ell$ gives $1-\chi(\ell)/((\ell^2-1)(\ell-\chi(\ell)))$, proving the stated absolutely convergent expression for $B$.
+\end{proof}
+The same limit holds when $D$ is restricted to any squarefree-compatible fixed residue class modulo a power of $2$: the odd-prime densities in the proof do not change. Partial summation also gives the corresponding weighted mean with weight $D^2$ on a fixed multiplicative interval.
+
+\section{The density of a distinguished Gaussian line}
+Throughout this section $m$ is fixed and odd, $r$ is $2$ or $3$, and $\chi=\chi_{-4}$. Put $\kappa_0=2/\pi^2$, the density of squarefree integers in either of these residue classes modulo $4$.
+
+Set
+\[
+ B_m=B\prod_{\substack{\ell>2\\\ell\mid m}}
+ \frac{\ell^2-1}{\ell^2-1-\chi(\ell)\ell}.
+\]
+\begin{theorem}[Density of a distinguished Gaussian line]\label{thm-murm-linedensity}
+Fix an odd positive integer $m$, a residue $r\in\{2,3\}$, and nonzero nonnegative functions $\Phi\in C_c^\infty((1,2))$ and $h\in C_c^\infty((0,\infty))$. For squarefree $D>0$ in these residue classes the conductor of $E_D$ is $64D^2$. Define
+\begin{align*}
+ Z_X&=\sum_{D\equiv r\ (4)}\mu^2(D)\Phi(D/X)
+ \sum_{\substack{p\equiv1\ (4)\\p\nmid2D}}(\log p)h\left(\frac p{64D^2}\right),\\
+ L_{m,X}&=\sum_{D\equiv r\ (4)}\mu^2(D)\Phi(D/X)
+ \sum_{\substack{t\geq0\\p=m^2D^2+t^2\text{ prime}}}
+ (\log p)h\left(\frac p{64D^2}\right)w(E_D)a_p(E_D).
+\end{align*}
+Then, for every fixed $K>0$,
+\[
+ \frac{L_{m,X}}{Z_X}
+ =\frac{\chi(m)mB_m}{4}
+ \frac{\displaystyle\int_{m^2/64}^{\infty}
+ h(y)(y-m^2/64)^{-1/2}\,dy}
+ {\displaystyle\int_0^\infty h(y)\,dy}
+ +O_{m,\Phi,h,K}\bigl((\log X)^{-K}\bigr).
+\]
+The result is unconditional. It remains true with all logarithmic prime weights omitted, with an error $O_{m,\Phi,h}(1/\log X)$ in place of the displayed error. Any fixed finite sum of the line contributions has the sum of these limits.
+\end{theorem}
+
+\paragraph{Scope of the prime-element estimate.}
+We use Kai's prime-element conclusions with a bounded angular Fourier expansion. His intermediate Theorems~2.3.1--2.3.2 cannot be read as uniform statements for every unitary character with only its finite modulus bounded: the norm character $\mathrm N^{it}$ has $L(s,\mathrm N^{it})=\zeta_K(s-it)$ and a pole at $1+it$. Even after norm twists are excluded, the angular frequency must enter the estimate. The needed classical dependence is present in Mitsui's original argument \cite[Section~2, (2.8) and Lemmas~2--8, pp.~14--16]{Mitsui}.
+
+Here both fields are imaginary quadratic. A norm-trivial character has an integer angular index $\ell$, and Mitsui's parameter $V_\lambda$ is comparable to $1+|\ell|$. For nonzero angular index, his Lemma~5 bounds the logarithmically weighted prime sum, at norm scale $x$, by
+\[
+ O_K\!\left(x\log(2+|\ell|)\log x\,
+ \exp\!\left(-c_K\frac{\log x}{\sqrt{\log x}+\log(2+|\ell|)}\right)\right),
+\]
+uniformly for the finite moduli in the stated exponential range. Thus truncating at $|\ell|\le Y=\exp(\eta\sqrt{\log x})$ retains an exponential saving. There are at most $O_K(\varphi_K(\mathfrak q)Y)$ finite-character and angular terms in the two fields here; taking the constants in the finite-modulus and frequency bounds sufficiently small absorbs this number and the logarithmic factors into the saving. The zero angular index is the finite-order prime-ideal theorem, with its possible real exceptional term. For the logarithmic moduli used here Mitsui's theorem applies directly. The power cutoff below uses Hu's theorem for all the finite and angular characters.
+
+Kai's angular approximation and region subdivision in Sections~4--5 can therefore be used with this frequency-dependent bound: their remaining losses are powers of the same cutoffs, chosen successively small. In our fixed fields the unit group is finite, so the passage from the angular coordinate to the character lattice introduces only a bounded factor. This supplies precisely the smooth weighted estimates used below. The stronger estimate for a power cutoff is proved separately in Section~\ref{sec-murm-growingcutoff}, retaining the angular index explicitly and using Hu's theorem. No unrestricted, finite-modulus-only uniform estimate is used.
+
+\begin{lemma}[Gaussian primes with a squarefree coordinate]\label{lem-murm-gaussiansquarefree}
+For every smooth function $F$ supported in a compact subset of $(0,\infty)\times[0,\infty)$, and every $K>0$,
+\begin{multline}\label{eq-murm-gaussianaverage}
+ \sum_{D\equiv r\ (4)}\mu^2(D)
+ \sum_{\substack{t\geq0\\m^2D^2+t^2\text{ prime}}}
+ \log(m^2D^2+t^2)F(D/X,t/X)\\
+ =\kappa_0B_mX^2\int_0^\infty\int_0^\infty F(u,v)\,dv\,du
+ +O_{m,F,K}\bigl(X^2(\log X)^{-K}\bigr).
+\end{multline}
+Here smoothness at $v=0$ means restriction of a smooth function defined in a neighborhood of the support.
+\end{lemma}
+\paragraph{Proof idea.} Mitsui's prime-element theorem, in Kai's form, applies after the small square divisors have been made part of a ray class. The large divisors require only a lattice-point bound; their contribution must be controlled before the sieve cutoff is allowed to grow. The final local calculation fixes the constant rather than appealing to a prime-value conjecture.
+\begin{proof}
+For $K_0=\Q(i)$, Mitsui's theorem as stated in \cite[Theorem 1.2.1]{Kai} is
+\begin{equation}\label{eq-murm-mitsui}
+ \sum_{\substack{\pi\in\mathcal C\text{ prime element}\\\pi\equiv a\pmod q}}
+ \log N\pi
+ =\frac4{\pi\varphi_{K_0}(q)}\operatorname{area}(\mathcal C)
+ +O_A\left(X^2e^{-c_A\sqrt{\log X}}\right).
+\end{equation}
+It is uniform for convex open $\mathcal C$ in a fixed box of side $O(X)$, for rational integers $q$ with $N(q)=q^2\leq(\log X)^A$, and for invertible residue classes $a$ in $\Z[i]/q\Z[i]$. Here $\varphi_{K_0}(q)$ counts those invertible classes. The coefficient follows from $w_{K_0}=4$, $h_{K_0}=R_{K_0}=1$, $r_1=0$, $r_2=1$; area is ordinary Lebesgue measure. Two-dimensional partial summation extends \eqref{eq-murm-mitsui} to the fixed smooth weights used below. Rectangles suffice, and their boundary can be handled by taking limits of open rectangles. Prime elements of degree two lie on the axes and contribute at most $O(X\log X)$; they may be discarded. The remaining norms are rational primes.
+
+Because $D\equiv r\pmod4$, the squarefree expansion involves only odd divisors:
+\[
+ \mu^2(D)=\sum_{\substack{d^2\mid D\\d\text{ odd}}}\mu(d).
+\]
+Truncate it at $d\leq M$, where $M$ is a power of $\log X$. On the support of $F$, both $D$ and $t$ are $O(X)$. Ignoring primality bounds the discarded terms by
+\[
+ O_F\left(X\log X\sum_{M<d\ll\sqrt X}
+ \left(\frac X{d^2}+1\right)\right)
+ =O_F\left(\frac{X^2\log X}{M}+X^{3/2}\log X\right).
+\]
+For a fixed odd squarefree $d$, the two conditions on $D$ are equivalent to
+$D\equiv rd^2\pmod{4d^2}$. Write the Gaussian element as $x+it$ with $x=mD$ and take $q=4md^2$. Its real part is fixed modulo $q$, while its imaginary part runs over every residue making the Gaussian element invertible modulo $q$.
+
+The ratio between the number of allowed imaginary residues and $\varphi_{K_0}(q)$ is
+\begin{equation}\label{eq-murm-localunitcount}
+ \frac14\prod_{\ell\mid md}
+ \frac1{\ell^{v_\ell(m)+2[\ell\mid d]}(1-\chi(\ell)/\ell)}.
+\end{equation}
+Indeed, at $2$ the real part has a fixed parity, and exactly two of the four imaginary residues have the opposite parity; $\varphi_{K_0}(4)=8$. At an odd $\ell\mid md$, the real part vanishes modulo $\ell^e$, where $e=v_\ell(m)+2[\ell\mid d]$. Invertibility says that $t$ is prime to $\ell$. Thus there are $\ell^e(1-1/\ell)$ allowed residues, whereas
+\[
+ \varphi_{K_0}(\ell^e)=\ell^{2e}(1-1/\ell)(1-\chi(\ell)/\ell).
+\]
+This proves \eqref{eq-murm-localunitcount}, including the case $\ell\mid\gcd(m,d)$.
+
+The Jacobian $dx\,dt=m\,dD\,dt$ cancels the factor $m^{-1}$ in \eqref{eq-murm-localunitcount}. Consequently the main coefficient for $d$ in the $(D,t)$ coordinates is
+\[
+ k_{m,d}=\frac1\pi
+ \prod_{\ell\mid m}(1-\chi(\ell)/\ell)^{-1}
+ \prod_{\ell\mid d}\ell^{-2}
+ \prod_{\substack{\ell\mid d\\\ell\nmid m}}(1-\chi(\ell)/\ell)^{-1}.
+\]
+The sum over invertible residue classes and $d\leq M$ costs only a fixed power of $\log X$. It is therefore absorbed by the exponential error in \eqref{eq-murm-mitsui}. Also $k_{m,d}\ll_{m,\epsilon}d^{-2+\epsilon}$, so its absolutely convergent sum has a tail $O_{m,\epsilon}(M^{-1+\epsilon})$. We obtain the coefficient
+\begin{align*}
+ k_m&=\sum_{d\text{ odd}}\mu(d)k_{m,d}\\
+ &=\frac1\pi\prod_{\ell\mid m}\frac{1-1/\ell^2}{1-\chi(\ell)/\ell}
+ \prod_{\substack{\ell>2\\\ell\nmid m}}
+ \left(1-\frac1{\ell(\ell-\chi(\ell))}\right).
+\end{align*}
+Since $\kappa_0=\tfrac14\prod_{\ell>2}(1-1/\ell^2)$, multiplying the absolutely convergent formula for $B$ by $\kappa_0$ gives
+\[
+ \kappa_0 B=\frac1\pi\prod_{\ell>2}
+ \left(1-\frac1{\ell(\ell-\chi(\ell))}\right).
+\]
+At a prime dividing $m$, the necessary modification is exactly
+$(\ell^2-1)/(\ell^2-1-\chi(\ell)\ell)$. Hence $k_m=\kappa_0 B_m$. Choosing a sufficiently large fixed power of $\log X$ for $M$ proves \eqref{eq-murm-gaussianaverage} with the asserted error.
+\end{proof}
+
+\paragraph{Proof idea.} The preceding prime-element average supplies the numerator. The trace is constant along each chosen line, and the change from the transverse coordinate to the conductor ratio supplies the inverse-square-root Jacobian. Keeping the two normalizations separate prevents a rational-prime multiplicity error.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-linedensity}]
+Let $U=\int_0^\infty u^2\Phi(u)\,du$ and $H=\int_0^\infty h(y)\,dy$. The prime number theorem in the progression $1\pmod4$, followed by partial summation, gives uniformly on the twist interval
+\[
+ \sum_{p\equiv1\ (4)}(\log p)h\left(\frac p{64D^2}\right)
+ =32D^2H+O_h\left(D^2e^{-c\sqrt{\log D}}\right).
+\]
+Primes dividing $2D$ do not enter the support for sufficiently large $X$. Elementary squarefree counting in the fixed progression gives
+$\sum_{D\equiv r\ (4)}\mu^2(D)\Phi(D/X)D^2=\kappa_0X^3U+O_\Phi(X^{5/2})$. Therefore
+\[
+ Z_X=32\kappa_0X^3UH+O_{\Phi,h,K}(X^3(\log X)^{-K}).
+\]
+The conductor formula used here follows from the local conductor exponent $2$ at every odd prime dividing squarefree $D$, together with exponent $6$ at $2$ for $D\equiv3\pmod4$ and exponent $8$ for $D\equiv2\pmod4$; the latter is $6+2v_2(D)$.
+
+Theorems~\ref{thm-murm-quartic} and \ref{thm-murm-root} give $w(E_D)a_p(E_D)=2mD\chi(m)$ on the line. Apply Lemma~\ref{lem-murm-gaussiansquarefree} with
+\[
+ F(u,v)=u\Phi(u)h\left(\frac{m^2u^2+v^2}{64u^2}\right).
+\]
+The support is compact because $u$ stays away from zero. Setting $v=us$ yields
+\[
+ L_{m,X}=2m\chi(m)\kappa_0B_mX^3U
+ \int_0^\infty h\left(\frac{m^2+s^2}{64}\right)ds
+ +O_{m,\Phi,h,K}(X^3(\log X)^{-K}).
+\]
+Writing $y_m=m^2/64$ gives $s=8\sqrt{y-y_m}$ and
+$ds=4(y-y_m)^{-1/2}dy$. Division by $Z_X$ proves the logarithmically weighted formula.
+On the joint support $\log p=2\log X+O_{m,\Phi,h}(1)$. Removing that weight from numerator and denominator changes the ratio by $O(1/\log X)$: the summands of the line numerator have the fixed sign $\chi(m)$, so its absolute error is controlled by its total mass. The finite-sum statement follows by addition.
+\end{proof}
+
+
+\begin{corollary}[The selected contribution in the full quartic family]\label{cor-murm-allquartic}
+Let $D$ run over all nonzero squarefree integers, with twist weight $\Phi(|D|/X)$ as in Theorem~\ref{thm-murm-linedensity}, and put
+\[
+ N_D=\begin{cases}32D^2&D\equiv1\pmod4,\\64D^2&D\equiv2,3\pmod4.\end{cases}
+\]
+For odd $m$, select primes $p=m^2D^2+t^2$ if $D\equiv2,3\pmod4$, and primes $p=(m^2D^2+t^2)/2$ with odd $t\geq0$ if $D\equiv1\pmod4$. Let $L_X^{\rm sel}$ be the sum of $(\log p)h(p/N_D)w(E_D)a_p(E_D)$ over these pairs and all odd $m$, with the twist weight, and let $Z_X^{\rm all}$ be the corresponding denominator over all split good primes and all twists. Then
+\[
+ \frac{L_X^{\rm sel}}{Z_X^{\rm all}}
+ =\frac{\int_0^\infty h(y)\rho_4^{\rm sel}(y)\,dy}
+ {\int_0^\infty h(y)\,dy}
+ +O_{\Phi,h,K}((\log X)^{-K}),
+\]
+where
+\[
+ \rho_4^{\rm sel}(y)=\frac14
+ \sum_{\substack{m\geq1\text{ odd}\\m^2<64y}}
+ \frac{\chi(m)mB_m}{\sqrt{y-m^2/64}}.
+\]
+The sum is locally finite, and the density is locally integrable. Omitting logarithmic prime weights gives the same limit with an $O(1/\log X)$ error. The result also holds with the twist condition $0<|D|\leq X$ in place of $\Phi(|D|/X)$, with an $o(1)$ error.
+\end{corollary}
+
+\paragraph{Proof idea.} The smooth-twist result extends to a sharp initial interval by first discarding a fixed small fraction of the twists. A dyadic majorant controls that discarded part uniformly, so the two limits can be taken in their required order.
+\begin{proof}[Proof of Corollary~\ref{cor-murm-allquartic}]
+The proof of Lemma~\ref{lem-murm-gaussiansquarefree} also works for the residue class $1\pmod4$. Consequently it handles negative $D$ in the first prime form after replacing the Gaussian real coordinate by $m|D|$. The signs in Theorems~\ref{thm-murm-quartic} and \ref{thm-murm-root} still give $wa_p=\chi(m)2m|D|$.
+
+It remains to treat $D\equiv1\pmod4$ and the companion form. Write $n=|D|$ and
+\[
+ z=x+iy=\frac{mn+t}{2}+i\frac{t-mn}{2}.
+\]
+Then $Nz=(m^2n^2+t^2)/2=p$, and the change from $(n,t)$ to $(x,y)$ has Jacobian $m/2$. For an odd squarefree sieve divisor $d$, the condition on $n$ fixes $x-y$ modulo $4md^2$. At an odd $\ell\mid md$, the condition is $x\equiv y\pmod{\ell^e}$, and invertibility is equivalent to $\ell\nmid x$ because $\ell\neq2$. Thus the local factor is exactly the odd-prime factor in \eqref{eq-murm-localunitcount}. At $2$, a fixed odd value of $x-y\pmod4$ leaves four invertible pairs modulo $4$, out of $\varphi_{K_0}(4)=8$. Its factor is $1/2$, twice the previous $1/4$, and this is canceled by the extra $1/2$ in the Jacobian. The density in $(n,t)$ coordinates is therefore again $\kappa_0B_m$.
+
+The trace formula now reads
+\[
+ w(E_D)a_p(E_D)=\chi(m)mn+
+ w(E_D)\kappa(D)\chi(t)t.
+\]
+The second term has zero main term. To check this, refine the sieve progressions by fixing $D\pmod{16}$ and $t\pmod4$. For every fixed odd value $a=x-y\pmod{16}$ there are sixteen pairs $(x,y)$ modulo $16$ with that difference. All are invertible in $\Z[i]/16\Z[i]$, and exactly eight have $x+y\equiv1\pmod4$ and eight have $x+y\equiv3\pmod4$. The odd-prime factors do not depend on this choice, by the Chinese remainder theorem. Mitsui's theorem therefore gives equal main terms with opposite signs for $\chi(t)$. The squarefree truncation and the weight $t=O(X)$ have the same error estimates as before. This proves cancellation even when $w(E_D)\kappa(D)$ is fixed in each residue class.
+
+For this companion form, $p/N_D=(m^2+(t/n)^2)/64$, just as before. The principal trace is half as large, $\chi(m)mn$, and the split-prime denominator $N_D/2=16n^2$ is also half as large. Thus the limiting ratio is unchanged. Each of the six choices of sign and squarefree-compatible residue class of $n\pmod4$ has density $\kappa_0$. Summing them preserves the common ratio.
+
+For $|D|>1$, two distinct odd indices cannot select the same prime. Uniqueness of the representation of a split prime as a sum of two squares reduces any overlap to swapping the two coordinates. In the first form parity prevents that swap from giving two odd indices; in the companion form it would force $D\mid t$ and hence $D^2\mid2p$, which is impossible. Since $h$ has bounded support, only finitely many $m$ can occur. Addition proves the displayed density and its error. For removing the logarithmic weight, the absolute trace is $O(X)$ and Lemma~\ref{lem-murm-gaussiansquarefree} bounds the total line mass, including the companion term; the same $O(1/\log X)$ comparison applies.
+
+Finally, the sieve proof applies to piecewise smooth weights and rectangular twist cutoffs on any interval $\eta X\leq|D|\leq X$, with fixed $\eta>0$. This follows directly from the rectangular form of \eqref{eq-murm-mitsui} and partial summation. The omitted range $|D|<\eta X$ contributes $O((\eta X)^3)$ to the logarithmically weighted line numerator and denominator, once $\eta X$ is large, by the same estimates on dyadic intervals. The finitely many remaining small twists contribute $O(1)$. Divide by the main denominator of size $X^3$, let $X\to\infty$, and then let $\eta\to0$. The unweighted version follows likewise, using dyadic bounds $O(T^3/\log T)$ for $|D|\asymp T$ and treating $T\leq\sqrt X$ trivially. This proves the final assertion.
+\end{proof}
+
+
+\begin{theorem}[Cancellation of the other quartic norm forms]\label{thm-murm-quarticother}
+In the squarefree family and measure of Corollary~\ref{cor-murm-allquartic}, select instead any of the following prime pairs:
+\begin{enumerate}
+\item $p=m^2D^2+t^2>2$ with even $m\geq1$ and $t\geq0$;
+\item $p=m^2D^2+t^2>2$ with odd $m\geq1$, $D\equiv1\pmod4$ and $t\geq0$;
+\item $p=(m^2D^2+t^2)/2>2$ with odd $m,t\geq1$ and $D\equiv3\pmod4$.
+\end{enumerate}
+Each resulting logarithmically weighted trace sum, divided by $Z_X^{\rm all}$, is $O_{\Phi,h,K}((\log X)^{-K})$ for every $K>0$. The assertion holds separately in each fixed compatible residue class of $D\pmod{16}$ and for each fixed $m$, and remains $O(1/\log X)$ without logarithmic prime weights. The divided form with even $mD$ gives no prime $p>2$. Thus the selected density accounts for the combined contribution of all prime pairs of these two elementary norm forms.
+\end{theorem}
+
+\paragraph{Proof idea.} The other elementary Gaussian lines use the same local sieve, but conjugate primes and parity classes alter their multiplicities. Equal prime densities in the relevant residue classes cancel the unwanted trace component; the residue calculation is needed even when the norm has a geometric symmetry.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-quarticother}]
+Fix $D\pmod{16}$ and $m$. In the first case $t$ is odd, and the primary real coordinate of the prime over $p$ is $\chi(t)(-1)^{m|D|/2}t$. Formula~\eqref{eq-murm-chi4} then gives
+\[
+ a_p(E_D)=\epsilon(D,m)\chi(t)2t,\qquad
+ \epsilon(D,m)=\begin{cases}1&D\equiv3\pmod4,\\
+ (-1)^{m/2}&D\equiv1,2\pmod4.
+ \end{cases}
+\]
+For odd $D$, the exponent before simplification is
+$(mD/2)((D+1)/2)$; for even squarefree $D$, the supplement for $2$ gives $(-1)^{m/2}$. Thus the factor apart from $\chi(t)$ is constant in each of the fixed classes. The second case is exactly part (3) of Theorem~\ref{thm-murm-quartic}, whose remaining sign is $(-1)^{t/2}$.
+
+For the third case put $A=m|D|$, $k=(D^2-1)/8\pmod4$, and let $\chi_8$ be the primitive quadratic character modulo $8$. The companion calculation in the proof of Theorem~\ref{thm-murm-quartic} gives, before using $D\equiv1\pmod4$, the additional factor
+\[
+ (-1)^{(p-1)/4}=\chi_8(A)\chi_8(t)
+ \quad\text{when }D\equiv3\pmod4.
+\]
+More explicitly the trace is
+\[
+ a_p(E_D)=\chi_8(A)\chi_8(t)
+ \bigl(\sigma_k\chi(A)A+\tau_k\chi(t)t\bigr),
+\]
+where $(\sigma_k,\tau_k)$ for $k=0,1,2,3$ are $(1,1),(1,-1),(-1,-1),(-1,1)$. Hence its two continuous linear terms have the respective phases $\chi_8(t)$ and $\chi_8(t)\chi(t)=\chi_{-8}(t)$, each of mean zero on the odd residues modulo $8$.
+
+In all three cases refine the sieve congruences to distinguish the indicated classes of $t$. For the undivided norm, a fixed real coordinate and the allowed imaginary coordinates give equal unit counts for $t\equiv1,3\pmod4$, or for $t\equiv0,2\pmod4$, respectively. For the divided norm, fix $x-y=A\pmod{16}$ in the coordinates of the preceding proof. All sixteen pairs are units, and each odd class of $x+y\pmod8$ occurs four times. The odd-prime conditions are independent of these refinements. Mitsui's theorem with the squarefree truncation consequently gives equal main integrals with opposite or zero-sum phases. Multiplication by $w(E_D)$, constant on $D\pmod{16}$, preserves each cancellation. The trace weights are $O(X)$, so the error is $O_K(X^3(\log X)^{-K})$. Division by the denominator proves the assertion, and the absolute-mass argument already used removes the logarithmic weights. Only finitely many $m$ occur for compactly supported $h$.
+
+Finally, even $mD$ forces even $t$ for the divided expression to be integral, and then the expression is even. It cannot be a prime larger than two.
+\end{proof}
+
+\section{Further Gaussian directions and a convergent smoothed series}\label{sec-murm-directions}
+
+
+We now restrict to $D\equiv3\pmod4$, with the denominator $Z_X$ of Theorem~\ref{thm-murm-linedensity} for $r=3$.
+\begin{theorem}[Fourth-power directions]\label{thm-murm-rotated}
+Let $\gamma=a+bi$ with integers $a>b>0$, $\gcd(a,b)=1$ and $a+b$ odd. Put
+\[
+ G=a^2+b^2,\quad \gamma^4=u+iv,\quad
+ P(G)=\prod_{\ell\mid G}\left(1-\frac1{\ell(\ell-1)}\right)^{-1}.
+\]
+Fix an odd positive integer $m$ prime to $G$. Select a split prime $p\nmid2GD$ if one of its primary generators $\pi=x+iy$ satisfies
+$|ux+vy|=mD$. Count each rational prime once, and denote its logarithmically weighted trace sum by $L_{\gamma,m,X}$, with the same $\Phi,h$ as before. Then, for every $K>0$,
+\[
+ \frac{L_{\gamma,m,X}}{Z_X}
+ =\frac{u\chi(m)mB_mP(G)}{2G^6}
+ \frac{\displaystyle\int_{m^2/(64G^4)}^\infty
+ h(y)(y-m^2/(64G^4))^{-1/2}\,dy}
+ {\displaystyle\int_0^\infty h(y)\,dy}
+ +O_{\gamma,m,\Phi,h,K}((\log X)^{-K}).
+\]
+The exact trace identity behind this formula is
+\[
+ ux+vy=sD\quad\Longrightarrow\quad
+ w(E_D)a_p(E_D)=2\chi(s)x
+ \quad(s\text{ odd},\ D>0\text{ squarefree},\ D\equiv3\pmod4).
+\]
+The prime condition forces $(sD,G)=1$. For any fixed finite collection of these directions and their admissible indices, their selected prime sets, and the elementary selected prime set, are disjoint for all sufficiently large squarefree $D$.
+\end{theorem}
+
+\paragraph{Proof idea.} Multiplication by a primitive fourth power preserves the quartic character while rotating the trace line. The proof tracks its real projection, the Jacobian and the local exclusions separately; a nonzero determinant then rules out overlap for large squarefree twists.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-rotated}]
+Write $\beta=\gamma^4=u+iv$ and $Q=G^4=u^2+v^2$. Primitivity and odd norm give $\gcd(u,v)=1$, $u\equiv1\pmod4$, $v\equiv0\pmod4$, and every prime dividing $G$ is $1\pmod4$. Also $u,v$ are nonzero. If a prime $\ell\mid G$ divided $ux+vy$, reduce
+\[
+ 2(ux+vy)=\bar\beta\pi+\beta\bar\pi
+\]
+modulo the Gaussian prime dividing $\gamma$ above $\ell$. The other conjugate does not divide $\gamma$, so this would force that Gaussian prime to divide $\pi$, and hence $p=\ell$. The hypotheses exclude this. Thus $(sD,G)=1$.
+
+Put $T=-vx+uy$, so $\bar\beta\pi=sD+iT$. Modulo $D$, both $T$ and $\bar\beta$ are units, and $\bar\beta$ is a fourth power. Lemma~\ref{lem-murm-rational4} gives
+\[
+ \symb\pi D4=\symb iD4=\leg2D.
+\]
+Since $D\equiv3\pmod4$, reciprocity and the supplement for $-1$ give
+$\symb D\pi4=(-1)^{(p-1)/4}\leg2D$.
+Primarity implies $(-1)^{(p-1)/4}=\chi(x)$, whereas
+$S(D)=-\leg2D$ and $\chi(x)=\chi(sD)=-\chi(s)$.
+The exact trace formula follows from \eqref{eq-murm-qtrace}.
+
+For a fixed signed index $s=\pm m$, use the real coordinates $(D,T)$:
+\[
+ x=\frac{usD-vT}{Q},\qquad y=\frac{vsD+uT}{Q},\qquad
+ p=\frac{m^2D^2+T^2}{Q}.
+\]
+The absolute Jacobian is $m/Q$. Apply Mitsui's theorem and the squarefree expansion to the line $ux+vy=sD$ as in Lemma~\ref{lem-murm-gaussiansquarefree}. At $2$, the condition $D\equiv3\pmod4$ fixes $x\pmod4$, and primarity fixes $y\pmod4$. There is one allowed unit class out of $\varphi_{\Q(i)}(4)=8$, rather than the two classes of the earlier unnormalized prime-element calculation. At an odd prime $\ell\nmid G$ dividing $md$, the linear form has zero value modulo $\ell^{v_\ell(m)+2[\ell\mid d]}$. Its kernel is generated by $(-v,u)$, whose norm is $Q$, a unit modulo $\ell$. The unit count is therefore exactly the factor in \eqref{eq-murm-localunitcount}. If $\ell\mid\gcd(d,G)$, there are no invertible prime classes by the first paragraph. Those sieve terms are zero.
+
+It follows that, for either sign of $s$, the prime density per $dD\,dT$ is
+\[
+ \frac{\kappa_0B_m}{2Q}
+ \prod_{\ell\mid G}\left(1-\frac1{\ell(\ell-1)}\right)^{-1}
+ =\frac{\kappa_0B_mP(G)}{2Q}.
+\]
+Here $(m,G)=1$, so removing the squarefree sieve factor at $\ell\mid G$ removes exactly $1-1/(\ell(\ell-1))$. The discarded square divisors and the finitely many residue classes have the same logarithmic errors as before, with constants allowed to depend on $\gamma$ and $m$.
+
+The trace is
+\[
+ 2\chi(s)x=\frac{2\chi(s)}Q(usD-vT).
+\]
+The region and its smooth weight are even in $T$, so the second term has zero main integral. The two signs of $s$ have the same remaining integral, since $s\chi(s)=m\chi(m)$. Set $z=T/D$ and $y_m=m^2/(64Q)$. Integration over the full real $z$-axis gives
+\[
+ \int_{-\infty}^{\infty}h\left(\frac{m^2+z^2}{64Q}\right)dz
+ =8\sqrt Q\int_{y_m}^{\infty}\frac{h(y)}{\sqrt{y-y_m}}\,dy.
+\]
+Consequently the numerator's coefficient is
+$16u\chi(m)m\kappa_0B_mP(G)/Q^{3/2}$ times
+$X^3\int t^2\Phi(t)dt$ and the last integral. Dividing by
+$32\kappa_0X^3\int t^2\Phi(t)dt\int h$ proves the displayed coefficient.
+
+For a fixed $m$, both conjugate primary primes could qualify only if
+$(ux+vy)^2=(ux-vy)^2$, which would imply $xy=0$. This is impossible for an odd split prime. Thus the count is a count of rational primes once. Two distinct indices in one direction cannot select the same primary generator. For two distinct directions, or selections involving conjugate generators, a simultaneous selection forces every prime dividing $D$ to divide the determinant of the two relevant linear forms; otherwise both $x$ and $y$ vanish modulo that prime. The same reasoning applies when one prime is replaced by its conjugate. These determinants are nonzero: fourth powers of two chosen primitive odd-norm Gaussian integers have parallel real directions only when the integers differ by a rational scalar and a unit, or by such a scalar times $1+i$; primitivity, the odd norms, and $a>b>0$ exclude these identifications and their conjugates. The axis case is also nonparallel. Squarefreeness now bounds $D$ by the radical of a fixed nonzero determinant. For a fixed finite collection this proves eventual disjointness.
+\end{proof}
+
+
+\begin{theorem}[A convergent series of smoothed directional contributions]\label{thm-murm-directionseries}
+For each direction in Theorem~\ref{thm-murm-rotated} define the locally integrable function
+\[
+ \rho_\gamma(y)=\frac{uP(G)}{2G^6}
+ \sum_{\substack{m\geq1\text{ odd},\ (m,G)=1\\m^2<64G^4y}}
+ \frac{\chi(m)mB_m}{\sqrt{y-m^2/(64G^4)}}.
+\]
+For every $h\in C_c^\infty((0,\infty))$,
+\[
+ \left|\int h(y)\rho_\gamma(y)\,dy\right|
+ \ll_h\frac{2^{\omega(G)}}{G^2},\qquad
+ \sum_\gamma\left|\int h(y)\rho_\gamma(y)\,dy\right|<\infty.
+\]
+Here $\omega(G)$ is the number of distinct prime divisors of $G$, and the sum over $\gamma$ uses exactly the representatives specified above. In particular, the limit obtained by first averaging over $D$ for finitely many directions and then increasing the direction cutoff exists. This assertion does not exchange the two limits and does not claim absolute convergence over the individual pairs $(\gamma,m)$.
+\end{theorem}
+
+\paragraph{Proof idea.} Absolute values taken before the signed line sum would lose convergence. Extend that inner sum to all signed indices and apply Poisson summation to its odd smooth weight; the resulting cancellation gives a summable bound over directions.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-directionseries}]
+For $c\geq0$ put
+\[
+ A_h(c)=\int_0^\infty h(c+t)t^{-1/2}\,dt,
+ \qquad F(t)=tA_h(t^2)\quad(t\in\mathbf R).
+\]
+The function $F$ is odd, smooth and compactly supported. Smoothness follows by differentiating $h(c+t)$ under the integrable kernel, and compact support follows from that of $h$. Twisted Poisson summation for the fixed nonprincipal character $\chi\pmod4$ gives, for every $A>0$,
+\[
+ \left|\sum_{k\geq1}\chi(k)F(k/R)\right|
+ \ll_{h,A}R^{-A}\qquad(R\geq1).
+\]
+Indeed the product of the two odd functions $\chi$ and $F$ is even, so the half-line sum is half the full sum; expanding $\chi$ in its four Fourier modes gives frequencies bounded away from zero, to which the rapid decay of $\widehat F$ applies. For bounded $R$ the sum is bounded, and it is zero for sufficiently small $R$. In particular it is $O_h(1/R)$ for every $R>0$.
+
+Write
+\[
+ g(\ell)=\frac{\chi(\ell)\ell}{\ell^2-1-\chi(\ell)\ell},\qquad
+ \frac{B_m}{B}\,1_{(m,G)=1}=\sum_{d\mid m}g_G(d),
+\]
+where $g_G$ is supported on odd squarefree integers, is multiplicative, and has prime values $g_G(\ell)=g(\ell)$ for $\ell\nmid G$ and $g_G(\ell)=-1$ for $\ell\mid G$. Let $H=8G^2$. The signed sum in the directional integral is
+\[
+ \sum_{\substack{m\geq1\text{ odd}\\(m,G)=1}}
+ \chi(m)mB_mA_h(m^2/H^2)
+ =BH\sum_d\chi(d)g_G(d)
+ \sum_{k\geq1}\chi(k)F(dk/H).
+\]
+Only $d\ll_h H$ occur. The Poisson bound therefore makes its absolute value at most a constant times
+$\sum_{d\ll_h H}d|g_G(d)|$.
+
+Here is a uniform bound for that last sum. For odd squarefree $e$,
+$e|g(e)|\leq\prod_{\ell\mid e}(1+C/\ell)$ with an absolute $C$.
+Expanding this nonnegative product over divisors and summing over all positive $e\leq Y$ gives
+\[
+ \sum_{e\leq Y}e|g(e)|
+ \leq Y\prod_{\ell>2}(1+C/\ell^2)\ll Y.
+\]
+Separate $d=d_0e$, with $d_0\mid\operatorname{rad}(G)$ and $(e,G)=1$. Since $d|g_G(d)|=d_0e|g(e)|$, each choice of $d_0$ contributes $O(Y)$ to the sum with $d\leq Y$. Hence
+\[
+ \sum_{d\leq Y}d|g_G(d)|\ll2^{\omega(G)}Y.
+\]
+The signed $m$-sum is therefore $O_h(2^{\omega(G)}G^2)$. Finally $|u|\leq G^2$ and $P(G)$ is bounded by the convergent product over all primes $\ell\equiv1\pmod4$. This proves the directional bound.
+
+There are at most $r_2(G)\leq4\tau(G)$ directions of norm $G$, and
+\[
+ \sum_{G\geq1}\frac{2^{\omega(G)}\tau(G)}{G^2}<\infty
+\]
+by its positive Euler product, whose local factors are $1+O(\ell^{-2})$. The series of directional integrals converges absolutely. Theorem~\ref{thm-murm-rotated}, finite addition and this convergence prove the iterated-limit assertion. Equality of thresholds means $m/G^2=m'/G'^2$; both fractions are reduced, so their denominators and numerators coincide. This also proves the claim about exact threshold collisions.
+\end{proof}
+
+The condition $(m,G)=1$ makes the threshold fraction reduced: equality forces the same $m$ and $G$. For $\gamma=2+i$, one has $(u,v,G)=(-7,24,5)$ and $P(G)=20/19$. This is the unique chosen direction of norm $5$, and its contribution begins below the axis threshold. Theorem~\ref{thm-murm-directionthreshold} controls the accumulation of other thresholds near it.
+
+\section{Eisenstein primes and the cubic density}
+The cubic coefficient requires a separate local calculation at $3$. We give it explicitly, since the common location of the peaks by itself does not determine their size. Put $\kappa_3=3/(4\pi^2)$, the density of positive squarefree integers in any fixed unit class modulo $9$.
+
+
+For the cubic family put $\chi_3=\chi_{-3}$ and define
+\[
+ B_3=\frac{3\sqrt3}{\pi}\prod_{\ell\neq3}
+ \left(1-\frac{\chi_3(\ell)}{(\ell^2-1)(\ell-\chi_3(\ell))}\right),
+ \qquad
+ B_{3,m}=B_3\prod_{\ell\mid m}
+ \frac{\ell^2-1}{\ell^2-1-\chi_3(\ell)\ell}
+ \quad(3\nmid m).
+\]
+
+\begin{theorem}[The selected contribution in the cubic family]\label{thm-murm-cubicdensity}
+Let $D>0$ range over squarefree integers prime to $3$, with weight $\Phi(D/X)$ as in Theorem~\ref{thm-murm-linedensity}. Put $N_D=27D^2$ when $D\equiv1,4,5,8\pmod9$ and $N_D=9D^2$ when $D\equiv2,7\pmod9$. For every $m\geq1$ prime to $3$, put $A=mD$ and select
+\[
+ \begin{cases}
+ p=A^2-Ab+b^2,&D\equiv1,4,5,8\pmod9,\\
+ p=(A^2-Ab+b^2)/3,&D\equiv2,7\pmod9,
+ \end{cases}
+ \qquad b\in\Z,\quad b\geq A/2,
+\]
+whenever $p>3$ is prime and the displayed expression is integral. Let $L_{3,X}^{\rm sel}$ be the sum of $(\log p)h(p/N_D)w(C_D)a_p(C_D)$ over these pairs, with the twist weight, and let $Z_{3,X}$ be the corresponding denominator over all split good primes $p\equiv1\pmod3$ and all these twists. Then, for every fixed $K>0$,
+\[
+ \frac{L_{3,X}^{\rm sel}}{Z_{3,X}}
+ =\frac{\int_0^\infty h(y)\rho_3^{\rm sel}(y)\,dy}
+ {\int_0^\infty h(y)\,dy}+O_{\Phi,h,K}((\log X)^{-K}),
+\]
+where
+\[
+ \rho_3^{\rm sel}(y)=\frac1{2\sqrt3}
+ \sum_{\substack{m\geq1,\ 3\nmid m\\m^2<36y}}
+ \frac{\chi_3(m)mB_{3,m}}{\sqrt{y-m^2/36}}.
+\]
+The result is unconditional, the sum is locally finite, and its singularities are integrable. Omitting logarithmic prime weights gives the same limit with an $O(1/\log X)$ error. Replacing the twist weight by $D\leq X$ gives the same limit with an $o(1)$ error. The same density holds separately in each of the six unit residue classes modulo $9$.
+\end{theorem}
+
+\paragraph{Proof idea.} The Eisenstein calculation repeats the small-square sieve but has a different local factor at three and a different lattice covolume. Centering the norm identifies the common threshold in all six unit classes. The transverse trace term cancels because the relevant residue classes have equal prime density, including on the selected half-plane.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-cubicdensity}]
+For $K_1=\Q(\omega)$, the coefficient in Mitsui's theorem is $6/\pi$ per unit of Euclidean area and per invertible congruence class divided by $\varphi_{K_1}(q)$. This is again \cite[Theorem 1.2.1]{Kai}, now with $w_{K_1}=6$, $h_{K_1}=R_{K_1}=1$. The uniformity and squarefree truncation argument of Lemma~\ref{lem-murm-gaussiansquarefree} apply without change. Sieve divisors $d$ are prime to $3$, and may be even. For fixed $D\equiv r\pmod9$ and $d^2\mid D$, the Chinese remainder theorem fixes $D$ in one class modulo $9d^2$. Use $q=9md^2$. All the moduli are powers of $\log X$ after truncation. The tail is again
+$O(X^2\log X/M+X^{3/2}\log X)$ for a bounded weight; multiplying a trace weight of size $O(X)$ multiplies this error by $X$. The half-plane $b\geq mD/2$ creates only a straight boundary, so the convex-region form of Mitsui's theorem and partial summation apply to it.
+
+First consider $z=A+b\omega$, with $A=mD$. The Jacobian from $(D,b)$ to Euclidean coordinates is $m\sqrt3/2$. At $3$, fixing the unit $A\pmod9$ leaves six values of $b\pmod9$ for which $A+b\not\equiv0\pmod3$. Since $\varphi_{K_1}(9)=54$, the ratio is $1/9$. At a prime $\ell\neq3$ dividing $md$, the first coordinate is $0$ modulo $\ell^e$, where $e=v_\ell(m)+2[\ell\mid d]$. Invertibility requires $b$ to be a unit, giving the ratio
+\[
+ \frac{\ell^e(1-1/\ell)}
+ {\ell^{2e}(1-1/\ell)(1-\chi_3(\ell)/\ell)}
+ =\frac1{\ell^e(1-\chi_3(\ell)/\ell)}.
+\]
+This formula includes $\ell=2$. The Jacobian cancels $m^{-1}$ as before. Summing the squarefree sieve gives the coefficient
+\begin{equation}\label{eq-murm-eisensteincoefficient}
+ k_{3,m}=\frac{\sqrt3}{3\pi}
+ \prod_{\ell\mid m}\frac{1-1/\ell^2}{1-\chi_3(\ell)/\ell}
+ \prod_{\substack{\ell\neq3\\\ell\nmid m}}
+ \left(1-\frac1{\ell(\ell-\chi_3(\ell))}\right).
+\end{equation}
+The product converges absolutely. The identities
+\[
+ \kappa_3=\frac19\prod_{\ell\neq3}(1-1/\ell^2),
+ \qquad L(1,\chi_3)=\frac\pi{3\sqrt3}
+\]
+and the same local algebra as in the Gaussian case show that $k_{3,m}=\kappa_3B_{3,m}$.
+
+The trace's term proportional to $b-A/2$ has zero main term. Here is the residue calculation, which also makes its sign explicit. Write $s=w(C_D)\chi_3(m)$, as in the proof of Theorem~\ref{thm-murm-cubicvertex}. The pair $(c,d)$ in $a_p=cA+db$ is $(2s,-s)$ when $J=0$ and $b\equiv0\pmod3$, and is $(s,s)$ when $J=0$ and $b\equiv A\pmod3$. For $J=2$ the pairs are interchanged. These are exactly the two admissible classes of $b\pmod3$. Each has three lifts modulo $9$, hence the same local factor $3/54$; every factor away from $3$ is independent of this choice. Refining the progressions in Mitsui's theorem therefore makes the opposite terms proportional to $b-A/2$ cancel, with the same logarithmic error. The remaining trace is $\chi_3(m)3mD/2$.
+
+For the divided norm form write
+\[
+ \pi_0=\frac{A+b\omega}{1-\omega}=a+c\omega,
+ \quad a=\frac{2A-b}{3},\quad c=\frac{A+b}{3}.
+\]
+Thus $A=a+c$ and $b=2c-a$. The Jacobian from $(D,b)$ to Euclidean coordinates is now $m\sqrt3/6$. Fixing the unit $A=a+c\pmod9$ leaves nine pairs $(a,c)\pmod9$, all invertible, since their norm is $A^2\pmod3$. The ratio at $3$ is $9/54=1/6$. Away from $3$, the condition $a+c\equiv0\pmod{\ell^e}$ makes the norm congruent to $3a^2$, so the same unit count as in the first form applies. Combining the Jacobian and the factor at $3$ changes \eqref{eq-murm-eisensteincoefficient} by a factor $1/2$. The density in $(D,b)$ coordinates is therefore $\kappa_3B_{3,m}/2$. Theorem~\ref{thm-murm-cubicvertex} gives the trace $\chi_3(m)mD$ with no oscillating term.
+
+It remains to divide by the correct denominator. Put $U=\int u^2\Phi(u)\,du$, $H=\int h(y)\,dy$ and $y_m=m^2/36$. In either norm form put $v=(b-A/2)/D\geq0$. Then
+\[
+ \frac p{N_D}=y_m+\frac{v^2}{27},\qquad
+ dv=\frac{3\sqrt3}{2}(y-y_m)^{-1/2}\,dy.
+\]
+For each residue class of the first form, the numerator's main coefficient multiplying $X^3U\int_{y_m}^\infty h(y)(y-y_m)^{-1/2}dy$ is
+\[
+ \kappa_3 B_{3,m}\chi_3(m)\frac{3m}{2}\frac{3\sqrt3}{2}
+ =\frac{9\sqrt3}{4}\kappa_3 B_{3,m}\chi_3(m)m.
+\]
+The split-prime denominator is $(27/2)\kappa_3X^3UH$. For each class of the divided form the numerator coefficient is instead
+$\tfrac12\kappa_3B_{3,m}\chi_3(m)m\cdot3\sqrt3/2$, and the denominator is $(9/2)\kappa_3X^3UH$. Both ratios are exactly
+\[
+ \frac{\chi_3(m)mB_{3,m}}{2\sqrt3}
+ \frac{\int_{y_m}^\infty h(y)(y-y_m)^{-1/2}\,dy}{H}.
+\]
+The error is $O_K((\log X)^{-K})$, by the same choice of sieve cutoff and prime number theorem as before. Summing residue classes preserves this common ratio.
+
+For $D>1$, distinct positive indices select disjoint primes. Unique factorization in $\Z[\omega]$ says that the possible first coordinates in associated or conjugate norm representations are $\pm A$, $\pm b$, and $\pm(A-b)$. If two different absolute coordinates were multiples of $D$, then $D\mid b$. This would give $D^2\mid p$ or $D^2\mid3p$, impossible for $3\nmid D$ and good $p$. For fixed $A$, the two roots $b,A-b$ are identified by the half-plane condition. Compact support of $h$ bounds $m$ independently of $X$. Addition proves the stated locally finite density. Absolute trace weights are $O(X)$, and the same prime-counting lemma bounds their total selected mass, so the removal of $\log p=2\log X+O(1)$ gives $O(1/\log X)$. The extension to $D\leq X$ follows by the same fixed lower cutoff and dyadic tail estimate used in Corollary~\ref{cor-murm-allquartic}.
+\end{proof}
+
+
+\begin{theorem}[Cancellation of the other cubic norm forms]\label{thm-murm-cubicother}
+In the setting of Theorem~\ref{thm-murm-cubicdensity}, reverse the choice of norm form: use $p=A^2-Ab+b^2$ for $D\equiv2,7\pmod9$ and $p=(A^2-Ab+b^2)/3$ for $D\equiv1,4,5,8\pmod9$, still requiring $p>3$ prime and $b\geq A/2$. Let $L_{3,X}^{\rm other}$ denote the resulting logarithmically weighted trace sum. Then, for every $K>0$,
+\[
+ \frac{L_{3,X}^{\rm other}}{Z_{3,X}}=O_{\Phi,h,K}((\log X)^{-K}).
+\]
+This holds separately in each unit residue class modulo $9$, using its corresponding denominator, and for each fixed admissible $m$. The same cancellation holds for the undivided norm when $3\mid m$; the divided norm then gives no prime $p>3$. Without logarithmic prime weights the ratio is $O_{\Phi,h}(1/\log X)$. Consequently the selected density accounts for the combined contribution of all prime pairs of the two elementary cubic norm forms.
+\end{theorem}
+
+\paragraph{Proof idea.} These remaining elementary cubic lines are obtained by changing the primary associate. The finite residue-class average, rather than a heuristic symmetry of the picture, determines which component of the trace survives.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-cubicother}]
+Fix a unit class of $D$ modulo $9$ and an index $m$ prime to $3$, and retain the notation $A=mD$ and $J=(D^2-1)/3\pmod3$ of Theorem~\ref{thm-murm-cubicfull}. The prime-element theorem and squarefree truncation used above remain valid after refining the residue classes modulo $9$. Their errors are $O_K(X^3(\log X)^{-K})$ after inserting a trace of size $O(X)$. We therefore need only check that the local main terms cancel.
+
+For $D\equiv2,7\pmod9$, use the undivided norm. Here $J=1$, so the exponent $j-J(j+1)$ is $-1$, independent of the primary unit exponent $j$. The first formula of Theorem~\ref{thm-murm-cubicfull} becomes
+\[
+ a_p(C_D)=\eps(A-2b),\qquad \eps=-\chi_3(A+b).
+\]
+Of the six allowed residues $b\pmod9$, three have $b\equiv0\pmod3$ and three have $b\equiv A\pmod3$. In the first group $\eps=-\chi_3(A)$, and in the second $\eps=\chi_3(A)$. Both groups consist of invertible Eisenstein residue classes with equal prime density. All local factors away from $3$ agree by the Chinese remainder theorem. Their continuous weights, including $h(p/N_D)(A-2b)$ and the half-plane condition, are the same. Consequently their main terms cancel.
+
+For the divided norm, $D\equiv1,8\pmod9$ gives $J=0$, and $D\equiv4,5\pmod9$ gives $J=2$. Write $\pi_0=(A+b\omega)/(1-\omega)$ and choose $\eps\omega^j\pi_0$ primary. Modulo $3$, the rational coordinate of $\pi_0=a+c\omega$ satisfies $a+c=A$, so $\eps=-\chi_3(A)$ is fixed. The three residues $b\pmod9$ satisfying $b\equiv-A\pmod3$ give the three values $j=0,1,2$, each once. This also follows by multiplying $\pi_0$ by $\omega$: it cycles the three residue classes while preserving $a+c\pmod3$.
+
+The exponents in the trace formula are $j$ for $J=0$ and $-j-1$ for $J=2$. Each permutes the three cubic roots of unity. Equal densities of these three classes therefore give
+\[
+ \sum_{j=0}^2\Rea(\omega^j\pi_0)=
+ \Rea\left(\pi_0\sum_{j=0}^2\omega^j\right)=0
+\]
+for every point of the continuous region. The trace is a linear function of that point, and the same smooth weight is used in each class. Multiplication by the root number, constant on the fixed class of $D\pmod9$, preserves the cancellation.
+
+If $3\mid m$, the direct norm has $A\equiv0$ and $b\not\equiv0\pmod3$. Its primary unit has $j=2$ and $\eps=-\chi_3(b)$, so $j-J(j+1)\equiv2$ for every $J$. Thus
+\[
+ a_p(C_D)=-\chi_3(b)(A-2b).
+\]
+The two unit classes of $b\pmod3$ again have equal prime density and opposite signs, including after the squarefree congruences away from $3$. For the divided form, integrality would force $3\mid b$ and hence $3\mid p$, which is impossible for $p>3$.
+
+Only finitely many $m$ occur on the support of $h$, for either norm form and either conductor. Adding their estimates and dividing by $Z_{3,X}\asymp X^3$ proves the logarithmically weighted assertion. Their total absolute trace mass is $O(X^3)$ by the same sieved prime theorem, so replacing $\log p$ by $2\log X+O(1)$ gives the unweighted $O(1/\log X)$ assertion.
+\end{proof}
+
+\section{Further Eisenstein directions}\label{sec-murm-cubicdirections}
+Multiplication by an Eisenstein cube produces additional explicit prime lines. We prove their density and its convergence after smoothing, keeping the six twist classes separate.
+
+
+Individual direction signs depend on the twist class. Including the ramified directions and grouping conjugate ideals will give the same distribution in all six classes.
+\begin{theorem}[Cube directions]\label{thm-murm-cubicrotated}
+Put $\omega=e^{2\pi i/3}$. Let $\gamma=a+b\omega$, where $a>b\geq0$, $\gcd(a,b)=1$ and $3\nmid G=a^2-ab+b^2$. Choose the unique sign for which
+\[
+ \beta=\pm\gamma^3=u+v\omega\equiv1\pmod3,
+ \qquad P_3(G)=\prod_{\ell\mid G}\left(1-\frac1{\ell(\ell-1)}\right)^{-1}.
+\]
+Fix a unit class $r$ modulo $9$, and let $D>0$ be squarefree with $D\equiv r\pmod9$. Write $J=(r^2-1)/3\pmod3$, and put $c_r=27$ for $r=1,4,5,8$ and $c_r=9$ for $r=2,7$. Let $m\geq1$ satisfy $3\nmid m$ and $(m,G)=1$.
+
+A prime $p\equiv1\pmod3$, $p\nmid3GD$, is selected if one of its primary generators $\pi=x+y\omega\equiv2\pmod3$ satisfies
+\[
+ |(u-v)x+vy|=mD.
+\]
+Count each selected rational prime once. With $\Phi,h$ as in Theorem~\ref{thm-murm-linedensity}, let $L_{\gamma,m,r,X}$ be the sum of
+$\mu^2(D)\Phi(D/X)(\log p)h(p/(c_rD^2))w(C_D)a_p(C_D)$ over these pairs, and let $Z_{3,r,X}$ be the same sum over all good split primes with the factor $w(C_D)a_p(C_D)$ omitted. Define
+\[
+ R_{\gamma,0}=u-v,\qquad R_{\gamma,1}=-v,\qquad R_{\gamma,2}=u,
+ \qquad y_{\gamma,m,r}=\frac{3m^2}{4c_rG^3}.
+\]
+Then for every fixed $K>0$,
+\[
+ \frac{L_{\gamma,m,r,X}}{Z_{3,r,X}}
+ =\frac{3\chi_3(m)mB_{3,m}P_3(G)R_{\gamma,J}}{2\sqrt{c_r}\,G^{9/2}}
+ \frac{\displaystyle\int_{y_{\gamma,m,r}}^\infty
+ h(y)(y-y_{\gamma,m,r})^{-1/2}\,dy}
+ {\displaystyle\int_0^\infty h(y)\,dy}
+ +O_{\gamma,m,\Phi,h,K}((\log X)^{-K}).
+\]
+The exact identity on the selected line is
+\[
+ a_p(C_D)=-\operatorname{Tr}_{\Q(\omega)/\Q}(\omega^{-J}\pi).
+\]
+For a fixed finite set of distinct directions and indices, the selected prime sets are disjoint for all sufficiently large squarefree $D$.
+\end{theorem}
+
+\paragraph{Proof idea.} A primitive Eisenstein cube preserves the cubic character, but its projection depends on both the twist class and the chosen unit. Track those projections and the finite primary-unit classes before identifying conjugate directions; their multiplicities determine the density constant.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-cubicrotated}]
+Primitivity and $3\nmid G$ imply that every prime divisor of $G$ is $1\pmod3$: an inert rational prime dividing $N\gamma$ would divide both coefficients of $\gamma$. The coefficients of $\gamma^3$ are
+\[
+ a^3-3ab^2+b^3,\qquad3ab(a-b).
+\]
+Their greatest common divisor is $1$: a rational prime dividing both would have every prime factor in $\Z[\omega]$ divide $\gamma^3$, hence divide $\gamma$; away from the excluded ramified prime $3$ this contradicts primitivity. The first coefficient is a unit modulo $3$. This proves the stated normalization of $\beta$, with $u\equiv1$ and $v\equiv0\pmod3$. Put $Q=N\beta=G^3$ and write
+\[
+ \overline\beta\pi=A+B\omega,\qquad A=sD,\quad s\in\{m,-m\}.
+\]
+Equivalently,
+\[
+ x=\frac{uA-vB}{Q},\qquad
+ y=\frac{vA+(u-v)B}{Q},\qquad
+ p=\frac{A^2-AB+B^2}{Q}.
+\]
+At a prime $\ell\mid G$, precisely one of the conjugate primes above $\ell$ divides $\gamma$. Reduction of the expression for $A$ at that prime shows that $\ell\mid A$ would force $p=\ell$. Thus the selected good prime forces $(sD,G)=1$. The same norm equation shows $(B,D)=1$.
+
+Since $\beta$ and $Q$ are cubes, modulo $D$ the element $\pi$ differs from $B\omega$ by a cube and a rational unit. Lemma~\ref{lem-murm-rational3} and cubic reciprocity therefore give
+\[
+ \symb D\pi3=\symb\pi D3=\symb\omega D3=\omega^J.
+\]
+Equation~\eqref{eq-murm-ctrace} proves the exact identity. Primarity of $\pi$ and $\beta\equiv1\pmod3$ give $A\equiv2$, $B\equiv0\pmod3$. Consequently exactly one of the two signs is possible:
+\[
+ s=-\chi_3(D)\chi_3(m)m.
+\]
+
+Center the transverse coordinate by writing $B=A/2+T$. The trace is a linear function of $A$ and $T$. The coefficients of $A$ in
+$\operatorname{Tr}(\omega^{-J}\beta(A+B\omega))$ are, for $J=0,1,2$,
+\[
+ \frac32(u-v),\qquad \frac32v,\qquad-\frac32u.
+\]
+Combining the preceding sign for $s$ with the root-number table in Theorem~\ref{thm-murm-root}, the part of $w(C_D)a_p(C_D)$ independent of $T$ is
+\[
+ \frac{3\chi_3(m)mD}{2Q}R_{\gamma,J}.
+\]
+Its remaining part is a constant times $T$. The continuous prime-density main term is even in $T$, because
+\[
+ p=\frac{3m^2D^2/4+T^2}{Q}.
+\]
+Thus the transverse part has zero main integral; no pointwise cancellation between residue classes is being assumed.
+
+We give the local normalization explicitly. Let $\kappa_3=3/(4\pi^2)$ as in the preceding section. The signed $(D,B)$ coordinates have Euclidean Jacobian $m\sqrt3/(2Q)$. At $3$, fixing $A\pmod9$ and primarity leaves the three values $B\equiv0\pmod3$, out of $\varphi_{K_1}(9)=54$ unit classes. This is half the six allowed values in the undivided norm calculation. At a prime $\ell\nmid3G$, multiplication by $\beta$ is invertible and the unit count is exactly the one giving $B_{3,m}$ in \eqref{eq-murm-eisensteincoefficient}. At $\ell\mid G$, a squarefree sieve term with $\ell\mid D$ has no invertible prime class, so its factor is removed. The removed factor is
+$1-1/(\ell(\ell-1))$. Hence the log-weighted prime density per $dD\,dB$, for the permitted sign $s$, is
+\[
+ \frac{\kappa_3B_{3,m}P_3(G)}{2Q}.
+\]
+This also proves the absence of any extra factor from primes dividing $m$. The sieve truncation and prime theorem apply with the same errors as before, with constants now allowed to depend on $\gamma$ and $m$.
+
+Let $U=\int_0^\infty t^2\Phi(t)\,dt$ and $H=\int_0^\infty h(y)\,dy$. The denominator is
+\[
+ Z_{3,r,X}=\frac{c_r}2\kappa_3X^3UH
+ +O_{\Phi,h,K}(X^3(\log X)^{-K}).
+\]
+Put $z=T/D$. Integration over the full transverse line gives
+\[
+ \int_{\mathbb R}h\left(\frac{3m^2/4+z^2}{c_rQ}\right)dz
+ =\sqrt{c_rQ}\int_{y_{\gamma,m,r}}^\infty
+ h(y)(y-y_{\gamma,m,r})^{-1/2}\,dy.
+\]
+Multiplying by the local density and the constant trace part, and dividing by the displayed denominator, gives precisely the coefficient in the theorem.
+
+It remains to check multiplicity. The conjugate of $x+y\omega$ is $(x-y)-y\omega$. Both primary conjugates could qualify for the same $m$ only if
+\[
+ ((u-v)x+vy)^2=((u-v)x-uy)^2.
+\]
+The two factors of this difference are $(u+v)y$ and $(u-v)(2x-y)$. Neither $u+v$ nor $u-v$ is zero, since both are units modulo $3$. Also $y=0$ or $2x-y=0$ would make $p$ a square or three times a square. Thus every selected rational prime is counted once.
+
+The representatives $a>b\geq0$ give one primitive direction modulo the six units. Directly parallel linear forms force the same direction. A linear form from one direction could be parallel to the conjugate form from another only if $(u',v')=\pm(v,u)$, which contradicts $3\mid v'$ and $3\nmid u$. All other intersections have a fixed nonzero determinant. As in the Gaussian proof, every prime dividing squarefree $D$ must divide that determinant; otherwise it divides both coordinates of $\pi$ and forces its square to divide $p$. This bounds $D$ for any fixed finite collection, proving eventual disjointness.
+\end{proof}
+
+
+\begin{theorem}[A convergent cubic directional series]\label{thm-murm-cubicdirectionseries}
+For a fixed unit class $r\pmod9$, let
+\[
+ \rho_{\gamma,r}(y)=
+ \frac{3P_3(G)R_{\gamma,J}}{2\sqrt{c_r}\,G^{9/2}}
+ \sum_{\substack{m\geq1,\ (m,3G)=1\\3m^2<4c_rG^3y}}
+ \frac{\chi_3(m)mB_{3,m}}{\sqrt{y-3m^2/(4c_rG^3)}}.
+\]
+For every $h\in C_c^\infty((0,\infty))$,
+\[
+ \left|\int_0^\infty h(y)\rho_{\gamma,r}(y)\,dy\right|
+ \ll_h\frac{2^{\omega(G)}}{G^{3/2}},
+ \qquad
+ \sum_\gamma\left|\int_0^\infty h(y)\rho_{\gamma,r}(y)\,dy\right|<\infty.
+\]
+The sum is over the representatives in Theorem~\ref{thm-murm-cubicrotated}. As in Theorem~\ref{thm-murm-directionseries}, the assertion first sums the signed indices within each direction. It proves the iterated limit in which the twist limit precedes the direction limit.
+\end{theorem}
+
+\paragraph{Proof idea.} The signed-index cancellation used for Gaussian directions applies to the Eisenstein projections with a different scale. Summing only after this cancellation gives an absolutely summable direction bound and justifies the iterated limit.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-cubicdirectionseries}]
+Use the same $A_h$ and odd smooth function $F(t)=tA_h(t^2)$ as in the Gaussian series proof. Now put
+\[
+ H_G=\sqrt{4c_r/3}\,G^{3/2},\qquad
+ g_3(\ell)=\frac{\chi_3(\ell)\ell}{\ell^2-1-\chi_3(\ell)\ell}\quad(\ell\ne3).
+\]
+The expansion of $B_{3,m}/B_3$ is the sum of the multiplicative squarefree function $g_3(d)$ over $d\mid m$. Imposing $(m,G)=1$ replaces $g_3(\ell)$ by $-1$ at $\ell\mid G$. Twisted Poisson summation for the odd character $\chi_3$ has no zero frequency and gives the same $O_h(1/R)$ bound as before for $\sum_{k\geq1}\chi_3(k)F(k/R)$. Consequently
+\[
+ \left|\sum_{\substack{m\geq1\\(m,3G)=1}}
+ \chi_3(m)mB_{3,m}A_h(m^2/H_G^2)\right|
+ \ll_h2^{\omega(G)}H_G.
+\]
+The divisor estimate is identical: for squarefree $e$ prime to $3G$,
+$e|g_3(e)|\leq\prod_{\ell\mid e}(1+C/\ell)$, whose sum up to $Y$ is $O(Y)$; separating the part supported on $G$ costs $2^{\omega(G)}$.
+
+Since $|R_{\gamma,J}|\ll G^{3/2}$ and $P_3(G)$ is uniformly bounded, multiplication by the prefactor proves the bound $O_h(2^{\omega(G)}G^{-3/2})$. Unique factorization in $\Z[\omega]$ bounds the number of representatives of norm $G$ by $6\tau(G)$. The series
+\[
+ \sum_{G\geq1}\frac{2^{\omega(G)}\tau(G)}{G^{3/2}}
+\]
+converges by its positive Euler product. This proves convergence over directions. The density theorem and eventual disjointness give the asserted iterated limit. Uniformity for directions growing with $X$ is not needed for this iterated-limit assertion.
+\end{proof}
+
+
+\begin{theorem}[Ramified cube directions]\label{thm-murm-ramifiedcubes}
+Use the notation of Theorem~\ref{thm-murm-cubicrotated}, writing its normalized cube as $\beta_0=u+v\omega$. Put
+\[
+ \eta=1-\omega,\qquad \beta_k=\eta\omega^k\beta_0=u_k+v_k\omega,
+ \qquad Q=3G^3,\qquad t_0=-1,\quad t_1=t_2=1.
+\]
+For $k=0$, take one $\gamma$ from each conjugate pair of primitive ideals; for $k=1$, take all the representatives in Theorem~\ref{thm-murm-cubicrotated}. These choices include $\gamma=1$ in both cases. Select a good split prime if a primary generator satisfies
+\[
+ |(u_k-v_k)x+v_ky|=mD,
+ \qquad m\geq1,\quad(m,3G)=1.
+\]
+Count rational primes once. Write $e_{\gamma,k}=1/2$ if $(\gamma,k)=(1,0)$, and $e_{\gamma,k}=1$ otherwise. With the same twist class, weights and denominator as in Theorem~\ref{thm-murm-cubicrotated}, the selected ratio equals
+\[
+\begin{aligned}
+ &\frac{3e_{\gamma,k}\chi_3(m)mB_{3,m}P_3(G)t_J
+ \Tr(\omega^{k(1-J)}\beta_0)}{2\sqrt{c_r}\,Q^{3/2}}\\
+ &\qquad\times
+ \frac{\displaystyle\int_{m^2/(4c_rG^3)}^\infty
+ h(y)(y-m^2/(4c_rG^3))^{-1/2}\,dy}
+ {\displaystyle\int_0^\infty h(y)\,dy}
+ +O_{\gamma,m,\Phi,h,K}((\log X)^{-K}).
+\end{aligned}
+\]
+The exact trace on this line is
+\[
+ a_p(C_D)=-\Tr(\omega^{-kJ}\pi).
+\]
+The selected sets for a fixed finite collection of these directions and the unramified directions are disjoint for all sufficiently large squarefree $D$. Each direction's complete signed-index contribution after smoothing is $O_h(2^{\omega(G)}G^{-3/2})$.
+\end{theorem}
+Here and below, conjugation of a representative means conjugation of its ideal, followed by the stated normalization. This removes the duplication between $k=2$ and the conjugate $k=1$ direction. The factor $e_{1,0}$ removes the sole remaining duplication between the two primary generators of the same rational prime.
+
+\paragraph{Proof idea.} Multiplication by the ramified factor changes the norm and the primary-unit condition together. Computing both changes before pairing conjugate directions is what makes the same convergence argument available in the ramified case.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-ramifiedcubes}]
+Write $\overline\beta_k\pi=A+B\omega$, with $A=sD$ and $s=\pm m$. The inverse transformation and norm formula are the same as before, now with $\beta_k$ and $Q=3G^3$. The coefficients of $\beta_k$ are relatively prime, and every prime dividing $G$ is split. The previous local argument gives $(sD,G)=1$ and $(B,D)=1$.
+
+The rational-modulus supplement gives
+$\symb\omega D3=\omega^J$. Since $\eta^2=-3\omega$ and rational units have trivial cubic symbol modulo $D$,
+\[
+ \symb\eta D3=\omega^{-J}.
+\]
+Modulo $D$, the inverse transformation reads
+$\pi=\eta\omega^{k+1}\beta_0 B/(3G^3)$. The factors $\beta_0$ and $G^3$ are cubes, and the rational factor is a unit. Reciprocity therefore gives
+\[
+ \symb D\pi3=\omega^{kJ},
+\]
+which proves the trace identity. Primarity forces $A\equiv1$, $B\equiv-1\pmod3$, independently of $k$. Thus
+\[
+ s=\chi_3(D)\chi_3(m)m.
+\]
+Using $\eta(1+\omega/2)=3/2$ and $B=A/2+T$, the part of the root-weighted trace independent of $T$ is
+\[
+ \frac{3\chi_3(m)mD}{2Q}\,t_J
+       \Tr(\omega^{k(1-J)}\beta_0).
+\]
+Indeed the root-number table gives $-w(C_D)\chi_3(D)=t_J$. The remaining trace term is linear in $T$, and its continuous main integral vanishes because the norm is $(3A^2/4+T^2)/Q$.
+
+We check the ramified density rather than inferring it from the unramified case. For fixed admissible $A$, integrality and primarity of $\pi$ require one progression of $B$ of step $3Q$. The same statement for an unramified direction has step $3G^3$. To see the ramified condition at $3$ explicitly, take $\beta_0=1$, $k=0$. Then
+\[
+ A=2x-y,\qquad B=x+y,
+\]
+and $x\equiv2$, $y\equiv0\pmod3$ are equivalent, for admissible $A$, to $B\equiv5A\pmod9$. Multiplication by $\beta_0\equiv1\pmod3$ and a power of $\omega$ preserves the number of primary classes. Alternatively, fixing $A\pmod9$ leaves three primary classes of $\pi\pmod9$ among the $54$ invertible classes. Thus the factor at $3$ is exactly the same relative factor as before, with the norm $Q$ substituted. The primes away from $3G$ give $B_{3,m}$; those dividing $G$ give $P_3(G)$. The logarithmically weighted density per $dD\,dB$ is consequently
+\[
+ \frac{\kappa_3B_{3,m}P_3(G)}{2Q}.
+\]
+The transverse integral contributes $\sqrt{c_rQ}$ and the denominator is $(c_r/2)\kappa_3X^3U\int h$, as before. These give the claimed coefficient before rational-prime multiplicity is imposed.
+
+Conjugating the prime replaces the direction, up to a sign irrelevant to its absolute-value condition, by
+\[
+ \beta\longmapsto-\omega\overline\beta.
+\]
+For the present directions this sends $(k,\gamma)$ to $(-k,\overline\gamma)$. Therefore $k=0$ uses one representative of each conjugate pair, while $k=1$ accounts also for $k=2$. A ramified direction is fixed under this reflection only for $G=1$, $k=0$; primitivity excludes all other real cube directions. In that case both primary conjugates are selected and the density must be divided by two. This proves the factor $e_{\gamma,k}$ and the stated counting rule.
+
+After these identifications, distinct directions give nonparallel linear forms. A ramified and an unramified direction cannot be parallel, even after reflection: their norm valuations at $3$ differ by one, whereas a rational scalar changes that valuation by an even integer. The determinant argument in the preceding proof now gives eventual disjointness for a fixed finite collection. Finally $|\Tr(\omega^{k(1-J)}\beta_0)|\leq2G^{3/2}$, and the signed-index estimate used in Theorem~\ref{thm-murm-cubicdirectionseries} has scale $2\sqrt{c_r}G^{3/2}$. It gives the asserted summable bound.
+\end{proof}
+
+
+\begin{theorem}[One cubic directional distribution in all six classes]\label{thm-murm-universalcubic}
+For $h\in C_c^\infty((0,\infty))$ put
+\[
+ A_h(c)=\int_c^\infty h(y)(y-c)^{-1/2}\,dy\qquad(c\geq0).
+\]
+Let $b_3(G)$ be the sum of the normalized cubes $\beta_0$ over primitive ideals of norm $G$ in $\Z[\omega]$, prime to $3$. Thus $b_3(1)=1$; conjugate ideals show that $b_3(G)$ is real. It is zero unless every prime dividing $G$ is $1\pmod3$. The sum of the smoothed contributions from Theorems~\ref{thm-murm-cubicrotated} and \ref{thm-murm-ramifiedcubes} is, in every unit twist class modulo $9$,
+\begin{equation}\label{eq-murm-universal-cubic-series}
+ \mathcal D_3(h)=\frac1{2\sqrt3}\sum_{G\geq1}
+ \frac{b_3(G)P_3(G)}{G^{9/2}}
+ \sum_{\substack{m\geq1\\(m,3G)=1}}
+ \chi_3(m)mB_{3,m}A_h\left(\frac{m^2}{36G^3}\right).
+\end{equation}
+The inner sum is finite for each $G$. After taking it, the outer series is absolutely convergent. For the four classes with $c_r=27$ the ramified directions have zero combined contribution; for the two classes with $c_r=9$ the unramified directions have zero combined contribution. The $G=1$ term is exactly the elementary selected density in Theorem~\ref{thm-murm-cubicdensity}.
+
+For $\int h\ne0$, division by $\int h$ gives the iterated normalized limit: first let the twist range tend to infinity for a fixed direction cutoff, then increase the cutoff. It is not asserted to equal the full family average.
+\end{theorem}
+
+\paragraph{Proof idea.} Pair each direction with its conjugate and compare their finite trace projections. This finite regrouping produces the common coefficient in all twist classes; the already established summability justifies passing from that identity to the full distribution.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-universalcubic}]
+For a conjugate pair $\beta_0=u+v\omega$ and $\overline\beta_0=(u-v)-v\omega$, put $T=\Tr(\beta_0)=2u-v$. Their unramified projection sums are $T,0,T$ for $J=0,1,2$. For $G=1$ they are $1,0,1$. Thus the unramified directions vanish in the two classes with $J=1$, and in the other four classes their coefficient is
+\[
+ \frac{3}{2\sqrt{27}}\frac{b_3(G)P_3(G)}{G^{9/2}}
+ =\frac{b_3(G)P_3(G)}{2\sqrt3\,G^{9/2}},
+\]
+with threshold $m^2/(36G^3)$.
+
+For the ramified directions at a conjugate pair of norm $G>1$, use one $k=0$ representative and both $k=1$ representatives. Their projection sum is
+\[
+ t_J\bigl[1+\Tr(\omega^{1-J})\bigr]T
+ =\begin{cases}0&J=0,2,\\3T&J=1.\end{cases}
+\]
+For $G=1$, the factor $1/2$ on the $k=0$ term gives the same formula with $T$ replaced by $1$. When $J=1$, $c_r=9$ and $Q=3G^3$, so the coefficient after this summation is again
+\[
+ \frac{3\cdot3}{2\sqrt9\,(3G^3)^{3/2}}
+ b_3(G)P_3(G)=\frac{b_3(G)P_3(G)}{2\sqrt3\,G^{9/2}},
+\]
+with threshold $m^2/(36G^3)$. This proves the common formula. The previously established absolute convergence after the inner signed sum permits this finite regrouping at each $G$ and the subsequent summation over $G$. Eventual disjointness proves the iterated-limit interpretation.
+\end{proof}
+
+\section{Mellin integrals and primitive ideal coefficients}\label{sec-murm-mellindirections}
+
+
+\begin{theorem}[Mellin formulas for the directional distributions]\label{thm-murm-directionmellin}
+Let $a\in\{3,4\}$, and use the following constants and characters:
+\[
+\begin{array}{c|ccccc}
+ a&q_a&\chi_a&C_a&k_a&B_a\\\hline
+ 3&3&\chi_{-3}&36&1/(2\sqrt3)&B_3\\
+ 4&2&\chi_{-4}&64&1/4&B
+\end{array}
+\]
+Here $B$ is the constant in Theorem~\ref{thm-murm-mean}. Put $B_{4,m}=B_m$, with $B_m$ and $B_{3,m}$ defined before Theorems~\ref{thm-murm-linedensity} and \ref{thm-murm-cubicdensity}. Define $b_4(G)$ as the sum of $\gamma^4$ over primitive Gaussian ideals of odd norm $G$, and use $b_3(G)$ from Theorem~\ref{thm-murm-universalcubic}. In both cases $b_a(1)=1$. Put
+\[
+ P_a(G)=\prod_{\ell\mid G}\left(1-\frac1{\ell(\ell-1)}\right)^{-1},\qquad
+ g_a(\ell)=\frac{\chi_a(\ell)\ell}{\ell^2-1-\chi_a(\ell)\ell},
+\]
+and, for $\Rea z>0$,
+\[
+ E_a(z)=\prod_{\ell\ne q_a}(1+\chi_a(\ell)g_a(\ell)\ell^{-z}),\qquad
+ R_{a,\ell}(z)=\frac{1-\ell^{-z}}{1+g_a(\ell)\ell^{-z}}
+ \quad(\chi_a(\ell)=1).
+\]
+For a split prime $\ell$, let $\alpha_\ell$ be the normalized $a$th power associated with either one of its prime ideals. Then $\alpha_\ell\overline\alpha_\ell=\ell^a$. Define
+\begin{align*}
+ F_a(w,z)&=\sum_{G\geq1}\frac{b_a(G)P_a(G)}{G^w}
+                  \prod_{\ell\mid G}R_{a,\ell}(z)\\
+ &=\prod_{\chi_a(\ell)=1}\left(
+ 1+\frac{P_a(\ell)R_{a,\ell}(z)
+ [ (\alpha_\ell+\overline\alpha_\ell)\ell^{-w}-2\ell^{a-2w} ]}
+ {1-(\alpha_\ell+\overline\alpha_\ell)\ell^{-w}+\ell^{a-2w}}
+ \right).
+\end{align*}
+This series and product converge absolutely for $\Rea w>1+a/2$ and $\Rea z>0$.
+
+Let $\mathcal D_4(h)$ be the sum of the elementary quartic selected contribution and all the fourth-power direction contributions, in the family $D>0$ squarefree, $D\equiv3\pmod4$. Use \eqref{eq-murm-universal-cubic-series} for $\mathcal D_3(h)$. Write
+$\mathcal M h(s)=\int_0^\infty h(y)y^{s-1}\,dy$ and $\mathrm B$ for the beta function. For every
+\[
+ \frac12<\sigma<1-\frac1a,
+\]
+one has the absolutely convergent vertical integral
+\begin{equation}\label{eq-murm-direction-mellin}
+\begin{split}
+ \mathcal D_a(h)=\frac{k_aB_a}{2\pi i}
+ \int_{\sigma-i\infty}^{\sigma+i\infty}
+ &C_a^s\mathrm B(s,1/2)\mathcal M h(s+1/2)
+ L(2s-1,\chi_a)E_a(2s-1)\\
+ &\hspace{12mm}\cdot F_a(3a/2-as,2s-1)\,ds.
+\end{split}
+\end{equation}
+No Riemann hypothesis is needed for these identities. They express the proved iterated directional limits, without a contour shift or an exchange with the full twist-family limit.
+\end{theorem}
+
+\paragraph{Proof idea.} Mellin inversion separates the line index from the direction norm. The rational-coprimality restriction is then expressed prime by prime, giving the Euler factors. Absolute summation of the index would require a half-plane incompatible with the direction sum; the signed partial-sum bound supplies their common strip.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-directionmellin}]
+Unique factorization identifies primitive ideals with choices of one of the two primes above each split rational prime; an inert prime or the excluded ramified prime cannot occur. For a split prime $\ell$, the two ideals of norm $\ell^e$ have coefficients $\alpha_\ell^e$ and $\overline\alpha_\ell^e$. Normalized cubes multiply, since their products remain $1\pmod3$; Gaussian fourth powers are independent of the generator's unit. Hence $b_a$ is multiplicative, and
+\[
+ b_a(\ell^e)=\alpha_\ell^e+\overline\alpha_\ell^e\quad(e\geq1),
+ \qquad |b_a(G)|\leq2^{\omega(G)}G^{a/2}.
+\]
+Summing the two geometric series proves
+\[
+ \sum_{e\geq1}b_a(\ell^e)t^e
+ =\frac{(\alpha_\ell+\overline\alpha_\ell)t-2\ell^at^2}
+ {1-(\alpha_\ell+\overline\alpha_\ell)t+\ell^at^2}.
+\]
+This gives the displayed Euler product for $F_a$. On any closed half-plane $\Rea z\geq\delta>0$, its other factors are bounded uniformly at the split primes. The product is therefore absolutely convergent for $\Rea w>1+a/2$.
+
+We justify the conditional index series explicitly. Extend $g_a$ multiplicatively on squarefree integers prime to $q_a$ and set it to zero otherwise. The local factors give
+\[
+ \frac{B_{a,m}}{B_a}=\sum_{d\mid m}g_a(d).
+\]
+To impose $(m,G)=1$, replace $g_a(\ell)$ by $-1$ for $\ell\mid G$, obtaining $g_{a,G}$. Since the partial sums of the nonprincipal character $\chi_a$ are bounded,
+\begin{align*}
+ \left|\sum_{\substack{m\leq M\\(m,q_aG)=1}}
+       \chi_a(m)B_{a,m}\right|
+ &\ll\sum_{d\leq M}|g_{a,G}(d)|\\
+ &\ll 2^{\omega(G)}\log(2M).
+\end{align*}
+For the last estimate, $|g_a(\ell)|\leq\ell^{-1}(1+C/\ell)$; expanding the extra factors over divisors bounds the corresponding harmonic sum by a constant times $\log(2M)$. Separating the squarefree part supported on $G$ costs at most $2^{\omega(G)}$.
+
+Partial summation now proves, locally uniformly for $\Rea z>0$,
+\begin{equation}\label{eq-murm-signed-index-dirichlet}
+ \sum_{\substack{m\geq1\\(m,q_aG)=1}}
+ \frac{\chi_a(m)B_{a,m}}{m^z}
+ =B_aL(z,\chi_a)E_a(z)\prod_{\ell\mid G}R_{a,\ell}(z).
+\end{equation}
+Indeed the identity first follows from absolutely convergent products for $\Rea z>1$. The product $E_a$ is absolutely convergent for $\Rea z>0$ because its prime terms are $1+O(\ell^{-1-\Rea z})$. Both sides are holomorphic there, so the identity continues throughout that half-plane. A partial summation estimate also bounds the truncated left side by
+$O_\delta(2^{\omega(G)}(1+|z|))$ on $\Rea z\geq\delta$ in any fixed bounded range of real parts.
+
+The elementary Mellin identity is
+\[
+ \int_0^\infty A_h(c)c^{s-1}\,dc
+ =\mathrm B(s,1/2)\mathcal M h(s+1/2),\qquad \Rea s>0.
+\]
+It follows by interchanging the two integrals and setting $c=yt$. Mellin inversion is valid on this half-plane: $A_h$ is smooth at zero and compactly supported to the right, and the displayed transform decays rapidly on vertical lines, apart from the harmless beta factor. Thus
+\[
+ A_h\left(\frac{m^2}{C_aG^a}\right)
+ =\frac1{2\pi i}\int_{\Rea s=\sigma}
+ C_a^sG^{as}m^{-2s}\mathrm B(s,1/2)\mathcal M h(s+1/2)\,ds.
+\]
+First sum over finitely many $m$. For $\sigma>1/2$, the preceding uniform partial-sum estimate and rapid decay permit passage to the complete signed $m$-series under the integral, giving \eqref{eq-murm-signed-index-dirichlet} with $z=2s-1$.
+
+For the cubic distribution, the result now follows from \eqref{eq-murm-universal-cubic-series}. For the quartic distribution, each conjugate pair of primitive ideals contributes $2\Rea(\gamma^4)$ to $b_4(G)$; its factor $1/4$ is the factor $1/2$ in Theorem~\ref{thm-murm-rotated}. The ideal of norm $1$ gives the elementary axis with its factor $1/4$. Consequently both distributions are
+\[
+ k_a\sum_{G\geq1}\frac{b_a(G)P_a(G)}{G^{3a/2}}
+ \sum_{\substack{m\geq1\\(m,q_aG)=1}}
+ \chi_a(m)mB_{a,m}A_h\left(\frac{m^2}{C_aG^a}\right).
+\]
+The sum over $G$ can pass under the integral when
+\[
+ \Rea(3a/2-as)>1+a/2,
+\]
+which is exactly $\sigma<1-1/a$. The factor $2^{\omega(G)}$ from partial summation still gives a convergent majorant in this strict range. This proves the common strips, the Euler product and \eqref{eq-murm-direction-mellin}, with absolute convergence of its vertical integral.
+\end{proof}
+
+
+\subsection{A contour shift and the directional mean}
+
+
+\begin{theorem}[The large-scale mean of the directional distributions]\label{thm-murm-directionmean}
+For $a=3,4$ let
+\[
+ K_a=\prod_{\chi_a(\ell)=-1}\left(1-\frac{2}{(\ell+1)^2}\right).
+\]
+The product converges absolutely and is positive. For $h\in C_c^\infty((0,\infty))$, put $h_Y(y)=h(y/Y)$. Then, unconditionally, for every $\epsilon>0$,
+\begin{equation}\label{eq-murm-direction-scale-mean}
+ \mathcal D_a(h_Y)=K_aY\int_0^\infty h(y)\,dy
+       +O_{h,\epsilon}(Y^{3/4+\epsilon})\qquad(Y\longrightarrow\infty).
+\end{equation}
+For $\int h\ne0$, division by $Y\int h$ gives the positive limit $K_a$ with error $O_{h,\epsilon}(Y^{-1/4+\epsilon})$.
+\end{theorem}
+
+\paragraph{Proof idea.} The main term comes from one pole after the Mellin integrand has been reorganized into zeta and Hecke factors. A classical contour shift gives the error term, and multiplication of the local factors identifies the positive residue.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-directionmean}]
+Write $q=q_a$, $\chi=\chi_a$, and
+\[
+ c_\ell=\chi(\ell)g_a(\ell)
+       =\frac{\ell}{\ell^2-1-\chi(\ell)\ell}.
+\]
+The factor of $E_a$ with coefficient of size $1/\ell$ can be extracted explicitly:
+\begin{align}\label{eq-murm-E-continuation}
+ E_a(z)&=\zeta^{(q)}(z+1)H_a(z),\\
+ H_a(z)&=\prod_{\ell\ne q}
+       (1-\ell^{-z-1})(1+c_\ell\ell^{-z}),\nonumber
+\end{align}
+where $\zeta^{(q)}(s)=(1-q^{-s})\zeta(s)$. Since
+$c_\ell=\ell^{-1}+O(\ell^{-2})$, a factor of $H_a$ is
+\[
+ 1+O\bigl(\ell^{-2-\Rea z}+\ell^{-2-2\Rea z}\bigr).
+\]
+Its product therefore converges normally and absolutely for $\Rea z>-1/2$, and is bounded on each closed vertical substrip of that region. Equation~\eqref{eq-murm-E-continuation} continues $E_a$ there, with its only possible pole at $z=0$.
+
+We also need the direction product on the line
+$w=3a/2-as$, $z=2s-1$. For a split prime,
+\[
+ g_a(\ell)\sqrt\ell<1.
+\]
+Indeed the first split primes are $5$ and $7$, and the displayed inequality follows directly from $g_a(\ell)=\ell/(\ell^2-\ell-1)$ for every $\ell\geq5$. Thus the denominator in $R_{a,\ell}(z)$ is uniformly bounded away from zero when $\Rea z\geq-1/2$. In that region
+\[
+ R_{a,\ell}(z)\ll 1+\ell^{-\Rea z},
+\]
+uniformly in the imaginary part. If $1/4<\sigma=\Rea s\leq1/2$, the leading nonconstant term of the local factor of $F_a$ is consequently
+\[
+ O\left(\ell^{a/2-\Rea w-\Rea z}\right)
+   =O\left(\ell^{1-a+(a-2)\sigma}\right).
+\]
+The exponent is less than $-1$. Higher powers are controlled by geometric series with ratio $\ell^{-a(1-\sigma)}$. Together with the original convergence for $1/2\leq\sigma<1-1/a$, this proves normal absolute convergence, and a uniform vertical bound, for the composed direction product on
+\[
+ \frac14<\Rea s<1-\frac1a.
+\]
+At the central point every $R_{a,\ell}(0)$ vanishes, so
+\begin{equation}\label{eq-murm-direction-F-center}
+ F_a(a,0)=1.
+\end{equation}
+
+The Mellin transform scales as
+$\mathcal M h_Y(s+1/2)=Y^{s+1/2}\mathcal M h(s+1/2)$.
+In \eqref{eq-murm-direction-mellin}, shift the line from the original strip to $\Rea s=1/4+\epsilon$, taking $0<\epsilon<1/4$. The only pole crossed is at $s=1/2$, from $\zeta(2s)$. The factors $H_a$ and the composed $F_a$ are vertically bounded on closed substrips; the zeta function and fixed Dirichlet $L$-function have polynomial growth there, and $\mathcal M h$ decays faster than every power. The beta factor also has polynomial growth. Hence the horizontal integrals vanish, and the new vertical integral is $O_{h,\epsilon}(Y^{3/4+\epsilon})$. No zero-free region or Riemann hypothesis is used.
+
+By \eqref{eq-murm-direction-F-center}, the residue divided by $Y\int h$ is
+\begin{equation}\label{eq-murm-direction-residue}
+ \frac{k_aB_a\sqrt{C_a}\,\pi L(0,\chi)}{2}
+             (1-q^{-1})H_a(0).
+\end{equation}
+We simplify this using only absolutely convergent products. The formulas for $B_a$ give
+\[
+ B_a=\frac1{L(1,\chi)}\prod_{\ell\ne q}C_\ell,
+ \qquad C_\ell=1-\frac{\chi(\ell)}{(\ell^2-1)(\ell-\chi(\ell))}.
+\]
+Direct multiplication yields
+\[
+ C_\ell(1-\ell^{-1})(1+c_\ell)
+ =\begin{cases}
+ 1,&\chi(\ell)=1,\\
+ 1-2/(\ell+1)^2,&\chi(\ell)=-1.
+ \end{cases}
+\]
+Thus $B_aH_a(0)=K_a/L(1,\chi)$. Finally,
+\[
+\begin{array}{c|cc}
+ &L(0,\chi)&L(1,\chi)\\\hline
+ \chi_{-3}&1/3&\pi/(3\sqrt3)\\
+ \chi_{-4}&1/2&\pi/4
+\end{array}
+\]
+and the constants in Theorem~\ref{thm-murm-directionmellin} give
+\[
+ \frac{k_a\sqrt{C_a}\,\pi L(0,\chi)(1-q^{-1})}
+      {2L(1,\chi)}=1
+\]
+in both cases. Substitution into \eqref{eq-murm-direction-residue} proves \eqref{eq-murm-direction-scale-mean}. Absolute convergence and positivity of $K_a$ follow from $0<2/(\ell+1)^2<1$ and summability of $\ell^{-2}$.
+
+\end{proof}
+
+
+\subsection{Cumulative threshold sums and local profiles}
+
+
+\begin{theorem}[Exact threshold profiles of the directional distributions]\label{thm-murm-directionthreshold}
+Use the constants $a,q_a,\chi_a,C_a$, the coefficients $k_a,B_a,b_a$ and the factor $P_a$ from Theorem~\ref{thm-murm-directionmellin}, and put
+\[
+ B_{a,m}=B_a\prod_{\ell\mid m}
+ \frac{\ell^2-1}{\ell^2-1-\chi_a(\ell)\ell}.
+\]
+All indices $m$ below are positive. For $f\in C_c^\infty((0,\infty))$, define, with the signed $m$-sum performed first,
+\begin{align*}
+ V_a(c)&=k_a\sum_{G\geq1}\frac{b_a(G)P_a(G)}{G^{3a/2}}
+ \sum_{\substack{m\geq1,\ (m,q_aG)=1\\m^2\leq C_aG^ac}}
+       \chi_a(m)mB_{a,m},\qquad c\geq0,\\
+ \nu_a(f)&=k_a\sum_{G\geq1}\frac{b_a(G)P_a(G)}{G^{3a/2}}
+ \sum_{\substack{m\geq1\\(m,q_aG)=1}}
+       \chi_a(m)mB_{a,m}f\left(\frac{m^2}{C_aG^a}\right).
+\end{align*}
+The series for $V_a$ converges uniformly on each compact interval $[0,B_0]$, with tail
+\[
+ \sup_{0\leq c\leq B_0}|V_a(c)-V_{a,\leq T}(c)|
+       \ll_{B_0,\epsilon}T^{1-a/2+\epsilon}.
+\]
+It is right-continuous, has left limits, and vanishes at zero. The functional $\nu_a$ is a distribution of order at most one, equals the distributional derivative of $V_a$, and converges absolutely over $G$ after the signed inner sum. On every nonempty open interval in $(0,\infty)$, $V_a$ has infinite variation and $\nu_a$ is not a locally finite signed measure.
+
+Fix $G_0$ in the support of $b_a$ and $m_0\geq1$ with $(m_0,q_aG_0)=1$. Set
+\[
+ c_0=\frac{m_0^2}{C_aG_0^a},\qquad
+ A_0=\frac{k_ab_a(G_0)P_a(G_0)\chi_a(m_0)m_0B_{a,m_0}}
+                  {G_0^{3a/2}},\qquad
+ \alpha_4=\frac12,\quad\alpha_3=\frac16.
+\]
+The jump $V_a(c_0)-V_a(c_0-)$ is exactly $A_0\ne0$. For every $0<\epsilon<\alpha_a$,
+\[
+ V_a(c_0+t)=V_a(c_0-)+A_0\mathbf1_{t\geq0}
+                +O_{c_0,\epsilon}(|t|^{\alpha_a-\epsilon})
+ \quad(t\longrightarrow0,\ t\ne0).
+\]
+In particular, for fixed $\eta\in C_c^\infty((-1,1))$ with $\eta(0)=1$,
+\[
+ \nu_a\!\left(\eta\!\left(\frac{\cdot-c_0}{\delta}\right)\right)
+ =A_0+O_{\eta,c_0,\epsilon}(\delta^{\alpha_a-\epsilon}).
+\]
+For every $h\in C_c^\infty(\R)$, let $h_\delta(y)=h((y-c_0)/\delta)$. Then
+\begin{equation}\label{eq-murm-weak-threshold-profile}
+ \frac{\mathcal D_a(h_\delta)}{\sqrt\delta}
+ =A_0\int_0^\infty\frac{h(t)}{\sqrt t}\,dt
+       +O_{h,c_0,\epsilon}(\delta^{\alpha_a-\epsilon})
+ \qquad(\delta\downarrow0).
+\end{equation}
+For small $\delta$ the test function is supported in $(0,\infty)$. No Riemann hypothesis is used.
+\end{theorem}
+
+\paragraph{Proof idea.} Uniform tail control defines the cumulative threshold sum even though its variation diverges. A reduced threshold has an isolated algebraic contribution after smoothing; proving that contribution nonzero requires its local Euler factors, not pointwise isolation from the other, dense thresholds.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-directionthreshold}]
+The signed partial-sum bound proved before \eqref{eq-murm-signed-index-dirichlet}, followed by summation by parts, gives
+\[
+ \left|\sum_{\substack{m\leq M\\(m,q_aG)=1}}
+       \chi_a(m)mB_{a,m}\right|
+ \ll 2^{\omega(G)}M\log(2M).
+\]
+For $0\leq c\leq B_0$, take $M\leq\sqrt{C_aB_0}G^{a/2}$. Since $P_a(G)$ is bounded and $|b_a(G)|\leq2^{\omega(G)}G^{a/2}$, the $G$th summand of $V_a$ is bounded uniformly by
+\[
+ O_{B_0}\!\left(4^{\omega(G)}G^{-a/2}\log(2G)\right).
+\]
+The elementary divisor bound $4^{\omega(G)}\log(2G)\ll_\epsilon G^\epsilon$ proves uniform convergence and the asserted tail. Each finite sum is a right-continuous step function with left limits and value zero at zero; uniform convergence preserves these properties. Integration against $f'$ gives
+\begin{equation}\label{eq-murm-threshold-derivative}
+ \nu_a(f)=-\int_0^\infty V_a(c)f'(c)\,dc.
+\end{equation}
+The same summable majorant, multiplied by $\|f\|_\infty+\int|f'|$, proves absolute convergence over $G$ after each signed inner sum. This proves the distribution assertion. Formula~\eqref{eq-murm-threshold-derivative} also holds when $f$ is smooth on $[0,\infty)$ and has bounded support to the right, because $V_a(0)=0$.
+
+The fraction $m^2/G^a$ is reduced. Equality of two thresholds therefore forces $G=G_0$ and $m=m_0$; the coefficient $b_a(G_0)$ already groups every primitive ideal of that norm. Uniform approximation by finite step sums shows that their jumps pass to the limit, proving the exact jump $A_0$. It is nonzero: by multiplicativity it suffices to check
+$b_a(\ell^e)=\alpha_\ell^e+\overline\alpha_\ell^e$ at a split prime. If this vanished, the two summands would generate the same ideal, whereas their ideals are the $ae$th powers of the two distinct primes above $\ell$.
+
+We make the separation quantitative near the fixed positive $c_0$. In the quartic case,
+\[
+ c=\left(\frac{m}{8G^2}\right)^2,
+\]
+and distinct reduced fractions $m/G^2$ and $m_0/G_0^2$ differ by at least $1/(G^2G_0^2)$. Factoring the difference of squares gives $|c-c_0|\gg_{c_0}G^{-2}$ when $c$ lies in a fixed small neighborhood of $c_0$. In the cubic case the nonzero integer numerator in
+\[
+ c-c_0=\frac{m^2G_0^3-m_0^2G^3}{36G^3G_0^3}
+\]
+gives $|c-c_0|\gg_{c_0}G^{-3}$. For $r=|t|$ small, choose $T$ to be a sufficiently small constant times $r^{-1/2}$ or $r^{-1/3}$, respectively. No term with $G\leq T$ has a threshold between $c_0$ and $c_0+t$ except $c_0$ itself, and $G_0\leq T$. Subtracting the appropriate one-sided value leaves only a difference of two tails. The uniform bound proves the stated moduli with $\alpha_4=1/2$ and $\alpha_3=1/6$. Integrating this local decomposition against the derivative of $\eta((c-c_0)/\delta)$ proves the bump formula, since its derivative has a $\delta$-independent $L^1$ norm.
+
+For the Abel profile, \eqref{eq-murm-threshold-derivative} and the established directional series give
+\[
+ \mathcal D_a(h_\delta)=-\int_0^\infty V_a(c)A_{h_\delta}'(c)\,dc.
+\]
+Put $H(u)=\int_0^\infty h(u+s)s^{-1/2}\,ds$. Then
+\[
+ A_{h_\delta}(c)=\sqrt\delta\,H((c-c_0)/\delta).
+\]
+The derivative $H'$ is bounded, vanishes sufficiently far to the right, and is $O_h(|u|^{-3/2})$ as $u\to-\infty$. Indeed, to the left of the support one may differentiate $H(u)=\int h(t)(t-u)^{-1/2}\,dt$. Consequently
+\[
+ |A_{h_\delta}'(c)|\ll_h\delta^{-1/2}
+       (1+|c-c_0|/\delta)^{-3/2}.
+\]
+Write $V_a(c)=L+A_0\mathbf1_{c\geq c_0}+R(c)$, with $L=V_a(c_0-)$. The remainder is bounded on compact intervals and is $O(|c-c_0|^\beta)$ near $c_0$, where $\beta=\alpha_a-\epsilon<1/2$. The constant contributes $L A_{h_\delta}(0)=O(\delta)$, and the step contributes
+\[
+ A_0 A_{h_\delta}(c_0)
+ =A_0\sqrt\delta\int_0^\infty h(t)t^{-1/2}\,dt.
+\]
+In a fixed neighborhood of $c_0$, the remainder is bounded by
+\[
+ O(\delta^{\beta+1/2})
+ \int_\R |u|^\beta(1+|u|)^{-3/2}\,du
+ =O(\delta^{\beta+1/2}).
+\]
+Outside that neighborhood its contribution is $O(\delta)$ by the same left-tail estimate; the integrand vanishes sufficiently far to the right. This proves \eqref{eq-murm-weak-threshold-profile}. It also justifies the endpoint at zero, which cannot be discarded merely because $h_\delta$ is supported away from zero.
+
+We also prove the infinite-variation assertion. Fix a split prime $\ell$ and an interval $(u,v)$ with $0<u<v$. For $G=\ell^e$, write
+\[
+ b_a(\ell^e)=2\ell^{ae/2}\cos(e\theta).
+\]
+Each split-prime factor of $B_{a,m}/B_a$ exceeds $1$, while an inert-prime factor satisfies
+\[
+ \frac{p^2-1}{p^2+p-1}>1-\frac1p.
+\]
+Thus $B_{a,m}\geq B_a\varphi(m)/m$. The admissible $m$ with threshold in $(u,v)$ lie between $\sqrt{C_au}G^{a/2}$ and $\sqrt{C_av}G^{a/2}$ and are coprime to the fixed integer $L=q_a\ell$. The elementary identity
+\[
+ \sum_{\substack{m\leq M\\(m,L)=1}}\varphi(m)
+ =\frac{\varphi(L)}{2L}
+   \prod_{p\nmid L}(1-p^{-2})M^2+O_L(M\log(2M))
+\]
+follows by inserting $\varphi(m)=m\sum_{d\mid m}\mu(d)/d$. Its positive main coefficient shows that the sum of absolute jump sizes at this $G$ in $(u,v)$ is bounded below by a positive constant times $|\cos(e\theta)|$, for all sufficiently large $e$. The sum over $e$ diverges: when $e^{2i\theta}\ne1$, the sum of $\cos^2(e\theta)$ through $E$ is $E/2+O_\theta(1)$, and the other case is immediate. Distinct reduced pairs give distinct thresholds. Hence the absolute jump sizes in every such interval have infinite sum. This is impossible for a function of bounded variation or for the atom masses of a locally finite signed measure. In the latter case the bump limit already proved identifies each atom mass with its jump. This establishes both assertions without changing the prescribed signed order of summation.
+
+Finally, $(2+i)^4=-7+24i$ gives $b_4(5)=-14$ and $P_4(5)=20/19$, hence $A_0=-14B/59375$. In the cubic case $(3+\omega)^3=19+18\omega\equiv1\pmod3$ has trace $20$. The first axis thresholds are immediate from $G=1$.
+\end{proof}
+
+\section{Uniformity for growing directions}\label{sec-murm-growingcutoff}
+
+
+\begin{theorem}[A growing direction cutoff]\label{thm-murm-growingcutoff}
+Let $a=4$ and restrict to the squarefree twists $D>0$, $D\equiv3\pmod4$, or let $a=3$ and fix any unit twist class $r\pmod9$. Fix a nonzero nonnegative $\Phi\in C_c^\infty((1,2))$ and $h\in C_c^\infty((0,\infty))$ with $H=\int h\ne0$. Use the logarithmically weighted all-split-prime denominator $Z_{a,r,X}$ defined above. For $T\geq1$, let $L^{\leq T}_{a,r,X}$ be the weighted trace sum over the union of the following selected sets, counting each rational prime once for each twist:
+\begin{itemize}
+\item for $a=4$, the elementary selected lines and the fourth-power directions of Theorem~\ref{thm-murm-rotated} with $G\leq T$;
+\item for $a=3$, the unramified and ramified directions of Theorems~\ref{thm-murm-cubicrotated} and \ref{thm-murm-ramifiedcubes} with $G\leq T$.
+\end{itemize}
+In each direction include every admissible index $m$; only finitely many can meet the support of $h$. Let $\mathcal D_{a,\leq T}(h)$ denote the corresponding truncation of the proved directional series by $G\leq T$. For every fixed $A,K>0$, put $T=(\log X)^A$. Then, unconditionally,
+\begin{equation}\label{eq-murm-growingcutoff}
+ \frac{L^{\leq T}_{a,r,X}}{Z_{a,r,X}}
+ =\frac{\mathcal D_{a,\leq T}(h)}{H}
+       +O_{A,K,\Phi,h}((\log X)^{-K}).
+\end{equation}
+The selected sets in this union are disjoint for all sufficiently large $X$. Moreover, for every $0<\epsilon<a/2-1$,
+\begin{equation}\label{eq-murm-growingcutoff-fullseries}
+ \frac{L^{\leq T}_{a,r,X}}{Z_{a,r,X}}
+ =\frac{\mathcal D_a(h)}{H}
+ +O_{A,K,\Phi,h,\epsilon}\bigl((\log X)^{-K}
+                            +T^{1-a/2+\epsilon}\bigr).
+\end{equation}
+Consequently, for any prescribed logarithmic saving, a sufficiently large fixed $A$ realizes the entire directional functional as a single growing-cutoff twist limit with that saving. This statement estimates the specified selected union; the contribution of its complement in the full family is not included.
+\end{theorem}
+
+\paragraph{Proof idea.} The fixed-direction argument is made uniform by measuring every loss in the direction cutoff and the square-divisor cutoff. The overlap determinant, number of branches and boundary strips all have polynomial bounds; logarithmic cutoffs can therefore be absorbed by the prime-element error.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-growingcutoff}]
+We make the dependence on directions in the preceding sieve proofs explicit. In either quadratic ring write a primary prime element as $\pi=x+y\theta$, with $\theta=i$ or $\omega$. On the fixed support of the weights, $|x|+|y|\ll_h X$. A selected branch has an equation
+\[
+ L(x,y)=sD,\qquad |s|=m,
+\]
+where $L$ is an integral primitive linear form. For a Gaussian fourth power its coefficients are $(u,v)$; for an Eisenstein direction they are $(u-v,v)$, with the analogous expression for a ramified direction. Primitivity follows from that of $\gamma$; the ramified factor has norm $3$ and cannot give a common factor of its two coefficients. In all cases the coefficients are $O(G^{a/2})$. The prime norm condition and $D>X$ imply
+\[
+ m\ll_h G^{a/2}.
+\]
+There are $O_\epsilon(T^{1+\epsilon})$ directions of norm at most $T$, by the Gaussian and Eisenstein representation bounds. Thus there are at most $O_{h,\epsilon}(T^{1+a/2+\epsilon})$ signed branches, including their boundedly many primary and ramified choices.
+
+First consider overlaps. Replace a second primary generator by its conjugate when necessary. If two nonparallel selected forms $L,L'$ select the same rational prime for a squarefree $D$, every prime dividing $D$ divides their determinant. Indeed, otherwise the two congruences $L(x,y)\equiv L'(x,y)\equiv0\pmod\ell$ would force $\ell\mid x,y$, contradicting primality of $N\pi$. The previous direction proofs exclude parallel forms except for the conjugate duplications already removed by their stated representatives and multiplicities. Hence
+\[
+ D\leq |\det(L,L')|\ll T^a.
+\]
+This is impossible for $D>X$ and $T=(\log X)^A$, once $X$ is sufficiently large. The same argument handles two different indices selected through conjugate generators in one direction. A single generator cannot have two different positive indices. This proves simultaneous disjointness.
+
+We next prove a uniform estimate for all branches. In the squarefree expansion truncate $d$ at $M=(\log X)^B$, where $B$ will be chosen after $A$ and $K$. For a fixed branch, the conditions $D\equiv r$ in its fixed conductor class and $d^2\mid D$ are congruences on $L(x,y)$ modulo a fixed multiple of $md^2$. Primarity and the finitely many ramified conditions require only additional fixed powers of $2$ or $3$. Conditions at primes dividing $G$ can either be left in the invertible ray classes or imposed modulo a fixed power of $G$. Thus every required modulus is bounded by a fixed power of $mdG$, and is at most a fixed power of $\log X$. Enumerating all its residue classes, all $d\leq M$, and all branches also costs only a fixed power of $\log X$.
+
+After scaling $(x,y)=X(\xi,\upsilon)$, the weight on a branch is
+\[
+ \Phi\left(\frac{L(\xi,\upsilon)}s\right)
+ h\left(\frac{N(\xi+\upsilon\theta)}
+ {c_r(L(\xi,\upsilon)/s)^2}\right)
+\]
+times a trace which is $X$ times a linear form with bounded coefficients and a fixed unit phase. On its support, $1<L(\xi,\upsilon)/s<2$. Consequently every fixed derivative seminorm of the scaled weight is bounded by a fixed power of $T$. One can multiply by a fixed smooth cutoff on $1/2<L/s<3$ before extending by zero, so that no denominator is evaluated near zero. Two-dimensional partial summation in the uniform convex-region prime theorem \eqref{eq-murm-mitsui}, or its Eisenstein version, therefore has only a logarithmic cost. Summed over all the preceding choices, its error is
+\[
+ O_{A,B,h,\Phi}\bigl(X^3(\log X)^C
+                          e^{-c\sqrt{\log X}}\bigr)
+\]
+for constants $C,c>0$. Prime elements of degree two contribute $O(X^2(\log X)^C)$ and may be discarded. No assertion about zeros of general Hecke $L$-functions is used.
+
+For completeness, the discarded square divisors admit a uniform elementary estimate. Let $L(x,y)=\alpha x+\beta y$ be primitive, with $|\alpha|+|\beta|\leq R$. The number of integer points in a box of side $O(X)$ satisfying $n\mid L(x,y)$ is
+\begin{equation}\label{eq-murm-primitive-lattice-bound}
+ O\left(\frac{X^2}{n}+\frac{XR}{n}+X+1\right).
+\end{equation}
+If $\beta\ne0$, put $g=(\beta,n)$. The first coordinate must lie in one class modulo $g$, and the second then lies in one class modulo $n/g$. Multiplying the two elementary counts proves \eqref{eq-murm-primitive-lattice-bound}, using $g\leq|\beta|$ and $(\alpha,g)=1$. If $\beta=0$, primitivity gives $\alpha=\pm1$, and the same estimate is immediate.
+
+Here $n=md^2$, $R\ll T^{a/2}$ and $d\ll\sqrt X$, since $d^2\mid D<2X$. The exact trace expression, extended off primes, is $O_h(X)$ on the box. Ignoring primality and all other restrictions, the total discarded trace weight for one branch is therefore
+\[
+ \ll_h X\log X\sum_{M<d\ll\sqrt X}
+       \left(\frac{X^2}{d^2}+\frac{XR}{d^2}+X+1\right)
+ \ll_h (1+R)\log X\left(\frac{X^3}{M}+X^{5/2}\right).
+\]
+Multiplying by the polynomial number of branches retains this form with a fixed power of $T$ in place of $1+R$.
+
+The small-divisor main terms are the exact local densities already computed in the direction theorems. Their extension from $d\leq M$ to all $d$ is uniform as well: the absolute local sieve coefficient is bounded by $(mG)^C d^{-2+\epsilon}$ for an absolute $C$ and any fixed $\epsilon>0$. This follows directly from the unit counts \eqref{eq-murm-localunitcount}; each additional prime dividing $d$ supplies $\ell^{-2}$ times a factor $(1-\chi_a(\ell)/\ell)^{-1}$, or a zero factor when the direction forbids that prime. The geometry and trace weight introduce at most another fixed power of $T$. The sum of these tails is therefore $O(X^3T^{C'}M^{-1/2})$, using, for example, $\epsilon=1/2$.
+
+Choose $B$ large enough that both square-divisor errors, after summing the branches, are $O(X^3(\log X)^{-K-1})$. The exponential prime-theorem error is smaller than every prescribed logarithmic power. The exact local products, Jacobians and trace integrals give the previously proved direction densities; their sum over $G\leq T$ is $\mathcal D_{a,\leq T}(h)$. The denominator has its fixed nonzero main term of size $X^3H$ and arbitrary logarithmic savings. This proves \eqref{eq-murm-growingcutoff}. The argument is linear in $h$ and therefore also covers a signed smooth function with $H\ne0$.
+
+Finally, the directionwise bounds in Theorems~\ref{thm-murm-directionseries}, \ref{thm-murm-cubicdirectionseries} and \ref{thm-murm-ramifiedcubes}, together with the representation bound, give
+\[
+ |\mathcal D_a(h)-\mathcal D_{a,\leq T}(h)|
+ \ll_h\sum_{G>T}\frac{2^{\omega(G)}\tau(G)}{G^{a/2}}
+ \ll_{h,\epsilon}T^{1-a/2+\epsilon}.
+\]
+This proves \eqref{eq-murm-growingcutoff-fullseries}. Given a desired saving $(\log X)^{-J}$, choose $A$ and then $\epsilon>0$ so that $A(a/2-1-\epsilon)>J$, and apply the first estimate with $K>J$. The conclusion concerns only this explicitly growing selected union.
+\end{proof}
+
+
+\subsection{Smooth prime elements with angular characters}
+
+
+\begin{theorem}[A power-sized direction cutoff]\label{thm-murm-powercutoff}
+Use the twists, weights, denominator and selected union of Theorem~\ref{thm-murm-growingcutoff}. There are $\delta,\epsilon>0$ such that the selected sets with $G\leq T=X^\delta$ are disjoint for sufficiently large $X$ and
+\[
+ \frac{L^{\leq X^\delta}_{a,r,X}}{Z_{a,r,X}}
+ =\frac{\mathcal D_a(h)}{\int h}+O_{\Phi,h}(X^{-\epsilon}).
+\]
+One choice of the two exponents works for both fields and all the listed twist classes.
+\end{theorem}
+
+\paragraph{Proof idea.} A fixed zero-free boundary for every angular character is stronger than an estimate for finite-order characters alone. Hu's theorem gives that boundary; the explicit logarithmic-derivative calculation keeps the angular index in the conductor, and smooth Mellin inversion turns it into the uniform prime-element estimate needed for a power cutoff.
+\begin{proof}[Proof of Theorem~\ref{thm-murm-powercutoff}]
+Let $K=\Q(i)$ or $\Q(\sqrt{-3})$, put $w=|\mathcal O_K^\times|$, and write $\varphi_K(\mathfrak q)=|(\mathcal O_K/\mathfrak q)^\times|$. For a smooth $F$ supported in a fixed annulus $0<c<|z|<C$, a unit residue $b\bmod\mathfrak q$, and $X\ge2$, we first show
+\begin{align}\label{eq-murm-smoothangular}
+ \sum_{\substack{\pi\ {\rm prime\ element},\ \pi\equiv b\;(\mathfrak q)\\
+                  N\pi\ {\rm rational\ prime}}}
+ F(\pi/X)\log N\pi
+ &=\frac{wX^2}{2\pi\varphi_K(\mathfrak q)}
+ \int_0^\infty\!\int_0^{2\pi} F(\sqrt v\,e^{i\theta})\,d\theta\,dv\\
+ &\quad+O_{c,C}\!\left(\|F\|_{C^6}X^{15/8}\log^2(2X N\mathfrak q)\right).\notag
+\end{align}
+Use character orthogonality for the finite residue class and expand $F$ in the angle $\theta$ and in the Mellin variable $v=|z|^2$. The angular coefficient has factor $1/(2\pi)$ and the radial transform uses $v^{s-1}\,dv$. Six integrations by parts on the compact log-radius cylinder bound the joint transform on $15/16\leq\Rea s\leq2$ by $O_{c,C}(\|F\|_{C^6}(1+|k|+|\Im s|)^{-4})$. Averaging over the $w$ generators of a principal ideal kills a pair $(\chi,k)$ unless $\chi(u)(u/|u|)^k=1$ for all units $u$. For each surviving pair the function
+\[
+ (z)\longmapsto \chi(z)(z/|z|)^k
+\]
+defines a unitary Hecke character on the ideals prime to $\mathfrak q$ because these rings have class number one. Its finite conductor divides $\mathfrak q$; at the single complex place the gamma shift is $|k|/2$. The only norm character in this list comes from $k=0$ and the principal $\chi$. Indeed the restriction to the connected complex place has purely angular type, so a norm twist must have zero radial exponent and $k=0$. Then triviality on ideals forces $\chi$ to be trivial on every unit residue by lifting it to an element prime to $\mathfrak q$.
+
+For clarity we record the conductor uniformity in the contour shift. For a primitive character $\psi$ as above, the Euler product at $2+it$, Stirling's estimate and the real part of the order-one Hadamard logarithmic derivative of the completed Hecke $L$-function \cite{Hecke} give
+\[
+ \sum_{\rho=\beta+i\gamma}
+  (1+|t-\gamma|^2)^{-1}
+ \ll \log\!\left(3N\mathfrak q\,(2+|t|+|k|)^2\right).
+\]
+Here the sum is over nontrivial zeros. In the real part at $2+it$ the zero terms have numerator $2-\beta\in[1,2]$, while the real part of the constant in the symmetrically grouped logarithmic derivative vanishes by the functional equation. The principal poles are removed by $s(s-1)$ before applying this calculation. Hu's Theorem~1.2 \cite{Hu} gives $\beta\leq7/8$ for every such unitary character, including all angular types. It follows that for $15/16\leq\sigma\leq2$ the differences of the two zero terms at $\sigma+it$ and $2+it$ are individually $O((1+|t-\gamma|^2)^{-1})$. The gamma terms have logarithmic size there. Thus $-L'/L(\sigma+it,\psi)$, with $1/(\sigma+it-1)$ subtracted in the principal case, satisfies the same logarithmic bound. Deleted Euler factors contribute $O(\log(2N\mathfrak q))$, by summing $(\log N\mathfrak p)/((N\mathfrak p)^{15/16}-1)$ over $\mathfrak p\mid\mathfrak q$. This argument uses no uniformity in the implicit constants of an estimate for zeros depending on a character: the single absolute zero-free boundary and the classical functional equation suffice.
+
+Apply Mellin inversion to the ideal von Mangoldt sum. Shift each integral to $\Rea s=15/16$; absolute convergence follows from the transform bound and the preceding estimate. The only residue gives exactly the printed double integral. The error retains its bound after averaging the at most $\varphi_K(\mathfrak q)$ finite characters and summing over $k$. The terms with prime powers of exponent at least two have total absolute weight $O_{c,C}(\|F\|_\infty X\log^2(2X))$: these ideals have bases of norm $O_C(X)$, and the sum over the exponents contributes $O_C(\log^2(2X))$ per base. The elementary bound for the number of such bases is $O_C(X)$ by counting lattice representatives. A degree-two prime ideal has norm the square of a rational prime, giving a further $O_C(\|F\|_\infty X\log(2X))$. This proves \eqref{eq-murm-smoothangular}.
+
+Use the branch decomposition and squarefree truncation of the proof of Theorem~\ref{thm-murm-growingcutoff}. The scaled prime weights lie in a common compact annulus: $D/X$ lies in $(1,2)$, $p/N_D$ in the fixed compact support of $h$, and $N_D/D^2$ takes finitely many positive values. On every branch their six derivatives are bounded by a power of $T$. For a branch with an oriented sector or half-plane, convolve its indicator with a smooth disc kernel of radius $\Delta$ in scaled coordinates. After multiplication by the smooth weight its $C^6$ norm is $O(T^{C_0}\Delta^{-6})$. The boundary intersects the fixed box in curves of bounded total length (line segments and, if used, the boundary of a convex region). The $X\Delta$-strip around this boundary contains $O(X^2\Delta+X+1)$ lattice points, uniformly in its orientation: cover the points by disjoint translates of a fundamental cell and enlarge the strip by the fixed cell diameter. This bounds the error from smoothing on the prime sum with its logarithmic weight, and bounds the error on the main integral by area. Residue classes outside the units can only contain prime ideals dividing the modulus. For the choices below every such prime has norm smaller than the support $\gg X^2$, since $N\mathfrak q\leq (TM)^{C_0}$.
+
+Divide throughout by $X^3$, absorbing the trace factor $O(X)$. Enlarging a fixed $C_1\geq6$ to cover the numbers of branches, square divisors and residue classes, the total error before the directional tail is bounded by a constant times
+\[
+ (\log(2X))^{C_1}\!\left[(TM)^{C_1}
+ \left(X^{-1/8}\Delta^{-C_1}+\Delta+X^{-1}\right)
+       +T^{C_1}M^{-1/2}+T^{C_1}X^{-1/2}\right].
+\]
+The last two terms are the elementary square-divisor errors proved above. Choose $\Delta=X^{-\nu}$, $M=X^\eta$, $T=X^\delta$. First take $0<\nu<1/(16C_1)$, next $0<\eta<\nu/(8C_1)$, and finally $0<\delta<\min(\eta/(8C_1),1/(2a))$. Increase $C_1$ first to dominate $C_0$. This bounds the displayed expression by $O(X^{-\epsilon_1})$ for some $\epsilon_1>0$, and $D>X$ excludes the overlaps $D\ll T^a$. The same smooth prime estimate at fixed modulus, with $F$ radial, gives a power-saving error uniformly for the split-prime denominator at each $D/X\in(1,2)$. The elementary squarefree count in each fixed residue class, by M\"obius inversion up to $\sqrt{2X}$ and partial summation, has error $O(\sqrt X)$ in a smooth twist interval. The denominator divided by $X^3$ thus tends to its fixed nonzero multiple of $\int h$ with a power saving. Finally the tail $O_{h,\epsilon'}(T^{1-a/2+\epsilon'})$ for $0<\epsilon'<a/2-1$ supplies a further power saving. Taking the least of the exponents proves the claim.
+\end{proof}
+
+\section{What remains open}\label{sec-murm-open}
+In each family, subtract the contribution of the selected union in Theorem~\ref{thm-murm-powercutoff} from the root-number-weighted numerator over all split primes, and divide by the all-split-prime denominator defined above. A full murmuration law with the same directional distribution would require this normalized complementary sum to tend to zero for every smooth window. No such estimate is proved here. Nor does a root-number-weighted average by itself determine an average conditioned on algebraic rank.
+
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, Claude Opus 5.5 (Anthropic) at effort max, and Claude Fable 5.2 (Anthropic) at effort max wrote this paper.
+Gemini 4 Neon (Google) at extra high effort proofread the paper.
+No human has checked this paper.
+This work is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+\begin{thebibliography}{99}\small\raggedright
+\bibitem{BH} P. T. Bateman and R. A. Horn, \emph{A heuristic asymptotic formula concerning the distribution of prime numbers}, Math. Comp. 16 (1962), 363--367.
+\bibitem{BBLL} J. W. Bober, A. R. Booker, M. Lee and D. Lowry-Duda, \emph{Murmurations of modular forms in the weight aspect}, \href{https://arxiv.org/abs/2310.07746}{arXiv:2310.07746} (2023), Theorem~1.1, p.~2.
+\bibitem{BCDT} C. Breuil, B. Conrad, F. Diamond and R. Taylor, \emph{On the modularity of elliptic curves over $\Q$: wild $3$-adic exercises}, J. Amer. Math. Soc. 14 (2001), 843--939, Theorem~A; \href{https://doi.org/10.1090/S0894-0347-01-00370-8}{doi:10.1090/S0894-0347-01-00370-8}.
+\bibitem{CFD} C. Castillo, A. de Faveri and A. Dunn, \emph{Non-vanishing for quartic Hecke $L$-functions and ranks of elliptic curves}, \href{https://arxiv.org/abs/2604.01316v2}{arXiv:2604.01316v2} (14 July 2026), Theorems 1.1 and 1.2, Section 4.2, pp.~10--11.
+\bibitem{Cox} D. A. Cox, \emph{Primes of the form $x^2+ny^2$}, Wiley, 1989, Theorems 4.12, 4.21 and 4.23(i), pp.~79, 82--83.
+\bibitem{Cremona} J. E. Cremona, \emph{Algorithms for Modular Elliptic Curves}, second edition, Cambridge University Press, 1997, corrected online edition, Section 3.2, pp.~65--68, Tate's algorithm; \url{https://johncremona.github.io/book/fulltext/chapter3.pdf}.
+\bibitem{DDFW} C. David, L. Devin, A. Fazzari and E. Waxman, \emph{Average analytic rank for the $L$-functions of the elliptic curves $y^2=x^3-dx$}, \href{https://arxiv.org/abs/2608.06286v1}{arXiv:2608.06286v1} (2026), Theorems 1.1--1.2 and Section 1.2, pp.~3--6.
+\bibitem{Diao} Y. Diao, \emph{Average root numbers in two isotrivial families of elliptic curves}, \href{https://arxiv.org/abs/2608.10702}{arXiv:2608.10702} (2026), Theorem 1.1, \S\S2.1--2.2, Lemma 2.1, Proposition 2.3 and Remark 2.4.
+\bibitem{Halberstadt} E. Halberstadt, \emph{Signes locaux des courbes elliptiques en $2$ et $3$}, C. R. Acad. Sci. Paris S\'er.~I Math. 326 (1998), no.~9, 1047--1052.
+\bibitem{HLOP} Y.-H. He, K.-H. Lee, T. Oliver and A. Pozdnyakov, \emph{Murmurations of elliptic curves}, Experimental Mathematics, published online 2024, \href{https://doi.org/10.1080/10586458.2024.2382361}{doi:10.1080/10586458.2024.2382361}; Introduction and the conductor-binned trace experiments.
+\bibitem{Hecke} E. Hecke, \emph{Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen}, Math. Z. 1 (1918), 357--376; \emph{Zweite Mitteilung}, Math. Z. 6 (1920), 11--51.
+\bibitem{Hu} B. Hu, \emph{A seven-eighths zero-free half-plane for unitary Weil $L$-functions}, \href{https://hexagonmath.org/2610.00216v2}{hexagon:2610.00216v2} (2026), Theorem 1.2. AI-produced work contributed by Boyang Hu with GPT and Claude assistance.
+\bibitem{Kai} W. Kai, \emph{Notes on Mitsui's Prime Number Theorem with Siegel zeros}, \href{https://arxiv.org/abs/2209.11816v3}{arXiv:2209.11816v3} (8 September 2026), Theorems 1.2.1, 2.3.1 and 3.1.1 and Section 1.3; restating T. Mitsui's theorem for prime elements in convex regions and residue classes.
+\bibitem{Mitsui} T. Mitsui, \emph{Generalized prime number theorem}, Japanese Journal of Mathematics 26 (1956), 1--42, Section~2, (2.8), Lemmas~2--8, pp.~14--16, and the main theorem, p.~35; \href{https://doi.org/10.4099/jjm1924.26.0_1}{doi:10.4099/jjm1924.26.0\_1}.
+\bibitem{Rizzo} O. G. Rizzo, \emph{Average root numbers for a nonconstant family of elliptic curves}, Compositio Math. 136 (2003), 1--23, Section 1.1, Tables I--III, pp.~3--5.
+\bibitem{Rohrlich} D. E. Rohrlich, \emph{Variation of the root number in families of elliptic curves}, Compositio Math. 87 (1993), 119--151, Proposition 2(v), p.~126.
+\bibitem{RS} K. Rubin and A. Silverberg, \emph{Point counting on reductions of CM elliptic curves}, J. Number Theory 129 (2009), 2903--2923, Theorems 5.6 and 5.7; \href{https://arxiv.org/abs/0706.3711}{arXiv:0706.3711}.
+\bibitem{SS} W. Sawin and A. V. Sutherland, \emph{Murmurations for elliptic curves ordered by height}, \href{https://arxiv.org/abs/2504.12295}{arXiv:2504.12295} (2025), Theorem 2 and Proposition 7.
+\bibitem{TateAlg} J. Tate, \emph{Algorithm for determining the type of a singular fiber in an elliptic pencil}, in: Modular Functions of One Variable~IV, Lecture Notes in Math. 476, Springer, Berlin, 1975, 33--52.
+\bibitem{VA} A. V\'arilly-Alvarado, \emph{Density of rational points on isotrivial rational elliptic surfaces}, Algebra Number Theory 5 (2011), 659--690, Lemma 4.7 and Proposition 4.8, pp.~672--673; \href{https://msp.org/ant/2011/5-5/ant-v5-n5-p04-s.pdf}{published text}.
+\bibitem{Wang} Z. Wang, \emph{Murmurations of Hecke $L$-functions of imaginary quadratic fields}, \href{https://arxiv.org/abs/2503.17967}{arXiv:2503.17967} (2025), Theorems 1 and 2; Section 1.3.
+\bibitem{WB18} \emph{Root numbers as signs of Frobenius traces, and Tate--Shafarevich groups, in the twist families of Birch--Swinnerton-Dyer and of Selmer}, research note WB-0018, version 0.1, 29 November 2026, Theorems 1 and 2; \url{https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0018.md}.
+\bibitem{Zubrilina} N. Zubrilina, \emph{Murmurations}, \href{https://arxiv.org/abs/2310.07681}{arXiv:2310.07681} (2023).
+\end{thebibliography}
+\end{document}

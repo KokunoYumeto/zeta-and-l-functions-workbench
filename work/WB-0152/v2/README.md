@@ -1,0 +1,9 @@
+# Prime-fibre root restriction is a homeomorphism precisely when there is one prime above p
+
+WB-0152, version 2 of its records: [hexagon:2612.00489v2](https://hexagonmath.org/abs/2612.00489v2) (version 2 on Hexagon), deposited 12 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Let $K/\mathbb{Q}$ be abelian and let $p$ be a prime. On the full preimage of a fixed finite-kernel orbit of Deninger's system, Morishita's root-restriction map is a flow-reversing bijection onto Connes and Consani's adelic prime fibre. For the inherited topologies, the source has as its Kolmogorov quotient the profinite space of primes of $K$ above $p$, whereas the target is indiscrete; hence the bijection is a homeomorphism exactly when there is one such prime. The indiscreteness of the adelic fibre comes from the adelic quasi-orbit theorem of Laca and Raeburn. With intrinsic suspension topologies it is always a homeomorphism, and each component is the inverse limit of circles of lengths $n\log p$, where $n$ ranges over the finite divisors of the supernatural order of Frobenius modulo inertia. An infinite component is a solenoid with proper dense flow orbits, correcting the orbit-component identification in Morishita's infinite-level comparison.
+
+Files: the paper as deposited on Hexagon (`prime_fibres_abelian_covers_connes_consani.tex`, and `prime_fibres_abelian_covers_connes_consani.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites). Before posting, Gemini 4 Neon (Google) at extra high effort proofread the statements and citations (10 December 2026).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.
