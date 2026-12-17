@@ -1,0 +1,21 @@
+{
+  "arctangent_terms": 8,
+  "checks": {
+    "euler_constant_lower_bound_above_one_half": true,
+    "finite_sum_plus_tail_below_0.57687": true,
+    "finite_sum_plus_tail_below_three_fifths": true,
+    "log_two_pi_lower_bound_above_nine_fifths": true,
+    "pi_lower_bound_above_31_over_10": true,
+    "prime_power_count_is_193": true
+  },
+  "euler_constant_lower_decimal": "0.504089850944",
+  "finite_sum_upper_decimal": "0.568958905383",
+  "log_two_pi_lower_decimal": "1.824549292051",
+  "logarithm_terms": 16,
+  "method": "exact rational arithmetic; positive logarithm-series tails and alternating arctangent tails",
+  "pi_lower_decimal": "3.141592653588",
+  "pi_upper_decimal": "3.141592653590",
+  "prime_power_terms": 193,
+  "sum_and_tail_upper_decimal": "0.576866660662",
+  "tail_upper_decimal": "0.007907755279"
+}

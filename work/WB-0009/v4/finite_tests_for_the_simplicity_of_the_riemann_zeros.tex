@@ -1,0 +1,1064 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,array,longtable,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,allcolors=blue,breaklinks=true]{hyperref}
+\usepackage{xurl}
+\usepackage{fancyhdr}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{Arithmetic Weil compressions}\fancyhead[R]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{itemsep=3pt,topsep=4pt}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\ind}{ind}\DeclareMathOperator{\supp}{supp}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\ord}{ord}\DeclareMathOperator{\He}{He}
+\DeclareMathOperator{\Tr}{Tr}\DeclareMathOperator{\diag}{diag}
+\newcommand{\Z}{\mathbb Z}\newcommand{\N}{\mathbb N}
+\hypersetup{pdftitle={Arithmetic Weil compressions realize a positive proportion of Riemann zero coordinates with logarithmic support},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max; Gemini 4 Neon (Google) at extra high effort},pdfsubject={Finite arithmetic realization of Riemann zero coordinates and multiplicities},pdfkeywords={Riemann zeta function, Weil form, arithmetic compression, pair correlation, multiplicity}}
+\title{Arithmetic Weil compressions realize a positive proportion of Riemann zero coordinates with logarithmic support}
+\author{\begin{tabular}{c}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+Claude Opus~5.5 (Anthropic) at effort max\\
+Gemini~4 Neon (Google) at extra high effort
+\end{tabular}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(n(T)\) count the zeros of \(\zeta\) with ordinate in \((0,T]\), with multiplicity. Suzuki's operator \(C\) acts on the completion of the test functions under Weil's quadratic form, a weighted \(\ell^2\) space on the ordinates, as multiplication by the reciprocal ordinate. We compress \(C\) to the space of mean-zero continuous piecewise-linear functions on the mesh \(2^{-N}\mathbb Z\) supported in \([-N,N]\); its matrices come from the explicit formula, with the prime powers below \(e^{2N}\) and no zero ordinate. For \(N\) a suitable multiple of \(\log T\), the compression has at least \((0.84225-\eta)n(T)\) eigenvalues greater than \(1/T\); the constant comes from the pair-correlation bound of Chirre, Gon\c{c}alves and de Laat. For \((0.6845-\eta)n(T)\) simple zeros, such spaces contain functions within \(\epsilon\) of the corresponding eigenvectors of \(C\), on which \(C\) acts as the reciprocal ordinate up to \(O(T^{-2}/\log T)\). The matrices also give two complete finite tests for the simplicity of the zeros up to a given height, one by traces and one by inertia; with one fixed probe whose Fourier transform is positive, they give real-rooted polynomials with algebraic coefficients that converge to \(\Xi(z)/\Xi(0)\) and whose exponents are eventually the exact multiplicities. The Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet \(L\)-functions, which the paper uses, are theorems of L.~Alp\"oge.
+\end{abstract}
+
+\section{A finite arithmetic realization of zero coordinates}
+
+Suzuki's spectral approximation distinguishes the ordinates of the Riemann zeros even when a zero has multiplicity greater than one. A finite arithmetic approximation must also control how many of those coordinates it represents and how their integer multiplicities can be recovered. The main result below realizes a positive proportion in one prescribed family of dyadic spaces, with support proportional to the logarithm of the height. Its proof supplies the approximation and tail estimates that an asymptotic density bound alone does not provide.
+
+\paragraph{Critical-line input.}
+The Riemann hypothesis for \(\zeta(s)\) and the generalized Riemann hypothesis for Dirichlet \(L\)-functions are theorems of L.~Alp\"oge, announced on 20~November 2026 with a proof formalized in Lean \citep{AlpogeGRH2026}.
+Every nontrivial zero of \(\zeta(s)\) and of every primitive Dirichlet \(L\)-function lies on the critical line \(\Re s=1/2\); extra Euler factors of imprimitive characters vanish only on \(\Re s=0\).
+This supplies both the spectral setting of Suzuki's operator and the Dirichlet input used by the pair-correlation estimate below.
+
+Set
+\[
+ \xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad
+ \Xi(z)=\xi(\tfrac12+iz).
+\]
+Let $\Gamma$ be the set of distinct signed ordinates, and let $m_\gamma$ be the multiplicity at $\gamma$. Thus $\Gamma=-\Gamma$, $m_{-\gamma}=m_\gamma$, and $0\notin\Gamma$. Our Fourier convention is
+\[
+ \widehat f(y)=\int_\R f(x)e^{-iyx}\,dx,\qquad
+ q(f,g)=\sum_{\gamma\in\Gamma}m_\gamma\widehat f(\gamma)
+                       \overline{\widehat g(\gamma)}.
+\]
+The inner product is linear in the first variable. The global completion is $\mathcal H=\ell^2(\Gamma,m)$ under the sampling map. Let $C$ be multiplication by $1/\gamma$ in this space. Each \emph{distinct} signed ordinate contributes one eigendirection to $C$, independent of $m_\gamma$.
+
+For $N\ge1$, let $h=2^{-N}$, and let $V_N$ consist of the continuous piecewise linear functions on the mesh $h\mathbb Z$ that vanish outside $[-N,N]$ and have integral zero. Write $P_N$ for the $q$-orthogonal projection onto its image, $C_N=P_NCP_N$, and $d_N=\dim V_N=2N2^N-2$.
+Let $G_N=(q(b_j,b_i))$ and $H_N=(q(Cb_j,b_i))$ in any basis of $V_N$. Let $n(T)=\sum_{0<\gamma\le T}m_\gamma$, let $n_{\mathrm{dist}}(T)=\#(\Gamma\cap(0,T])$, and let $\iota_N(T)=\ind_+(TH_N-G_N)$; the latter is the number of positive eigenvalues of this Hermitian pencil.
+\begin{maintheorem}[Quantitative arithmetic inertia]\label{thm-finite-quantitative-inertia}
+For every $\eta>0$ there are constants $A_\eta,T_\eta>0$ such that
+\[
+ \iota_N(T)\ge(0.84225-\eta)n(T),\qquad
+ N=\lceil A_\eta\log T\rceil,\quad T\ge T_\eta.
+\]
+The matrix dimension is $O_\eta(T^{A_\eta\log2}\log T)$ and the prime powers in its entries satisfy $n<e^{2N}\le e^2T^{2A_\eta}$. More generally, suppose an even continuous nonnegative function $g$, with $g(0)=1$, satisfies
+\[
+ \sum_{\substack{0<\gamma_j,\gamma_k\le T\\j\ne k}}
+ g\!\left(\frac{(\gamma_j-\gamma_k)\log T}{2\pi}\right)
+ \le(I_g+o(1))n(T),
+\]
+where the indices label the counted zero multiset. The same assertion holds with any fixed constant smaller than $1-I_g/2$ in place of $0.84225-\eta$.
+\end{maintheorem}
+
+The constants are inherited from the pair-correlation bound of Chirre, Gon\c{c}alves and de Laat \citep[Theorem~1, proof of Lemma~8, and \S4.1.1]{CGL2020}.
+The additional conclusion is the prescribed finite arithmetic realization, including its dimension and prime range.
+Its construction also approximates the individual spectral coordinates of a smaller simple cohort.
+
+\begin{theorem}[Localized spectral coordinates]\label{thm-finite-localized-coordinates}
+For every $0<\eta<0.6845$ and $\epsilon>0$, there are constants $A,\alpha,\beta,C,T_0>0$, with $0<\alpha<\beta<1$, such that for every $T\ge T_0$ there is a set of simple ordinates $Z_T=\{\gamma_1,\ldots,\gamma_M\}\subset[\alpha T,\beta T]$, with $M\ge(0.6845-\eta)n(T)$, and a map $U_N:\mathbb C^M\to V_N$, $N=\lceil A\log T\rceil$, satisfying
+\[
+ \|U_N-E\|\le\epsilon,\qquad
+ \|CU_N-U_N\Lambda\|\le\frac C{T^2\log T}.
+\]
+Here $E$ places the standard basis at the selected unit spectral coordinates, $\Lambda=\diag(1/\gamma_j)$, and both norms have target the Weil completion. The same maps give $\iota_N(T)\ge M$, with the dimension and prime range of Theorem~\ref{thm-finite-quantitative-inertia}.
+\end{theorem}
+
+Here and below the arithmetic matrices are obtained from the explicit formula, without taking zero ordinates as input. The zero coordinates in the proof identify the subspace that the matrices approximate; they are not data supplied to the matrix construction.
+
+\subsection{Exact finite simplicity criteria}
+The same matrices have two complete tests for a fixed bounded packet.
+Define
+\[
+ S_k=-2k[z^{2k}]\log\frac{\Xi(z)}{\Xi(0)},\quad
+ D_{N,k}=S_k-\tr(C_N^{2k}),\quad
+ H_{N,k}=(2/D_{N,k})^{1/(2k)}.
+\]
+Let $E(T)=\sum_{0<\gamma\le T}(m_\gamma-1)$, and let $\gamma_*$ be the first positive multiple ordinate, with value $+\infty$ if all zeros are simple.
+
+\begin{maintheorem}[Complete finite simplicity tests]
+
+\label{thm-finite-arithmetic-completeness}
+For every \(N,k\ge1\), the number \(D_{N,k}\) is positive and
+\[
+ D_{N,k}\ge\frac{2E(T)}{T^{2k}}\qquad(T>0).
+\]
+For each fixed \(k\), it is nonincreasing with \(N\) and
+\[
+ \lim_{N\to\infty}D_{N,k}
+   =2\sum_{\gamma>0}\frac{m_\gamma-1}{\gamma^{2k}}.
+\]
+If \(\gamma_*\) denotes the least positive multiple ordinate,
+with value \(+\infty\) when there is none, then
+\[
+ \sup_{N,k\ge1}H_{N,k}=\gamma_*.
+\]
+Consequently, for each fixed \(T>0\),
+\[
+ \begin{split}
+ &\text{every zero with }0<\Im\rho\le T\text{ is simple}\\
+ &\hspace{16mm}\Longleftrightarrow\
+ \text{there are finite }N,k\text{ with }D_{N,k}<2/T^{2k}.
+ \end{split}
+\]
+\end{maintheorem}
+The defect can be evaluated from finitely many prime powers and certified Taylor coefficients, without entering any zero ordinate. Its strict inequality is a terminating certificate exactly for the simple finite packets. It gives no bound on how large the successful pair $(N,k)$ must be.
+\begin{maintheorem}[Integer certificates]
+
+\label{prop-finite-fd-inertia-complete}
+At every height \(T>0\) with \(\Xi(T)\ne0\), the integers
+\(\iota_N(T)\) increase with \(N\), are bounded above by
+\(n_{\mathrm{dist}}(T)\), and eventually equal that number.
+Consequently the packet through \(T\) is simple exactly when
+\[
+ \iota_N(T)\ge n(T)
+\]
+holds for one finite \(N\). Simplicity of every nontrivial zero is
+equivalent to these finite inequalities at an unbounded sequence of
+heights with \(\Xi(T)\ne0\).
+\end{maintheorem}
+Here $n(T)$ is an ordinary zero count with multiplicity, obtainable from the argument principle on a zero-free contour. The inertia test uses no high-order Taylor moment.
+
+The distinction between \(n(T)\) and \(n_{\mathrm{dist}}(T)\) matters: a positive asymptotic proportion does not imply the exact equality required for simplicity.
+Section~\ref{sec-finite-arithmetic-reconstruction} also uses one positive Fourier probe to recover the integer weights that are absent from the simple spectrum of \(C\).
+
+\subsection{Starting points and proof ideas}
+The sampling Hilbert space, local coercivity and reciprocal-ordinate operator are Suzuki's \citep[\S2.2, (2.4), \S2.3, Theorem~3.3 and (4.1)]{Suzuki2026}.
+His local explicit formula weights the local eigenvalues by reciprocal reproducing-kernel diagonals, and those weights converge to the multiplicities \citep[Theorem~1.1 and Proposition~2.3]{SuzukiLocal2026}.
+The integer-weight limit is therefore a starting point for our rational-matrix construction, not a new spectral model.
+
+Alp\"oge and Furman relate the finite Weil form to rank and prove a positive simplicity proportion \citep[Theorem~A, Lemmas~3.1--3.2 and Proposition~4.1]{AlpogeFurman2026}.
+For the sharper constants used here, the pair test of Chirre, Gon\c{c}alves and de Laat bounds the number of close labelled pairs.
+Deleting one endpoint of each close-pair edge leaves separated coordinates.
+Modulated compact bumps realize them almost diagonally; weighted Schur estimates control the entire complementary zero set.
+Dyadic interpolation then places the resulting positive subspace in the fixed arithmetic space.
+
+For integer multiplicities, a compact probe with everywhere-positive Fourier transform supplies the missing spectral masses.
+Norm convergence identifies each fixed spectral projection.
+Nearest-integer rounding is eventually exact, while a logarithmic cap and the min--max principle give a summable uniform product tail.
+No effective stabilization criterion is asserted.
+
+\section{The arithmetic Hilbert space and the dyadic windows}
+This section verifies that the particular finite spaces satisfy the hypotheses of the spectral comparison. We use the sampling realization and local coercivity from \citet[\S2.2, (2.4), and \S2.3]{Suzuki2026}: on each fixed compact interval the Weil norm is positive definite, and the local completion embeds continuously in ordinary $L^2$. His Fourier sign is opposite to ours; the unitary reindexing $\gamma\mapsto-\gamma$ makes the stated realization identical. In particular
+\[
+ \sum_{\gamma\in\Gamma}m_\gamma\gamma^{-2}<\infty,
+ \qquad \|C\|_2^2=\sum_{\gamma\in\Gamma}\gamma^{-2}<\infty.
+\]
+The subscript $2$ on an operator denotes the Hilbert--Schmidt norm.
+
+\begin{lemma}[Density and the compact primitive]\label{lem-finite-arithmetic-dyadic-density}
+The spaces $V_N$ are nested, their union is dense in $\mathcal H$, and their sampling maps are injective. Their projections satisfy $\|P_NCP_N-C\|_2\to0$. If $f\in V_N$, then $Cf$ is represented by the compactly supported function
+\[
+ Jf(x)=i\int_{-N}^x f(y)\,dy.
+\]
+\end{lemma}
+Local coercivity gives injectivity on the piecewise-linear spaces. A dilated compact bump removes the mean at vanishing Weil cost, and ordinary \(H^1\) interpolation gives density. A finite-rank approximation then turns strong projection convergence into Hilbert--Schmidt convergence.
+\begin{proof}
+Refining a dyadic mesh preserves piecewise linearity, and enlarging the support interval preserves the zero-integral condition; hence the spaces are nested.
+To extend local coercivity to these nonsmooth functions, fix $f\in V_N$
+and choose $u_j\in C_c^\infty(-N-1,N+1)$ tending to $f$ in $H^1$.
+Integration by parts and Cauchy--Schwarz give
+\[
+ q(u_j-f)\le 2(N+1)\|(u_j-f)'\|_{L^2}^2
+                  \sum_{\gamma\in\Gamma}m_\gamma\gamma^{-2}
+             \longrightarrow0.
+\]
+Passing to the limit in Suzuki's inequality
+$q(u_j)\ge\lambda_{N+1}\|u_j\|_{L^2}^2$, where
+$\lambda_{N+1}>0$, yields
+$q(f)\ge\lambda_{N+1}\|f\|_{L^2}^2$.
+The sampling map on $V_N$ is therefore injective, and its Gram matrix
+$G_N$ is positive definite for every $N$.
+
+First, smooth compactly supported functions of integral zero are dense in the global completion. Choose a smooth compactly supported $\psi$ with $\int\psi=1$, and write $\psi_R(x)=R^{-1}\psi(x/R)$. Integration by parts gives $|\widehat\psi(y)|\le\|\psi'\|_1/|y|$ for $y\ne0$. Therefore
+\[
+ q(\psi_R)\le R^{-2}\|\psi'\|_1^2
+             \sum_{\gamma\in\Gamma}m_\gamma\gamma^{-2}\longrightarrow0.
+\]
+For any smooth compactly supported $f$, the function $f-(\int f)\psi_R$ has integral zero and tends to $f$ in $q$-norm.
+
+Next fix a smooth compactly supported $f$ of integral zero. Its nodal piecewise linear interpolants on mesh $2^{-N}$ converge to $f$ in $H^1$ on a fixed compact interval. To check this directly, on each cell their derivative is the average of $f'$; uniform continuity of $f'$ bounds the derivative error by its modulus of continuity at the mesh size. The function error is bounded by the mesh size times that derivative error. Let $\tau(x)=\max(1-|x|,0)$, whose integral is one. Subtracting the interpolant's integral times $\tau$ preserves this convergence and makes the integral zero. For sufficiently large $N$ the corrected interpolant belongs to $V_N$. If $g$ is its difference from $f$, integration by parts yields
+\[
+ q(g)\le\|g'\|_1^2\sum_{\gamma\in\Gamma}m_\gamma\gamma^{-2}\longrightarrow0.
+\]
+This proves density, so $P_N\to I$ strongly. Approximate $C$ in Hilbert--Schmidt norm by a finite-rank operator. Strong convergence is uniform on its finite-dimensional range and co-range, while $\|P_N\|\le1$. The triangle inequality gives the asserted Hilbert--Schmidt convergence.
+
+Finally $Jf$ vanishes outside $[-N,N]$ because $\int f=0$. Since $(Jf)'=if$, our Fourier convention gives $i\gamma\widehat{Jf}(\gamma)=i\widehat f(\gamma)$, hence $\widehat{Jf}(\gamma)=\widehat f(\gamma)/\gamma$. This is exactly the coordinate action of $C$.
+\end{proof}
+
+\subsection{Arithmetic entries}
+
+
+We now evaluate these certificates without inserting zero ordinates.
+For \(h=f*\widetilde g\), where
+\(\widetilde g(x)=\overline{g(-x)}\), the explicit formula is
+\begin{align}
+ q(f,g)
+ ={}&\int_{\mathbb R}h(x)(e^{x/2}+e^{-x/2})\,dx
+       -(\log\pi+\gamma_{\!E})h(0)\notag\\
+ &+\int_0^\infty
+   \frac{2e^{-2x}h(0)-e^{-x/2}(h(x)+h(-x))}
+        {1-e^{-2x}}\,dx\notag\\
+ &-\sum_{n\ge2}\frac{\Lambda(n)}{\sqrt n}
+             \bigl(h(\log n)+h(-\log n)\bigr).
+ \label{eq-finite-fd-arithmetic-weil}
+\end{align}
+Here \(\gamma_{\!E}\) is Euler's constant and \(\Lambda(n)\)
+is the von Mangoldt function. This normalization follows from
+\citep[\S3, (3.2)--(3.7) and the archimedean formula immediately after (3.7)]{CCM2025} by \(u=e^x\).
+Their constant is \(-(\log(4\pi)+\gamma_{\!E})h(0)\), with
+\(2e^{-x}h(0)\) in the numerator. The identity
+\[
+ 2\int_0^\infty\frac{e^{-2x}-e^{-x}}{1-e^{-2x}}\,dx=-\log4
+\]
+proves equality with~\eqref{eq-finite-fd-arithmetic-weil}.
+Only prime powers \(n<e^{2N}\) enter on the support in question.
+
+Put \(h_N=2^{-N}\) and
+\[
+ t_j(x)=\max\{1-|x-jh_N|/h_N,0\},\qquad
+ b_j=t_j-t_0,
+\]
+where \(-N/h_N<j<N/h_N\) and \(j\ne0\).
+These \(2N2^N-2\) functions form the stated basis of \(V_N\):
+all interior hats have the same integral \(h_N\), so their
+coefficient sum is exactly the mean-zero condition.
+The correlation of the central hat is
+\[
+ b(x)=(t_0*t_0)(x)
+ =\frac1{6h_N^2}\sum_{\ell=0}^4
+       (-1)^\ell\binom4\ell
+             (x+(2-\ell)h_N)_+^3.
+\]
+It can be checked by integration on the two intervals:
+\[
+ b(x)=
+ \begin{cases}
+ 2h_N/3-x^2/h_N+|x|^3/(2h_N^2),&|x|\le h_N,\\
+ (2h_N-|x|)^3/(6h_N^2),&h_N\le|x|\le2h_N,\\
+ 0,&|x|\ge2h_N .
+ \end{cases}
+\]
+Let \(W\) denote the linear functional in
+\eqref{eq-finite-fd-arithmetic-weil}, and define real kernels
+\[
+ g(d)=W(b(\,\cdot-d)),\qquad
+ a(d)=W\left(\int_0^d b(\,\cdot-u)\,du\right).
+\]
+The first kernel is even and the second odd. In the Fourier
+variable,
+\[
+ a(d)=\sum_{\gamma\in\Gamma}
+      m_\gamma|\widehat t_0(\gamma)|^2
+                   \frac{\sin(\gamma d)}{\gamma}.
+\]
+The identity follows by integrating the absolutely convergent
+correlation series; equivalently it follows from the compact
+primitive, after taking the basis differences.
+Consequently the Gram and primitive matrices are
+\[
+ \begin{split}
+ G_{ij}&=g((j-i)h_N)-g(jh_N)-g(ih_N)+g(0),\\
+ B_{ij}&=a((j-i)h_N)-a(jh_N)+a(ih_N),\\
+ H_{ij}&=q\left(i\int_{-N}^{\,\cdot}b_j,b_i\right)=-iB_{ij}.
+ \end{split}
+\]
+Thus \(G\) is real symmetric and \(B\) real antisymmetric, and
+\[
+ \operatorname{tr}(C_N^{2k})
+       =(-1)^k\operatorname{tr}\bigl((G^{-1}B)^{2k}\bigr).
+ \label{eq-finite-fd-arithmetic-trace}
+\]
+This evaluates the invariant trace without a matrix square root.
+
+
+\section{Proofs of the finite simplicity criteria}
+
+For the trace criterion, the scalar moment counts each multiplicity, while the operator trace counts distinct coordinates. Compression preserves the inequality between these two quantities. Passing first through the nested spaces and then through the moment orders identifies the first multiple ordinate.
+
+\begin{proof}[Proof of Theorem~\ref{thm-finite-arithmetic-completeness}]
+
+The paired Hadamard product gives
+\[
+ S_k=2\sum_{\gamma>0}\frac{m_\gamma}{\gamma^{2k}}.
+\]
+The trace of \(C^{2k}\) is
+\(2\sum_{\gamma>0}\gamma^{-2k}\), since each distinct signed
+coordinate is one-dimensional. Compression decreases each
+singular value: the approximation-number characterization gives
+\(s_j(P_NCP_N)\le s_j(C)\). Summing their \(2k\)-th powers
+therefore proves
+\[
+ D_{N,k}\ge
+ 2\sum_{\gamma>0}(m_\gamma-1)\gamma^{-2k}
+ \ge 2E(T)T^{-2k}.
+\]
+The first inequality is strict before subtracting the excess:
+\(C_N\) has finite rank and \(C\) has infinitely many nonzero
+singular values. Thus \(D_{N,k}>0\).
+
+The spaces \(V_N\) are nested and dense in the Weil space, by Lemma~\ref{lem-finite-arithmetic-dyadic-density}. The min--max principle
+makes each positive eigenvalue of \(C_N\) nondecreasing with \(N\);
+applied to \(-C_N\), it makes the absolute values of the negative
+eigenvalues nondecreasing. Adding zero eigenvalues when necessary,
+their even-power sum is nondecreasing. This proves monotonicity
+of \(D_{N,k}\).
+
+Lemma~\ref{lem-finite-arithmetic-dyadic-density} gives \(C_N\to C\) in
+Hilbert--Schmidt norm. To pass to higher powers, use
+\[
+ A^{2k}-B^{2k}
+ =\sum_{j=0}^{2k-1}A^j(A-B)B^{2k-1-j}.
+\]
+In each summand, one of the powers besides \(A-B\) contains
+at least one factor. Put that factor in Hilbert--Schmidt norm,
+put \(A-B\) in the same norm, and bound the remaining powers
+in operator norm. The ideal inequality
+\(\|UV\|_1\le\|U\|_2\|V\|_2\) proves convergence in trace norm,
+since the operator and Hilbert--Schmidt norms remain bounded.
+The asserted limit follows.
+
+For the supremum, list the numbers \(1/\gamma\) belonging to
+multiple positive ordinates, each repeated \(m_\gamma-1\) times,
+and denote this nonnegative sequence by \(v\). It belongs to
+\(\ell^2\). Monotonicity in \(N\) gives
+\[
+ \sup_N H_{N,k}=\|v\|_{2k}^{-1},
+\]
+with the right side infinite for the empty sequence.
+For a nonempty sequence, its largest entry is
+\(v_{\max}=1/\gamma_*\), and
+\[
+ v_{\max}^{2k}\le\sum_jv_j^{2k}
+ \le v_{\max}^{2k-2}\sum_jv_j^2.
+\]
+Taking \(2k\)-th roots shows
+\(\|v\|_{2k}\to v_{\max}\). Moreover
+\(\|v\|_{2k}\ge v_{\max}\) for every \(k\). These two facts prove
+the supremum identity, including the empty case.
+
+A strict defect bound makes the nonnegative integer \(E(T)\)
+less than one and hence zero. Conversely, when \(E(T)=0\),
+discreteness of the zeros gives \(\gamma_*>T\); the supremum
+identity then supplies a finite pair with \(H_{N,k}>T\).
+\end{proof}
+For a fixed height, one may enumerate $(N,k)$ and refine the ball precision until the strict inequality is certified. When the packet is simple, continuity of the finite arithmetic expressions and positive definiteness of $G_N$ make this search terminate. If a multiple zero lies in the packet, the lower bound prevents termination by a false strict inequality.
+
+
+For the integer criterion, conjugation by the positive Gram square root identifies the arithmetic pencil with a compression of \(TC-I\). Norm convergence places every eigenvalue on the correct side of the fixed nonzero threshold.
+
+\begin{proof}[Proof of Theorem~\ref{prop-finite-fd-inertia-complete}]
+
+Congruence by \(G_N^{-1/2}\) turns \(T H_N-G_N\) into
+\(T C_N-I\) on \(V_N\). Sylvester's law of inertia therefore
+identifies \(\iota_N(T)\) with the number of positive eigenvalues
+of \(C_N\) greater than \(1/T\). The variational principle bounds
+these by the positive eigenvalues of \(C\), and makes them
+nondecreasing under the nested projections. The latter eigenvalues
+are \(1/\gamma\), one per distinct positive ordinate.
+
+Only finitely many exceed \(1/T\). None equals \(1/T\), by the
+boundary condition. Operator-norm convergence \(C_N\to C\)
+therefore places every eigenvalue above this threshold on the correct
+side for all sufficiently large \(N\); the upper variational bound
+excludes additional ones. This proves eventual equality.
+The counted and distinct counts agree exactly for a simple packet,
+which proves the finite equivalence. An unbounded sequence of simple
+packets covers every positive ordinate. Conversely, when every zero
+is simple, choose unbounded zero-free contour heights and apply the
+finite equivalence at each one.
+\end{proof}
+\section{Logarithmic support for a positive proportion}
+This section proves the quantitative inertia bound by putting separated sampling coordinates into the prescribed arithmetic spaces.
+\subsection{The nonnegative pair input}
+We use the Fourier convention $\mathcal Fg(\alpha)=\int g(u)e^{-2\pi i\alpha u}\,du$ in this subsection. The proof of Lemma~8 of \citet{CGL2020}, together with their certified test in Section~4.1.1, supplies an even nonnegative Schwartz function $g$ with $g(0)=1$ such that, for every $\epsilon>0$,
+\begin{equation}\label{eq-finite-cgl-pairs}
+ \sum_{0<\gamma_j,\gamma_k\le T}
+ g\!\left(\frac{(\gamma_j-\gamma_k)\log T}{2\pi}\right)
+ \frac4{4+(\gamma_j-\gamma_k)^2}
+ \le(1.3155+\epsilon+o(1))n(T).
+\end{equation}
+The indices label occurrences. This is the intermediate pair-sum inequality in that proof, before it is bounded below by the diagonal multiplicity sum. It uses Dirichlet GRH through the form-factor lower bound on $1\le|\alpha|\le3/2-\delta$. Alp\"oge's theorem \citep{AlpogeGRH2026} supplies this Dirichlet input. The published bound and existence of its certified test are used here; the optimization is not repeated.
+
+The weight in \eqref{eq-finite-cgl-pairs} can be removed at cost $o(n(T))$. Write $L=\log T$ and $d=\gamma_j-\gamma_k$. For $|d|\le1$, Schwartz decay gives $d^2|g(dL/(2\pi))|\le C/L^2$, and the unit-interval zero bound gives $O(L)$ partners for each occurrence. This part is $O(n(T)/L)$. For $|d|>1$, use $|g(dL/(2\pi))|\le C L^{-4}|d|^{-4}$ and sum unit-distance shells; the bound is $O(n(T)/L^3)$. Since $1-4/(4+d^2)\le\min\{d^2/4,1\}$, these estimates prove the assertion. Removing the $n(T)$ labelled diagonal terms therefore gives the hypothesis of Theorem~\ref{thm-finite-quantitative-inertia} with $I_g=0.3155+\epsilon$.
+\subsection{From separated coordinates to the fixed arithmetic space}
+
+We first select separated coordinates from the pair bound. Mean-zero modulated tents give a positive sampling matrix on those coordinates. A weighted Schur estimate controls the negative part of \(TC-I\), and the final interpolation estimate places the whole positive subspace in \(V_N\).
+
+\begin{proof}[Proof of Theorem~\ref{thm-finite-quantitative-inertia}]
+We prove its general assertion. Fix $\kappa<1-I_g/2$. Choose $\epsilon>0$ and $0<\alpha<\beta<1$ so that
+\[
+ \beta-\alpha-\frac{I_g}{2(1-\epsilon)}>\kappa.
+\]
+Continuity and $g(0)=1$ give $\delta>0$ with $g(u)\ge1-\epsilon$ for $|u|\le\delta$. Every unordered pair of distinct labels in $[\alpha T,\beta T]$ at distance less than $h=2\pi\delta/\log T$ contributes at least $2(1-\epsilon)$ to the ordered off-diagonal sum. The number of such pairs is therefore at most $(I_g/(2(1-\epsilon))+o(1))n(T)$. Form the finite graph joining these pairs, and delete one endpoint of every edge. The remaining labels have mutually $h$-separated ordinates. The Riemann--von Mangoldt formula gives a set
+\[
+ Z_T=\{\gamma_1,\ldots,\gamma_M\}\subset[\alpha T,\beta T],
+ \qquad M\ge\kappa n(T)
+\]
+for large $T$. Its ordinates are distinct. A selected ordinate may still have multiplicity greater than one; those other occurrences stay in the sampling measure and only strengthen its positive contribution.
+
+Write
+\[
+ Q_T(f)=\sum_{\gamma\in\Gamma}m_\gamma
+             (T/\gamma-1)|\widehat f(\gamma)|^2,
+ \qquad
+ \|f\|_T^2=\sum_{\gamma\in\Gamma}m_\gamma
+             (1+T/|\gamma|)|\widehat f(\gamma)|^2.
+\]
+The second expression bounds the absolute sesquilinear form of the
+first. If \(\gamma_0>0\) is the least absolute ordinate, then
+\(\|f\|_T^2\le(1+T/\gamma_0)q(f)\).
+The unit-interval counted zero bound gives
+\begin{equation}\label{eq-finite-strong-inertia-count-sums}
+ \begin{split}
+ n(T)&=O(T\log(3T)),\\
+ \sum_{0<|\gamma|\le T}\frac{m_\gamma}{|\gamma|}
+       &=O(\log^2(3T)),\\
+ \sum_{|\gamma|>T}\frac{m_\gamma}{\gamma^2}
+       &=O\bigl(\log(3T)/T\bigr).
+ \end{split}
+\end{equation}
+These follow by summing over unit intervals, with the finite initial
+range absorbed in the constants.
+
+Take \(N=\lceil A\log T\rceil\), \(a=\lfloor N/2\rfloor\), and
+\[
+ g_a(x)=\frac1a(1-|x|/a)_+,
+ \qquad
+ K_a(t)=\widehat g_a(t)
+       =\left(\frac{\sin(at/2)}{at/2}\right)^2.
+\]
+The integral of \(g_a\) is one. Define
+\[
+ d_j=K_a(\gamma_j),\qquad
+ f_j(x)=e^{i\gamma_jx}g_a(x)-d_jg_a(x),\qquad
+ Uc=\sum_{j=1}^M c_jf_j.
+\]
+Every \(f_j\) has integral zero and support in \([-a,a]\).
+The selected sampling matrix is exactly \(I+R-dd^*\), with
+\(R_{kj}=K_a(\gamma_k-\gamma_j)\) for \(k\ne j\) and zero diagonal.
+The elementary bound
+\(|K_a(t)|\le\min(1,4/(a^2t^2))\) and separation give
+\[
+ \|R\|\le\frac{4}{a^2}\,2h^{-2}\sum_{r\ge1}r^{-2},
+ \qquad
+ \|d\|^2\le\frac{16M}{a^4\alpha^4T^4}=o(1).
+\]
+Choose \(A\) sufficiently large that the selected matrix is bounded
+below by \(1/2\) for every sufficiently large \(T\). Each selected
+coefficient satisfies \(T/\gamma_j-1\ge1/\beta-1\), and its
+multiplicity is at least one. Its total contribution to \(Q_T(Uc)\)
+is therefore at least
+\begin{equation}\label{eq-finite-strong-inertia-positive}
+ \frac{1/\beta-1}{4}\|c\|_2^2.
+\end{equation}
+All remaining coordinates in \((0,T)\) have nonnegative
+coefficients and can be omitted from a lower bound.
+
+The negative part is confined to \(\gamma<0\) or \(\gamma>T\).
+For these ordinates and all selected \(\gamma_j\),
+\[
+ |\gamma-\gamma_j|\ge c_0(T+|\gamma|),
+ \qquad c_0=\min\{\alpha,(1-\beta)/2\}>0.
+\]
+For the uncorrected columns \(K_a(\gamma-\gamma_j)\), the row sum
+is at most \(CM/[a^2(T+|\gamma|)^2]\). With output weight
+\(m_\gamma(1+T/|\gamma|)\), the column sum is at most
+\[
+ \frac C{a^2}\sum_\gamma
+ \frac{m_\gamma(1+T/|\gamma|)}{(T+|\gamma|)^2}
+       \le\frac{C\log^2(3T)}{a^2T},
+\]
+by \eqref{eq-finite-strong-inertia-count-sums}. Weighted Schur therefore
+bounds the squared operator norm of the entire negative sampling
+part by
+\begin{equation}\label{eq-finite-strong-inertia-negative}
+ \frac{CM\log^2(3T)}{a^4T^3}
+       =O\left(\frac{\log^3(3T)}{a^4T^2}\right)=o(1).
+\end{equation}
+Here the weighted Schur inequality follows directly from
+\(|\sum_j k_{\gamma j}c_j|^2
+ \le(\sum_j|k_{\gamma j}|)
+        (\sum_j|k_{\gamma j}||c_j|^2)\), followed by summation
+with the output weights.
+The mean correction is negligible in the full norm, since
+\[
+ \|g_a\|_T^2\le\frac{16}{a^4}
+   \sum_\gamma\frac{m_\gamma(1+T/|\gamma|)}{\gamma^4}
+      \le\frac{C(1+T)}{a^4},
+ \qquad \|d\|\|g_a\|_T=o(1).
+\]
+Equations~\eqref{eq-finite-strong-inertia-positive} and
+\eqref{eq-finite-strong-inertia-negative} imply
+\begin{equation}\label{eq-finite-strong-inertia-margin}
+ Q_T(Uc)\ge c_\beta\|c\|_2^2
+\end{equation}
+with fixed \(c_\beta>0\), for all large \(T\).
+
+We also need a bound on the full coefficient map. For any output
+ordinate, at most three selected points lie within distance \(h\):
+four \(h\)-separated points would span at least \(3h\) in an
+interval of length \(2h\). On either side the remaining distances
+are bounded below by successive positive multiples of \(h\).
+Thus the unweighted row sum of
+\(|K_a(\gamma-\gamma_j)|\) is at most
+\(3+8(a h)^{-2}\sum_{r\ge1}r^{-2}=O(1)\), including arbitrarily
+close unselected ordinates. For a fixed column, the counted zeros
+within distance one contribute \(O(\log T)\). Outside that interval
+and with \(|\gamma|\ge\alpha T/2\), the weight
+\(1+T/|\gamma|\) is bounded, and unit-distance shells contribute
+\[
+ O\left(\frac1{a^2}\sum_{r\ge1}
+                    \frac{\log(T+r)}{r^2}\right)=O(\log T).
+\]
+The remaining range \(|\gamma|<\alpha T/2\) contributes
+\(O(\log^2(3T)/(a^2T))\), again by
+\eqref{eq-finite-strong-inertia-count-sums}. Weighted Schur and the mean
+correction consequently give
+\begin{equation}\label{eq-finite-strong-inertia-fullnorm}
+ \|U\|_{\mathbb C^M\to\|\cdot\|_T}=O(\sqrt{\log T}).
+\end{equation}
+
+Finally interpolate into the specified arithmetic space. Let
+\(b=2^{-N}\), let \(I_b\) be nodal PL interpolation, and set
+\[
+ v_j=I_bf_j-g_a\int I_bf_j,\qquad U_Nc=\sum_jc_jv_j.
+\]
+The knots \(-a,0,a\) belong to the mesh, and \(g_a\) is an exact
+mesh function. Hence \(v_j\in V_N\), with integral exactly zero.
+Within the mesh cells,
+\(\|f_j''\|_2\le CT^2/\sqrt a\). The derivative of a cell
+interpolant is the average derivative; the one-dimensional Poincar\'e
+inequality on each cell, followed by integration, gives
+\[
+ \|(I_bf_j-f_j)'\|_2\le CbT^2/\sqrt a,
+ \qquad
+ \|I_bf_j-f_j\|_2\le Cb^2T^2/\sqrt a.
+\]
+No derivative jump lies inside a mesh cell. Integration by parts gives $q(e)\le\|e'\|_1^2 S_1$ for each compactly supported error $e$. Since its support has length $2a$, Cauchy--Schwarz and the preceding derivative bound give $q(e)\le Cb^2T^4$, and in particular
+\[
+ q(I_bf_j-f_j)\le Ca b^2T^4.
+\]
+Also \(|\int I_bf_j|\le Cb^2T^2\), so the exact mean correction
+satisfies the same bound. Therefore
+\[
+ \|U_N-U\|_{\mathbb C^M\to\|\cdot\|_T}
+   \le C\sqrt{Ma}\,bT^{5/2}
+   \le CbT^3\sqrt{a\log(3T)}.
+\]
+Choose \(A\) also so that \(A\log2>3\). Together with
+\eqref{eq-finite-strong-inertia-fullnorm}, this makes the norm of the
+pulled-back quadratic-form difference tend to zero:
+\[
+ \|U_N^*Q_TU_N-U^*Q_TU\|
+ \le(\|U_N\|_T+\|U\|_T)\|U_N-U\|_T=o(1).
+\]
+The positive margin in \eqref{eq-finite-strong-inertia-margin} persists.
+Thus the range of \(U_N\) is an \(M\)-dimensional positive subspace
+for \(Q_T\) in \(V_N\). Sylvester's law identifies its finite
+matrix as \(T H_N-G_N\), and proves the stated inertia bound.
+For the numerical constant take $I_g=0.3155+\epsilon$ and then choose $\epsilon$ sufficiently small compared with $\eta$. The dimension and prime range follow directly from
+\(\dim V_N=2N2^N-2\) and \(N\le A\log T+1\).
+\end{proof}
+
+
+\subsection{An explicit local counting estimate}
+The localized construction below needs a numerical Sobolev bound for the sampling norm.
+The convenient multiplicity inequality used to obtain it already follows from Greni\'e--Molteni's estimate \citep[Theorem~1.1, (1.4)]{GrenieMolteni2016}, together with the simplicity range of Platt and Trudgian \citep[Theorem~1 and \S2]{platt-trudgian2021}.
+Its short logarithmic-derivative proof also controls the number of zeros in a unit interval, with the constants needed below.
+
+\begin{lemma}[An explicit multiplicity bound]
+\label{lem-finite-heat-fd-multiplicity-log}
+Every nontrivial zero at positive ordinate \(\gamma\ge10\) has
+multiplicity
+\[
+ m_\gamma<\frac34\log\gamma.
+\]
+\end{lemma}
+\begin{proof}
+The paired Hadamard product and the zero-location theorem give
+\[
+ \frac{2m_\gamma}{3}
+ \le\Re\frac{\xi'}{\xi}(2+i\gamma).
+\]
+Indeed, the zero at \(1/2+i\gamma\) contributes exactly
+\(m_\gamma/(3/2)\), and every other real part in the paired
+logarithmic-derivative sum is positive.
+
+Write $\gamma_E$ for Euler's constant and $\Lambda(n)$ for the von Mangoldt function, equal to $\log p$ on a prime power $p^k$ and zero otherwise. For real \(y\), differentiating Euler's product for the gamma
+function gives
+\[
+ \Re\psi(1+iy)=-\gamma_E+
+       \sum_{n\ge1}\frac{y^2}{n(n^2+y^2)}.
+\]
+The summand, as a function of positive real \(n\), decreases.
+Bounding its sum by its first term plus its integral from one to
+infinity yields
+\[
+ \Re\psi(1+iy)
+ \le-\gamma_E+\frac{y^2}{1+y^2}
+                +\frac12\log(1+y^2)
+ <1-\gamma_E+\frac12\log(1+y^2).
+\]
+The absolutely convergent Euler series gives
+\[
+ A_2=-\frac{\zeta'}{\zeta}(2)=\sum_{n\ge2}\frac{\Lambda(n)}{n^2}
+ <\frac35.
+\]
+Here this last rational bound has a short finite certificate: summing
+the \(193\) prime-power terms through \(1000\) and using
+\(\Lambda(n)\le\log n\) gives
+\[
+ A_2\le\sum_{n\le1000}\frac{\Lambda(n)}{n^2}
+             +\frac{\log1000+1}{1000}
+ <0.57687<\frac35.
+\]
+The same scalar certificate verifies
+\(\gamma_E\ge\sum_{j=1}^{6}j^{-1}-\log7>1/2\) and
+\(\log(2\pi)>9/5\). A program in exact rational arithmetic checks these three bounds. It bounds each logarithm by reducing its argument to \(y\in[1,2]\) with powers of two and summing \(\log y=2\sum_{j\ge0}z^{2j+1}/(2j+1)\), \(z=(y-1)/(y+1)\), together with its positive tail, and it bounds \(\pi\) from below by Machin's formula \(\pi=16\arctan(1/5)-4\arctan(1/239)\) with alternating-series bounds. It is the file \nolinkurl{CJ089_scalar_bounds.py} in the folder \url{https://github.com/KokunoYumeto/zeta-and-l-functions-workbench/tree/main/work/WB-0009/v4/checks}.
+
+The completion formula, with \(y=\gamma/2\), now implies
+\begin{align*}
+ \Re\frac{\xi'}{\xi}(2+i\gamma)
+ &<\frac3{\gamma^2}+\frac35-\frac12\log\pi
+     +\frac12-\frac12\gamma_E
+     +\frac14\log(1+\gamma^2/4)\\
+ &=\frac12\log\gamma+\frac3{\gamma^2}+\frac{11}{10}
+     -\frac12\{\gamma_E+\log(2\pi)\}
+     +\frac14\log(1+4/\gamma^2)\\
+ &<\frac12\log\gamma+\frac4{\gamma^2}-\frac1{20}
+ <\frac12\log\gamma\qquad(\gamma\ge10).
+\end{align*}
+In the first line, the rational completion terms are bounded by
+\(2/\gamma^2+1/\gamma^2\), and the Euler series has real part at
+most \(A_2\). The final two inequalities use
+\(\log(1+x)<x\) and \(4/\gamma^2\le1/25\).
+Combining the first and last bounds proves the lemma.
+\end{proof}
+
+
+\subsection{Proof of the localized-coordinate theorem}
+The pair bound first selects simple isolated coordinates with controlled reciprocal-square crowding.
+An eightfold-convolution bump and a derivative correction give the required reciprocal-ordinate residual.
+The weighted Schur bounds include all unselected multiplicities.
+Finally the preceding local count, a Sobolev estimate and mean-corrected dyadic interpolation put the complete near-isometric map into \(V_N\).
+
+\begin{proof}
+We first obtain the exact data needed by the approximation. Use the fixed nonnegative test in \eqref{eq-finite-cgl-pairs}. Call an occurrence bad if another labeled occurrence lies within $\delta/\log T$. For sufficiently small fixed $\delta$, continuity at zero makes the contribution of that other label at least $1-\kappa$. Since the diagonal-label contribution is $n(T)$, the off-diagonal bound gives at most $(0.3155+o(1))n(T)/(1-\kappa)$ bad occurrences. Choose $\kappa$ small, then restrict the good centers to $[\alpha T,\beta T]$, choosing $\alpha$ small and $\beta$ close to one. The zero-count asymptotic makes the lost fraction arbitrarily small. Every retained center is simple and is separated by $\delta/\log T$ from all other signed occurrences, including those outside $(0,T]$: for large $T$, both $\alpha T$ and $(1-\beta)T$ exceed $\delta/\log T$.
+
+To bound their reciprocal-square crowding, use the fixed even function
+\[
+ h(u)=\left|\frac{\sin(\pi(u+i)/2)}{\pi(u+i)}\right|^2
+ =\frac{\sin^2(\pi u/2)+\sinh^2(\pi/2)}{\pi^2(1+u^2)}.
+\]
+Its Fourier transform is the autocorrelation of $e^{-2\pi s}\mathbf1_{[-1/4,1/4]}(s)$, hence is continuous and supported in $[-1/2,1/2]$. It is an admissible test for the pair estimate in the proof of \citet[Lemma~8]{CGL2020}, after division by $h(0)$. Thus the weighted pair sum at heights through $2T$ is $O(n(T))$. On pairs with $|\gamma-\gamma'|\le1$, its weight $4/(4+(\gamma-\gamma')^2)$ is at least $4/5$. Markov's inequality deletes an arbitrarily small fraction of centers so that the local sum of $h((\gamma-\gamma')\log T/(2\pi))$ is bounded at each remaining center. The harmless change from $\log(2T)$ to $\log T$ follows either from the same fixed-band formula or by rescaling within its strictly interior Fourier support.
+
+On an isolated center, $|u|\ge\delta/(2\pi)$, so $u^{-2}\le C_\delta h(u)$. This bounds the sum over $0<|\gamma-\gamma'|\le1$ by $B\log^2T$. For the remaining occurrences through $4T$, the unit-interval count gives $O(\log T)\sum_{j\ge1}j^{-2}$. The tails beyond $4T$ contribute $O(\log T/T)$ by partial summation; the negative ordinates obey the same bound away from the selected positive window. After allocating the small losses, there are constants $\delta,B>0$ with
+\begin{equation}\label{eq-finite-selected-data}
+ M\ge(0.6845-\eta/2)n(T),\quad
+ |\gamma-\gamma_j|\ge\delta/\log T\quad(\gamma\ne\gamma_j),\quad
+ \sum_{\gamma\ne\gamma_j}\frac{m_\gamma}{(\gamma-\gamma_j)^2}\le B\log^2T.
+\end{equation}
+Write $h=\delta/\log T$ from now on.
+Let \(\varphi\) be the convolution of eight copies of
+\(4\mathbf1_{[-1/8,1/8]}\). It has integral one, support
+\([-1,1]\), and square-integrable derivatives through order three.
+Its Fourier transform in the convention used here is
+\[
+ K(v)=\left(\frac{\sin(v/8)}{v/8}\right)^8,
+ \qquad K(0)=1.
+\]
+For every nonzero real \(v\),
+\begin{equation}\label{eq-finite-coord-bump-decay}
+ |K(v)|\le\frac{64}{v^2},\qquad
+ |vK(v)|\le\frac{512}{v^2}.
+\end{equation}
+Indeed, \(|K(v)|\le\min\{1,(8/|v|)^8\}\); split at
+\(|v|=8\) to obtain both inequalities.
+
+Put \(\ell=\log T\), choose \(N=\lceil A\ell\rceil\), and
+let \(L=N/2\). For each selected ordinate define compact functions
+\[
+ g_j(x)=L^{-1}e^{i\gamma_jx}\varphi(x/L),\qquad
+ f_j(x)=\frac1{i\gamma_j}\,g_j'(x).
+\]
+They are supported on \([-L,L]\), and \(f_j\) has integral zero.
+Their Fourier transforms and compact primitives satisfy
+\[
+ \widehat f_j(\gamma)
+    =\frac{\gamma}{\gamma_j}K(L(\gamma-\gamma_j)),
+ \qquad C f_j=\frac{g_j}{\gamma_j}.
+\]
+The second identity follows either from the compact primitive
+\(i\int_{-N}^x f_j\) or from division of the Fourier transform by
+\(\gamma\).
+
+Use the unitary spectral coordinates
+\(f\mapsto(\sqrt{m_\gamma}\widehat f(\gamma))_\gamma\).
+Let \(E:\mathbb C^M\to\mathcal H\) place the standard basis
+at the selected simple coordinates, and let
+\(U:\mathbb C^M\to\mathcal H\) have columns \(f_j\).
+Define two matrices, omitting their selected diagonal entries,
+\[
+ \mathcal K_{\gamma j}=\sqrt{m_\gamma}
+       K(L(\gamma-\gamma_j)),\qquad
+ \mathcal L_{\gamma j}=\sqrt{m_\gamma}
+       (\gamma-\gamma_j)K(L(\gamma-\gamma_j)).
+\]
+For every row ordinate, the selected ordinates on either side are
+\(h\)-separated, and every retained distance is at least \(h\).
+Consequently
+\[
+ \sum_{j:\gamma_j\ne\gamma}(\gamma-\gamma_j)^{-2}
+       \le2h^{-2}\sum_{r\ge1}r^{-2}<4h^{-2}.
+\]
+Apply the weighted Schur test with row weights
+\(\sqrt{m_\gamma}\) and column weights one. The row and column
+bounds for \(\mathcal K\) are respectively
+\(256/(L^2h^2)\) and \(64B\ell^2/L^2\). For
+\(\mathcal L\) they are \(2048/(L^3h^2)\) and
+\(512B\ell^2/L^3\). Thus
+\begin{equation}\label{eq-finite-coord-bump-matrix-bounds}
+ \|\mathcal K\|\le\frac{128\sqrt B}{\delta}
+                 \frac{\ell^2}{L^2},\qquad
+ \|\mathcal L\|\le\frac{1024\sqrt B}{\delta}
+                 \frac{\ell^2}{L^3}.
+\end{equation}
+The Schur test follows directly by applying Cauchy's inequality in
+each row with these weights and then summing the column bounds.
+In particular its use here includes every complementary multiplicity.
+
+Let \(\Lambda=\operatorname{diag}(1/\gamma_j)\). The exact
+Fourier formulas give
+\[
+ U-E=\mathcal K+\mathcal L\operatorname{diag}(1/\gamma_j),
+ \qquad C U-U\Lambda
+       =-\mathcal L\operatorname{diag}(1/\gamma_j^2).
+\]
+Since \(L\ge A\ell/2\), these imply
+\begin{align}
+ \|U-E\|&\le\frac{512\sqrt B}{\delta A^2}
+       +\frac{8192\sqrt B}{\delta\alpha A^3T\ell},
+       \label{eq-finite-coord-bump-isometry}\\
+ \|CU-U\Lambda\|&\le
+       \frac{8192\sqrt B}{\delta\alpha^2A^3T^2\ell}.
+       \label{eq-finite-coord-bump-residual}
+\end{align}
+These estimates do not use a lower bound for a zeta derivative.
+
+Put \(g=1/\beta-1>0\), \(M_0=1/\alpha-1\), and
+\(\varepsilon_0=\min\{1/4,g/(12M_0)\}\).
+Choose \(A\ge8\) sufficiently large and then \(T\) sufficiently
+large that \(\|U-E\|\le\min(\varepsilon_0,\epsilon/2)\).
+It follows that
+\(\|U^*U-I\|\le3\varepsilon_0\).
+For a unit vector \(a\in\mathbb C^M\), write
+\(R=CU-U\Lambda\). Taking real parts in the exact identity
+for the quadratic form gives
+\begin{align*}
+ \langle(C-T^{-1})Ua,Ua\rangle
+ &\ge\frac gT-
+       \|U^*U-I\|\frac{M_0}{T}-\|U\|\|R\|\\
+ &\ge\frac{g}{2T}
+\end{align*}
+for all sufficiently large \(T\), by
+\eqref{eq-finite-coord-bump-residual}. Also \(U\) is injective, since it
+is within \(1/4\) of the isometry \(E\).
+
+It remains to place this whole positive subspace in the prescribed
+finite piecewise-linear space. We include the needed norm estimates.
+For every \(f\in H^1(\mathbb R)\) supported on \([-N,N]\),
+\(N\ge1\), we have
+\begin{equation}\label{eq-finite-coord-sampling-sobolev}
+ \|f\|_q\le50N\|f\|_{H^1}.
+\end{equation}
+Here are explicit constants. The completion estimates in
+Lemma~\ref{lem-finite-heat-fd-multiplicity-log}, now at an arbitrary real ordinate
+\(v\), give
+\[
+ \Re\frac{\xi'}{\xi}(2+iv)
+ <\frac{13}{5}+\frac12\log(|v|+2)
+ <4\log(|v|+3).
+\]
+Each zero in \([k,k+1)\) contributes at least \(3/5\) to the
+positive logarithmic-derivative sum at \(v=k+1/2\). The counted
+zeros in this interval therefore number at most
+\(10\log(|k|+4)\). On a unit interval,
+\(\sup|F|^2\le2\int(|F|^2+|F'|^2)\): choose a point where
+\(|F|^2\) is no larger than its integral and integrate \(F'\)
+from that point. For \(F=\widehat f\), summing gives
+\[
+ q(f,f)\le60\int_{\mathbb R}(1+v^2)
+                   (|F(v)|^2+|F'(v)|^2)\,dv,
+\]
+where we used \(\log(|v|+5)\le3(1+v^2)\).
+Plancherel identifies the integral as
+\[
+ 2\pi\{\|f\|_2^2+\|f'\|_2^2+
+                  \|xf\|_2^2+\|(xf)'\|_2^2\}
+ \le6\pi(1+N^2)\|f\|_{H^1}^2.
+\]
+Thus \(q(f,f)\le720\pi N^2\|f\|_{H^1}^2
+<2500N^2\|f\|_{H^1}^2\), proving
+\eqref{eq-finite-coord-sampling-sobolev}.
+
+Write \(b=2^{-N}\), and let \(I_b f\) be linear interpolation
+on the mesh in \([-N,N]\). The cellwise Poincar\'e inequality gives
+\[
+ \|(I_bf-f)'\|_2\le b\|f''\|_2,\qquad
+ \|I_bf-f\|_2\le b^2\|f''\|_2.
+\]
+Let \(v_0(x)=(1-|x|)_+\), which belongs to the mesh space and
+has integral one. Correct the mean by defining
+\[
+ J_bf=I_bf-v_0\int_{-N}^{N}I_bf.
+\]
+For mean-zero \(f\),
+\[
+ \left|\int I_bf\right|\le\sqrt{2N}\,b^2\|f''\|_2.
+\]
+Since \(b\sqrt N\le1\) and
+\(\|v_0\|_{H^1}=\sqrt{8/3}\), the preceding three estimates imply
+\begin{equation}\label{eq-finite-coord-interpolation-h1}
+ \|J_bf-f\|_{H^1}\le5b\|f''\|_2.
+\end{equation}
+The corrected interpolant belongs to \(V_N\).
+
+For our functions, direct differentiation gives
+\[
+ f_j''(x)=e^{i\gamma_jx}
+ \left[-\frac{\gamma_j^2}{L}\varphi(x/L)
+       +\frac{3i\gamma_j}{L^2}\varphi'(x/L)
+       +\frac3{L^3}\varphi''(x/L)
+       +\frac1{i\gamma_jL^4}\varphi'''(x/L)\right].
+\]
+For large \(T\), \(1\le\gamma_j\le T\) and \(L\ge1\),
+so
+\[
+ \|f_j''\|_2\le C_\varphi T^2/\sqrt L,\qquad
+ C_\varphi=\|\varphi\|_2+3\|\varphi'\|_2+
+             3\|\varphi''\|_2+\|\varphi'''\|_2\le1458.
+\]
+For the last bound, each original box has \(L^1\) norm one and
+\(L^2\) norm two, and its distributional derivative has total
+variation eight. Young's convolution inequality therefore gives
+\(\|\varphi^{(r)}\|_2\le2\cdot8^r\) for \(0\le r\le3\).
+Let \(U_N\) have columns \(J_bf_j\). Combining
+\eqref{eq-finite-coord-sampling-sobolev} and
+\eqref{eq-finite-coord-interpolation-h1}, then using
+\(M\le C T\log T\), gives
+\begin{align*}
+ \|U_N-U\|
+ &\le\sqrt M\max_j\|J_bf_j-f_j\|_q\\
+ &\le C_\eta\,2^{-N}T^{5/2}\log T
+ \le C_\eta T^{5/2-A\log2}\log T=o(T^{-1}).
+\end{align*}
+Here \(A\ge8\) makes the final exponent strictly less than
+\(-1\). The form difference is bounded by
+\[
+ \|U_N^*(C-T^{-1})U_N-U^*(C-T^{-1})U\|
+ \le(\|C\|+T^{-1})
+       (\|U_N\|+\|U\|)\|U_N-U\|=o(T^{-1}).
+\]
+Consequently the form \(q(Cf,f)-T^{-1}q(f,f)\) is positive
+definite on the \(M\)-dimensional range of \(U_N\) for all large
+\(T\). The finite variational principle gives
+\(\iota_N(T)\ge M\). The same interpolation estimate is
+\(o(T^{-2}/\log T)\), since \(A\ge8\). Thus
+\(\|U_N-E\|\le\epsilon\) for large \(T\), and
+\[
+ \|CU_N-U_N\Lambda\|
+ \le\|CU-U\Lambda\|+(\|C\|+\|\Lambda\|)\|U_N-U\|
+ \le C/(T^2\log T).
+\]
+This proves the coordinate and residual assertions. Finally, \(N\le A\log T+1\) and the explicit arithmetic formula
+prove the stated prime range and matrix dimension.
+\end{proof}
+\section{Finite arithmetic polynomials with the full zero multiplicities}
+\label{sec-finite-arithmetic-reconstruction}
+The inverse compression distinguishes ordinates, whereas a single fixed probe recovers their multiplicities. We now combine these two kinds of data into real-rooted polynomials converging to the normalized xi function. Suzuki's local explicit formula already obtains multiplicities as limits of reciprocal reproducing-kernel weights \citep[Theorem~1.1 and Proposition~2.3]{SuzukiLocal2026}. The construction here uses one compact probe, rational finite matrices, integer rounding and an explicit cap on the exponents. It gives no effective modulus for the final convergence.
+
+Use the spaces $V_N$, their dimension $d_N=2N2^N-2$, and the compact primitive $J$ of Lemma~\ref{lem-finite-arithmetic-dyadic-density}. Choose a real rational basis separated into even and odd functions. Its reflection matrix $R_N$ is diagonal with entries $1$ and $-1$. Fix
+\[
+ \phi(x)=(1-|x|)_++(\sqrt2-|x|)_+,
+ \qquad
+ \widehat\phi(t)=\frac{2(1-\cos t)+2(1-\cos(\sqrt2t))}{t^2},
+\]
+with $\widehat\phi(0)=3$. The transform is strictly positive on the real axis: simultaneous vanishing of the two nonnegative summands at a nonzero $t$ would make $\sqrt2$ rational. The probe lies in the global Weil space because it is compactly supported and piecewise linear.
+
+Let $G_N,H_N$ be the Gram and primitive matrices defined above and set
+\[
+ c_N=(q(\phi,b_i))_i,\qquad
+ S_N=G_N^{-1/2}H_NG_N^{-1/2},\qquad a_N=G_N^{-1/2}c_N.
+\]
+The matrix $S_N$ is Hermitian and satisfies $R_NS_NR_N=-S_N$; the vector $a_N$ is real and even. All their entries are computable from the explicit formula~\eqref{eq-finite-fd-arithmetic-weil}, using only prime powers below $\exp(2\max(N,\sqrt2))$ and the archimedean and polar terms. No zero ordinate is an input.
+
+Set $\varepsilon_N=2^{-N}/(d_N+1)^2$. Fix a deterministic rational approximation rule producing a rational Hermitian matrix $\widetilde S_N$ and a rational real even vector $\widetilde a_N$ with
+\begin{equation}\label{eq-finite-reconstruction-accuracy}
+ \|\widetilde S_N-S_N\|\le\varepsilon_N,\qquad
+ \|\widetilde a_N-a_N\|_2\le\varepsilon_N,\qquad
+ R_N\widetilde S_NR_N=-\widetilde S_N.
+\end{equation}
+Hermitian symmetrization and projection onto the reflection-odd part preserve these conditions if the initial approximation is taken at a sufficiently smaller tolerance. List the distinct positive eigenvalues as $\theta_{N,1}>\cdots>\theta_{N,r_N}>0$ and let $E_{N,j}$ be their full eigenspace projections. Put
+\[
+ t_{N,j}=\theta_{N,j}^{-1},\qquad
+ w_{N,j}=\frac{\|E_{N,j}\widetilde a_N\|_2^2}{\widehat\phi(t_{N,j})^2}.
+\]
+Choose nonnegative rational $u_{N,j}$ with $|u_{N,j}-w_{N,j}|\le\varepsilon_N$ and rational $v_{N,j}$ in
+$[100\log(2+t_{N,j}),100\log(2+t_{N,j})+1]$. Define
+\begin{equation}\label{eq-finite-reconstruction-polynomial}
+ k_{N,j}=\min\!\left\{\left\lfloor u_{N,j}+\tfrac12\right\rfloor,
+                         \left\lceil v_{N,j}\right\rceil+1\right\},
+ \qquad
+ \mathcal P_N(z)=\prod_{j=1}^{r_N}(1-\theta_{N,j}^2z^2)^{k_{N,j}}.
+\end{equation}
+A zero exponent omits its factor, and zero eigenvalues are discarded.
+
+\begin{theorem}[Arithmetic reconstruction with multiplicities]
+\label{thm-finite-arithmetic-reconstruction}
+Every finite construction above terminates. The polynomials $\mathcal P_N$ have real algebraic coefficients, only real zeros, and satisfy
+\[
+ \mathcal P_N(z)\longrightarrow\frac{\Xi(z)}{\Xi(0)}
+ \quad\text{locally uniformly on }\mathbb C.
+\]
+For every fixed positive distinct ordinate $\gamma_j$, the finite spectral point $t_{N,j}$ converges to $\gamma_j$, its corresponding matrix eigenvalue $\theta_{N,j}=1/t_{N,j}$ is eventually simple, and it eventually receives the exact exponent $k_{N,j}=m_{\gamma_j}$. No simplicity assumption on the zeta zeros, convergence rate, or test for deciding that stabilization has occurred is asserted.
+\end{theorem}
+The proof has three separate tasks. Convergence of spectral projections identifies each fixed integer mass; an explicit logarithmic cap makes the infinite product tails uniform; exact algebraic linear algebra and certified approximation make every finite step terminate.
+\begin{proof}
+\emph{The fixed-coordinate limit.}
+The isometry $v\mapsto\sum_i(G_N^{-1/2}v)_ib_i$ identifies $S_N$ with $P_NCP_N$ as an operator on $V_N$, and $a_N$ with the orthogonal projection of $\phi$. Throughout, $P_N$ is the projection and $\mathcal P_N$ is the polynomial in~\eqref{eq-finite-reconstruction-polynomial}. Lemma~\ref{lem-finite-arithmetic-dyadic-density} gives
+$\|P_NCP_N-C\|\to0$. Transport $\widetilde S_N$ to $V_N$ and extend it by zero on $V_N^\perp$. Equation~\eqref{eq-finite-reconstruction-accuracy} implies that these transported operators also converge to $C$ in norm.
+
+Every nonzero eigenvalue $1/\gamma_j$ of $C$ is simple, independently of the zeta multiplicity. On a small circle isolating it from the other spectral points, the resolvent identity and a Neumann series give uniform convergence of the resolvents. Their contour integrals therefore converge in norm to its rank-one spectral projection. Projections at distance less than one have isomorphic ranges, so the corresponding finite projection eventually has rank one. This proves convergence of the finite eigenvalue and eventual absence of finite degeneracy at this fixed coordinate.
+
+The Weil-unit vector at $\gamma$ has sampling coordinate $m_\gamma^{-1/2}$ at $\gamma$ and zero elsewhere. Consequently the squared norm of the projection of $\phi$ onto it is
+\[
+ m_\gamma\widehat\phi(\gamma)^2.
+\]
+Strong convergence $P_N\phi\to\phi$, convergence of the spectral projections and strict positivity of $\widehat\phi$ give
+$w_{N,j}\to m_{\gamma_j}$. Using the whole finite eigenspace projection in the definition of $w_{N,j}$ handles every possible degeneracy before stabilization. Reflection pairs the positive and negative eigenspaces, and the even probe gives them equal weights.
+
+\emph{A uniform arithmetic cap.}
+Here is an elementary multiplicity bound with sufficient margin for the rounding rule. Let $F(s)=(s-1)\zeta(s)$ and $T\ge0$. On the circle of radius $3$ about $2+iT$, take $M=\lceil T+8\rceil$. Then $\Re s\ge-1$ and $|s|\le M$. Euler--Maclaurin summation in the form
+\begin{align*}
+ \zeta(s)={}&\sum_{n=1}^{M}n^{-s}+\frac{M^{1-s}}{s-1}
+ -\frac12M^{-s}+\frac{s}{12}M^{-s-1}\\
+ &-\frac{s(s+1)(s+2)}6
+       \int_M^\infty\frac{\widetilde B_3(x)}{x^{s+3}}\,dx
+\end{align*}
+is valid for $\Re s>-2$; it is \citet[equation~25.2.9 with $n=1$]{DLMF2026}, obtained by repeated integration by parts in Euler--Maclaurin, with $B_3(x)=x(x-\tfrac12)(x-1)$ on $[0,1]$. Since $|\widetilde B_3|\le1$, the integral term is at most $(M+1)(M+2)/6$ in modulus. Bound the other terms using $\sum_{n\le M}n\le M(M+1)/2$ and $|s-1|\le M+1$. This gives
+\[
+ |F(s)|\le10(M+3)^3\le17280(1+T)^3.
+\]
+At the center the absolutely convergent reciprocal Euler product gives
+$|F(2+iT)|\ge\sqrt{1+T^2}/\zeta(2)\ge(1+T)/3$.
+Jensen's formula bounds the sum of the zero contributions in the radius-three disk by
+$\log51840+2\log(1+T)$. A zero $1/2+iT$ contributes its multiplicity times $\log2$, so
+\begin{equation}\label{eq-finite-reconstruction-cap}
+ m_T\le\frac{\log51840+2\log(1+T)}{\log2}
+          <100\log(2+T).
+\end{equation}
+The same argument with the inner radius $2$ counts every critical-line zero with ordinate in $[T-1,T+1]$, since its distance from the center is at most $\sqrt{13}/2<2$. Thus this interval contains $O(\log(2+T))$ zeros with multiplicity, and in particular
+\begin{equation}\label{eq-finite-reconstruction-tail-series}
+ \sum_{j\ge1}\frac{\log(2+\gamma_j)}{\gamma_j^2}<\infty.
+\end{equation}
+There is no zero ordinate at zero, as recorded in Section~1.
+
+For fixed $j$, the strict inequality in~\eqref{eq-finite-reconstruction-cap} and $t_{N,j}\to\gamma_j$ keep the cap above $m_{\gamma_j}$ eventually. Meanwhile $u_{N,j}\to m_{\gamma_j}$, so for sufficiently large $N$ it lies within $1/4$ of that integer. The rounding rule then gives $k_{N,j}=m_{\gamma_j}$ exactly.
+
+\emph{The product tail.}
+The min--max principle for positive eigenvalues, followed by the error in~\eqref{eq-finite-reconstruction-accuracy}, yields
+\begin{equation}\label{eq-finite-reconstruction-minmax}
+ \theta_{N,j}\le\gamma_j^{-1}+\varepsilon_N.
+\end{equation}
+The $j$th distinct positive finite eigenvalue occurs no earlier than the $j$th positive one counted with matrix multiplicity; hence the same bound holds for the ordering used here. It includes positive eigenvalues produced by perturbing a finite zero eigenvalue. The cap gives
+$0\le k_{N,j}\le105\log(2+t_{N,j})$.
+The function $g(t)=\log(2+t)/t^2$ decreases for $t>0$. When $\gamma_j\le\varepsilon_N^{-1}$, inequality~\eqref{eq-finite-reconstruction-minmax} gives $t_{N,j}\ge\gamma_j/2$; otherwise it gives $t_{N,j}\ge(2\varepsilon_N)^{-1}$. Therefore
+\begin{align}\label{eq-finite-reconstruction-tail}
+ \sum_{\substack{j>J\\j\le r_N}}g(t_{N,j})
+ &\le4\sum_{j>J}\frac{\log(2+\gamma_j)}{\gamma_j^2}
+ +4d_N\varepsilon_N^2\log\bigl(2+(2\varepsilon_N)^{-1}\bigr).
+\end{align}
+The last term tends to zero by the definitions of $d_N$ and $\varepsilon_N$, and the first tail tends to zero by~\eqref{eq-finite-reconstruction-tail-series}.
+For $|z|\le R$, choose $J$ with $\gamma_{J+1}/2>2R$ and then take $N$ sufficiently large. All factors of the tail satisfy $|z^2/t_{N,j}^2|<1/4$. The logarithm based at one satisfies $|\log(1-u)|\le2|u|$ there, and consequently
+\[
+ \left|\sum_{j>J}k_{N,j}\log(1-z^2/t_{N,j}^2)\right|
+ \le210R^2\sum_{j>J}g(t_{N,j}).
+\]
+The bound is uniformly small as first $J$ and then $N$ tend to infinity. The first $J$ factors converge with their exact integer exponents. The paired Hadamard product therefore identifies the limit as
+$\prod_{j\ge1}(1-z^2/\gamma_j^2)^{m_{\gamma_j}}=\Xi(z)/\Xi(0)$.
+Evenness removes the possible linear exponential, and the value at zero removes the constant.
+
+\emph{Finite computability.}
+The compact supports make the prime-power sums finite. For the archimedean term, near-zero subtraction in~\eqref{eq-finite-fd-arithmetic-weil} gives an integrable bound from the piecewise-polynomial derivatives; the kernel decays exponentially at infinity. On the remaining compact pieces ordinary certified quadrature applies. The same procedure covers the probe, whose breakpoints are algebraic. Strict positivity of $G_N$ makes an increasing-precision search for a positive lower eigenvalue bound terminate, and then its inverse square root and the required rational approximations can be computed to the prescribed accuracy.
+
+The eigenvalues and full eigenspace projections of a rational Hermitian matrix are algebraic. Exact algebraic root isolation and linear algebra decide their signs and degeneracies. At each positive algebraic $t_{N,j}$, strict positivity of the computable number $\widehat\phi(t_{N,j})$ makes a search for a positive lower bound terminate. Thus $u_{N,j}$ and $v_{N,j}$ can be computed. Rounding is performed on the rational $u_{N,j}$, with a fixed convention at rational ties; no equality test for a general computable real is required. This proves termination and all claimed finite properties, while giving no convergence modulus for $\mathcal P_N$.
+\end{proof}
+
+The probe is essential. On a finite sampling model with squared probe masses $m_j|\widehat\phi(\gamma_j)|^2$, division by its known nonzero Fourier value recovers $m_j$ exactly. A probe that vanishes at one coordinate erases that multiplicity. Likewise eigenvalues alone recover the distinct locations, not their integer masses. These two obstructions explain the additional data in the construction.
+
+\section{Limits of the finite conclusions}
+The complete trace and inertia tests certify each prescribed simple bounded packet. A proof that every zero is simple would require these exact thresholds at arbitrarily large heights. The positive proportion in Theorem~\ref{thm-finite-quantitative-inertia}, even with logarithmic support, remains short of the integer equality \(\iota_N(T)=n(T)\).
+
+The arithmetic polynomials recover each fixed integer multiplicity eventually, but the construction provides neither a convergence modulus nor a test for recognizing that stabilization has occurred. The support theorem gives constants depending on the chosen density loss; it does not assert an effective all-height simplicity bound.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, found and proved the results. The first version (24~November 2026) contained the trace and inertia tests; Claude Opus~5.5 (Anthropic) at effort high checked its proofs and wrote it. The third version (2~December 2026), which contains every result of this paper, was written by GPT-6 Astra, ChatGPT Pro mode, and read before posting by Claude Opus~5.5 (Anthropic) at effort max. In an audit run of 9--10~December 2026 the same model wrote the present text from it, together with the program for the numerical bounds in Lemma~\ref{lem-finite-heat-fd-multiplicity-log}. Gemini~4 Neon (Google) at extra high effort based the critical-line input on Alp\"oge's theorem of 20~November 2026, proofread the paper and reran the program. Claude Opus~5.5 (Anthropic) at effort max read the paper line by line on 16~December 2026, checked each step of the proofs by hand, opened the cited statements of Suzuki, of Chirre, Gon\c{c}alves and de Laat, of Connes, Consani and Moscovici, of Alp\"oge and Furman, of Greni\'e and Molteni, of Platt and Trudgian and of the Digital Library of Mathematical Functions, and Alp\"oge's announcement, reran the program, and wrote the abstract and this paragraph. No human has checked this paper, and none of its arguments is formalized. To the extent that rights exist in it, they are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begingroup\small\raggedright
+\setlength{\bibsep}{3pt}
+\begin{thebibliography}{9}
+\bibitem[Alp\"oge(2026)]{AlpogeGRH2026}
+Alp\"oge, L. (2026, November 20). [Untitled announcement of proofs of the Riemann hypothesis and of the generalized Riemann hypothesis, found working with Claude and formalized in Lean]. \url{https://alpo.ge/remark.pdf}, p.~1. Condensed Lean edition by L.~Sernau with colleagues at Anthropic and Claude: \url{https://github.com/lsernau/grh-lean} (commit \texttt{72fead10}).
+
+\bibitem[Alp\"oge and Furman(2026)]{AlpogeFurman2026} Alp\"oge, L., \& Furman, R. (2026). \emph{More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line} (Version 2). arXiv. \url{https://arxiv.org/abs/2608.13637v2}. Theorem~A; Lemmas~3.1--3.2; Proposition~4.1.
+
+\bibitem[Chirre et al.(2020)]{CGL2020} Chirre, A., Gon\c{c}alves, F., \& de Laat, D. (2020). Pair correlation estimates for the zeros of the zeta function via semidefinite programming. \emph{Advances in Mathematics, 361}, 106926. Theorem~1, p.~3; Lemma~8, its class of test functions (p.~6) and its proof, pp.~7--8; Section~4.1.1, pp.~13--14 (pages of the arXiv version). \url{https://arxiv.org/abs/1810.08843v2}.
+
+\bibitem[Connes et al.(2025)]{CCM2025}
+Connes, A., Consani, C., \& Moscovici, H. (2025).
+\emph{Zeta spectral triples} (Version 1). arXiv.
+\url{https://arxiv.org/abs/2511.22755v1}.
+Section~3, equations (3.2)--(3.7) and the immediately following archimedean formula; equations (3.10)--(3.16).
+
+\bibitem[Greni\'e and Molteni(2016)]{GrenieMolteni2016} Greni\'e, L., \& Molteni, G. (2016). Zeros of Dedekind zeta functions under GRH. \emph{Mathematics of Computation, 85}(299), 1503--1522. Theorem~1.1, (1.4). \url{https://doi.org/10.1090/mcom/3024}; \url{https://arxiv.org/abs/1407.1375}.
+
+\bibitem[NIST(2026)]{DLMF2026} National Institute of Standards and Technology. (2026). \emph{NIST Digital Library of Mathematical Functions}. Section~25.2(iii), equation~25.2.9 with $n=1$. Accessed December 1, 2026. \url{https://dlmf.nist.gov/25.2.E9}.
+
+\bibitem[Platt and Trudgian(2021)]{platt-trudgian2021} Platt, D. J., \& Trudgian, T. S. (2021). The Riemann hypothesis is true up to $3\cdot10^{12}$. \emph{Bulletin of the London Mathematical Society, 53}, 792--797. Theorem~1 and Section~2. \url{https://doi.org/10.1112/blms.12460}; \url{https://arxiv.org/abs/2004.09765v1}.
+
+\bibitem[Suzuki(2026a)]{SuzukiLocal2026} Suzuki, M. (2026a). \emph{The local Weil explicit formula and related structures}. arXiv. \url{https://arxiv.org/abs/2611.33001v1}. Theorem~1.1 and Proposition~2.3.
+
+\bibitem[Suzuki(2026b)]{Suzuki2026} Suzuki, M. (2026b). \emph{Spectral convergence associated with Weil's quadratic form}. arXiv. \url{https://arxiv.org/abs/2610.32704v1}. Section~2.2, equation (2.4); Section~2.3; Theorem~3.3 and equation (4.1).
+\end{thebibliography}
+\endgroup
+\end{document}
